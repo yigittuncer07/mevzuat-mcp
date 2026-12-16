@@ -255,7 +255,8 @@ shared rule.
 3. Run `python tools/check.py --ids <id>` and `python tools/show.py <id>`, and add
    the document to the golden snapshots with `python tools/golden.py <id>`.
 
-Current patches: 7.5.5489 (an article start written `Madde -56`).
+Current patches: 7.5.5489 (an article start written `Madde -56`), 1.5.6322 (a range
+written `MADDE 4 – ilâ 13 –`).
 
 ## Known exceptions
 
@@ -295,7 +296,13 @@ are mostly faithful to the source:
   structure / chunk), the corpus runner and the dev tools. Rules for headings,
   annexes, İŞLENEMEYEN sections and quoted articles. The lossless check now runs
   against an lxml-independent reference, which found pages with `<dıv>` tags.
-  Added tests and 45 golden snapshots, and the patch mechanism. Tightened the
+  Added tests, golden snapshots and the patch mechanism. Tightened the
   note and annex rules, and the header detection.
-  Status: 10,032 / 10,032 priority documents parsed, 0 crashes, 10,032 lossless.
+  Review of samples found two regressions that the snapshots had frozen: article
+  titles with outline markers ("3. Görev ve yetkileri", the Constitution and the
+  Civil Code), and the closing articles of 83 documents typed as Geçici Madde.
+  Both are fixed, with unit tests. The header now also takes the issuing body
+  line and a title repeated under the fields. Second patch (1.5.6322). 46 golden
+  snapshots. Status: 10,032 / 10,032 priority documents parsed, 0 crashes,
+  10,032 lossless.
 - Next: the other document types (Tüzük, Tebliğ, ...), checked the same way.

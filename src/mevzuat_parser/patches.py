@@ -63,3 +63,9 @@ def mark_article(blocks, starts_with, article_kind, number):
 def dash_before_number(blocks):
     # "Madde -56 a) Müfettişler ...": the dash is typed before the number.
     return mark_article(blocks, "Madde -56 a)", "Madde", "56")
+
+
+@patch("1.5.6322")
+def range_with_dash_before_ila(blocks):
+    # "MADDE 4 – ilâ 13 – (...)": a range of articles written with a dash before "ilâ".
+    return mark_article(blocks, "MADDE 4 – ilâ 13 –", "Madde", "4-13")

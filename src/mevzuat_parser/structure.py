@@ -404,12 +404,14 @@ def _header_end(body, starts, labels, listing_title):
 
     The header is the document's title (matched loosely against the listing title,
     since the page and the listing differ in spelling and line breaks), the
-    number/date lines under it, and stray marks such as "(1)" between them.
-    Where the page's title differs from the listing's, it is the capitalised
-    lines before the first heading or article.
+    number/date lines under it (some pages repeat the title under them), the
+    issuing body above it ("Gaziosmanpaşa Üniversitesinden:"), and stray marks
+    such as "(1)" between them. Where the page's title differs from the
+    listing's, it is the capitalised lines before the first heading or article.
     """
     wanted = letters_only(listing_title)
     consumed = 0
+    after_fields = False
     i = 0
     while i < len(body) and not starts[i] and not labels[i]:
         text = letters_only(body[i].text)
@@ -417,10 +419,14 @@ def _header_end(body, starts, labels, listing_title):
         completes_title = consumed + len(text) >= 0.8 * len(wanted)   # so not an article title
         if len(text) <= 2:
             pass                              # only footnote marks or symbols
+        elif i == 0 and re.search(r"(DEN|DAN|TEN|TAN)\s*:$", fold(body[i].text)) and len(text) < 80:
+            pass                              # the issuing body
         elif HEADER_FIELD.match(fold(body[i].text)) and len(body[i].text) < 400:
-            consumed = len(wanted)            # the title is over once the fields begin
+            consumed, after_fields = len(wanted), True    # the title is over once the fields begin
         elif consumed < len(wanted) and (completes_title or not before_article) and _part_of(text, wanted):
             consumed += len(text)
+        elif after_fields and body[i].text.isupper() and not before_article and _part_of(text, wanted):
+            pass                              # the title repeated under the fields
         else:
             break
         i += 1

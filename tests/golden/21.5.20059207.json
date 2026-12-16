@@ -1,0 +1,1040 @@
+{
+ "id": "21.5.20059207",
+ "header": "İşyeri Açma ve Çalışma Ruhsatlarına\nİlişkin Yönetmelik\nBakanlar Kurulu Kararının Tarihi : 14/7/2005 No : 2005/9207\nDayandığı Kanunun Tarihi : 24/4/1930 No : 1593\n4/7/1934 No : 2559\n14/6/1989 No : 3572\n12/4/2000 No : 4562\n10/7/2004 No : 5216\n22/2/2005 No : 5302\n3/7/2005 No : 5393\nYayımlandığı Resmî Gazetenin Tarihi : 10/8/2005 No : 25902\nYayımlandığı Düsturun Tertibi : 5 Cilt : 44",
+ "headings": [
+  "1 [2] label: BİRİNCİ KISIM Genel Hükümler",
+  "1 [4] label: BİRİNCİ BÖLÜM Amaç, Kapsam, Dayanak ve Tanımlar",
+  "5 [4] label: İKİNCİ BÖLÜM Ortak hükümler",
+  "12 [2] label: İKİNCİ KISIM Sıhhî İşyerleri",
+  "12 [4] label: BİRİNCİ BÖLÜM Ruhsatların Düzenlenmesi ve Kesinleşmesi",
+  "14 [4] label: İKİNCİ BÖLÜM Aranacak Şartlar",
+  "15 [2] label: ÜÇÜNCÜ KISIM Gayrisıhhî Müesseseler",
+  "15 [4] label: BİRİNCİ BÖLÜM Kurullar",
+  "16 [4] label: İKİNCİ BÖLÜM Başvuru ve Açılma Ruhsatı",
+  "24 [4] label: ÜÇÜNCÜ BÖLÜM Denetim ve Diğer Hükümler",
+  "29 [2] label: DÖRDÜNCÜ KISIM Umuma Açık İstirahat ve Eğlence Yerleri",
+  "29 [4] label: BİRİNCİ BÖLÜM İçkili Yer Bölgesi",
+  "32 [4] label: İKİNCİ BÖLÜM Umuma Açık İstirahat ve Eğlence Yerinin Açılması",
+  "36 [4] label: ÜÇÜNCÜ BÖLÜM Umuma Açık İstirahat ve Eğlence Yerlerinde Çalıştırılacak Kişiler",
+  "37 [4] label: DÖRDÜNCÜ BÖLÜM Çeşitli Hükümler",
+  "45 [2] label: BEŞİNCİ KISIM Geçici ve Son Hükümler",
+  "62 [0] unmerged: 14/7/2005 TARİHLİ VE 2005/9207 SAYILI BAKANLAR KURULU KARARI İLE YÜRÜRLÜĞE KONULAN YÖNETMELİĞE İŞLENMEYEN HÜKÜMLER",
+  "64 [1] source: 14/7/2005 tarihli ve 2005/9207 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelik kapsamında düzenlenmiştir.",
+  "65 [1] source: 14/7/2005 tarihli ve 2005/9207 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelik kapsamında düzenlenmiştir.",
+  "66 [0] annex: EK-1 SIHHÎ MÜESSESELER İÇİN SINIFLARINA VE ÖZELLİKLERİNE GÖRE ARANACAK NİTELİKLER",
+  "67 [0] annex: EK-2 GAYRİSIHHÎ MÜESSESELER LİSTESİ",
+  "68 [0] annex: EK-3 (Değişik: RG-11/12/2025-33104-CK-10681/31 md.)"
+ ],
+ "footnotes": [
+  "1 40a84b123b42",
+  "2 aef93ebee4f1",
+  "3 d2fcaa5bf637",
+  "4 88e9428f27b8",
+  "5 e999f92de981",
+  "6 5cb41b573685",
+  "7 fde6ad32523e",
+  "8 6581b50e14f1",
+  "9 07f4b53a4a13",
+  "10 3ad63205a9bf",
+  "11 0b354b7c6469",
+  "12 8dd52de00cf4",
+  "13 e03c2a8abf2f",
+  "14 f434c01da4d4",
+  "15 36871092b23f",
+  "16 bbeb72103b3f",
+  "17 1f64fbdbd5d3",
+  "18 1b05ccb12002",
+  "19 a9b1947d81cf",
+  "20 7e060fded467",
+  "21 f30a82167863",
+  "22 289f23d86398",
+  "23 0e864d3ea85f",
+  "24 0aeddf459394",
+  "25 e2b870c6de16",
+  "26 2cc5097586e6",
+  "27 1423ca61eac5",
+  "28 97283dae1480",
+  "29 83849a60810f",
+  "30 5f32240e4d57",
+  "31 f056e1b057bb",
+  "32 ce0e4063d3d3",
+  "33 206e87c38d6c",
+  "34 1a79fbe8b7d2",
+  "35 2565423ba272",
+  "36 23b15a60df7a",
+  "37 9a967ec3e038",
+  "38 24608da05221",
+  "39 79fef6934973",
+  "40 1b4597be5310",
+  "41 d2bd3859de1a",
+  "42 fa96ce7a039a",
+  "43 95257c45f05a",
+  "44 2241eedb8d28",
+  "45 d0edc047d2ac",
+  "46 4a472bcf6f24",
+  "47 b9b2e86c43ec",
+  "48 ecf5fe119bb2",
+  "49 afa9b7bf4cba",
+  "50 c3c4a2dcb199",
+  "51 968e46a803c8",
+  "52 4b505d6a7e48"
+ ],
+ "chunks": [
+  {
+   "id": "21.5.20059207/preamble",
+   "kind": "preamble",
+   "article_kind": "",
+   "number": "",
+   "title": "",
+   "path": [],
+   "footnotes": [],
+   "text": "188 3429f517e8a0 19/4/2019 tarihli ve 30750 sayılı Resmî Gazete’de yayımlanan 18/4/2019 tarihli v"
+  },
+  {
+   "id": "21.5.20059207/madde-1",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "1",
+   "title": "Amaç",
+   "path": [
+    "BİRİNCİ KISIM: Genel Hükümler",
+    "BİRİNCİ BÖLÜM: Amaç, Kapsam, Dayanak ve Tanımlar"
+   ],
+   "footnotes": [],
+   "text": "130 5352624bd522 Amaç\nMadde 1- Bu Yönetmeliğin amacı, işyeri açma ve çalışma ruhsatlarının verilm"
+  },
+  {
+   "id": "21.5.20059207/madde-2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "2",
+   "title": "Kapsam",
+   "path": [
+    "BİRİNCİ KISIM: Genel Hükümler",
+    "BİRİNCİ BÖLÜM: Amaç, Kapsam, Dayanak ve Tanımlar"
+   ],
+   "footnotes": [],
+   "text": "173 90bd20a8437c Kapsam\nMadde 2- Bu Yönetmelik, sıhhî ve gayrisıhhî işyerleri ile umuma açık isti"
+  },
+  {
+   "id": "21.5.20059207/madde-3",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "3",
+   "title": "Dayanak",
+   "path": [
+    "BİRİNCİ KISIM: Genel Hükümler",
+    "BİRİNCİ BÖLÜM: Amaç, Kapsam, Dayanak ve Tanımlar"
+   ],
+   "footnotes": [
+    "1",
+    "2",
+    "3"
+   ],
+   "text": "906 d1429079eafb Dayanak\nMadde 3- Bu Yönetmelik, 24/4/1930 tarihli ve 1593 sayılı Umumi Hıfzıssıh"
+  },
+  {
+   "id": "21.5.20059207/madde-4",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "4",
+   "title": "Tanımlar",
+   "path": [
+    "BİRİNCİ KISIM: Genel Hükümler",
+    "BİRİNCİ BÖLÜM: Amaç, Kapsam, Dayanak ve Tanımlar"
+   ],
+   "footnotes": [],
+   "text": "6621 6bc0b642a5fc Tanımlar\nMadde 4- Bu Yönetmelikte geçen deyimlerden;\na) (Değişik: RG-17/4/2021-3"
+  },
+  {
+   "id": "21.5.20059207/madde-5",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "5",
+   "title": "İşyerlerinde aranacak genel şartlar",
+   "path": [
+    "BİRİNCİ KISIM: Genel Hükümler",
+    "İKİNCİ BÖLÜM: Ortak hükümler"
+   ],
+   "footnotes": [
+    "4",
+    "5",
+    "6"
+   ],
+   "text": "6522 06f3f1caf321 İşyerlerinde aranacak genel şartlar[4]\nMadde 5- İşyeri açma ve çalışma ruhsatı v"
+  },
+  {
+   "id": "21.5.20059207/madde-6",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "6",
+   "title": "İşyeri açılması",
+   "path": [
+    "BİRİNCİ KISIM: Genel Hükümler",
+    "İKİNCİ BÖLÜM: Ortak hükümler"
+   ],
+   "footnotes": [],
+   "text": "1943 652edf1e914d İşyeri açılması\nMadde 6- (Değişik birinci fıkra: 19/3/2007 – 2007/11882 K.) Yetk"
+  },
+  {
+   "id": "21.5.20059207/madde-7",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "7",
+   "title": "Bildirim",
+   "path": [
+    "BİRİNCİ KISIM: Genel Hükümler",
+    "İKİNCİ BÖLÜM: Ortak hükümler"
+   ],
+   "footnotes": [
+    "7"
+   ],
+   "text": "375 9edba1f617c7 Bildirim[7]\nMadde 7- Yetkili idareler tarafından verilen işyeri açma ve çalışma "
+  },
+  {
+   "id": "21.5.20059207/madde-8",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "8",
+   "title": "İşletmecinin değişmesi ve işyerinin nakli",
+   "path": [
+    "BİRİNCİ KISIM: Genel Hükümler",
+    "İKİNCİ BÖLÜM: Ortak hükümler"
+   ],
+   "footnotes": [],
+   "text": "2254 fb23b616db18 İşletmecinin değişmesi ve işyerinin nakli\nMadde 8- (Değişik birinci fıkra: RG-17"
+  },
+  {
+   "id": "21.5.20059207/madde-9",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "9",
+   "title": "Yönetmelikte yer almayan işyerleri",
+   "path": [
+    "BİRİNCİ KISIM: Genel Hükümler",
+    "İKİNCİ BÖLÜM: Ortak hükümler"
+   ],
+   "footnotes": [
+    "8"
+   ],
+   "text": "820 07f2b61d8a42 Yönetmelikte yer almayan işyerleri\nMadde 9- Bu Yönetmelik kapsamına girmesine ra"
+  },
+  {
+   "id": "21.5.20059207/madde-10",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "10",
+   "title": "Birden fazla faaliyet konusu bulunan işyerleri",
+   "path": [
+    "BİRİNCİ KISIM: Genel Hükümler",
+    "İKİNCİ BÖLÜM: Ortak hükümler"
+   ],
+   "footnotes": [],
+   "text": "1465 454dc2475fc8 Birden fazla faaliyet konusu bulunan işyerleri\nMadde 10- Adresi ve işleticisi ay"
+  },
+  {
+   "id": "21.5.20059207/madde-11",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "11",
+   "title": "Ruhsatın işyerinde bulundurulması",
+   "path": [
+    "BİRİNCİ KISIM: Genel Hükümler",
+    "İKİNCİ BÖLÜM: Ortak hükümler"
+   ],
+   "footnotes": [],
+   "text": "123 1da2f54d8533 Ruhsatın işyerinde bulundurulması\nMadde 11- İşyeri açma ve çalışma ruhsatı, işye"
+  },
+  {
+   "id": "21.5.20059207/madde-12",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "12",
+   "title": "Ruhsatın düzenlenmesi",
+   "path": [
+    "İKİNCİ KISIM: Sıhhî İşyerleri",
+    "BİRİNCİ BÖLÜM: Ruhsatların Düzenlenmesi ve Kesinleşmesi"
+   ],
+   "footnotes": [],
+   "text": "819 80ef031712bb Ruhsatın düzenlenmesi\nMadde 12- Sıhhî işyeri açmak isteyen gerçek ve tüzel kişil"
+  },
+  {
+   "id": "21.5.20059207/madde-13",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "13",
+   "title": "İşyeri açma ve çalışma ruhsatının kesinleşmesi",
+   "path": [
+    "İKİNCİ KISIM: Sıhhî İşyerleri",
+    "BİRİNCİ BÖLÜM: Ruhsatların Düzenlenmesi ve Kesinleşmesi"
+   ],
+   "footnotes": [],
+   "text": "841 6a7a58307ac2 İşyeri açma ve çalışma ruhsatının kesinleşmesi\nMadde 13- İşyeri açma ve çalışma "
+  },
+  {
+   "id": "21.5.20059207/madde-14",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "14",
+   "title": "Aranacak şartlar",
+   "path": [
+    "İKİNCİ KISIM: Sıhhî İşyerleri",
+    "İKİNCİ BÖLÜM: Aranacak Şartlar"
+   ],
+   "footnotes": [],
+   "text": "196 eed708feb217 Aranacak şartlar\nMadde 14- Sıhhî işyerlerinin ruhsatlandırılması sırasında bu Yö"
+  },
+  {
+   "id": "21.5.20059207/madde-15",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "15",
+   "title": "İnceleme kurulları",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Gayrisıhhî Müesseseler",
+    "BİRİNCİ BÖLÜM: Kurullar"
+   ],
+   "footnotes": [
+    "9"
+   ],
+   "text": "1897 937bcbabfdf6 İnceleme kurulları\nMadde 15- İl özel idarelerinde birinci sınıf gayrisıhhî müess"
+  },
+  {
+   "id": "21.5.20059207/madde-16",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "16",
+   "title": "Sağlık koruma bandı",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Gayrisıhhî Müesseseler",
+    "İKİNCİ BÖLÜM: Başvuru ve Açılma Ruhsatı"
+   ],
+   "footnotes": [],
+   "text": "720 89bb5d7a61a3 Sağlık koruma bandı\nMadde 16- Sanayi bölgesi, organize sanayi bölgesi ve endüstr"
+  },
+  {
+   "id": "21.5.20059207/madde-17",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "17",
+   "title": "Başvuru",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Gayrisıhhî Müesseseler",
+    "İKİNCİ BÖLÜM: Başvuru ve Açılma Ruhsatı"
+   ],
+   "footnotes": [],
+   "text": "1233 766a1b70d974 Başvuru\nMadde 17- Gayrisıhhî müessese açmak isteyen gerçek veya tüzel kişiler Ör"
+  },
+  {
+   "id": "21.5.20059207/madde-18",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "18",
+   "title": "Yer seçimi ve tesis kurma izni",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Gayrisıhhî Müesseseler",
+    "İKİNCİ BÖLÜM: Başvuru ve Açılma Ruhsatı"
+   ],
+   "footnotes": [],
+   "text": "841 212abe165b69 Yer seçimi ve tesis kurma izni\nMadde 18- Birinci sınıf gayrisıhhî müesseseleri i"
+  },
+  {
+   "id": "21.5.20059207/madde-19",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "19",
+   "title": "Yer seçimi ve tesis kurma izni muafiyeti",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Gayrisıhhî Müesseseler",
+    "İKİNCİ BÖLÜM: Başvuru ve Açılma Ruhsatı"
+   ],
+   "footnotes": [],
+   "text": "271 37ed07908ce7 Yer seçimi ve tesis kurma izni muafiyeti\nMadde 19- (Değişik: 19/3/2007 – 2007/11"
+  },
+  {
+   "id": "21.5.20059207/madde-20",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "20",
+   "title": "Deneme izni",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Gayrisıhhî Müesseseler",
+    "İKİNCİ BÖLÜM: Başvuru ve Açılma Ruhsatı"
+   ],
+   "footnotes": [],
+   "text": "443 5b824a23d78d Deneme izni\nMadde 20- Projesine uygun olarak inşa edilmiş birinci sınıf gayrisıh"
+  },
+  {
+   "id": "21.5.20059207/madde-21",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "21",
+   "title": "Açılma ruhsatı",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Gayrisıhhî Müesseseler",
+    "İKİNCİ BÖLÜM: Başvuru ve Açılma Ruhsatı"
+   ],
+   "footnotes": [
+    "10",
+    "11"
+   ],
+   "text": "1531 844c667570d6 Açılma ruhsatı\nMadde 21- Yer seçimi ve tesis kurma izni verilmiş veya deneme izn"
+  },
+  {
+   "id": "21.5.20059207/madde-22",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "22",
+   "title": "Yer seçimi ve tesis kurma izni ile ruhsat için gerekli belgeler",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Gayrisıhhî Müesseseler",
+    "İKİNCİ BÖLÜM: Başvuru ve Açılma Ruhsatı"
+   ],
+   "footnotes": [
+    "12",
+    "13",
+    "14"
+   ],
+   "text": "2502 9d85c0004643 Yer seçimi ve tesis kurma izni ile ruhsat için gerekli belgeler\nMadde 22- Birinc"
+  },
+  {
+   "id": "21.5.20059207/madde-23",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "23",
+   "title": "İkinci ve üçüncü sınıf gayrisıhhî müesseseler",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Gayrisıhhî Müesseseler",
+    "İKİNCİ BÖLÜM: Başvuru ve Açılma Ruhsatı"
+   ],
+   "footnotes": [
+    "15",
+    "16"
+   ],
+   "text": "2637 9c83a577f8bc İkinci ve üçüncü sınıf gayrisıhhî müesseseler[15]\nMadde 23- (Değişik: 19/3/2007 "
+  },
+  {
+   "id": "21.5.20059207/madde-24",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "24",
+   "title": "Denetim",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Gayrisıhhî Müesseseler",
+    "ÜÇÜNCÜ BÖLÜM: Denetim ve Diğer Hükümler"
+   ],
+   "footnotes": [],
+   "text": "225 b17043505373 Denetim\nMadde 24- Gayrisıhhî müesseseler, çevre ve toplum sağlığı açısından yetk"
+  },
+  {
+   "id": "21.5.20059207/madde-25",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "25",
+   "title": "Sorumlu müdür tayini",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Gayrisıhhî Müesseseler",
+    "ÜÇÜNCÜ BÖLÜM: Denetim ve Diğer Hükümler"
+   ],
+   "footnotes": [],
+   "text": "858 06c8ffce7eb9 Sorumlu müdür tayini\nMadde 25- Birinci sınıf gayrisıhhî müesseselerde, işletmeni"
+  },
+  {
+   "id": "21.5.20059207/madde-26",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "26",
+   "title": "Gayrisıhhî müesseselerin sanayi bölgelerinde kurulması",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Gayrisıhhî Müesseseler",
+    "ÜÇÜNCÜ BÖLÜM: Denetim ve Diğer Hükümler"
+   ],
+   "footnotes": [],
+   "text": "341 9e1c5e8466c6 Gayrisıhhî müesseselerin sanayi bölgelerinde kurulması\nMadde 26- Bir gayrisıhhî "
+  },
+  {
+   "id": "21.5.20059207/madde-27",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "27",
+   "title": "Tesislerde yapılacak değişiklik ve ilave",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Gayrisıhhî Müesseseler",
+    "ÜÇÜNCÜ BÖLÜM: Denetim ve Diğer Hükümler"
+   ],
+   "footnotes": [],
+   "text": "175 eba03b1e7e8d Tesislerde yapılacak değişiklik ve ilave\nMadde 27- Gayrisıhhî müesseselerde yetk"
+  },
+  {
+   "id": "21.5.20059207/madde-28",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "28",
+   "title": "Ruhsat değişikliği gerektiren haller",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Gayrisıhhî Müesseseler",
+    "ÜÇÜNCÜ BÖLÜM: Denetim ve Diğer Hükümler"
+   ],
+   "footnotes": [],
+   "text": "558 730e43085f38 Ruhsat değişikliği gerektiren haller\nMadde 28- Gayrisıhhî müesseselerde işletmen"
+  },
+  {
+   "id": "21.5.20059207/madde-29",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "29",
+   "title": "İçkili yer bölgesinin tespiti",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Umuma Açık İstirahat ve Eğlence Yerleri",
+    "BİRİNCİ BÖLÜM: İçkili Yer Bölgesi"
+   ],
+   "footnotes": [],
+   "text": "320 79fc2c9b85a8 İçkili yer bölgesinin tespiti\nMadde 29- İçkili yer bölgesi, mülkî idare amirinin"
+  },
+  {
+   "id": "21.5.20059207/madde-30",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "30",
+   "title": "İçkili yer bölgesi olarak tespit edilemeyecek yerler",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Umuma Açık İstirahat ve Eğlence Yerleri",
+    "BİRİNCİ BÖLÜM: İçkili Yer Bölgesi"
+   ],
+   "footnotes": [],
+   "text": "1082 4774544fc201 İçkili yer bölgesi olarak tespit edilemeyecek yerler\nMadde 30- İçkili yer bölges"
+  },
+  {
+   "id": "21.5.20059207/madde-31",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "31",
+   "title": "Karar ve krokinin hazırlanması",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Umuma Açık İstirahat ve Eğlence Yerleri",
+    "BİRİNCİ BÖLÜM: İçkili Yer Bölgesi"
+   ],
+   "footnotes": [],
+   "text": "294 a53c49837f2b Karar ve krokinin hazırlanması\nMadde 31- Tespit edilen içkili yer bölgesi, beled"
+  },
+  {
+   "id": "21.5.20059207/madde-32",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "32",
+   "title": "Umuma açık istirahat ve eğlence yerlerinin açılması",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Umuma Açık İstirahat ve Eğlence Yerleri",
+    "İKİNCİ BÖLÜM: Umuma Açık İstirahat ve Eğlence Yerinin Açılması"
+   ],
+   "footnotes": [],
+   "text": "3291 ca954ac0ecce Umuma açık istirahat ve eğlence yerlerinin açılması\nMadde 32- Umuma açık istirah"
+  },
+  {
+   "id": "21.5.20059207/madde-33",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "33",
+   "title": "Açılış ve kapanış saatleri",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Umuma Açık İstirahat ve Eğlence Yerleri",
+    "İKİNCİ BÖLÜM: Umuma Açık İstirahat ve Eğlence Yerinin Açılması"
+   ],
+   "footnotes": [],
+   "text": "584 93f99b603e23 Açılış ve kapanış saatleri\nMadde 33- Umuma açık istirahat ve eğlence yerlerinin "
+  },
+  {
+   "id": "21.5.20059207/madde-34",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "34",
+   "title": "Mesafe ölçümü",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Umuma Açık İstirahat ve Eğlence Yerleri",
+    "İKİNCİ BÖLÜM: Umuma Açık İstirahat ve Eğlence Yerinin Açılması"
+   ],
+   "footnotes": [
+    "17"
+   ],
+   "text": "853 36fb9eb0979e Mesafe ölçümü\nMadde 34- Meyhane, kahvehane, kıraathane, bar, elektronik oyun mer"
+  },
+  {
+   "id": "21.5.20059207/madde-35",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "35",
+   "title": "Mes’ul müdür",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Umuma Açık İstirahat ve Eğlence Yerleri",
+    "İKİNCİ BÖLÜM: Umuma Açık İstirahat ve Eğlence Yerinin Açılması"
+   ],
+   "footnotes": [],
+   "text": "1021 0086c9cc71e1 Mes’ul müdür\nMadde 35- Umuma açık istirahat ve eğlence yerinin sahibinin tüzel k"
+  },
+  {
+   "id": "21.5.20059207/madde-36",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "36",
+   "title": "Çalıştırılacak kişilerde aranacak şartlar",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Umuma Açık İstirahat ve Eğlence Yerleri",
+    "ÜÇÜNCÜ BÖLÜM: Umuma Açık İstirahat ve Eğlence Yerlerinde Çalıştırılacak Kişiler"
+   ],
+   "footnotes": [],
+   "text": "1422 1dd152c5ea85 Çalıştırılacak kişilerde aranacak şartlar\nMadde 36- Kanunî istisnalar saklı kalm"
+  },
+  {
+   "id": "21.5.20059207/madde-37",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "37",
+   "title": "Kolluk denetimi",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Umuma Açık İstirahat ve Eğlence Yerleri",
+    "DÖRDÜNCÜ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "232 e52f2e953d58 Kolluk denetimi\nMadde 37- Kolluk, umuma açık istirahat ve eğlence yerlerini gene"
+  },
+  {
+   "id": "21.5.20059207/madde-38",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "38",
+   "title": "Müzik yayını",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Umuma Açık İstirahat ve Eğlence Yerleri",
+    "DÖRDÜNCÜ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "621 ed527f994163 Müzik yayını\nMadde 38- (Başlığı ile Birlikte Değişik: 22/2/2023-32112- C.K-6825/"
+  },
+  {
+   "id": "21.5.20059207/madde-39",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "39",
+   "title": "Geçici süreyle faaliyetten men ve idarî para cezası",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Umuma Açık İstirahat ve Eğlence Yerleri",
+    "DÖRDÜNCÜ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1196 d3fafe2d7207 Geçici süreyle faaliyetten men ve idarî para cezası\nMadde 39- (Değişik birinci f"
+  },
+  {
+   "id": "21.5.20059207/madde-40",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "40",
+   "title": "Faaliyetten men kararının uygulanması",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Umuma Açık İstirahat ve Eğlence Yerleri",
+    "DÖRDÜNCÜ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1057 0521ff6d4d4c Faaliyetten men kararının uygulanması\nMadde 40- Geçici süreyle faaliyetten men k"
+  },
+  {
+   "id": "21.5.20059207/madde-41",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "41",
+   "title": "Süresinden önce açılma",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Umuma Açık İstirahat ve Eğlence Yerleri",
+    "DÖRDÜNCÜ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "574 d5e4e06668bf Süresinden önce açılma\nMadde 41- Geçici süreyle faaliyetten men işlemine karşı a"
+  },
+  {
+   "id": "21.5.20059207/madde-42",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "42",
+   "title": "İşletme izninin iptali",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Umuma Açık İstirahat ve Eğlence Yerleri",
+    "DÖRDÜNCÜ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "567 9669f79db4d9 İşletme izninin iptali\nMadde 42- 2559 sayılı Polis Vazife ve Selahiyet Kanununun"
+  },
+  {
+   "id": "21.5.20059207/madde-43",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "43",
+   "title": "Kimlik bildirme",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Umuma Açık İstirahat ve Eğlence Yerleri",
+    "DÖRDÜNCÜ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [
+    "18"
+   ],
+   "text": "854 b11aac0eeabc Kimlik bildirme\nMadde 43- Her türlü konaklama yeri işleticisi, bu yerlerde yatac"
+  },
+  {
+   "id": "21.5.20059207/madde-44",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "44",
+   "title": "Korunması gerekenler ve yasaklar",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Umuma Açık İstirahat ve Eğlence Yerleri",
+    "DÖRDÜNCÜ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [
+    "19"
+   ],
+   "text": "1097 89d690c1a881 Korunması gerekenler ve yasaklar\nMadde 44- Kendisini idare edemeyecek derecede s"
+  },
+  {
+   "id": "21.5.20059207/madde-45",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "45",
+   "title": "Uygulamaya ilişkin esaslar",
+   "path": [
+    "BEŞİNCİ KISIM: Geçici ve Son Hükümler"
+   ],
+   "footnotes": [
+    "20"
+   ],
+   "text": "514 6f11799dc5d5 Uygulamaya ilişkin esaslar\nMadde 45- (Değişik: RG-19/4/2019-30750-C.K.-1003/1 md"
+  },
+  {
+   "id": "21.5.20059207/madde-45A",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "45/A",
+   "title": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca ruhsat düzenlenmesi",
+   "path": [
+    "BEŞİNCİ KISIM: Geçici ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "2711 f8335dac7f6e Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca ruhsat düzenlenmesi\nMadde 45"
+  },
+  {
+   "id": "21.5.20059207/madde-46",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "46",
+   "title": "Yürürlükten kaldırılan yönetmelik",
+   "path": [
+    "BEŞİNCİ KISIM: Geçici ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "222 9ceaeeea0ffe Yürürlükten kaldırılan yönetmelik\nMadde 46- 19/10/1999 tarihli ve 99/13681 sayıl"
+  },
+  {
+   "id": "21.5.20059207/ek-madde-1",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "1",
+   "title": "İşyeri açma ve çalışma ruhsatlarının verilmesi sırasında istenecek belgelere ilişkin usûl ve esaslar",
+   "path": [
+    "BEŞİNCİ KISIM: Geçici ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "3818 95633e0a8673 İşyeri açma ve çalışma ruhsatlarının verilmesi sırasında istenecek belgelere ili"
+  },
+  {
+   "id": "21.5.20059207/ek-madde-2",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "2",
+   "title": "Mesleki eğitim ve yeterlilik",
+   "path": [
+    "BEŞİNCİ KISIM: Geçici ve Son Hükümler"
+   ],
+   "footnotes": [
+    "21",
+    "22"
+   ],
+   "text": "1278 e198060167fd Mesleki eğitim ve yeterlilik\nEk Madde 2- (Ek: RG-9/6/2020-31150-C.K-2626/6 md.)\n"
+  },
+  {
+   "id": "21.5.20059207/ek-madde-3",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "3",
+   "title": "Faaliyetten geçici süreyle men ve idarî para cezası",
+   "path": [
+    "BEŞİNCİ KISIM: Geçici ve Son Hükümler"
+   ],
+   "footnotes": [
+    "23"
+   ],
+   "text": "1485 a341cf994c88 Faaliyetten geçici süreyle men ve idarî para cezası\nEk Madde 3- (Ek: RG-9/6/2020"
+  },
+  {
+   "id": "21.5.20059207/gecici-madde-1",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "1",
+   "title": "",
+   "path": [
+    "BEŞİNCİ KISIM: Geçici ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "285 3e60f6bd8c26 Geçici Madde 1- Bu Yönetmelik yürürlüğe girmeden önce mevzuatına uygun olarak ru"
+  },
+  {
+   "id": "21.5.20059207/gecici-madde-2",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "2",
+   "title": "",
+   "path": [
+    "BEŞİNCİ KISIM: Geçici ve Son Hükümler"
+   ],
+   "footnotes": [
+    "24"
+   ],
+   "text": "315 0954620303e7 Geçici Madde 2 –(Ek: 5/11/2012-2012/3986 K.)\nBu maddenin yayımı tarihinden itiba"
+  },
+  {
+   "id": "21.5.20059207/gecici-madde-3",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "3",
+   "title": "",
+   "path": [
+    "BEŞİNCİ KISIM: Geçici ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "396 9b356da4a4f5 Geçici Madde 3- (Ek: 10/11/2014-2014/7002 K.)\nBu maddenin yayımı tarihinden önce"
+  },
+  {
+   "id": "21.5.20059207/gecici-madde-4",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "4",
+   "title": "",
+   "path": [
+    "BEŞİNCİ KISIM: Geçici ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "415 6c20e6958ffc Geçici Madde 4- (Ek: 20/3/2017-2017/10085 K.)\n(Danıştay Onuncu Dairesinin 12/11/"
+  },
+  {
+   "id": "21.5.20059207/gecici-madde-5",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "5",
+   "title": "",
+   "path": [
+    "BEŞİNCİ KISIM: Geçici ve Son Hükümler"
+   ],
+   "footnotes": [
+    "25"
+   ],
+   "text": "562 0d0b1ac73c54 Geçici Madde 5- (Ek: RG-25/1/2020-31019-CK-2048/5 md.)\n(1) Bu Yönetmeliğin eki ("
+  },
+  {
+   "id": "21.5.20059207/gecici-madde-6",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "6",
+   "title": "",
+   "path": [
+    "BEŞİNCİ KISIM: Geçici ve Son Hükümler"
+   ],
+   "footnotes": [
+    "26",
+    "27",
+    "28",
+    "29"
+   ],
+   "text": "1718 5cc852fe9e7c Geçici Madde 6- (Ek: RG-9/6/2020-31150-C.K-2626/15 md.)\nBu maddeyi ihdas eden Yö"
+  },
+  {
+   "id": "21.5.20059207/gecici-madde-7",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "7",
+   "title": "",
+   "path": [
+    "BEŞİNCİ KISIM: Geçici ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "502 cdeab55b6d33 Geçici Madde 7- (Ek: RG-9/6/2020-31150-C.K-2626/15 md.)\nBu maddenin yürürlüğe gi"
+  },
+  {
+   "id": "21.5.20059207/gecici-madde-8",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "8",
+   "title": "",
+   "path": [
+    "BEŞİNCİ KISIM: Geçici ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "565 9e255f484e34 Geçici Madde 8- (Ek: RG-25/8/2022-31934-C.K-5987/9 md.)\nBu maddenin yayımı tarih"
+  },
+  {
+   "id": "21.5.20059207/gecici-madde-9",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "9",
+   "title": "(Mülga fıkra: RG-11/12/2025-33104-CK-10681/6 md.)",
+   "path": [
+    "BEŞİNCİ KISIM: Geçici ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1073 c3e26135d856 (Mülga fıkra: RG-11/12/2025-33104-CK-10681/6 md.)\nGeçici Madde 9- (Ek: RG-10/1/2"
+  },
+  {
+   "id": "21.5.20059207/madde-47",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "47",
+   "title": "Yürürlük",
+   "path": [
+    "BEŞİNCİ KISIM: Geçici ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "66 d13f622984cf Yürürlük\nMadde 47- Bu Yönetmelik yayımı tarihinde yürürlüğe girer."
+  },
+  {
+   "id": "21.5.20059207/madde-48",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "48",
+   "title": "Yürütme",
+   "path": [
+    "BEŞİNCİ KISIM: Geçici ve Son Hükümler"
+   ],
+   "footnotes": [
+    "30"
+   ],
+   "text": "70 827449daa24f Yürütme\nMadde 48- Bu Yönetmelik hükümlerini Cumhurbaşkanı yürütür.[30]"
+  },
+  {
+   "id": "21.5.20059207/text",
+   "kind": "text",
+   "article_kind": "",
+   "number": "",
+   "title": "",
+   "path": [
+    "14/7/2005 TARİHLİ VE 2005/9207 SAYILI BAKANLAR KURULU KARARI İLE YÜRÜRLÜĞE KONULAN YÖNETMELİĞE İŞLENMEYEN HÜKÜMLER"
+   ],
+   "footnotes": [],
+   "text": "74 3067639843cb 1) 2010/671 Sayılı Bakanlar Kurulu Kararı Eki Yönetmeliğin Geçici Maddesi:"
+  },
+  {
+   "id": "21.5.20059207/gecici-madde-1~2",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "1",
+   "title": "",
+   "path": [
+    "14/7/2005 TARİHLİ VE 2005/9207 SAYILI BAKANLAR KURULU KARARI İLE YÜRÜRLÜĞE KONULAN YÖNETMELİĞE İŞLENMEYEN HÜKÜMLER"
+   ],
+   "footnotes": [
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36"
+   ],
+   "text": "10029 1dfadd337034 GEÇİCİ MADDE 1- Bu Yönetmeliğin yürürlüğe girdiği tarihte mevzuata uygun olarak "
+  },
+  {
+   "id": "21.5.20059207/text~2",
+   "kind": "text",
+   "article_kind": "",
+   "number": "",
+   "title": "",
+   "path": [
+    "14/7/2005 TARİHLİ VE 2005/9207 SAYILI BAKANLAR KURULU KARARI İLE YÜRÜRLÜĞE KONULAN YÖNETMELİĞE İŞLENMEYEN HÜKÜMLER",
+    "14/7/2005 tarihli ve 2005/9207 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelik kapsamında düzenlenmiştir."
+   ],
+   "footnotes": [
+    "37",
+    "38",
+    "39"
+   ],
+   "text": "6457 3e247eeaee2d *Akaryakıt, sıvılaştırılmış petrol gazı, sıvılaştırılmış doğal gaz ve sıkıştırıl"
+  },
+  {
+   "id": "21.5.20059207/text~3",
+   "kind": "text",
+   "article_kind": "",
+   "number": "",
+   "title": "",
+   "path": [
+    "14/7/2005 TARİHLİ VE 2005/9207 SAYILI BAKANLAR KURULU KARARI İLE YÜRÜRLÜĞE KONULAN YÖNETMELİĞE İŞLENMEYEN HÜKÜMLER",
+    "14/7/2005 tarihli ve 2005/9207 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelik kapsamında düzenlenmiştir."
+   ],
+   "footnotes": [],
+   "text": "248 5c493d5b3957 * (Değişik dipnot: RG-10/12/2026-33456-C.K-12111/4 md.) Kamu kurum ve kuruluşlar"
+  },
+  {
+   "id": "21.5.20059207/annex",
+   "kind": "annex",
+   "article_kind": "",
+   "number": "",
+   "title": "EK-1 SIHHÎ MÜESSESELER İÇİN SINIFLARINA VE ÖZELLİKLERİNE GÖRE ARANACAK NİTELİKLER",
+   "path": [
+    "EK-1: SIHHÎ MÜESSESELER İÇİN SINIFLARINA VE ÖZELLİKLERİNE GÖRE ARANACAK NİTELİKLER"
+   ],
+   "footnotes": [
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50"
+   ],
+   "text": "70766 f8505e0a8d0f A- İŞYERLERİNDE ARANACAK ASGARÎ ORTAK ŞARTLAR\n1- İşyeri amaca uygun bir şekilde "
+  },
+  {
+   "id": "21.5.20059207/annex~2",
+   "kind": "annex",
+   "article_kind": "",
+   "number": "",
+   "title": "EK-2 GAYRİSIHHÎ MÜESSESELER LİSTESİ",
+   "path": [
+    "EK-2: GAYRİSIHHÎ MÜESSESELER LİSTESİ"
+   ],
+   "footnotes": [
+    "51",
+    "52"
+   ],
+   "text": "70606 377e8d53e241 A) BİRİNCİ SINIF GAYRİSIHHÎ MÜESSESELER\n1- ENERJİ SANAYİİ\n1.1- Toplam ısıl gücü "
+  },
+  {
+   "id": "21.5.20059207/annex~3",
+   "kind": "annex",
+   "article_kind": "",
+   "number": "",
+   "title": "EK-3 (Değişik: RG-11/12/2025-33104-CK-10681/31 md.)",
+   "path": [
+    "EK-3: (Değişik: RG-11/12/2025-33104-CK-10681/31 md.)"
+   ],
+   "footnotes": [],
+   "text": "1715 d8dac3a2db1f UMUMA AÇIK İSTİRAHAT VE EĞLENCE YERLERİ LİSTESİ*\nA) KONAKLAMA YERLERİ:\n1.1- Otel"
+  },
+  {
+   "id": "21.5.20059207/note",
+   "kind": "note",
+   "article_kind": "",
+   "number": "",
+   "title": "14 /7/2005 TARİHLİ VE 2005//9207 SAYILI BAKANLAR KURULU KARARI İLE YÜRÜRLÜĞE KONULAN YÖNETMELİĞE EK VE DEĞİŞİKLİK GETİREN YÖNETMELİKLERİN YÜRÜRLÜĞE GİRİŞ TARİHLERİNİ GÖSTEREN ÇİZELGE",
+   "path": [],
+   "footnotes": [],
+   "text": "2179 3509828f3ae2 14 /7/2005 TARİHLİ VE 2005//9207 SAYILI BAKANLAR KURULU KARARI İLE YÜRÜRLÜĞE KON"
+  }
+ ]
+}

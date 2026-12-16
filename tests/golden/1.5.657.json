@@ -1,0 +1,6543 @@
+{
+ "id": "1.5.657",
+ "header": "DEVLET MEMURLARI KANUNU[1][2][3]\nKanun Numarası :657\nKabul Tarihi :14/7/1965\nYayımlandığı Resmî Gazete : Tarih: 23/7/1965 Sayı: 12056\nYayımlandığı Düstur : Tertip: 5 Cilt: 4 Sayfa: 3044",
+ "headings": [
+  "0 [2] label: KISIM - I Genel Hükümler",
+  "0 [4] label: BÖLÜM: 1 Kapsam, Amaç, Temel İlkeler, İstihdam Şekilleri",
+  "5 [4] label: BÖLÜM: 2 Ödevler ve Sorumluluklar",
+  "16 [4] label: BÖLÜM: 3 Genel Haklar",
+  "25 [4] label: BÖLÜM: 4 Yasaklar",
+  "31 [2] label: KISIM - II Sınıflandırma",
+  "45 [2] label: KISIM - III Devlet Memurluğuna Alınma",
+  "45 [4] label: BÖLÜM:1 Usul",
+  "47 [4] label: BÖLÜM : 2 Şartlar",
+  "53 [4] label: BÖLÜM: 3 Adaylık",
+  "57 [2] label: KISIM - IV Hizmet Şartları ve Şekilleri",
+  "57 [4] label: BÖLÜM: 1 Atanma",
+  "64 [4] label: BÖLÜM : 2 Devlet Memurluğunda İlerleme ve Yükselmeler",
+  "72 [4] label: BÖLÜM: 3 Yer Değiştirmeler",
+  "94 [4] label: BÖLÜM: 4 Memurluğun Sona Ermesi",
+  "99 [4] label: BÖLÜM: 5 Çalışma Saatleri, İzinler",
+  "109 [4] label: BÖLÜM: 6[176] Özlük Dosyası",
+  "124 [4] label: BÖLÜM: 7 Disiplin",
+  "137 [4] label: BÖLÜM: 8 Görevden Uzaklaştırma",
+  "146 [2] label: KISIM - V Mali Hükümler",
+  "187 [2] label: KISIM - VI Sosyal Haklar ve Yardımlar",
+  "214 [2] label: KISIM - VII Devlet Memurlarının Yetiştirilmesi",
+  "226 [2] label: KISIM - VIII Çeşitli Hükümler",
+  "237 [31] subheading: EK MADDELER",
+  "281 [2] label: KISIM - IX Geçici Hükümler",
+  "333 [31] subheading: EK GEÇİCİ MADDELER",
+  "397 [0] annex: I SAYILI CETVEL (Ek: 9/4/1990-KHK-418/3 md.; İptal: Anayasa Mahkemesinin 5/2/1992 tarihli ve",
+  "398 [0] annex: II SAYILI CETVEL",
+  "398 [0] annex: (Ek cetvel: 9/4/1990 – KHK-418/3 md.; İptal: Anayasa Mahkemesinin 5/2/1992 tarihli ve E.1990/22, K.1992/6 sayı kararı ile; Yeniden düzenleme: 18/5/1994 – KHK-527/3 md.) (Değişik:1/7/2022-7417/6 md.) KADROLARI GENEL İDARE HİZMETLERİ SINIFININ BİRİNCİ",
+  "399 [0] annex: III SAYILI CETVEL SAYIŞTAY BAŞKANI, DAİRE BAŞKAN VE ÜYELERİ İLE SAYIŞTAY MESLEK MENSUPLARI",
+  "400 [0] annex: IV SAYILI MAKAM TAZMİNATI CETVELİ: (Ek: 9/4/1990 – KHK-418/10 md.; Değişik: 20/3/1997 – KHK-570/10 md.)",
+  "401 [0] unmerged: 14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+  "402 [1] source: 1) 15/5/1975 tarihli ve 1897 sayılı Kanunun geçici maddeleri:",
+  "411 [1] source: 2) 2/2/1981 tarihli ve 2381 sayılı Kanunun geçici maddesi:",
+  "412 [1] source: 3) 20/8/1981 tarihli ve 2509 sayılı Kanunun geçici maddesi:",
+  "413 [1] source: 4) 12/2/1982 tarihli ve 2595 sayılı Kanunun geçici maddeleri:",
+  "423 [1] source: 5) 24/2/1988 tarihli ve 3409 sayılı Kanunun geçici maddesi:",
+  "424 [0] unmerged: 14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+  "425 [1] source: 1) 23/12/1972 tarihli ve 2 sayılı Kanun Hükmünde Kararnamenin geçici maddeleri:",
+  "427 [1] source: 2) 30/5/1973 tarihli ve 5 sayılı Kanun Hükmünde Kararnamenin 2 sayılı Kanun Hükmünde Kararnameye eklenen hükümleri:",
+  "430 [1] source: 3) 8/10/1973 tarihli ve 8 sayılı Kanun Hükmünde Kararnamenin geçici maddesi:",
+  "431 [1] source: 4) 15/1/1974 tarihli ve 9 sayılı Kanun Hükmünde Kararnamenin geçici maddeleri:",
+  "433 [1] source: 5) 26/6/1984 tarihli ve 241 sayılı Kanun Hükmünde Kararnamenin geçici maddeleri:",
+  "438 [1] source: 6) 29/11/1984 tarihli ve 243 sayılı Kanun Hükmünde Kararnamenin geçici maddesi:",
+  "439 [1] source: 7) 23/1/1987 tarihli ve 269 sayılı Kanun Hükmünde Kararnamenin geçici maddesi:",
+  "440 [1] source: 8) 18/5/1987 tarihli ve 281 sayılı Kanun Hükmünde Kararnamenin geçici maddesi:",
+  "441 [1] source: 9) 30/12/1987 tarihli ve 306 sayılı Kanun Hükmünde Kararnamenin geçici maddesi:",
+  "442 [1] source: 10) 28/3/1988 tarihli ve 318 sayılı Kanun Hükmünde Kararnamenin geçici maddeleri:",
+  "444 [1] source: 11) 23/12/1988 tarihli ve 351 sayılı Kanun Hükmünde Kararnamenin geçici maddesi:",
+  "445 [1] source: 12) 27/6/1989 tarihli ve 375 sayılı Kanun Hükmünde Kararnamenin hükmü:",
+  "446 [1] source: 13) 27/12/1991 tarihli ve 475 sayılı Kanun Hükmünde Kararnamenin geçici maddesi:"
+ ],
+ "footnotes": [
+  "1 d7e5764395b2",
+  "2 38ba0a5f6769",
+  "3 ac2a9e6766c8",
+  "4 2bbaebed86a3",
+  "5 7ad7dfa36074",
+  "6 9881b6d751c8",
+  "7 f83a7c6b3df7",
+  "8 01bfd5915b08",
+  "9 a4bb9b7ddbca",
+  "10 9e92d388f682",
+  "11 3ff4aa39213d",
+  "12 7fe8cc3bb1cd",
+  "13 31b4c3502247",
+  "14 e3321cfebec8",
+  "15 98492b1e4ceb",
+  "16 46c26f222964",
+  "17 f8b39f475990",
+  "18 1fa62eee5978",
+  "19 7e707ba0523e",
+  "20 111dbbbaad86",
+  "21 f49e76a990f5",
+  "22 1977aaacc623",
+  "23 e3bf48c553d8",
+  "24 52fd2bfc941e",
+  "25 b9fcc2986f83",
+  "26 0ff96fce5eb9",
+  "27 b1d797532b4a",
+  "28 a88e63989f2f",
+  "29 bc45dcec59a4",
+  "30 03d027e0ba91",
+  "31 49696cd34f20",
+  "32 358a02ac86de",
+  "33 5373406b60be",
+  "34 61dba473d5f4",
+  "35 2d13ed6afe88",
+  "36 472c41c08f69",
+  "37 96babf560686",
+  "38 0ccb0709fa5d",
+  "39 d49ea919f97c",
+  "40 179b83ae9cb7",
+  "41 f999061a905a",
+  "42 5f9da4844776",
+  "43 614c54ea3116",
+  "44 8170ada06ba6",
+  "45 fba6d402a609",
+  "46 a18767227347",
+  "47 a0a8b9251fa4",
+  "48 8c0450c09884",
+  "49 97e42fd71ffb",
+  "50 d5d3aafe33b3",
+  "51 5a1bd5d4961d",
+  "52 ac5ae6ae0468",
+  "53 522041e31b01",
+  "54 1e7bab67f9bc",
+  "55 9c2e0d2c1001",
+  "56 7db210be3d1f",
+  "57 d2a7272cfa8c",
+  "58 8daaf73ab7a3",
+  "59 f22cc21a5166",
+  "60 c5d671bb5652",
+  "61 51dd0c7468c4",
+  "62 558927d23317",
+  "63 04e8b85c7bf8",
+  "64 03d0e795a79d",
+  "65 40bca950d7a6",
+  "66 668b922bc52d",
+  "67 4904c1da5044",
+  "68 7abfdbfcbae6",
+  "69 df71e3cd7a49",
+  "70 7bb3a59f9ce7",
+  "71 8ffee2edde81",
+  "72 34731b671a9a",
+  "73 13ae2b5288ed",
+  "74 526e94785923",
+  "75 581dfad263e0",
+  "76 99904d08d499",
+  "77 8703d4763d22",
+  "78 453f9a5d3f1c",
+  "79 4fc16e16121b",
+  "80 8c375b26492c",
+  "81 e73c6ba23d25",
+  "82 d5f7f7858c0d",
+  "83 3284ae9d6a3c",
+  "84 86c5666e7197",
+  "85 76a3813ecda1",
+  "86 997a1a90062c",
+  "87 d4e79498860e",
+  "88 ea3279920f51",
+  "89 c1e0f17a8cfc",
+  "90 c2deddfc6bcb",
+  "91 998b331a45ec",
+  "92 fa645a18917b",
+  "93 1ad69fef6045",
+  "94 25b9af922e5d",
+  "95 df71ef9450eb",
+  "96 3b00efbf9081",
+  "97 0bfce68c4c5e",
+  "98 4d066ac76d0b",
+  "99 c31316ae8375",
+  "100 fa0d808f2e3d",
+  "101 b87229e374a4",
+  "102 0ff0fae00ac4",
+  "103 8a80201707a1",
+  "104 803e78131641",
+  "105 86f1dc52a859",
+  "106 00b26e3213f7",
+  "107 0a9aa839a317",
+  "108 2096ce8c2154",
+  "109 d8bbfbcaff8c",
+  "110 4d3a1f7fa068",
+  "111 8707b8dae84f",
+  "112 6eedae7ea3a1",
+  "113 f3eca9082174",
+  "114 44a809222381",
+  "115 35ef2c8548cd",
+  "116 db715ed335d3",
+  "117 abab736612b2",
+  "118 cd01a067cd33",
+  "119 3e86c2180ec1",
+  "120 317148d4f53a",
+  "121 ee1bc29b1e05",
+  "122 2cbb9f6ea009",
+  "123 403d468d1ba5",
+  "124 b44a4ff4164c",
+  "125 064a02f2ca12",
+  "126 d580d49ff3ef",
+  "127 1578d2417f6d",
+  "128 008178f5b3f6",
+  "129 1841db4399af",
+  "130 54db7ee79d90",
+  "131 199f94f4a14c",
+  "132 99367d5a593c",
+  "133 f03b7f792673",
+  "134 abdc28fcf1a4",
+  "135 3196e93ab434",
+  "136 eb9b659fdd2a",
+  "137 1192bb132732",
+  "138 881ce81144e0",
+  "139 da5b18651545",
+  "140 d38897279230",
+  "141 104e0f4f3907",
+  "142 8df1548059ff",
+  "143 4db7c6b42995",
+  "144 4067aaabb910",
+  "145 8deeb8b24dd6",
+  "146 8132dd3d13fe",
+  "147 114af76b425b",
+  "148 a5809c607e82",
+  "149 7aa047726fe6",
+  "150 baa1107966b7",
+  "151 410621631e29",
+  "152 f32e25b8017c",
+  "153 6ea20c6f559e",
+  "154 8fb127148db4",
+  "155 315737cc3a1a",
+  "156 bf4ffabdd698",
+  "157 78261efcd76e",
+  "158 b6d5289f14e1",
+  "159 0e269a723155",
+  "160 28bc7879c78b",
+  "161 150a2267be9a",
+  "162 7ae01f223dc9",
+  "163 321639bf208b",
+  "164 1da7db780221",
+  "165 bf4877795bc6",
+  "166 c0b593adbd86",
+  "167 6350608e2d13",
+  "168 bae32874fb8c",
+  "169 6a08b6efeffa",
+  "170 68486a492755",
+  "171 a98299d84939",
+  "172 770d9926c710",
+  "173 1a7df2222e02",
+  "174 a0776ff9a6f3",
+  "175 a67812384a9d",
+  "176 c74c25273579",
+  "177 7bf747be111a",
+  "178 121b71e3ad27",
+  "179 2625e8f137b2",
+  "180 a315f22dbfae",
+  "181 f8a4e6112f96",
+  "182 fb9a989a1adc",
+  "183 15840f8a1433",
+  "184 2aad9b1800a2",
+  "185 4b3d69d698fc",
+  "186 610a5889f391",
+  "187 abfb33a6261b",
+  "188 7c3be12e3f41",
+  "189 abf9e2a23f74",
+  "190 c62faf8f6e5b",
+  "191 b710444bd4f4",
+  "192 9863e6e6668a",
+  "193 2a90e46dea82",
+  "194 d43ad20226e9",
+  "195 0e71f33c0b14",
+  "196 e482ea58d847",
+  "197 24acd138a3f7",
+  "198 e195125fa25d",
+  "199 584b188d8a85",
+  "200 968ac3308f03",
+  "201 55b0778bae2c",
+  "202 2c54411a58c6",
+  "203 31e5618e40cd",
+  "204 3e137fe5c45d",
+  "205 10a24d555fa1",
+  "206 0b40e1b5f7fd",
+  "207 ece51971bb55",
+  "208 7f4cdbab9770",
+  "209 9a706b63896e",
+  "210 46da52e1eb11",
+  "211 f45dfffeb39b",
+  "212 1f169f631dd0",
+  "213 7b5bb4caa8bb",
+  "214 f197a4a08df1",
+  "215 08738c16c7ae",
+  "216 763360068b2d",
+  "217 3b302e2fdad8",
+  "218 930cda71e584",
+  "219 99dbb06f4aaf",
+  "220 e49e9f95f937",
+  "221 325542c2ff43",
+  "222 6b992e237577",
+  "223 97023b0ac869",
+  "224 752b479ad452",
+  "225 d93bf8f73f69",
+  "226 84b5cc1a4204",
+  "227 9d1d78008b64",
+  "228 262dafa9c23f",
+  "229 4a2625e5e13b",
+  "230 0e802976ec89",
+  "231 2f7b107836df",
+  "232 cb1de89d90d3",
+  "233 d51c19bc7d31",
+  "234 dea61b419ba1",
+  "235 2cc7faad2a7f",
+  "236 8b56b96f509c",
+  "237 2c4e62b205c4",
+  "238 3b22831b5252",
+  "239 d21551268543",
+  "240 c4c9c5ae7098",
+  "241 ac6cd8662d5e",
+  "242 555e2a7d8b99",
+  "243 7eb1a2921fa1",
+  "244 0c59d2e685a2",
+  "245 7c1e2f0e1611",
+  "246 a182f63de741",
+  "247 123a0a127241",
+  "248 3a83113d0220",
+  "249 de90b54984a2",
+  "250 c96f95de7fad",
+  "251 e39252d33dac",
+  "252 e4cdd33eb23a",
+  "253 fe4f3a9b726a",
+  "254 8039d0ecaba5",
+  "255 a6508258f3d6",
+  "256 9437193526cd",
+  "257 9bd866c4cd50",
+  "258 c34f74365d21",
+  "259 90561cfe556f",
+  "260 d403d05dbd37",
+  "261 a35a601d232a",
+  "262 60e1d5a412db",
+  "263 fbd19cb21a3c",
+  "264 b2a070c3b0b4",
+  "265 4e88c8f2984d",
+  "266 80ad4ea06ed0",
+  "267 bb28ee949bcf",
+  "268 6190e8698cc9",
+  "269 f2b95809fdf4",
+  "270 cc819224520c",
+  "271 89dac9ecaee4",
+  "272 f85c5bd283f3",
+  "273 b8533b60e31c",
+  "274 c17efe94c8a1",
+  "275 493494bb14c5",
+  "276 dc092b341044",
+  "277 0b1818595a32",
+  "278 a0e1cb50f333",
+  "279 61df72ccd2d7",
+  "280 869363a9207d",
+  "281 e00aa412244d",
+  "282 42e13b5c8007",
+  "283 157bdf32765c",
+  "284 7998a76bdd87",
+  "285 d6dd8c3b093c",
+  "286 e21d94d7e4cc",
+  "287 ab02d80fca6f",
+  "288 5e69585cddc1",
+  "289 ceddc6030620",
+  "290 45e5e12363e7",
+  "291 14a3f2c3ad32",
+  "292 e315030a299d",
+  "293 9f40066fa0f5",
+  "294 adcdc017d618",
+  "295 8cae86f7f4eb",
+  "296 6dce55c4fd57",
+  "297 b32b217233a2",
+  "298 c1e31d08c208",
+  "299 9620f4180db3",
+  "300 5c22cd2f4a90",
+  "301 b844148772f7",
+  "302 4d5d90b4f0b1",
+  "303 131cbc112988",
+  "304 89c80601057e",
+  "305 7641cc76a77e",
+  "306 c37a7d39c176",
+  "307 c5ad590cb345",
+  "308 e2e05005e933",
+  "309 dea3ff4e9fa5",
+  "310 7cbc231b2801",
+  "311 472f7692ed75",
+  "312 150ee9d64654",
+  "313 a7bd76fd7b92",
+  "314 d417468212c3",
+  "315 131b91485ec2",
+  "316 51263a1439cc",
+  "317 0b38ead958c7",
+  "318 0bd0b76077dc",
+  "319 c94fa324ed6e",
+  "320 62938b6a8e27",
+  "321 10fa84d8b218",
+  "322 395b334ee1fb",
+  "323 491e5f666cb7",
+  "324 3ae854e68316",
+  "325 f8d8f963b168",
+  "326 f8f51da760c6",
+  "327 8ea29f665ba1",
+  "328 11a9d97d4ec3",
+  "329 3f019447a1f3",
+  "330 d126ab9af459",
+  "331 f9f6666bbf86",
+  "332 93cf814428e8",
+  "333 39d44763f356",
+  "334 917a0472bc6e",
+  "335 22bfc8cee9d1",
+  "336 85fc2197d621",
+  "337 5ad80e02e06e",
+  "338 bff774f8be2d",
+  "339 ed136db5a47d",
+  "340 c3bad67413a4",
+  "341 907a8ab83148",
+  "342 c54af52dcc73",
+  "343 7f533d8ca13c",
+  "344 02daaba7bf8a",
+  "345 db8930781112",
+  "346 7836df7bd808",
+  "347 dbe4402fc59b",
+  "348 dc62d1a0ebbe",
+  "349 d1948fd332cd",
+  "350 847522a4a6d4",
+  "351 d2444f5d0f46",
+  "352 bf7a1903e69c",
+  "353 14ba35d44ca2",
+  "354 b8aa11c6d832",
+  "355 df6d1ff6cf7e",
+  "356 86ca6e449c57",
+  "357 6436554ae23b",
+  "358 7520a9fa6fc9",
+  "359 d20a4fc33ecc",
+  "360 ff7ce9a36aed",
+  "361 06a8a2500ee8",
+  "362 f84f2cc31b26",
+  "363 56ddbbbfaa02",
+  "364 6b2673854665",
+  "365 02ef1f0f6927"
+ ],
+ "chunks": [
+  {
+   "id": "1.5.657/madde-1",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "1",
+   "title": "Kapsam:",
+   "path": [
+    "KISIM - I: Genel Hükümler",
+    "BÖLÜM: 1: Kapsam, Amaç, Temel İlkeler, İstihdam Şekilleri"
+   ],
+   "footnotes": [
+    "4"
+   ],
+   "text": "1446 3433c29d3554 Kapsam:\nMadde 1 – (Değişik: 30/5/1974 - KHK-12/1 md.; Aynen kabul 15/5/1975 - 18"
+  },
+  {
+   "id": "1.5.657/madde-2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "2",
+   "title": "Amaç:",
+   "path": [
+    "KISIM - I: Genel Hükümler",
+    "BÖLÜM: 1: Kapsam, Amaç, Temel İlkeler, İstihdam Şekilleri"
+   ],
+   "footnotes": [
+    "5"
+   ],
+   "text": "395 c80b29900aec Amaç:\nMadde 2 – (Değişik: 23/12/1972 - KHK-2/1 md.)\nBu Kanun, Devlet memurlarını"
+  },
+  {
+   "id": "1.5.657/madde-3",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "3",
+   "title": "Temel ilkeler:",
+   "path": [
+    "KISIM - I: Genel Hükümler",
+    "BÖLÜM: 1: Kapsam, Amaç, Temel İlkeler, İstihdam Şekilleri"
+   ],
+   "footnotes": [],
+   "text": "702 7d18d4aabc81 Temel ilkeler:\nMadde 3 – Bu kanunun temel ilkeleri şunlardır:\nSınıflandırma:\nA) "
+  },
+  {
+   "id": "1.5.657/madde-4",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "4",
+   "title": "İstihdam şekilleri:",
+   "path": [
+    "KISIM - I: Genel Hükümler",
+    "BÖLÜM: 1: Kapsam, Amaç, Temel İlkeler, İstihdam Şekilleri"
+   ],
+   "footnotes": [
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15"
+   ],
+   "text": "7131 feec948e662d İstihdam şekilleri:\nMadde 4 – (Değişik: 30/5/1974 - KHK-12; Değiştirilerek kabul"
+  },
+  {
+   "id": "1.5.657/madde-5",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "5",
+   "title": "Dört istihdam şekli dışında personel çalıştırılamıyacağı:",
+   "path": [
+    "KISIM - I: Genel Hükümler",
+    "BÖLÜM: 1: Kapsam, Amaç, Temel İlkeler, İstihdam Şekilleri"
+   ],
+   "footnotes": [],
+   "text": "206 b30e1bb8fdf1 Dört istihdam şekli dışında personel çalıştırılamıyacağı:\nMadde 5 – (Değişik: 23"
+  },
+  {
+   "id": "1.5.657/madde-6",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "6",
+   "title": "Sadakat:",
+   "path": [
+    "KISIM - I: Genel Hükümler",
+    "BÖLÜM: 2: Ödevler ve Sorumluluklar"
+   ],
+   "footnotes": [],
+   "text": "1141 7ea7d93ce70f Sadakat:\nMadde 6 – (Değişik: 12/5/1982 - 2670/1 md.)\nDevlet memurları, Türkiye C"
+  },
+  {
+   "id": "1.5.657/madde-7",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "7",
+   "title": "Tarafsızlık ve devlete bağlılık:",
+   "path": [
+    "KISIM - I: Genel Hükümler",
+    "BÖLÜM: 2: Ödevler ve Sorumluluklar"
+   ],
+   "footnotes": [],
+   "text": "871 b10de3b51eb4 Tarafsızlık ve devlete bağlılık:\nMadde 7 – (Değişik: 12/5/1982 - 2670/2 md.)\nDev"
+  },
+  {
+   "id": "1.5.657/madde-8",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "8",
+   "title": "Davranış ve işbirliği:",
+   "path": [
+    "KISIM - I: Genel Hükümler",
+    "BÖLÜM: 2: Ödevler ve Sorumluluklar"
+   ],
+   "footnotes": [],
+   "text": "245 557a8436fcb8 Davranış ve işbirliği:\nMadde 8 – Devlet memurları, resmi sıfatlarının gerektirdi"
+  },
+  {
+   "id": "1.5.657/madde-9",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "9",
+   "title": "Yurt dışında davranış:",
+   "path": [
+    "KISIM - I: Genel Hükümler",
+    "BÖLÜM: 2: Ödevler ve Sorumluluklar"
+   ],
+   "footnotes": [],
+   "text": "242 611754e6ffd0 Yurt dışında davranış:\nMadde 9 – Devlet memurlarından sürekli veya geçici görevl"
+  },
+  {
+   "id": "1.5.657/madde-10",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "10",
+   "title": "Amir durumda olan devlet memurlarının görev ve sorumlulukları:",
+   "path": [
+    "KISIM - I: Genel Hükümler",
+    "BÖLÜM: 2: Ödevler ve Sorumluluklar"
+   ],
+   "footnotes": [
+    "16"
+   ],
+   "text": "753 b47eeeeb377f Amir durumda olan devlet memurlarının görev ve sorumlulukları:[16]\nMadde 10 – (D"
+  },
+  {
+   "id": "1.5.657/madde-11",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "11",
+   "title": "Devlet memurlarının görev ve sorumlulukları:",
+   "path": [
+    "KISIM - I: Genel Hükümler",
+    "BÖLÜM: 2: Ödevler ve Sorumluluklar"
+   ],
+   "footnotes": [
+    "17",
+    "18"
+   ],
+   "text": "871 62e709556d1c Devlet memurlarının görev ve sorumlulukları:\nMadde 11 – (Değişik: 12/5/1982 - 26"
+  },
+  {
+   "id": "1.5.657/madde-12",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "12",
+   "title": "Kişisel sorumluluk ve zarar:",
+   "path": [
+    "KISIM - I: Genel Hükümler",
+    "BÖLÜM: 2: Ödevler ve Sorumluluklar"
+   ],
+   "footnotes": [],
+   "text": "744 5281ba0a497c Kişisel sorumluluk ve zarar:\nMadde 12 – (Değişik: 12/5/1982 - 2670/5 md.)\nDevlet"
+  },
+  {
+   "id": "1.5.657/madde-13",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "13",
+   "title": "Kişilerin uğradıkları zararlar:",
+   "path": [
+    "KISIM - I: Genel Hükümler",
+    "BÖLÜM: 2: Ödevler ve Sorumluluklar"
+   ],
+   "footnotes": [
+    "19"
+   ],
+   "text": "1146 e65272c8d1db Kişilerin uğradıkları zararlar:\nMadde 13 – (Değişik: 12/5/1982 - 2670/6 md.)\n(De"
+  },
+  {
+   "id": "1.5.657/madde-14",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "14",
+   "title": "Mal bildirimi:",
+   "path": [
+    "KISIM - I: Genel Hükümler",
+    "BÖLÜM: 2: Ödevler ve Sorumluluklar"
+   ],
+   "footnotes": [],
+   "text": "228 618fb297b0f8 Mal bildirimi:\nMadde 14 – Devlet memurları, kendileriyle, eşlerine ve velayetler"
+  },
+  {
+   "id": "1.5.657/madde-15",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "15",
+   "title": "Basına bilgi veya demeç verme:",
+   "path": [
+    "KISIM - I: Genel Hükümler",
+    "BÖLÜM: 2: Ödevler ve Sorumluluklar"
+   ],
+   "footnotes": [
+    "20"
+   ],
+   "text": "506 3f48b0334c26 Basına bilgi veya demeç verme:\nMadde 15 – (Değişik: 12/5/1982 - 2670/7 md.)\nDevl"
+  },
+  {
+   "id": "1.5.657/madde-16",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "16",
+   "title": "Resmi belge, araç ve gereçlerin yetki verilen mahaller dışına çıkarılmaması ve iadesi:",
+   "path": [
+    "KISIM - I: Genel Hükümler",
+    "BÖLÜM: 2: Ödevler ve Sorumluluklar"
+   ],
+   "footnotes": [],
+   "text": "469 6b8466c5f3b7 Resmi belge, araç ve gereçlerin yetki verilen mahaller dışına çıkarılmaması ve i"
+  },
+  {
+   "id": "1.5.657/madde-17",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "17",
+   "title": "Uygulamayı isteme hakkı:",
+   "path": [
+    "KISIM - I: Genel Hükümler",
+    "BÖLÜM: 3: Genel Haklar"
+   ],
+   "footnotes": [
+    "21"
+   ],
+   "text": "210 360915aaf618 Uygulamayı isteme hakkı:\nMadde 17 – Devlet memurları, bu kanun ve diğer mevzuata"
+  },
+  {
+   "id": "1.5.657/madde-18",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "18",
+   "title": "Güvenlik:",
+   "path": [
+    "KISIM - I: Genel Hükümler",
+    "BÖLÜM: 3: Genel Haklar"
+   ],
+   "footnotes": [],
+   "text": "137 5a99aa72d8ab Güvenlik:\nMadde 18 – Kanunlarda yazılı haller dışında Devlet memurunun memurluğu"
+  },
+  {
+   "id": "1.5.657/madde-19",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "19",
+   "title": "Emeklilik:",
+   "path": [
+    "KISIM - I: Genel Hükümler",
+    "BÖLÜM: 3: Genel Haklar"
+   ],
+   "footnotes": [],
+   "text": "114 20728940889f Emeklilik:\nMadde 19 – Devlet memurlarının, özel kanununda yazılı belirli şartlar"
+  },
+  {
+   "id": "1.5.657/madde-20",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "20",
+   "title": "Çekilme:",
+   "path": [
+    "KISIM - I: Genel Hükümler",
+    "BÖLÜM: 3: Genel Haklar"
+   ],
+   "footnotes": [],
+   "text": "101 44f8fb015e06 Çekilme:\nMadde 20 – Devlet memurları, bu kanunda belirtilen esaslara göre memurl"
+  },
+  {
+   "id": "1.5.657/madde-21",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "21",
+   "title": "Müracaat, şikayet ve dava açma:",
+   "path": [
+    "KISIM - I: Genel Hükümler",
+    "BÖLÜM: 3: Genel Haklar"
+   ],
+   "footnotes": [
+    "22"
+   ],
+   "text": "600 1d48d4373f06 Müracaat, şikayet ve dava açma:\nMadde 21 – (Değişik: 12/5/1982 - 2670/9 md.)\nDev"
+  },
+  {
+   "id": "1.5.657/madde-22",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "22",
+   "title": "Sendika kurma:",
+   "path": [
+    "KISIM - I: Genel Hükümler",
+    "BÖLÜM: 3: Genel Haklar"
+   ],
+   "footnotes": [],
+   "text": "242 007aaf6d9b0f Sendika kurma:\nMadde 22 – (Mülga: 23/12/1972 - KHK-2/5 md.; Yeniden düzenleme: 1"
+  },
+  {
+   "id": "1.5.657/madde-23",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "23",
+   "title": "İzin",
+   "path": [
+    "KISIM - I: Genel Hükümler",
+    "BÖLÜM: 3: Genel Haklar"
+   ],
+   "footnotes": [],
+   "text": "99 600dadfa31f3 İzin\nMadde 23 – Devlet memurları, bu kanunda gösterilen süre ve şartlarla izin h"
+  },
+  {
+   "id": "1.5.657/madde-24",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "24",
+   "title": "Kovuşturma ve yargılama:",
+   "path": [
+    "KISIM - I: Genel Hükümler",
+    "BÖLÜM: 3: Genel Haklar"
+   ],
+   "footnotes": [],
+   "text": "217 692f1440c72b Kovuşturma ve yargılama:\nMadde 24 – Devlet memurlarının görevleri ile ilgili vey"
+  },
+  {
+   "id": "1.5.657/madde-25",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "25",
+   "title": "İsnat ve iftiralara karşı koruma:",
+   "path": [
+    "KISIM - I: Genel Hükümler",
+    "BÖLÜM: 3: Genel Haklar"
+   ],
+   "footnotes": [],
+   "text": "410 0c6a3b131f47 İsnat ve iftiralara karşı koruma:\nMadde 25 – Devlet memurları hakkındaki ihbar v"
+  },
+  {
+   "id": "1.5.657/madde-26",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "26",
+   "title": "Toplu eylem ve hareketlerde bulunma yasağı:",
+   "path": [
+    "KISIM - I: Genel Hükümler",
+    "BÖLÜM: 4: Yasaklar"
+   ],
+   "footnotes": [],
+   "text": "424 4d05464babdc Toplu eylem ve hareketlerde bulunma yasağı:\nMadde 26 – (Değişik: 12/5/1982 - 267"
+  },
+  {
+   "id": "1.5.657/madde-27",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "27",
+   "title": "Grev yasağı:",
+   "path": [
+    "KISIM - I: Genel Hükümler",
+    "BÖLÜM: 4: Yasaklar"
+   ],
+   "footnotes": [],
+   "text": "255 0795df0f1365 Grev yasağı:\nMadde 27 – Devlet memurlarının greve karar vermeleri, grev tertiple"
+  },
+  {
+   "id": "1.5.657/madde-28",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "28",
+   "title": "Ticaret ve diğer kazanç getirici faaliyetlerde bulunma yasağı:",
+   "path": [
+    "KISIM - I: Genel Hükümler",
+    "BÖLÜM: 4: Yasaklar"
+   ],
+   "footnotes": [
+    "23"
+   ],
+   "text": "1692 378ced69ba80 Ticaret ve diğer kazanç getirici faaliyetlerde bulunma yasağı:\nMadde 28 – (Değiş"
+  },
+  {
+   "id": "1.5.657/madde-29",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "29",
+   "title": "Hediye alma, menfaat sağlama yasağı:",
+   "path": [
+    "KISIM - I: Genel Hükümler",
+    "BÖLÜM: 4: Yasaklar"
+   ],
+   "footnotes": [],
+   "text": "554 c1ac39e647e0 Hediye alma, menfaat sağlama yasağı:\nMadde 29 – Devlet memurlarının doğrudan doğ"
+  },
+  {
+   "id": "1.5.657/madde-30",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "30",
+   "title": "Denetimindeki teşebbüsten menfaat sağlama yasağı:",
+   "path": [
+    "KISIM - I: Genel Hükümler",
+    "BÖLÜM: 4: Yasaklar"
+   ],
+   "footnotes": [],
+   "text": "277 284202f716bc Denetimindeki teşebbüsten menfaat sağlama yasağı:\nMadde 30 – Devlet memurunun, d"
+  },
+  {
+   "id": "1.5.657/madde-31",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "31",
+   "title": "Gizli bilgileri açıklama yasağı:",
+   "path": [
+    "KISIM - I: Genel Hükümler",
+    "BÖLÜM: 4: Yasaklar"
+   ],
+   "footnotes": [],
+   "text": "239 102e3757d8c6 Gizli bilgileri açıklama yasağı:\nMadde 31 – (Değişik: 12/5/1982 - 2670/11 md.)\nD"
+  },
+  {
+   "id": "1.5.657/madde-32",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "32",
+   "title": "Sınıf:",
+   "path": [
+    "KISIM - II: Sınıflandırma"
+   ],
+   "footnotes": [],
+   "text": "88 660362e5600f Sınıf:\nMadde 32 – (Mülga: 30/5/1974 - KHK-12/7 md.; Aynen kabul: 15/5/1975 - 189"
+  },
+  {
+   "id": "1.5.657/madde-33",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "33",
+   "title": "Kadroların tespiti:",
+   "path": [
+    "KISIM - II: Sınıflandırma"
+   ],
+   "footnotes": [],
+   "text": "363 aadd6c7d8ca8 Kadroların tespiti:\nMadde 33 – (Değişik: 30/5/1974 - KHK-12; Değiştirilerek kabu"
+  },
+  {
+   "id": "1.5.657/madde-34",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "34",
+   "title": "Kadroların hazırlanması:",
+   "path": [
+    "KISIM - II: Sınıflandırma"
+   ],
+   "footnotes": [],
+   "text": "71 0a1121c2af7b Kadroların hazırlanması:\nMadde 34 – (Mülga: 2/7/2018 - KHK-703/182 md.)"
+  },
+  {
+   "id": "1.5.657/madde-35",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "35",
+   "title": "Kadro cetvelleri:",
+   "path": [
+    "KISIM - II: Sınıflandırma"
+   ],
+   "footnotes": [],
+   "text": "64 ce2ce3390b56 Kadro cetvelleri:\nMadde 35 – (Mülga: 2/7/2018 - KHK-703/182 md.)"
+  },
+  {
+   "id": "1.5.657/madde-36",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "36",
+   "title": "Tesis edilen sınıflar:",
+   "path": [
+    "KISIM - II: Sınıflandırma"
+   ],
+   "footnotes": [
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "57",
+    "58",
+    "59",
+    "60",
+    "61",
+    "62",
+    "63",
+    "64",
+    "65",
+    "66",
+    "67",
+    "68",
+    "69",
+    "70",
+    "71",
+    "72",
+    "73",
+    "74",
+    "75",
+    "76",
+    "77",
+    "78",
+    "79",
+    "80",
+    "81",
+    "82",
+    "83",
+    "84",
+    "85",
+    "86",
+    "87",
+    "88",
+    "89",
+    "90",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95",
+    "96",
+    "97",
+    "98",
+    "99",
+    "100",
+    "101",
+    "102",
+    "103",
+    "104",
+    "105"
+   ],
+   "text": "25811 fd1883ede079 Tesis edilen sınıflar:[24][25]\nMadde 36 – (Değişik: 30/5/1974 - KHK-12; Değiştir"
+  },
+  {
+   "id": "1.5.657/madde-37",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "37",
+   "title": "Yükselinebilecek derecenin üstünde bir dereceye yükselme:",
+   "path": [
+    "KISIM - II: Sınıflandırma"
+   ],
+   "footnotes": [
+    "106"
+   ],
+   "text": "450 e16fea4dbda0 Yükselinebilecek derecenin üstünde bir dereceye yükselme:\nMadde 37 – (Yeniden dü"
+  },
+  {
+   "id": "1.5.657/madde-38",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "38",
+   "title": "Kademe:",
+   "path": [
+    "KISIM - II: Sınıflandırma"
+   ],
+   "footnotes": [],
+   "text": "52 d27a76392783 Kademe:\nMadde 38 – (Mülga: 13/2/2011 - 6111/117 md.)"
+  },
+  {
+   "id": "1.5.657/madde-39",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "39",
+   "title": "Sınıf dışında kadro ihdas edilemiyeceği:",
+   "path": [
+    "KISIM - II: Sınıflandırma"
+   ],
+   "footnotes": [],
+   "text": "129 debb012f9fad Sınıf dışında kadro ihdas edilemiyeceği:\nMadde 39 – Bu kanuna tabi kurumlarda sı"
+  },
+  {
+   "id": "1.5.657/madde-40",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "40",
+   "title": "Memuriyete girişte yaş:",
+   "path": [
+    "KISIM - II: Sınıflandırma"
+   ],
+   "footnotes": [],
+   "text": "323 d2fbe602762f Memuriyete girişte yaş:\nMadde 40 – (Değişik: 31/7/1970 - 1327/11 md.)\nGenel olar"
+  },
+  {
+   "id": "1.5.657/madde-41",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "41",
+   "title": "Sınıflandırmada öğrenim unsuru:",
+   "path": [
+    "KISIM - II: Sınıflandırma"
+   ],
+   "footnotes": [
+    "107"
+   ],
+   "text": "716 c7632fd0d110 Sınıflandırmada öğrenim unsuru:\nMadde 41 – (Değişik: 30/5/1974 – KHK-12/1 md.; A"
+  },
+  {
+   "id": "1.5.657/madde-42",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "42",
+   "title": "Yetişme ve deneme süresi:",
+   "path": [
+    "KISIM - II: Sınıflandırma"
+   ],
+   "footnotes": [],
+   "text": "69 ca24adb18871 Yetişme ve deneme süresi:\nMadde 42 – (Mülga: 31/7/1970 - 1327/13 md.)"
+  },
+  {
+   "id": "1.5.657/madde-43",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "43",
+   "title": "Göstergeler:",
+   "path": [
+    "KISIM - II: Sınıflandırma"
+   ],
+   "footnotes": [
+    "108",
+    "109",
+    "110"
+   ],
+   "text": "2970 8efccd182dd5 Göstergeler:\nMadde 43 – (Değişik: 12/2/1982 - 2595/1 md.)\nBu Kanuna tabi kurumla"
+  },
+  {
+   "id": "1.5.657/madde-44",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "44",
+   "title": "Çalışma yaş hadleri:",
+   "path": [
+    "KISIM - II: Sınıflandırma"
+   ],
+   "footnotes": [],
+   "text": "64 39f8bafccc34 Çalışma yaş hadleri:\nMadde 44 – (Mülga: 31/7/1970 - 1327/15 md.)"
+  },
+  {
+   "id": "1.5.657/madde-45",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "45",
+   "title": "Memurun başka sınıfta ve derecesinin altında bir görevde çalıştırılmıyacağı:",
+   "path": [
+    "KISIM - II: Sınıflandırma"
+   ],
+   "footnotes": [],
+   "text": "1015 2da24c20f555 Memurun başka sınıfta ve derecesinin altında bir görevde çalıştırılmıyacağı:\nMad"
+  },
+  {
+   "id": "1.5.657/madde-46",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "46",
+   "title": "Atama yapılacak boş kadroların bildirilmesi:",
+   "path": [
+    "KISIM - III: Devlet Memurluğuna Alınma",
+    "BÖLÜM:1: Usul"
+   ],
+   "footnotes": [],
+   "text": "325 4738a0d8d213 Atama yapılacak boş kadroların bildirilmesi:\nMadde 46 – (Değişik: 12/5/1982 - 26"
+  },
+  {
+   "id": "1.5.657/madde-47",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "47",
+   "title": "Duyurma:",
+   "path": [
+    "KISIM - III: Devlet Memurluğuna Alınma",
+    "BÖLÜM:1: Usul"
+   ],
+   "footnotes": [
+    "111"
+   ],
+   "text": "785 f1bdd132c16c Duyurma:\nMadde 47 – (Değişik: 12/5/1982 - 2670/13 md.)\nDevlet Personel Başkanlığ"
+  },
+  {
+   "id": "1.5.657/madde-48",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "48",
+   "title": "Genel ve özel şartlar:",
+   "path": [
+    "KISIM - III: Devlet Memurluğuna Alınma",
+    "BÖLÜM : 2: Şartlar"
+   ],
+   "footnotes": [
+    "112",
+    "113",
+    "114"
+   ],
+   "text": "1661 40b3bf30e0aa Genel ve özel şartlar:\nMadde 48 – (Değişik: 12/5/1982 - 2670/14 md.)\nDevlet memu"
+  },
+  {
+   "id": "1.5.657/madde-49",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "49",
+   "title": "Sınavlara katılma:",
+   "path": [
+    "KISIM - III: Devlet Memurluğuna Alınma",
+    "BÖLÜM : 2: Şartlar"
+   ],
+   "footnotes": [],
+   "text": "458 3f5f8e6245c4 Sınavlara katılma:\nMadde 49 – (Yeniden düzenleme: 12/5/1982 - 2670/15 md.)\n(Deği"
+  },
+  {
+   "id": "1.5.657/madde-50",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "50",
+   "title": "Sınav şartı:",
+   "path": [
+    "KISIM - III: Devlet Memurluğuna Alınma",
+    "BÖLÜM : 2: Şartlar"
+   ],
+   "footnotes": [],
+   "text": "548 d65b31660327 Sınav şartı:\nMadde 50 – (Değişik: 29/11/1984 – KHK-243/6 md.)\nDevlet kamu hizmet"
+  },
+  {
+   "id": "1.5.657/madde-51",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "51",
+   "title": "Sınav sonuçları:",
+   "path": [
+    "KISIM - III: Devlet Memurluğuna Alınma",
+    "BÖLÜM : 2: Şartlar"
+   ],
+   "footnotes": [],
+   "text": "332 1143b8a83cfe Sınav sonuçları:\nMadde 51 – (Değişik: 29/11/1984 – KHK-243/7 md.)\nSınav sonuçlar"
+  },
+  {
+   "id": "1.5.657/madde-52",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "52",
+   "title": "Kurumların memur ihtiyaçlarını karşılama şekli:",
+   "path": [
+    "KISIM - III: Devlet Memurluğuna Alınma",
+    "BÖLÜM : 2: Şartlar"
+   ],
+   "footnotes": [],
+   "text": "522 21ffc294202f Kurumların memur ihtiyaçlarını karşılama şekli:\nMadde 52 – (Değişik: 12/5/1982 -"
+  },
+  {
+   "id": "1.5.657/madde-53",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "53",
+   "title": "Engelli personel çalıştırma yükümlülüğü:",
+   "path": [
+    "KISIM - III: Devlet Memurluğuna Alınma",
+    "BÖLÜM : 2: Şartlar"
+   ],
+   "footnotes": [
+    "115",
+    "116"
+   ],
+   "text": "1707 4f920401b8fe Engelli personel çalıştırma yükümlülüğü:[115][116]\nMadde 53 – (Değişik: 13/2/201"
+  },
+  {
+   "id": "1.5.657/madde-54",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "54",
+   "title": "Adaylığa kabul edilme:",
+   "path": [
+    "KISIM - III: Devlet Memurluğuna Alınma",
+    "BÖLÜM: 3: Adaylık"
+   ],
+   "footnotes": [],
+   "text": "413 8e5d44b19539 Adaylığa kabul edilme:\nMadde 54 – (Değişik: 12/5/1982 - 2670/19 md.)\nSınavlarda "
+  },
+  {
+   "id": "1.5.657/madde-55",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "55",
+   "title": "Adayların yetiştirilmesi:",
+   "path": [
+    "KISIM - III: Devlet Memurluğuna Alınma",
+    "BÖLÜM: 3: Adaylık"
+   ],
+   "footnotes": [
+    "117"
+   ],
+   "text": "551 82e71296df22 Adayların yetiştirilmesi:\nMadde 55 – (Değişik: 12/5/1982 - 2670/20 md.)\nAday ola"
+  },
+  {
+   "id": "1.5.657/madde-56",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "56",
+   "title": "Adaylık devresi içinde göreve son verme:",
+   "path": [
+    "KISIM - III: Devlet Memurluğuna Alınma",
+    "BÖLÜM: 3: Adaylık"
+   ],
+   "footnotes": [],
+   "text": "643 5332fdd434f2 Adaylık devresi içinde göreve son verme:\nMadde 56 – (Değişik: 23/1/2026 - 7573/1"
+  },
+  {
+   "id": "1.5.657/madde-57",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "57",
+   "title": "Adaylık süresi sonunda başarısızlık:",
+   "path": [
+    "KISIM - III: Devlet Memurluğuna Alınma",
+    "BÖLÜM: 3: Adaylık"
+   ],
+   "footnotes": [],
+   "text": "79 069ba3ef4828 Adaylık süresi sonunda başarısızlık:\nMadde 57 – (Mülga: 23/1/2026 - 7573/2 md.)"
+  },
+  {
+   "id": "1.5.657/madde-58",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "58",
+   "title": "Asli memurluğa atanma:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 1: Atanma"
+   ],
+   "footnotes": [
+    "118"
+   ],
+   "text": "316 b69db48b2cc5 Asli memurluğa atanma:\nMadde 58 – (Değişik: 12/5/1982 - 2670/23 md.)\nAdaylık dev"
+  },
+  {
+   "id": "1.5.657/madde-59",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "59",
+   "title": "İstisnai memurluklar:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 1: Atanma"
+   ],
+   "footnotes": [
+    "119",
+    "120",
+    "121",
+    "122",
+    "123",
+    "124",
+    "125",
+    "126",
+    "127",
+    "128",
+    "129",
+    "130",
+    "131",
+    "132",
+    "133",
+    "134",
+    "135",
+    "136",
+    "137"
+   ],
+   "text": "3102 83b2cd70fa2c İstisnai memurluklar:\nMadde 59 – (Değişik: 30/5/1974 – KHK-12; Değiştirilerek ka"
+  },
+  {
+   "id": "1.5.657/madde-60",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "60",
+   "title": "İstisnai memurluklara atanmada aranacak şartlar:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 1: Atanma"
+   ],
+   "footnotes": [
+    "138"
+   ],
+   "text": "543 dd94fb604f69 İstisnai memurluklara atanmada aranacak şartlar:\nMadde 60 – (Değişik: 23/12/1972"
+  },
+  {
+   "id": "1.5.657/madde-61",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "61",
+   "title": "İstisnai memurluklara atananlara bu Kanunun uygulanacak hükümleri:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 1: Atanma"
+   ],
+   "footnotes": [
+    "139"
+   ],
+   "text": "896 66662de287fa İstisnai memurluklara atananlara bu Kanunun uygulanacak hükümleri:\nMadde 61 – (D"
+  },
+  {
+   "id": "1.5.657/madde-61A",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "61/A",
+   "title": "Bakan müşaviri",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 1: Atanma"
+   ],
+   "footnotes": [],
+   "text": "1981 321238d398c7 Bakan müşaviri\nMadde 61/A- (Ek: 2/7/2018 - KHK-703/172 md.) (Başlığı ile Birlikt"
+  },
+  {
+   "id": "1.5.657/madde-62",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "62",
+   "title": "Atamalarda görev yerine hareket ve işe başlama süresi:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 1: Atanma"
+   ],
+   "footnotes": [
+    "140"
+   ],
+   "text": "1434 5af512888935 Atamalarda görev yerine hareket ve işe başlama süresi:\nMadde 62 – (Değişik: 23/1"
+  },
+  {
+   "id": "1.5.657/madde-63",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "63",
+   "title": "İşe başlamama halinde yapılacak işlem:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 1: Atanma"
+   ],
+   "footnotes": [],
+   "text": "944 8ced31038ac9 İşe başlamama halinde yapılacak işlem:\nMadde 63 – (Değişik: 23/12/1972 – KHK-2/1"
+  },
+  {
+   "id": "1.5.657/madde-64",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "64",
+   "title": "Kademe ve kademe ilerlemesi:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM : 2: Devlet Memurluğunda İlerleme ve Yükselmeler"
+   ],
+   "footnotes": [
+    "141"
+   ],
+   "text": "1513 dc424fdf449a Kademe ve kademe ilerlemesi:[141]\nMadde 64 – (Değişik: 13/2/2011 - 6111/100 md.)"
+  },
+  {
+   "id": "1.5.657/madde-65",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "65",
+   "title": "Kademe ilerlemelerinin toplu onayla yapılması:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM : 2: Devlet Memurluğunda İlerleme ve Yükselmeler"
+   ],
+   "footnotes": [],
+   "text": "91 d25b1f176b52 Kademe ilerlemelerinin toplu onayla yapılması:\nMadde 65 – (Mülga: 13/2/2011 - 61"
+  },
+  {
+   "id": "1.5.657/madde-66",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "66",
+   "title": "Derece yükselmelerinde ve kademe ilerlemelerinde onay merci:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM : 2: Devlet Memurluğunda İlerleme ve Yükselmeler"
+   ],
+   "footnotes": [],
+   "text": "105 00b8f8432c56 Derece yükselmelerinde ve kademe ilerlemelerinde onay merci:\nMadde 66 – (Mülga: "
+  },
+  {
+   "id": "1.5.657/madde-67",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "67",
+   "title": "Kadrosuzluk sebebiyle derece yükselmesi yapamayanların aylıkları:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM : 2: Devlet Memurluğunda İlerleme ve Yükselmeler"
+   ],
+   "footnotes": [
+    "142"
+   ],
+   "text": "403 f21becfa1968 Kadrosuzluk sebebiyle derece yükselmesi yapamayanların aylıkları:\nMadde 67 – (De"
+  },
+  {
+   "id": "1.5.657/madde-68",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "68",
+   "title": "Derece yükselmesinin usul ve şartları:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM : 2: Devlet Memurluğunda İlerleme ve Yükselmeler"
+   ],
+   "footnotes": [
+    "143",
+    "144"
+   ],
+   "text": "3217 7fa0b0c7f05d Derece yükselmesinin usul ve şartları:\nMadde 68 – (Değişik: 12/2/1982 - 2595/5 m"
+  },
+  {
+   "id": "1.5.657/madde-69",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "69",
+   "title": "İdari görevlere atanma:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM : 2: Devlet Memurluğunda İlerleme ve Yükselmeler"
+   ],
+   "footnotes": [],
+   "text": "684 bfecd6c7f0b3 İdari görevlere atanma:\nMadde 69 – (Değişik: 29/11/1984 – KHK-243/11 md.)\nKuruml"
+  },
+  {
+   "id": "1.5.657/madde-70",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "70",
+   "title": "İstisnai memurluklarda derece yükselmeleri ve kademe ilerlemeleri:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM : 2: Devlet Memurluğunda İlerleme ve Yükselmeler"
+   ],
+   "footnotes": [],
+   "text": "110 1f2ab71afffc İstisnai memurluklarda derece yükselmeleri ve kademe ilerlemeleri:\nMadde 70 – (M"
+  },
+  {
+   "id": "1.5.657/madde-71",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "71",
+   "title": "Bir sınıftan başka bir sınıfa geçme:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM : 2: Devlet Memurluğunda İlerleme ve Yükselmeler"
+   ],
+   "footnotes": [
+    "145"
+   ],
+   "text": "1231 b4f3b4d98b50 Bir sınıftan başka bir sınıfa geçme:\nMadde 71 – (Değişik: 30/5/1974 – KHK-12; Ay"
+  },
+  {
+   "id": "1.5.657/madde-72",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "72",
+   "title": "Yer değiştirme suretiyle atanma:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 3: Yer Değiştirmeler"
+   ],
+   "footnotes": [],
+   "text": "3293 b2bca5d1f2aa Yer değiştirme suretiyle atanma:\nMadde 72 – (Değişik: 12/5/1982 - 2670/25 md.)\nK"
+  },
+  {
+   "id": "1.5.657/madde-73",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "73",
+   "title": "Karşılıklı olarak yer değiştirme:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 3: Yer Değiştirmeler"
+   ],
+   "footnotes": [],
+   "text": "337 9a505a42cbf1 Karşılıklı olarak yer değiştirme:\nMadde 73 – (Değişik: 30/5/1974 – KHK-12; Aynen"
+  },
+  {
+   "id": "1.5.657/madde-74",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "74",
+   "title": "Memurların bir kurumdan diğerine nakilleri:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 3: Yer Değiştirmeler"
+   ],
+   "footnotes": [
+    "146"
+   ],
+   "text": "1625 adc58f506bf0 Memurların bir kurumdan diğerine nakilleri:\nMadde 74 – (Değişik: 30/5/1974 – KHK"
+  },
+  {
+   "id": "1.5.657/madde-75",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "75",
+   "title": "Memurların diğer kurumlardan bu Kanuna tabi kurumlara geçmeleri:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 3: Yer Değiştirmeler"
+   ],
+   "footnotes": [],
+   "text": "109 cd174b88caba Memurların diğer kurumlardan bu Kanuna tabi kurumlara geçmeleri:\nMadde 75 – (Mül"
+  },
+  {
+   "id": "1.5.657/madde-76",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "76",
+   "title": "Memurların kurumlarınca görevlerinin ve yerlerinin değiştirilmesi:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 3: Yer Değiştirmeler"
+   ],
+   "footnotes": [],
+   "text": "1026 c476b0feeb01 Memurların kurumlarınca görevlerinin ve yerlerinin değiştirilmesi:\nMadde 76 – (D"
+  },
+  {
+   "id": "1.5.657/madde-77",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "77",
+   "title": "Yabancı bir memleket veya uluslararası kuruluşta hizmet alma:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 3: Yer Değiştirmeler"
+   ],
+   "footnotes": [
+    "147"
+   ],
+   "text": "1239 55f6abb8548d Yabancı bir memleket veya uluslararası kuruluşta hizmet alma:[147]\nMadde 77 – (D"
+  },
+  {
+   "id": "1.5.657/madde-78",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "78",
+   "title": "Bilgilerini artırmak üzere dış memleketlere gönderilme:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 3: Yer Değiştirmeler"
+   ],
+   "footnotes": [],
+   "text": "503 81f4df9ca8cd Bilgilerini artırmak üzere dış memleketlere gönderilme:\nMadde 78 – Mesleklerine "
+  },
+  {
+   "id": "1.5.657/madde-79",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "79",
+   "title": "Bilgilerini artırmak için yabancı memlekete gönderilenlerin hak ve yükümlülükleri:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 3: Yer Değiştirmeler"
+   ],
+   "footnotes": [
+    "148"
+   ],
+   "text": "2460 8ab5b53683cb Bilgilerini artırmak için yabancı memlekete gönderilenlerin hak ve yükümlülükler"
+  },
+  {
+   "id": "1.5.657/madde-80",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "80",
+   "title": "Bilgilerini artırmak üzere dış memleketlere gönderilme esasları",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 3: Yer Değiştirmeler"
+   ],
+   "footnotes": [
+    "149",
+    "150",
+    "151",
+    "152"
+   ],
+   "text": "797 1088d8b31fc2 Bilgilerini artırmak üzere dış memleketlere gönderilme esasları[149]\nMadde 80 – "
+  },
+  {
+   "id": "1.5.657/madde-81",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "81",
+   "title": "Silah altına alınma:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 3: Yer Değiştirmeler"
+   ],
+   "footnotes": [],
+   "text": "169 388c87a6a194 Silah altına alınma:\nMadde 81 – Hazarda ve seferde muvazzaflık hizmeti dışında s"
+  },
+  {
+   "id": "1.5.657/madde-82",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "82",
+   "title": "Terhis edilenlerin görevlerine dönmeleri:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 3: Yer Değiştirmeler"
+   ],
+   "footnotes": [],
+   "text": "330 860ef8f6a927 Terhis edilenlerin görevlerine dönmeleri:\nMadde 82 – (Değişik: 23/12/1972 – KHK-"
+  },
+  {
+   "id": "1.5.657/madde-83",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "83",
+   "title": "Muvazzaf askerliğe ayrılan memurların terhislerinde göreve başlatılmaları ile muvazzaf askerlikte geçen sürelerin kademe ve derece intibaklarında değerlendirilmesi:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 3: Yer Değiştirmeler"
+   ],
+   "footnotes": [],
+   "text": "1041 e66b99e5c5ed Muvazzaf askerliğe ayrılan memurların terhislerinde göreve başlatılmaları ile mu"
+  },
+  {
+   "id": "1.5.657/madde-84",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "84",
+   "title": "Muvazzaf askerliğini yaptıktan sonra Devlet memurluğuna girenlerin kademe intibakları:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 3: Yer Değiştirmeler"
+   ],
+   "footnotes": [],
+   "text": "423 64110df700e2 Muvazzaf askerliğini yaptıktan sonra Devlet memurluğuna girenlerin kademe intiba"
+  },
+  {
+   "id": "1.5.657/madde-85",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "85",
+   "title": "Seferde veya talim ve manevra için hazarda silah altına alınanların askerlik sürelerinin kademe ve derece intibakları:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 3: Yer Değiştirmeler"
+   ],
+   "footnotes": [],
+   "text": "538 837180ffdb84 Seferde veya talim ve manevra için hazarda silah altına alınanların askerlik sür"
+  },
+  {
+   "id": "1.5.657/madde-86",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "86",
+   "title": "Vekalet görevi ve aylık verilmesinin şartları:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 3: Yer Değiştirmeler"
+   ],
+   "footnotes": [
+    "153",
+    "154",
+    "155",
+    "156"
+   ],
+   "text": "2062 8fa984673b6a Vekalet görevi ve aylık verilmesinin şartları:\nMadde 86 – (Değişik: 30/5/1974 – "
+  },
+  {
+   "id": "1.5.657/madde-87",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "87",
+   "title": "İkinci görev yasağı:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 3: Yer Değiştirmeler"
+   ],
+   "footnotes": [
+    "157"
+   ],
+   "text": "1412 7ebb184a526a İkinci görev yasağı:[157]\nMadde 87 – (Değişik: 30/5/1974 – KHK-12; Değiştirilere"
+  },
+  {
+   "id": "1.5.657/madde-88",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "88",
+   "title": "İkinci görev verilecek memurlar ve görevler:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 3: Yer Değiştirmeler"
+   ],
+   "footnotes": [
+    "158"
+   ],
+   "text": "1549 8497c3c379cf İkinci görev verilecek memurlar ve görevler:\nMadde 88 – (Değişik: 23/12/1972 – K"
+  },
+  {
+   "id": "1.5.657/madde-89",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "89",
+   "title": "Ders görevi:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 3: Yer Değiştirmeler"
+   ],
+   "footnotes": [
+    "159"
+   ],
+   "text": "568 1129efa830e2 Ders görevi:\nMadde 89 – (Değişik: 30/5/1974 – KHK-12; Aynen kabul: 15/5/1975 - 1"
+  },
+  {
+   "id": "1.5.657/madde-90",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "90",
+   "title": "Birleşemiyecek görevler:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 3: Yer Değiştirmeler"
+   ],
+   "footnotes": [],
+   "text": "302 57e377f9b15e Birleşemiyecek görevler:\nMadde 90 – (Değişik: 23/12/1972 – KHK-2/1 md.)\nDevlet m"
+  },
+  {
+   "id": "1.5.657/madde-91",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "91",
+   "title": "Kadroları kaldırılan devlet memurları:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 3: Yer Değiştirmeler"
+   ],
+   "footnotes": [],
+   "text": "2244 798b0875fac3 Kadroları kaldırılan devlet memurları:\nMadde 91 – (Değişik: 13/2/2011 - 6111/103"
+  },
+  {
+   "id": "1.5.657/madde-92",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "92",
+   "title": "Memurluktan çekilenlerin yeniden atanmaları:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 3: Yer Değiştirmeler"
+   ],
+   "footnotes": [],
+   "text": "2579 49c06ef412fd Memurluktan çekilenlerin yeniden atanmaları:\nMadde 92 – (Değişik: 12/5/1982 - 26"
+  },
+  {
+   "id": "1.5.657/madde-93",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "93",
+   "title": "Emeklilerin yeniden hizmete alınması:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 3: Yer Değiştirmeler"
+   ],
+   "footnotes": [],
+   "text": "499 e72b71b5a325 Emeklilerin yeniden hizmete alınması:\nMadde 93 – (Değişik: 30/5/1974 – KHK-12; D"
+  },
+  {
+   "id": "1.5.657/madde-94",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "94",
+   "title": "Çekilme:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 4: Memurluğun Sona Ermesi"
+   ],
+   "footnotes": [],
+   "text": "724 6d656000b710 Çekilme:\nMadde 94 – Devlet memuru bağlı olduğu kuruma yazılı olarak müracaat etm"
+  },
+  {
+   "id": "1.5.657/madde-95",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "95",
+   "title": "Çekilmede devir ve teslim süresi:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 4: Memurluğun Sona Ermesi"
+   ],
+   "footnotes": [],
+   "text": "259 422e035c17d9 Çekilmede devir ve teslim süresi:\nMadde 95 – Çekilen Devlet memurlarından devir "
+  },
+  {
+   "id": "1.5.657/madde-96",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "96",
+   "title": "Olağanüstü yönetim hallerinde çekilme usulü:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 4: Memurluğun Sona Ermesi"
+   ],
+   "footnotes": [],
+   "text": "357 08f5d4813fa2 Olağanüstü yönetim hallerinde çekilme usulü:\nMadde 96 – (Değişik: 15/8/2017 – KH"
+  },
+  {
+   "id": "1.5.657/madde-97",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "97",
+   "title": "Çekilen ve çekilmiş sayılanların yeniden atanmaları:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 4: Memurluğun Sona Ermesi"
+   ],
+   "footnotes": [],
+   "text": "547 f133f77b4d49 Çekilen ve çekilmiş sayılanların yeniden atanmaları:\nMadde 97 – (Değişik: 29/11/"
+  },
+  {
+   "id": "1.5.657/madde-98",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "98",
+   "title": "Memurluğun sona ermesi:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 4: Memurluğun Sona Ermesi"
+   ],
+   "footnotes": [
+    "160"
+   ],
+   "text": "414 a4b8cb90933d Memurluğun sona ermesi:\nMadde 98 – Devlet memurlarının\na) Bu kanun hükümlerine g"
+  },
+  {
+   "id": "1.5.657/madde-99",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "99",
+   "title": "Çalışma saatleri:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 5: Çalışma Saatleri, İzinler"
+   ],
+   "footnotes": [
+    "161"
+   ],
+   "text": "596 9aee5501efd0 Çalışma saatleri:[161]\nMadde 99 – (Değişik: 30/5/1974 – KHK-12; Aynen kabul: 15/"
+  },
+  {
+   "id": "1.5.657/madde-100",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "100",
+   "title": "Günlük çalışma saatlerinin tesbiti:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 5: Çalışma Saatleri, İzinler"
+   ],
+   "footnotes": [
+    "162",
+    "163"
+   ],
+   "text": "806 f32025b12ace Günlük çalışma saatlerinin tesbiti:[162]\nMadde 100 – Günlük çalışmanın başlama v"
+  },
+  {
+   "id": "1.5.657/madde-101",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "101",
+   "title": "Günün 24 saatinde devamlılık gösteren hizmetlerde çalışma saat ve usulünün tesbiti:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 5: Çalışma Saatleri, İzinler"
+   ],
+   "footnotes": [
+    "164",
+    "165"
+   ],
+   "text": "609 ae8f1903e74a Günün 24 saatinde devamlılık gösteren hizmetlerde çalışma saat ve usulünün tesbi"
+  },
+  {
+   "id": "1.5.657/madde-102",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "102",
+   "title": "Yıllık izin:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 5: Çalışma Saatleri, İzinler"
+   ],
+   "footnotes": [],
+   "text": "297 58342e54dda0 Yıllık izin:\nMadde 102 – (Değişik: 31/7/1970 - 1327/46 md.)\nDevlet memurlarının "
+  },
+  {
+   "id": "1.5.657/madde-103",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "103",
+   "title": "Yıllık izinlerin kullanılışı:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 5: Çalışma Saatleri, İzinler"
+   ],
+   "footnotes": [],
+   "text": "608 1bebb96d56d1 Yıllık izinlerin kullanılışı:\nMadde 103 – Yıllık izinler, amirin uygun bulacağı "
+  },
+  {
+   "id": "1.5.657/madde-104",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "104",
+   "title": "Mazeret izni:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 5: Çalışma Saatleri, İzinler"
+   ],
+   "footnotes": [
+    "166",
+    "167",
+    "168",
+    "169",
+    "170",
+    "171"
+   ],
+   "text": "4226 773a880c54db Mazeret izni:[166][167][168]\nMadde 104 – (Değişik: 13/2/2011 - 6111/106 md.)\nA) "
+  },
+  {
+   "id": "1.5.657/madde-105",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "105",
+   "title": "Hastalık ve refakat izni:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 5: Çalışma Saatleri, İzinler"
+   ],
+   "footnotes": [
+    "172"
+   ],
+   "text": "2056 febf33586356 Hastalık ve refakat izni:[172]\nMadde 105 – (Değişik: 13/2/2011-6111/107 md.)\nMem"
+  },
+  {
+   "id": "1.5.657/madde-106",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "106",
+   "title": "İyileşme halinde göreve dönüş:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 5: Çalışma Saatleri, İzinler"
+   ],
+   "footnotes": [],
+   "text": "76 0958889a0117 İyileşme halinde göreve dönüş:\nMadde 106 – (Mülga: 13/2/2011 - 6111/117 md.)"
+  },
+  {
+   "id": "1.5.657/madde-107",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "107",
+   "title": "Raporları verecek hekim ve sağlık kurulları hakkında Yönetmelik:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 5: Çalışma Saatleri, İzinler"
+   ],
+   "footnotes": [],
+   "text": "110 5240b1851221 Raporları verecek hekim ve sağlık kurulları hakkında Yönetmelik:\nMadde 107 – (Mü"
+  },
+  {
+   "id": "1.5.657/madde-108",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "108",
+   "title": "Aylıksız izin:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 5: Çalışma Saatleri, İzinler"
+   ],
+   "footnotes": [
+    "173",
+    "174",
+    "175"
+   ],
+   "text": "3057 766b6ba1b37c Aylıksız izin:[173]\nMadde 108 – (Değişik: 13/2/2011 - 6111/108 md.)\nA) Memura, 1"
+  },
+  {
+   "id": "1.5.657/madde-109",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "109",
+   "title": "Memur bilgi sistemi, özlük dosyası:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 6: [176] Özlük Dosyası"
+   ],
+   "footnotes": [
+    "177"
+   ],
+   "text": "838 9f822964f585 Memur bilgi sistemi, özlük dosyası:[177]\nMadde 109 – (Değişik: 13/2/2011 - 6111/"
+  },
+  {
+   "id": "1.5.657/madde-110",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "110",
+   "title": "Sicil dosyası:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 6: [176] Özlük Dosyası"
+   ],
+   "footnotes": [],
+   "text": "60 197ce05c55d6 Sicil dosyası:\nMadde 110 – (Mülga: 13/2/2011 - 6111/117 md.)"
+  },
+  {
+   "id": "1.5.657/madde-111",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "111",
+   "title": "Özlük ve sicil dosyasının önemi:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 6: [176] Özlük Dosyası"
+   ],
+   "footnotes": [],
+   "text": "78 9a479e421b7b Özlük ve sicil dosyasının önemi:\nMadde 111 – (Mülga: 13/2/2011 - 6111/117 md.)"
+  },
+  {
+   "id": "1.5.657/madde-112",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "112",
+   "title": "Sicil amirleri:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 6: [176] Özlük Dosyası"
+   ],
+   "footnotes": [],
+   "text": "61 96cdd0bc7bbb Sicil amirleri:\nMadde 112 – (Mülga: 13/2/2011 - 6111/117 md.)"
+  },
+  {
+   "id": "1.5.657/madde-113",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "113",
+   "title": "Sicil raporlarında belirtilecek hususlar:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 6: [176] Özlük Dosyası"
+   ],
+   "footnotes": [],
+   "text": "87 132d83312e09 Sicil raporlarında belirtilecek hususlar:\nMadde 113 – (Mülga: 13/2/2011 - 6111/1"
+  },
+  {
+   "id": "1.5.657/madde-114",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "114",
+   "title": "",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 6: [176] Özlük Dosyası"
+   ],
+   "footnotes": [],
+   "text": "46 7addaa4b36f7 Madde 114 – (Mülga: 12/5/1989 – KHK-368/2 md.)"
+  },
+  {
+   "id": "1.5.657/madde-115",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "115",
+   "title": "Sicil raporlarının doldurulması:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 6: [176] Özlük Dosyası"
+   ],
+   "footnotes": [],
+   "text": "78 0fcca9e28cf3 Sicil raporlarının doldurulması:\nMadde 115 – (Mülga: 13/2/2011 - 6111/117 md.)"
+  },
+  {
+   "id": "1.5.657/madde-116",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "116",
+   "title": "Değerlendirme kurulları:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 6: [176] Özlük Dosyası"
+   ],
+   "footnotes": [],
+   "text": "73 19c3b11238a5 Değerlendirme kurulları:\nMadde 116 – (Mülga: 29/11/1984 – KHK-243/56 md.)"
+  },
+  {
+   "id": "1.5.657/madde-117",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "117",
+   "title": "Memurların uyarılmaları:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 6: [176] Özlük Dosyası"
+   ],
+   "footnotes": [],
+   "text": "70 55781e7e20ee Memurların uyarılmaları:\nMadde 117 – (Mülga: 13/2/2011 - 6111/117 md.)"
+  },
+  {
+   "id": "1.5.657/madde-118",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "118",
+   "title": "İtiraz hakkı:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 6: [176] Özlük Dosyası"
+   ],
+   "footnotes": [],
+   "text": "59 0b95eb3db1f4 İtiraz hakkı:\nMadde 118 – (Mülga: 13/2/2011 - 6111/117 md.)"
+  },
+  {
+   "id": "1.5.657/madde-119",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "119",
+   "title": "Olumlu ve olumsuz sicil:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 6: [176] Özlük Dosyası"
+   ],
+   "footnotes": [],
+   "text": "70 41edab91879e Olumlu ve olumsuz sicil:\nMadde 119 – (Mülga: 13/2/2011 - 6111/117 md.)"
+  },
+  {
+   "id": "1.5.657/madde-120",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "120",
+   "title": "Olumsuz sicil:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 6: [176] Özlük Dosyası"
+   ],
+   "footnotes": [],
+   "text": "60 554c54d7b19d Olumsuz sicil:\nMadde 120 – (Mülga: 13/2/2011 - 6111/117 md.)"
+  },
+  {
+   "id": "1.5.657/madde-121",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "121",
+   "title": "Sicil yönetmeliği:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 6: [176] Özlük Dosyası"
+   ],
+   "footnotes": [],
+   "text": "64 759881017617 Sicil yönetmeliği:\nMadde 121 – (Mülga: 13/2/2011 - 6111/117 md.)"
+  },
+  {
+   "id": "1.5.657/madde-122",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "122",
+   "title": "Başarı, üstün başarı değerlendirmesi ve ödül:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 6: [176] Özlük Dosyası"
+   ],
+   "footnotes": [
+    "178",
+    "179",
+    "180"
+   ],
+   "text": "1816 78fc2a813b2a Başarı, üstün başarı değerlendirmesi ve ödül:[178]\nMadde 122 – (Değişik: 13/2/20"
+  },
+  {
+   "id": "1.5.657/madde-123",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "123",
+   "title": "Ödül:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 6: [176] Özlük Dosyası"
+   ],
+   "footnotes": [],
+   "text": "51 fd945dfcaf7e Ödül:\nMadde 123 – (Mülga: 13/2/2011 - 6111/117 md.)"
+  },
+  {
+   "id": "1.5.657/madde-124",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "124",
+   "title": "Disiplin amiri ve disiplin cezaları:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 7: Disiplin"
+   ],
+   "footnotes": [
+    "181"
+   ],
+   "text": "737 26c4368a45f0 Disiplin amiri ve disiplin cezaları:\nMadde 124 – (Değişik birinci fıkra: 29/11/1"
+  },
+  {
+   "id": "1.5.657/madde-125",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "125",
+   "title": "Disiplin cezalarının çeşitleri ile ceza uygulanacak fiil ve haller:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 7: Disiplin"
+   ],
+   "footnotes": [
+    "182",
+    "183",
+    "184"
+   ],
+   "text": "8119 828f0be22723 Disiplin cezalarının çeşitleri ile ceza uygulanacak fiil ve haller:\nMadde 125 – "
+  },
+  {
+   "id": "1.5.657/madde-126",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "126",
+   "title": "Disiplin cezası vermeye yetkili amir ve kurullar:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 7: Disiplin"
+   ],
+   "footnotes": [
+    "185"
+   ],
+   "text": "870 f55f22c488d6 Disiplin cezası vermeye yetkili amir ve kurullar:\nMadde 126 – (Başlığı ile Birli"
+  },
+  {
+   "id": "1.5.657/madde-127",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "127",
+   "title": "Zamanaşımı:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 7: Disiplin"
+   ],
+   "footnotes": [],
+   "text": "997 1692c08626f0 Zamanaşımı:\nMadde 127 – (Değişik: 12/5/1982 - 2670/33 md.)\nBu Kanunun 125 inci m"
+  },
+  {
+   "id": "1.5.657/madde-128",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "128",
+   "title": "Karar süresi:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 7: Disiplin"
+   ],
+   "footnotes": [],
+   "text": "694 e86a21e62697 Karar süresi:\nMadde 128 – (Değişik: 12/5/1982 - 2670/34 md.)\nDisiplin amirleri u"
+  },
+  {
+   "id": "1.5.657/madde-129",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "129",
+   "title": "Yüksek disiplin kurullarının karar usulü, memurun hakkı:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 7: Disiplin"
+   ],
+   "footnotes": [
+    "186",
+    "187"
+   ],
+   "text": "641 267155c37731 Yüksek disiplin kurullarının karar usulü, memurun hakkı:\nMadde 129 – (Değişik: 1"
+  },
+  {
+   "id": "1.5.657/madde-130",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "130",
+   "title": "Savunma hakkı:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 7: Disiplin"
+   ],
+   "footnotes": [],
+   "text": "288 8996f15fafe6 Savunma hakkı:\nMadde 130 – Devlet memuru hakkında savunması alınmadan disiplin c"
+  },
+  {
+   "id": "1.5.657/madde-131",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "131",
+   "title": "Cezai kovuşturma ile disiplin kovuşturmasının bir arada yürütülmesi:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 7: Disiplin"
+   ],
+   "footnotes": [
+    "188",
+    "189"
+   ],
+   "text": "944 a4f47438d27d Cezai kovuşturma ile disiplin kovuşturmasının bir arada yürütülmesi:\nMadde 131 –"
+  },
+  {
+   "id": "1.5.657/madde-132",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "132",
+   "title": "Uygulama:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 7: Disiplin"
+   ],
+   "footnotes": [
+    "190"
+   ],
+   "text": "832 cf8f75e759a2 Uygulama:\nMadde 132 – (Değişik: 12/5/1982 - 2670/36 md.)\nDisiplin cezaları veril"
+  },
+  {
+   "id": "1.5.657/madde-133",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "133",
+   "title": "Disiplin cezalarının bir süre sonra özlük dosyasından silinmesi:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 7: Disiplin"
+   ],
+   "footnotes": [
+    "191"
+   ],
+   "text": "807 6e2cbac39df5 Disiplin cezalarının bir süre sonra özlük dosyasından silinmesi:[191]\nMadde 133 "
+  },
+  {
+   "id": "1.5.657/madde-134",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "134",
+   "title": "Disiplin kurulları ve disiplin amirleri:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 7: Disiplin"
+   ],
+   "footnotes": [
+    "192",
+    "193"
+   ],
+   "text": "694 aca67e943223 Disiplin kurulları ve disiplin amirleri:\nMadde 134 – (Değişik: 2/2/1981 - 2381/2"
+  },
+  {
+   "id": "1.5.657/madde-135",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "135",
+   "title": "İtiraz:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 7: Disiplin"
+   ],
+   "footnotes": [],
+   "text": "715 c4927ff2dee0 İtiraz:\nMadde 135 – (Değişik: 13/2/2011 - 6111/113 md.)\nDisiplin amirleri tarafı"
+  },
+  {
+   "id": "1.5.657/madde-136",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "136",
+   "title": "İtiraz süresi ve yapılacak işlem:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 7: Disiplin"
+   ],
+   "footnotes": [],
+   "text": "79 36c89bbdb184 İtiraz süresi ve yapılacak işlem:\nMadde 136 – (Mülga: 13/2/2011 - 6111/117 md.)"
+  },
+  {
+   "id": "1.5.657/madde-137",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "137",
+   "title": "Görevden uzaklaştırma:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 8: Görevden Uzaklaştırma"
+   ],
+   "footnotes": [],
+   "text": "291 f7059312af85 Görevden uzaklaştırma:\nMadde 137 – Görevden uzaklaştırma, Devlet kamu hizmetleri"
+  },
+  {
+   "id": "1.5.657/madde-138",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "138",
+   "title": "Yetkililer:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 8: Görevden Uzaklaştırma"
+   ],
+   "footnotes": [],
+   "text": "360 5753f16aa2d7 Yetkililer:\nMadde 138 – Görevden uzaklaştırmaya yetkililer şunlardır.\na) Atamaya"
+  },
+  {
+   "id": "1.5.657/madde-139",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "139",
+   "title": "Görevden uzaklaştıran amirin sorumluluğu:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 8: Görevden Uzaklaştırma"
+   ],
+   "footnotes": [],
+   "text": "473 211afd70b0f5 Görevden uzaklaştıran amirin sorumluluğu:\nMadde 139 – (Değişik: 23/12/1972 – KHK"
+  },
+  {
+   "id": "1.5.657/madde-140",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "140",
+   "title": "Ceza kovuşturması sırasında görevden uzaklaştırma:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 8: Görevden Uzaklaştırma"
+   ],
+   "footnotes": [],
+   "text": "204 65319bdeb9ff Ceza kovuşturması sırasında görevden uzaklaştırma:\nMadde 140 – Haklarında mahkem"
+  },
+  {
+   "id": "1.5.657/madde-141",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "141",
+   "title": "Görevden uzaklaştırılan veya görevinden uzak kalan memurların hak ve yükümlülüğü:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 8: Görevden Uzaklaştırma"
+   ],
+   "footnotes": [],
+   "text": "801 c5c89d3cbcf5 Görevden uzaklaştırılan veya görevinden uzak kalan memurların hak ve yükümlülüğü"
+  },
+  {
+   "id": "1.5.657/madde-142",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "142",
+   "title": "Tedbirin kaldırılması:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 8: Görevden Uzaklaştırma"
+   ],
+   "footnotes": [],
+   "text": "438 a1fb44131888 Tedbirin kaldırılması:\nMadde 142 – Soruşturma sonunda disiplin yüzünden memurluk"
+  },
+  {
+   "id": "1.5.657/madde-143",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "143",
+   "title": "Memurun göreve tekrar başlatılması zorunlu olan haller:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 8: Görevden Uzaklaştırma"
+   ],
+   "footnotes": [],
+   "text": "546 bfd8bbf845d2 Memurun göreve tekrar başlatılması zorunlu olan haller:\nMadde 143 – Soruşturma v"
+  },
+  {
+   "id": "1.5.657/madde-144",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "144",
+   "title": "Görevden uzaklaştırma tedbirinin kaldırılmasında amirin takdiri:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 8: Görevden Uzaklaştırma"
+   ],
+   "footnotes": [],
+   "text": "326 8ac7b1a5566e Görevden uzaklaştırma tedbirinin kaldırılmasında amirin takdiri:\nMadde 144 – 140"
+  },
+  {
+   "id": "1.5.657/madde-145",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "145",
+   "title": "Süre:",
+   "path": [
+    "KISIM - IV: Hizmet Şartları ve Şekilleri",
+    "BÖLÜM: 8: Görevden Uzaklaştırma"
+   ],
+   "footnotes": [],
+   "text": "509 04dc41a97f25 Süre:\nMadde 145 – Görevden uzaklaştırma; bir disiplin kovuşturması icabından old"
+  },
+  {
+   "id": "1.5.657/madde-146",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "146",
+   "title": "Kapsam:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [
+    "194",
+    "195",
+    "196"
+   ],
+   "text": "1083 28a2783e1088 Kapsam:\nMadde 146 – (Değişik: 30/5/1974 – KHK-12; Değiştirilerek kabul: 15/5/197"
+  },
+  {
+   "id": "1.5.657/madde-147",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "147",
+   "title": "Deyimler:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1794 4888c00ce3ce Deyimler:\nMadde 147 – (Değişik: 30/5/1974 – KHK-12; Aynen kabul: 15/5/1975 - 189"
+  },
+  {
+   "id": "1.5.657/madde-148",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "148",
+   "title": "Gösterge tabloları:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [],
+   "text": "64 e8dacf9e2ff6 Gösterge tabloları:\nMadde 148 – (Mülga: 31/7/1970 - 1327/51 md.)"
+  },
+  {
+   "id": "1.5.657/madde-149",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "149",
+   "title": "Kademe aylığı:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [],
+   "text": "242 3216414ea603 Kademe aylığı:\nMadde 149 – (Değişik: 31/7/1970 - 1327/52 md.)\nKademe aylığı 36 n"
+  },
+  {
+   "id": "1.5.657/madde-150",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "150",
+   "title": "Derece aylığı:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [],
+   "text": "228 372c175702bb Derece aylığı:\nMadde 150 – (Değişik: 31/7/1970 - 1327/53 md.)\nDerece aylığı 36 n"
+  },
+  {
+   "id": "1.5.657/madde-151",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "151",
+   "title": "Derecelerin ilk ve en yüksek kademe aylıkları:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [],
+   "text": "339 a085a79900b2 Derecelerin ilk ve en yüksek kademe aylıkları:\nMadde 151 – (Değişik: 31/7/1970 -"
+  },
+  {
+   "id": "1.5.657/madde-152",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "152",
+   "title": "Zam ve Tazminatlar",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [
+    "197",
+    "198",
+    "199",
+    "200",
+    "201",
+    "202",
+    "203",
+    "204",
+    "205",
+    "206",
+    "207",
+    "208",
+    "209",
+    "210",
+    "211",
+    "212",
+    "213",
+    "214",
+    "215",
+    "216",
+    "217",
+    "218",
+    "219",
+    "220",
+    "221",
+    "222",
+    "223",
+    "224",
+    "225",
+    "226",
+    "227",
+    "228",
+    "229",
+    "230",
+    "231",
+    "232",
+    "233",
+    "234",
+    "235",
+    "236",
+    "237",
+    "238",
+    "239",
+    "240",
+    "241",
+    "242",
+    "243",
+    "244",
+    "245",
+    "246",
+    "247",
+    "248",
+    "249",
+    "250",
+    "251",
+    "252",
+    "253",
+    "254",
+    "255",
+    "256",
+    "257",
+    "258",
+    "259",
+    "260",
+    "261",
+    "262",
+    "263",
+    "264",
+    "265",
+    "266"
+   ],
+   "text": "17353 4e4ac4dc4643 Zam ve Tazminatlar [197]\nMadde 152 –\nI - Zamlar\na) Niteliği ve çalışma şartları "
+  },
+  {
+   "id": "1.5.657/madde-153",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "153",
+   "title": "Her sınıfın son aylık derecesi ve en çok aylık miktarı:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [],
+   "text": "101 430474f18d97 Her sınıfın son aylık derecesi ve en çok aylık miktarı:\nMadde 153 – (Mülga: 23/1"
+  },
+  {
+   "id": "1.5.657/madde-154",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "154",
+   "title": "Katsayı:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [
+    "267"
+   ],
+   "text": "737 30b71fa68596 Katsayı:\nMadde 154 – (Değişik: 13/7/1993 – KHK-486/24 md.)\nAylık gösterge tablos"
+  },
+  {
+   "id": "1.5.657/madde-155",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "155",
+   "title": "Memurlara ödenecek aylık tutarları:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [],
+   "text": "340 4eb5e539040d Memurlara ödenecek aylık tutarları:\nMadde 155 – (Değişik: 31/7/1970 - 1327/56 md"
+  },
+  {
+   "id": "1.5.657/madde-156",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "156",
+   "title": "Yurt dışında aylıklar:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [
+    "268",
+    "269"
+   ],
+   "text": "472 db9d06288e0b Yurt dışında aylıklar:\nMadde 156 – (Değişik: 31/7/1970 - 1327/57 md.)\nKurumların"
+  },
+  {
+   "id": "1.5.657/madde-157",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "157",
+   "title": "Dış memleketler aylık katsayısı:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [],
+   "text": "297 d2fd2113f0cd Dış memleketler aylık katsayısı:\nMadde 157 – (Değişik: 23/12/1972 – KHK-2/1 md.)"
+  },
+  {
+   "id": "1.5.657/madde-158",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "158",
+   "title": "Adayların aylıkları:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [],
+   "text": "341 e47fa92166c4 Adayların aylıkları:\nMadde 158 – (Değişik: 30/5/1974 – KHK-12; Aynen kabul: 15/5"
+  },
+  {
+   "id": "1.5.657/madde-159",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "159",
+   "title": "Asaleti onaylanan memurların kademe ilerlemeleri:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [],
+   "text": "302 d216b3b31f2d Asaleti onaylanan memurların kademe ilerlemeleri:\nMadde 159 – (Değişik: 30/5/197"
+  },
+  {
+   "id": "1.5.657/madde-160",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "160",
+   "title": "Kademe ilerlemesinde verilecek aylık:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [],
+   "text": "183 5eb55a0f20a6 Kademe ilerlemesinde verilecek aylık:\nMadde 160 – Kademe ilerlemesinde memur bir"
+  },
+  {
+   "id": "1.5.657/madde-161",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "161",
+   "title": "Derece değişikliğinde verilecek aylık:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [],
+   "text": "925 0e2225852ec6 Derece değişikliğinde verilecek aylık:\nMadde 161 – (Değişik: 12/2/1982 - 2595/10"
+  },
+  {
+   "id": "1.5.657/madde-162",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "162",
+   "title": "Başka sınıfa geçen memurun alacağı aylık:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [],
+   "text": "86 286dec839e36 Başka sınıfa geçen memurun alacağı aylık:\nMadde 162 – (Mülga: 31/7/1970 - 1327/6"
+  },
+  {
+   "id": "1.5.657/madde-163",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "163",
+   "title": "İstisnai memurluklardan ayrılanların durumu:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [],
+   "text": "970 ad92b0e645c1 İstisnai memurluklardan ayrılanların durumu:\nMadde 163 – (Değişik: 31/7/1970 - 1"
+  },
+  {
+   "id": "1.5.657/madde-164",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "164",
+   "title": "Aylığın ödeme zamanı ve Esasları:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [
+    "270"
+   ],
+   "text": "1809 f61df6a7f2cb Aylığın ödeme zamanı ve Esasları:[270]\nMadde 164 – (Değişik: 30/5/1974 – KHK-12;"
+  },
+  {
+   "id": "1.5.657/madde-165",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "165",
+   "title": "Açıktan atanmada aylığa hak kazanma:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [],
+   "text": "273 41c7630f00c7 Açıktan atanmada aylığa hak kazanma:\nMadde 165 – (Değişik: 23/12/1972 – KHK-2/1 "
+  },
+  {
+   "id": "1.5.657/madde-166",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "166",
+   "title": "Kademe ilerlemesinde aylığa hak kazanma:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [],
+   "text": "252 9155d2a9cc0f Kademe ilerlemesinde aylığa hak kazanma:\nMadde 166 – (Değişik: 12/2/1982 - 2595/"
+  },
+  {
+   "id": "1.5.657/madde-167",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "167",
+   "title": "Derece değişikliğinde aylığa hak kazanma:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [],
+   "text": "568 a4ee3a914632 Derece değişikliğinde aylığa hak kazanma:\nMadde 167 – (Değişik: 30/5/1973 – KHK-"
+  },
+  {
+   "id": "1.5.657/madde-168",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "168",
+   "title": "Başka bir sınıfa geçmede aylığa hak kazanma:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [],
+   "text": "90 28c68add0c57 Başka bir sınıfa geçmede aylığa hak kazanma:\nMadde 168 – (Mülga: 23/12/1972 – KH"
+  },
+  {
+   "id": "1.5.657/madde-169",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "169",
+   "title": "Görev yeri değiştirilen memurların aylıkları:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [],
+   "text": "480 91087c23aac6 Görev yeri değiştirilen memurların aylıkları:\nMadde 169 – (Değişik - 28/3/1988 –"
+  },
+  {
+   "id": "1.5.657/madde-170",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "170",
+   "title": "İzin veya geçici görevde iken görev yeri değiştirilen memurların aylıkları:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [],
+   "text": "338 10d0fa0ad31e İzin veya geçici görevde iken görev yeri değiştirilen memurların aylıkları:\nMadd"
+  },
+  {
+   "id": "1.5.657/madde-171",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "171",
+   "title": "Sayman ve sayman mutemetlerinin devir süreleri ve aylıkları:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [],
+   "text": "385 d3cd28d43be9 Sayman ve sayman mutemetlerinin devir süreleri ve aylıkları:\nMadde 171 – (Değişi"
+  },
+  {
+   "id": "1.5.657/madde-172",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "172",
+   "title": "Görev yeri değiştirilenlerden eski görevlerine devamları tebliğ edilenlerin aylıkları:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [],
+   "text": "301 ea04002c25b7 Görev yeri değiştirilenlerden eski görevlerine devamları tebliğ edilenlerin aylı"
+  },
+  {
+   "id": "1.5.657/madde-173",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "173",
+   "title": "Vekalet aylığına hak kazanma:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [],
+   "text": "75 b515e54c9032 Vekalet aylığına hak kazanma:\nMadde 173 – (Mülga: 23/12/1972 – KHK-2/5 md.)"
+  },
+  {
+   "id": "1.5.657/madde-174",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "174",
+   "title": "Vekalet görevinin fiilen yapılması şartı:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [],
+   "text": "126 f2f53e11a064 Vekalet görevinin fiilen yapılması şartı:\nMadde 174 – Vekalet aylıklarının ödene"
+  },
+  {
+   "id": "1.5.657/madde-175",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "175",
+   "title": "Vekalet, ikinci görev aylık ve ücretleri ile diğer ödemeler:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [
+    "271"
+   ],
+   "text": "1551 dbf9453a19dd Vekalet, ikinci görev aylık ve ücretleri ile diğer ödemeler:\nMadde 175 – (Değişi"
+  },
+  {
+   "id": "1.5.657/madde-176",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "176",
+   "title": "Ders ve konferans ücretleri:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [
+    "272"
+   ],
+   "text": "1180 0bdab1c1820e Ders ve konferans ücretleri:\nMadde 176 – (Değişik: 3/4/1998 - 4359/1 md.)\n(Değiş"
+  },
+  {
+   "id": "1.5.657/madde-177",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "177",
+   "title": "Yolluk giderleri ve gündelikleri:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [],
+   "text": "366 b4d46336a499 Yolluk giderleri ve gündelikleri:\nMadde 177 – Bu Kanun hükümlerine tabi Devlet m"
+  },
+  {
+   "id": "1.5.657/madde-178",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "178",
+   "title": "Fazla çalışma ücreti:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [
+    "273",
+    "274"
+   ],
+   "text": "1575 76d7e970e0fd Fazla çalışma ücreti:\nMadde 178 – (Değişik: 5/7/1991 – KHK-433/3 md.; İptal: Ana"
+  },
+  {
+   "id": "1.5.657/madde-179",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "179",
+   "title": "Temsil giderleri ve yönetmeliği:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [],
+   "text": "393 8f6a077716b7 Temsil giderleri ve yönetmeliği:\nMadde 179 – Hangi kurumlarda hangi sınıf ve kad"
+  },
+  {
+   "id": "1.5.657/madde-180",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "180",
+   "title": "Sürekli görevle yurt dışında bulunan memurların aylıkları:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1188 d750985b731d Sürekli görevle yurt dışında bulunan memurların aylıkları:\nMadde 180 – (Değişik:"
+  },
+  {
+   "id": "1.5.657/madde-181",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "181",
+   "title": "Yurt dışındaki memurlardan geçici görevle merkeze çağrılanların aylıkları:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [],
+   "text": "243 c9de5acb8259 Yurt dışındaki memurlardan geçici görevle merkeze çağrılanların aylıkları:\nMadde"
+  },
+  {
+   "id": "1.5.657/madde-182",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "182",
+   "title": "Yurt dışında görevli memurlardan farklı katsayılı memlekete atananların aylıkları:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [],
+   "text": "299 d18298e987a9 Yurt dışında görevli memurlardan farklı katsayılı memlekete atananların aylıklar"
+  },
+  {
+   "id": "1.5.657/madde-183",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "183",
+   "title": "Hazarda eğitim ve manevra için silah altına alınanların aylıklarının ödenmesi:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [],
+   "text": "544 25dd3d216dce Hazarda eğitim ve manevra için silah altına alınanların aylıklarının ödenmesi:\nM"
+  },
+  {
+   "id": "1.5.657/madde-184",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "184",
+   "title": "Seferde muvazzaflık hizmeti dışında silah altına alınan memurların aylıklarının ödenmesi:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [],
+   "text": "606 9bcc99d06c04 Seferde muvazzaflık hizmeti dışında silah altına alınan memurların aylıklarının "
+  },
+  {
+   "id": "1.5.657/madde-185",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "185",
+   "title": "Sefer haline geçişte silah altında bulunan memurların aylıkları:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [],
+   "text": "268 71dbc0c150ca Sefer haline geçişte silah altında bulunan memurların aylıkları:\nMadde 185 – Sef"
+  },
+  {
+   "id": "1.5.657/madde-186",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "186",
+   "title": "Silah altına alınmazdan önce kadrolarından açıkta bulunanların aylıkları:",
+   "path": [
+    "KISIM - V: Mali Hükümler"
+   ],
+   "footnotes": [],
+   "text": "657 5e4a8ac68ed0 Silah altına alınmazdan önce kadrolarından açıkta bulunanların aylıkları:\nMadde "
+  },
+  {
+   "id": "1.5.657/madde-187",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "187",
+   "title": "Emeklilik hakları:",
+   "path": [
+    "KISIM - VI: Sosyal Haklar ve Yardımlar"
+   ],
+   "footnotes": [],
+   "text": "195 88c8c1b7d32f Emeklilik hakları:\nMadde 187 – Devlet memurlarının emeklilik ve malûllük halleri"
+  },
+  {
+   "id": "1.5.657/madde-188",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "188",
+   "title": "Hastalık ve analık sigortası:",
+   "path": [
+    "KISIM - VI: Sosyal Haklar ve Yardımlar"
+   ],
+   "footnotes": [],
+   "text": "944 98b2d99be390 Hastalık ve analık sigortası:\nMadde 188 – A) Devlet memurlarının hastalık, analı"
+  },
+  {
+   "id": "1.5.657/madde-189",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "189",
+   "title": "Yeniden işe alıştırma:",
+   "path": [
+    "KISIM - VI: Sosyal Haklar ve Yardımlar"
+   ],
+   "footnotes": [],
+   "text": "335 069516623b36 Yeniden işe alıştırma:\nMadde 189 – Malûllük aylığı bağlanan Devlet memurlarından"
+  },
+  {
+   "id": "1.5.657/madde-190",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "190",
+   "title": "Ek sosyal sigorta ve Yardımlaşma:",
+   "path": [
+    "KISIM - VI: Sosyal Haklar ve Yardımlar"
+   ],
+   "footnotes": [],
+   "text": "76 d098c80808be Ek sosyal sigorta ve Yardımlaşma:\nMadde 190 – (Mülga: 12/2/1982 - 2595/19-a)"
+  },
+  {
+   "id": "1.5.657/madde-191",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "191",
+   "title": "Memurların sosyal tesis ihtiyaçları:",
+   "path": [
+    "KISIM - VI: Sosyal Haklar ve Yardımlar"
+   ],
+   "footnotes": [],
+   "text": "359 559bdb3fa0c0 Memurların sosyal tesis ihtiyaçları:\nMadde 191 – (Yeniden düzenleme: 29/11/1984 "
+  },
+  {
+   "id": "1.5.657/madde-192",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "192",
+   "title": "Devlet memurları için konut kredisi:",
+   "path": [
+    "KISIM - VI: Sosyal Haklar ve Yardımlar"
+   ],
+   "footnotes": [],
+   "text": "500 5913f342d555 Devlet memurları için konut kredisi:\nMadde 192 – (Yeniden düzenleme: 29/11/1984 "
+  },
+  {
+   "id": "1.5.657/madde-193",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "193",
+   "title": "Devlet memurları için konut:",
+   "path": [
+    "KISIM - VI: Sosyal Haklar ve Yardımlar"
+   ],
+   "footnotes": [
+    "275"
+   ],
+   "text": "341 577253da4ab7 Devlet memurları için konut:\nMadde 193 – (Değişik: 31/7/1970 - 1327/69 md.)\nDevl"
+  },
+  {
+   "id": "1.5.657/madde-194",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "194",
+   "title": "Bazı devlet memurları için konut tahsisi:",
+   "path": [
+    "KISIM - VI: Sosyal Haklar ve Yardımlar"
+   ],
+   "footnotes": [],
+   "text": "86 74c7d01b8f5e Bazı devlet memurları için konut tahsisi:\nMadde 194 – (Mülga: 9/11/1983 - 2946/1"
+  },
+  {
+   "id": "1.5.657/madde-195",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "195",
+   "title": "Mahrumiyet yeri ödeneği:",
+   "path": [
+    "KISIM - VI: Sosyal Haklar ve Yardımlar"
+   ],
+   "footnotes": [],
+   "text": "68 7d1730bd0be8 Mahrumiyet yeri ödeneği:\nMadde 195 – (Mülga: 2/12/1993 - 3920/2 md.)"
+  },
+  {
+   "id": "1.5.657/madde-196",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "196",
+   "title": "Ödeme usulü ve mahrumiyet yeri derecesi:",
+   "path": [
+    "KISIM - VI: Sosyal Haklar ve Yardımlar"
+   ],
+   "footnotes": [],
+   "text": "84 e5f948615dea Ödeme usulü ve mahrumiyet yeri derecesi:\nMadde 196 – (Mülga: 2/12/1993 - 3920/2 "
+  },
+  {
+   "id": "1.5.657/madde-197",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "197",
+   "title": "Miktarı:",
+   "path": [
+    "KISIM - VI: Sosyal Haklar ve Yardımlar"
+   ],
+   "footnotes": [],
+   "text": "52 aa3411eb83da Miktarı:\nMadde 197 – (Mülga: 2/12/1993 - 3920/2 md.)"
+  },
+  {
+   "id": "1.5.657/madde-198",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "198",
+   "title": "Mahrumiyet yeri ödeneğinin ödenme usulü:",
+   "path": [
+    "KISIM - VI: Sosyal Haklar ve Yardımlar"
+   ],
+   "footnotes": [],
+   "text": "84 6ed447837c53 Mahrumiyet yeri ödeneğinin ödenme usulü:\nMadde 198 – (Mülga: 2/12/1993 - 3920/2 "
+  },
+  {
+   "id": "1.5.657/madde-199",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "199",
+   "title": "Öğrenim bursları ve yurtları:",
+   "path": [
+    "KISIM - VI: Sosyal Haklar ve Yardımlar"
+   ],
+   "footnotes": [],
+   "text": "742 7b5787c09e9c Öğrenim bursları ve yurtları:\nMadde 199 – Mahrumiyet yerlerinde çalışan Devlet m"
+  },
+  {
+   "id": "1.5.657/madde-200",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "200",
+   "title": "Sınıfta kalan çocuklar için burs verilemiyeceği:",
+   "path": [
+    "KISIM - VI: Sosyal Haklar ve Yardımlar"
+   ],
+   "footnotes": [],
+   "text": "199 2201c3943bb6 Sınıfta kalan çocuklar için burs verilemiyeceği:\nMadde 200 – Pansiyonlarda ücret"
+  },
+  {
+   "id": "1.5.657/madde-201",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "201",
+   "title": "Mahrumiyet yerinden başka yere atanan, ölen, emekliye ayrılanların burs haklarının devamı:",
+   "path": [
+    "KISIM - VI: Sosyal Haklar ve Yardımlar"
+   ],
+   "footnotes": [],
+   "text": "401 8b8ba16acd79 Mahrumiyet yerinden başka yere atanan, ölen, emekliye ayrılanların burs hakların"
+  },
+  {
+   "id": "1.5.657/madde-202",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "202",
+   "title": "Aile yardımı ödeneği:",
+   "path": [
+    "KISIM - VI: Sosyal Haklar ve Yardımlar"
+   ],
+   "footnotes": [
+    "276",
+    "277",
+    "278",
+    "279"
+   ],
+   "text": "1225 7bcc62d3a501 Aile yardımı ödeneği:[276]\nMadde 202 – Evli bulunan Devlet memurlarına aile yard"
+  },
+  {
+   "id": "1.5.657/madde-203",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "203",
+   "title": "Aile yardımı ödeneğinin ödeme usulü:",
+   "path": [
+    "KISIM - VI: Sosyal Haklar ve Yardımlar"
+   ],
+   "footnotes": [],
+   "text": "304 6478c1a5ebcc Aile yardımı ödeneğinin ödeme usulü:\nMadde 203 – Aile yardımı ödeneği Devlet mem"
+  },
+  {
+   "id": "1.5.657/madde-204",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "204",
+   "title": "Aile yardımı ödeneğine hak kazanma:",
+   "path": [
+    "KISIM - VI: Sosyal Haklar ve Yardımlar"
+   ],
+   "footnotes": [],
+   "text": "202 164289294c44 Aile yardımı ödeneğine hak kazanma:\nMadde 204 – Memur, eş için ödenen aile yardı"
+  },
+  {
+   "id": "1.5.657/madde-205",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "205",
+   "title": "Aile yardımı ödeneği hakkını kaybetme:",
+   "path": [
+    "KISIM - VI: Sosyal Haklar ve Yardımlar"
+   ],
+   "footnotes": [],
+   "text": "276 f6dee0ff2327 Aile yardımı ödeneği hakkını kaybetme:\nMadde 205 – Memur, eş için ödenen aile ya"
+  },
+  {
+   "id": "1.5.657/madde-206",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "206",
+   "title": "Çocuk için aile yardımı ödeneği verilmiyecek haller:",
+   "path": [
+    "KISIM - VI: Sosyal Haklar ve Yardımlar"
+   ],
+   "footnotes": [],
+   "text": "654 a576845a9df0 Çocuk için aile yardımı ödeneği verilmiyecek haller:\nMadde 206 – Aşağıdaki halle"
+  },
+  {
+   "id": "1.5.657/madde-207",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "207",
+   "title": "Doğum yardımı ödeneği:",
+   "path": [
+    "KISIM - VI: Sosyal Haklar ve Yardımlar"
+   ],
+   "footnotes": [],
+   "text": "67 aaaf1615333d Doğum yardımı ödeneği:\nMadde 207 – (Mülga: 27/3/2015 - 6637/23 md.)"
+  },
+  {
+   "id": "1.5.657/madde-208",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "208",
+   "title": "Ölüm yardımı ödeneği:",
+   "path": [
+    "KISIM - VI: Sosyal Haklar ve Yardımlar"
+   ],
+   "footnotes": [
+    "280"
+   ],
+   "text": "803 14a1ae68f1fa Ölüm yardımı ödeneği:\nMadde 208 – (Değişik birinci fıkra: 6/7/1995 – KHK-562/4 m"
+  },
+  {
+   "id": "1.5.657/madde-209",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "209",
+   "title": "Tedavi yardımı:",
+   "path": [
+    "KISIM - VI: Sosyal Haklar ve Yardımlar"
+   ],
+   "footnotes": [],
+   "text": "59 f0f86182835a Tedavi yardımı:\nMadde 209 – (Mülga: 31/5/2006-5510/106 md.)"
+  },
+  {
+   "id": "1.5.657/madde-210",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "210",
+   "title": "Cenaze giderleri:",
+   "path": [
+    "KISIM - VI: Sosyal Haklar ve Yardımlar"
+   ],
+   "footnotes": [
+    "281"
+   ],
+   "text": "678 4237c015fab4 Cenaze giderleri:\nMadde 210 – (Değişik: 23/12/1972 – KHK-2/1 md.)\nDevlet memurla"
+  },
+  {
+   "id": "1.5.657/madde-211",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "211",
+   "title": "Giyecek yardımı:",
+   "path": [
+    "KISIM - VI: Sosyal Haklar ve Yardımlar"
+   ],
+   "footnotes": [],
+   "text": "233 e4666addac3d Giyecek yardımı:\nMadde 211 – Devlet memurlarından hangilerinin ne şekilde giyece"
+  },
+  {
+   "id": "1.5.657/madde-212",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "212",
+   "title": "Yiyecek yardımı:",
+   "path": [
+    "KISIM - VI: Sosyal Haklar ve Yardımlar"
+   ],
+   "footnotes": [],
+   "text": "280 d87b9e82a3cc Yiyecek yardımı:\nMadde 212 – Devlet memurlarının hangi hallerde yiyecek yardımın"
+  },
+  {
+   "id": "1.5.657/madde-213",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "213",
+   "title": "Yakacak yardımı:",
+   "path": [
+    "KISIM - VI: Sosyal Haklar ve Yardımlar"
+   ],
+   "footnotes": [],
+   "text": "226 c14909a73286 Yakacak yardımı:\nMadde 213 – (Mülga: 27/6/1989 – KHK-375/32 md.)\n(31/7/1970 tari"
+  },
+  {
+   "id": "1.5.657/madde-214",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "214",
+   "title": "Kurumların memurlarını hizmet içinde yetiştirme esasları:",
+   "path": [
+    "KISIM - VII: Devlet Memurlarının Yetiştirilmesi"
+   ],
+   "footnotes": [],
+   "text": "362 855162cfd4ba Kurumların memurlarını hizmet içinde yetiştirme esasları:\nMadde 214 – (Değişik :"
+  },
+  {
+   "id": "1.5.657/madde-215",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "215",
+   "title": "Eğitim birimleri:",
+   "path": [
+    "KISIM - VII: Devlet Memurlarının Yetiştirilmesi"
+   ],
+   "footnotes": [],
+   "text": "232 420c34300a0e Eğitim birimleri:\nMadde 215 – Her kurumda, yetiştirme faaliyetlerini düzenlemek,"
+  },
+  {
+   "id": "1.5.657/madde-216",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "216",
+   "title": "Eğitim merkezleri:",
+   "path": [
+    "KISIM - VII: Devlet Memurlarının Yetiştirilmesi"
+   ],
+   "footnotes": [
+    "282"
+   ],
+   "text": "418 b8a07af7bd40 Eğitim merkezleri:\nMadde 216 – Kurumlar kendi eğitim ihtiyaçlarını karşılamak üz"
+  },
+  {
+   "id": "1.5.657/madde-217",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "217",
+   "title": "Devlet memurları eğitimi genel planı:",
+   "path": [
+    "KISIM - VII: Devlet Memurlarının Yetiştirilmesi"
+   ],
+   "footnotes": [
+    "283"
+   ],
+   "text": "135 65d496b946b5 Devlet memurları eğitimi genel planı:\nMadde 217 – Devlet memurları eğitimi genel"
+  },
+  {
+   "id": "1.5.657/madde-218",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "218",
+   "title": "Yurt dışında yetiştirme:",
+   "path": [
+    "KISIM - VII: Devlet Memurlarının Yetiştirilmesi"
+   ],
+   "footnotes": [],
+   "text": "521 162dedf16a5f Yurt dışında yetiştirme:\nMadde 218 – Devlet memurları, yabancı memleketlerin hiz"
+  },
+  {
+   "id": "1.5.657/madde-219",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "219",
+   "title": "Rapor verme:",
+   "path": [
+    "KISIM - VII: Devlet Memurlarının Yetiştirilmesi"
+   ],
+   "footnotes": [],
+   "text": "251 d95b131b88fb Rapor verme:\nMadde 219 – Kurumlar yıllık eğitim programlarına göre yapmakta oldu"
+  },
+  {
+   "id": "1.5.657/madde-220",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "220",
+   "title": "Koordinasyon ve denetleme:",
+   "path": [
+    "KISIM - VII: Devlet Memurlarının Yetiştirilmesi"
+   ],
+   "footnotes": [],
+   "text": "249 bcd4d542b49f Koordinasyon ve denetleme:\nMadde 220 – Başbakanlık Devlet Personel Başkanlığı ku"
+  },
+  {
+   "id": "1.5.657/madde-221",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "221",
+   "title": "Devlet memurluğuna eleman yetiştirilmesi:",
+   "path": [
+    "KISIM - VII: Devlet Memurlarının Yetiştirilmesi"
+   ],
+   "footnotes": [],
+   "text": "348 1657711121b1 Devlet memurluğuna eleman yetiştirilmesi:\nMadde 221 – Kurumlar belirli sınıflard"
+  },
+  {
+   "id": "1.5.657/madde-222",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "222",
+   "title": "Seçme usulü:",
+   "path": [
+    "KISIM - VII: Devlet Memurlarının Yetiştirilmesi"
+   ],
+   "footnotes": [],
+   "text": "118 01166ffdbd67 Seçme usulü:\nMadde 222 – Kurumlarca yurt içinde veya yurt dışında okutulacak öğr"
+  },
+  {
+   "id": "1.5.657/madde-223",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "223",
+   "title": "Öğrenci okutma şartlarını düzenliyen yönetmelikler:",
+   "path": [
+    "KISIM - VII: Devlet Memurlarının Yetiştirilmesi"
+   ],
+   "footnotes": [],
+   "text": "805 4649f1a3bc83 Öğrenci okutma şartlarını düzenliyen yönetmelikler:\nMadde 223 – Hangi kurumların"
+  },
+  {
+   "id": "1.5.657/madde-224",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "224",
+   "title": "Mecburi hizmet:",
+   "path": [
+    "KISIM - VII: Devlet Memurlarının Yetiştirilmesi"
+   ],
+   "footnotes": [
+    "284",
+    "285"
+   ],
+   "text": "1042 a57dc6d11f3e Mecburi hizmet:\nMadde 224 – (Değişik: 30/5/1974 – KHK-12/1 md.; Aynen kabul: 15/"
+  },
+  {
+   "id": "1.5.657/madde-225",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "225",
+   "title": "Mecburi hizmetle ilgili yükümlülükler:",
+   "path": [
+    "KISIM - VII: Devlet Memurlarının Yetiştirilmesi"
+   ],
+   "footnotes": [
+    "286"
+   ],
+   "text": "1777 faf7075b09ba Mecburi hizmetle ilgili yükümlülükler:\nMadde 225 – (Değişik: 30/5/1974 – KHK-12;"
+  },
+  {
+   "id": "1.5.657/madde-226",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "226",
+   "title": "Danışma kurulları:",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "64 1164d421338b Danışma kurulları:\nMadde 226 – (Mülga: 13/2/2011 - 6111/117 md.)"
+  },
+  {
+   "id": "1.5.657/madde-227",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "227",
+   "title": "Yüksek danışma kurulu:",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "68 89af853851d9 Yüksek danışma kurulu:\nMadde 227 – (Mülga: 13/2/2011 - 6111/117 md.)"
+  },
+  {
+   "id": "1.5.657/madde-228",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "228",
+   "title": "Kamu personeli yüksek kurulu karar verme usulü:",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "130 9a02abd90043 Kamu personeli yüksek kurulu karar verme usulü:\nMadde 228 – (Mülga: 30/5/1974 – "
+  },
+  {
+   "id": "1.5.657/madde-229",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "229",
+   "title": "Devlet memurlurı yüksek kurulu:",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "114 3200c164cf8d Devlet memurlurı yüksek kurulu:\nMadde 229 – (Mülga: 30/5/1974 – KHK-12/7 md.; ay"
+  },
+  {
+   "id": "1.5.657/madde-230",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "230",
+   "title": "Diğer personel için kurulacak kurullar:",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "122 417f47fa79ac Diğer personel için kurulacak kurullar:\nMadde 230 – (Mülga: 30/5/1974 – KHK-12/7"
+  },
+  {
+   "id": "1.5.657/madde-231",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "231",
+   "title": "Kamu personeli bilgi sistemi:",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler"
+   ],
+   "footnotes": [
+    "287",
+    "288"
+   ],
+   "text": "718 f3afb28903f8 Kamu personeli bilgi sistemi:[287]\nMadde 231 – (Değişik: 13/2/2011 - 6111/114 md"
+  },
+  {
+   "id": "1.5.657/madde-232",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "232",
+   "title": "Türk silahlı kuvvetlerinde çalışan memurlara uygulanmıyacak maddeler:",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "759 5d34c43cc11d Türk silahlı kuvvetlerinde çalışan memurlara uygulanmıyacak maddeler:\nMadde 232 "
+  },
+  {
+   "id": "1.5.657/madde-233",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "233",
+   "title": "Türk Silahlı Kuvvetlerinde çalışan memurlara uygulanmaya devam olunacak hükümler:",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "451 02dd37ba3344 Türk Silahlı Kuvvetlerinde çalışan memurlara uygulanmaya devam olunacak hükümler"
+  },
+  {
+   "id": "1.5.657/madde-234",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "234",
+   "title": "İktisadi ve Ticari İlimler Akademileri öğrenim üyeleri ve yardımcılarına uygulanmıyacak maddeler:",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "143 4c0879accd63 İktisadi ve Ticari İlimler Akademileri öğrenim üyeleri ve yardımcılarına uygulan"
+  },
+  {
+   "id": "1.5.657/madde-235",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "235",
+   "title": "Dışişleri Bakanlığınca derhal gerekli görülecek kadrolar:",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "102 e15398956dc2 Dışişleri Bakanlığınca derhal gerekli görülecek kadrolar:\nMadde 235 – (Mülga: 31"
+  },
+  {
+   "id": "1.5.657/madde-236",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "236",
+   "title": "22 Ocak 1962 tarihli ve 1 sayılı kanunun değiştirilmesi:",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "249 3529f2332f4d 22 Ocak 1962 tarihli ve 1 sayılı kanunun değiştirilmesi:\nMadde 236 – (22/1/1962 "
+  },
+  {
+   "id": "1.5.657/ek-madde-1",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "1",
+   "title": "",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [],
+   "text": "144 6ce01f6298b6 Ek Madde 1 – (29/12/1966 - 819 sayılı ek Kanunun 1 inci maddesi hükmü olup, ek m"
+  },
+  {
+   "id": "1.5.657/ek-madde-2",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "2",
+   "title": "",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [],
+   "text": "139 db1d48acacc3 Ek Madde 2 – (29/12/1966 - 819 sayılı ek Kanunun 2 nci maddesi hükmü olup, ek ma"
+  },
+  {
+   "id": "1.5.657/ek-madde-3",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "3",
+   "title": "",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [],
+   "text": "140 e3de3c471925 Ek Madde 3 – (29/12/1966 - 819 sayılı ek Kanunun 3 üncü maddesi hükmü olup, ek m"
+  },
+  {
+   "id": "1.5.657/ek-madde-4",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "4",
+   "title": "",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [],
+   "text": "140 9a702f0a508d Ek Madde 4 – (29/12/1966 - 819 sayılı ek Kanunun 4 üncü maddesi hükmü olup, ek m"
+  },
+  {
+   "id": "1.5.657/ek-madde-5",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "5",
+   "title": "",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [],
+   "text": "144 88ade5decd1e Ek Madde 5 – (29/12/1966 - 819 sayılı ek Kanunun 5 inci maddesi hükmü olup, ek m"
+  },
+  {
+   "id": "1.5.657/ek-madde-6",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "6",
+   "title": "",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [],
+   "text": "144 8012dd975eda Ek Madde 6 – (5/12/1968 - 1069/3 md. ile gelen Ek 1 inci md. hükmü olup madde nu"
+  },
+  {
+   "id": "1.5.657/ek-madde-7",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "7",
+   "title": "",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [],
+   "text": "143 e097a2668766 Ek Madde 7 – (5/12/1968 - 1069/3 md. ile gelen Ek 2 nci md. hükmü olup madde num"
+  },
+  {
+   "id": "1.5.657/ek-madde-8",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "8",
+   "title": "Kurumlar arası geçici süreli görevlendirme:",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [
+    "289"
+   ],
+   "text": "1658 f9152c07d270 Kurumlar arası geçici süreli görevlendirme:[289]\nEk Madde 8 – (31/7/1970 - 1327/"
+  },
+  {
+   "id": "1.5.657/ek-madde-9",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "9",
+   "title": "Geçici süreli görevlendirme şartları:",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [],
+   "text": "214 f7943b27ff1d Geçici süreli görevlendirme şartları:\nEk Madde 9 – (31/7/1970 - 1327/74 md. ile "
+  },
+  {
+   "id": "1.5.657/ek-madde-10",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "10",
+   "title": "",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [],
+   "text": "195 65812a674b99 Ek Madde 10 – (31/7/1970 - 1327/74 md. ile gelen Ek 3 üncü md. hükmü olup madde "
+  },
+  {
+   "id": "1.5.657/ek-madde-11",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "11",
+   "title": "",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [],
+   "text": "145 2b3dad630f08 Ek Madde 11 – (31/7/1970 - 1327/74 md. ile gelen Ek 4 üncü md. hükmü olup madde "
+  },
+  {
+   "id": "1.5.657/ek-madde-12",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "12",
+   "title": "",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [
+    "290"
+   ],
+   "text": "965 e944eeaeee3a Ek Madde 12 – (31/7/1970 - 1327 sayılı Kanunun 92 nci maddesi hükmü olup, ek mad"
+  },
+  {
+   "id": "1.5.657/ek-madde-13",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "13",
+   "title": "",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [],
+   "text": "169 27a8b8087d6b Ek Madde 13 – (31/7/1970 - 1327 sayılı Kanunun 93 üncü maddesi hükmü olup, ek ma"
+  },
+  {
+   "id": "1.5.657/ek-madde-14",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "14",
+   "title": "",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [
+    "291"
+   ],
+   "text": "429 d71971889d85 Ek Madde 14 – (15/5/1975 - 1897 sayılı Kanunun 3 üncü maddesi hükmü olup, ek mad"
+  },
+  {
+   "id": "1.5.657/ek-madde-15",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "15",
+   "title": "",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [],
+   "text": "266 d19a2e698cf6 Ek Madde 15 – (15/5/1975 - 1897 sayılı Kanunun 4 üncü maddesi hükmü olup, ek mad"
+  },
+  {
+   "id": "1.5.657/ek-madde-16",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "16",
+   "title": "",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [],
+   "text": "168 13fea7ad80ab Ek Madde 16 – (15/5/1975 - 1897 sayılı Kanunun 5 inci maddesi hükmü olup, ek mad"
+  },
+  {
+   "id": "1.5.657/ek-madde-17",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "17",
+   "title": "",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [],
+   "text": "167 7782f8f88c19 Ek Madde 17 – (15/5/1975 - 1897 sayılı Kanunun 6 ncı maddesi hükmü olup, ek madd"
+  },
+  {
+   "id": "1.5.657/ek-madde-18",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "18",
+   "title": "",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [],
+   "text": "167 43da018f3bdc Ek Madde 18 – (20/2/1979 - 2183 sayılı Kanunun 2 nci maddesi hükmü olup, ek madd"
+  },
+  {
+   "id": "1.5.657/ek-madde-19",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "19",
+   "title": "Kıyafet mecburiyeti:",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [
+    "292"
+   ],
+   "text": "279 50a85cefc1e8 Kıyafet mecburiyeti:\nEk Madde 19 – (12/5/1982 - 2670/42 md. ile gelen Ek 1 inci "
+  },
+  {
+   "id": "1.5.657/ek-madde-20",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "20",
+   "title": "İkamet mecburiyeti:",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [],
+   "text": "165 b71436347e2f İkamet mecburiyeti:\nEk Madde 20 – (12/5/1982 - 2670/42 md. ile gelen Ek 2 nci md"
+  },
+  {
+   "id": "1.5.657/ek-madde-21",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "21",
+   "title": "Bazı görevlere atamalar:",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [],
+   "text": "171 51cf4d788dac Bazı görevlere atamalar:\nEk Madde 21 – (12/5/1982 - 2670/42 md. ile gelen ek 3 ü"
+  },
+  {
+   "id": "1.5.657/ek-madde-22",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "22",
+   "title": "",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [],
+   "text": "170 8cdee1cefc6a Ek Madde 22 – (30/12/1982 - 2771 sayılı Kanunun 10 uncu maddesi hükmü olup, ek m"
+  },
+  {
+   "id": "1.5.657/ek-madde-23",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "23",
+   "title": "",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [],
+   "text": "144 6cd0a6bc44fb Ek Madde 23 – (26/6/1984 - KHK-241/35 md. ile gelen madde hükmü olup, madde numa"
+  },
+  {
+   "id": "1.5.657/ek-madde-24",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "24",
+   "title": "",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [
+    "293"
+   ],
+   "text": "421 e168c395c594 Ek Madde 24 – (26/6/1984 – KHK-241/36 md. ile gelen madde hükmü olup, madde numa"
+  },
+  {
+   "id": "1.5.657/ek-madde-25",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "25",
+   "title": "",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [],
+   "text": "142 0a9d7493930c Ek Madde 25 – (26/6/1984 – KHK-241/38 md. ile gelen madde hükmü olup, madde numa"
+  },
+  {
+   "id": "1.5.657/ek-madde-26",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "26",
+   "title": "",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [
+    "294",
+    "295"
+   ],
+   "text": "1400 2af28df3e2c6 Ek Madde 26 – (26/6/1984 – KHK-241/39 md. ile gelen madde hükmü olup, madde numa"
+  },
+  {
+   "id": "1.5.657/ek-madde-27",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "27",
+   "title": "(Son fıkra mülga: 23/2/1995 – KHK-547/13 md.)",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [],
+   "text": "365 4ec355b4da45 (Son fıkra mülga: 23/2/1995 – KHK-547/13 md.)\nEk Madde 27 – (29/11/1984 – KHK-24"
+  },
+  {
+   "id": "1.5.657/ek-madde-28",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "28",
+   "title": "",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [],
+   "text": "45 f36eb955994c Ek Madde 28 – (Mülga: 2/12/1993 - 3920/2 md.)"
+  },
+  {
+   "id": "1.5.657/ek-madde-29",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "29",
+   "title": "",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [
+    "296",
+    "297"
+   ],
+   "text": "939 49bb02366d44 Ek Madde 29 – (18/5/1987 – KHK-281/7 md. ile gelen madde hükmü olup, madde numar"
+  },
+  {
+   "id": "1.5.657/ek-madde-30",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "30",
+   "title": "",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [],
+   "text": "142 c3790f92edfa Ek Madde 30 – (30/12/1987 – KHK-306/4 md. ile gelen madde hükmü olup, madde numa"
+  },
+  {
+   "id": "1.5.657/ek-madde-31",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "31",
+   "title": "",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [],
+   "text": "367 3df866400c65 Ek Madde 31 – (Ek:17/5/1990 - 3649/1 md.)\nBu Kanun kapsamına giren ve görevleri "
+  },
+  {
+   "id": "1.5.657/ek-madde-32",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "32",
+   "title": "",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [
+    "298",
+    "299"
+   ],
+   "text": "753 30f901e201d3 Ek Madde 32 – (Ek: 9/4/1990 – KHK- 418/12 md.; İptal: Anayasa Mahkemesinin 5/12/"
+  },
+  {
+   "id": "1.5.657/ek-madde-33",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "33",
+   "title": "",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [
+    "300",
+    "301",
+    "302"
+   ],
+   "text": "2302 8834b03f339b Ek Madde 33 – (Ek: 23/2/1995 – KHK-547/10 md.; Değişik: 21/1/2010-5947/10 md.)\nY"
+  },
+  {
+   "id": "1.5.657/ek-madde-34",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "34",
+   "title": "Yurtdışı Eğitim Masraflarının Tahsili",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [
+    "303"
+   ],
+   "text": "2231 32758e718ce8 Yurtdışı Eğitim Masraflarının Tahsili\nEk Madde 34 – (Ek: 1/8/1996 - 4160/2 md.)\n"
+  },
+  {
+   "id": "1.5.657/ek-madde-35",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "35",
+   "title": "Yurt İçinde Okutulan Öğrencilerin Mecburi Hizmet Yükümlülüğü",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [
+    "304"
+   ],
+   "text": "949 5d9c241e5553 Yurt İçinde Okutulan Öğrencilerin Mecburi Hizmet Yükümlülüğü\nEk Madde 35 – (Ek: "
+  },
+  {
+   "id": "1.5.657/ek-madde-36",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "36",
+   "title": "Bakanlıklararası Ortak Kültür Komisyonu tarafından yurt dışında görevlendirme",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [
+    "305",
+    "306",
+    "307"
+   ],
+   "text": "1493 8d54787218c2 Bakanlıklararası Ortak Kültür Komisyonu tarafından yurt dışında görevlendirme[30"
+  },
+  {
+   "id": "1.5.657/ek-madde-37",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "37",
+   "title": "",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [],
+   "text": "265 4c7f9e6b2295 Ek Madde 37 – (Ek : 4/7/2001 – KHK-631/8 md.)\n36 ncı maddenin “Ortak Hükümler” b"
+  },
+  {
+   "id": "1.5.657/ek-madde-38",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "38",
+   "title": "Yurt dışı eğitim",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [],
+   "text": "799 52576ab70e7f Yurt dışı eğitim\nEk Madde 38 – (Ek : 17/9/2004 - 5234/1 md.)\nKamu kurum ve kurul"
+  },
+  {
+   "id": "1.5.657/ek-madde-39",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "39",
+   "title": "",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [
+    "308"
+   ],
+   "text": "577 f6069a7f572e Ek Madde 39- (Ek: 1/7/2005 - 5378/21 md.)[308]\nDevlet memurlarının, hayatını baş"
+  },
+  {
+   "id": "1.5.657/ek-madde-40",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "40",
+   "title": "",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [],
+   "text": "807 b83e91f2e111 Ek Madde 40- (Ek: 3/6/2011 – KHK-643/9 md.; Değişik: 12/7/2013 - 6495/73 md.)\nMe"
+  },
+  {
+   "id": "1.5.657/ek-madde-41",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "41",
+   "title": "Uzman istihdamı",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [
+    "309",
+    "310",
+    "311",
+    "312",
+    "313"
+   ],
+   "text": "7472 1cfdb9b086cf Uzman istihdamı\nEk Madde 41- (Ek: 11/10/2011 – KHK-666/3 md.)\n(Değişik fıkra:8/5"
+  },
+  {
+   "id": "1.5.657/ek-madde-42",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "42",
+   "title": "",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [],
+   "text": "693 13d8972db24e Ek Madde 42 - (Ek: 11/10/2011 – KHK-666/3 md.)\n36 ncı maddenin “Ortak Hükümler” "
+  },
+  {
+   "id": "1.5.657/ek-madde-43",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "43",
+   "title": "Doğum sonrası yarım zamanlı çalışma",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [
+    "314"
+   ],
+   "text": "1892 ac8dc997678d Doğum sonrası yarım zamanlı çalışma\nEk Madde 43- (Ek: 29/1/2016 - 6663/10 md.)\nD"
+  },
+  {
+   "id": "1.5.657/ek-madde-44",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "44",
+   "title": "Taşra teşkilatında uzman istihdamı",
+   "path": [
+    "KISIM - VIII: Çeşitli Hükümler",
+    "EK MADDELER"
+   ],
+   "footnotes": [],
+   "text": "1825 fdefec85a504 Taşra teşkilatında uzman istihdamı\nEk Madde 44 – (Ek: 2/7/2018 - KHK-703/175 md."
+  },
+  {
+   "id": "1.5.657/gecici-madde-1",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "1",
+   "title": "Sınıf hakkındaki tekliflerin iki ay zarfında bildirilmesi:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "108 f9ba9e86bc41 Sınıf hakkındaki tekliflerin iki ay zarfında bildirilmesi:\nGeçici Madde 1 – (Mül"
+  },
+  {
+   "id": "1.5.657/gecici-madde-2",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "2",
+   "title": "Düzenlenecek kadroların Başbakanlık Devlet Personel Başkanlığı ile Maliye Bakanlığına bildirilmesi:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "149 f5cb2074e91b Düzenlenecek kadroların Başbakanlık Devlet Personel Başkanlığı ile Maliye Bakanl"
+  },
+  {
+   "id": "1.5.657/gecici-madde-3",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "3",
+   "title": "İntibak işlemlerinin başlangıç tarihi:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "89 4fda823c9929 İntibak işlemlerinin başlangıç tarihi:\nGeçici Madde 3 – (Mülga: 23/12/1972 – KHK"
+  },
+  {
+   "id": "1.5.657/gecici-madde-4",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "4",
+   "title": "Sınıflara girecek personelin intibakını yapacak merci:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "105 7ac8ba720277 Sınıflara girecek personelin intibakını yapacak merci:\nGeçici Madde 4 – (Mülga: "
+  },
+  {
+   "id": "1.5.657/gecici-madde-5",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "5",
+   "title": "Memurların intibakında mali esaslar:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "87 003486e5380f Memurların intibakında mali esaslar:\nGeçici Madde 5 – (Mülga: 13/2/2011 - 6111/1"
+  },
+  {
+   "id": "1.5.657/gecici-madde-6",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "6",
+   "title": "Daimi hizmetlilerin intibakında mali esaslar:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "96 afb49ab39235 Daimi hizmetlilerin intibakında mali esaslar:\nGeçici Madde 6 – (Mülga: 13/2/2011"
+  },
+  {
+   "id": "1.5.657/gecici-madde-7",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "7",
+   "title": "Geçici hizmetlilerin intibakında mali esaslar:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "97 3007e1c64b41 Geçici hizmetlilerin intibakında mali esaslar:\nGeçici Madde 7 – (Mülga: 23/12/19"
+  },
+  {
+   "id": "1.5.657/gecici-madde-8",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "8",
+   "title": "Kadroya bağlı yevmiyeli personel ile işçilerin intibakında mali esaslar:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "123 3d43479b8b9a Kadroya bağlı yevmiyeli personel ile işçilerin intibakında mali esaslar:\nGeçici "
+  },
+  {
+   "id": "1.5.657/gecici-madde-9",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "9",
+   "title": "Belirli sınıflara döneceklerin kıdem hakkı:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "93 b34a5f0d48ff Belirli sınıflara döneceklerin kıdem hakkı:\nGeçici Madde 9 – (Mülga: 31/7/1970 -"
+  },
+  {
+   "id": "1.5.657/gecici-madde-10",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "10",
+   "title": "Belirli sınıflara dönecekler:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "80 cc8fd8666fd5 Belirli sınıflara dönecekler:\nGeçici Madde 10 – (Mülga: 31/7/1970 - 1327/82 md.)"
+  },
+  {
+   "id": "1.5.657/gecici-madde-11",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "11",
+   "title": "Öğretmenlik mesleğine döneceklere tanınan kıdem hakkı:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "105 9a494062961a Öğretmenlik mesleğine döneceklere tanınan kıdem hakkı:\nGeçici Madde 11 – (Mülga:"
+  },
+  {
+   "id": "1.5.657/gecici-madde-12",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "12",
+   "title": "Memuriyet dışında sağlık hizmetleri ve teknik hizmetlerde çalışmış olanların geçmiş hizmetlerinin değerlendirilmesi:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "168 978fcb964169 Memuriyet dışında sağlık hizmetleri ve teknik hizmetlerde çalışmış olanların geç"
+  },
+  {
+   "id": "1.5.657/gecici-madde-13",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "13",
+   "title": "Sağlık hizmetlerinin sosyalleştirilmesinde çalıştırılan personele uygulanacak mali hükümler:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "144 33dcb9138fc0 Sağlık hizmetlerinin sosyalleştirilmesinde çalıştırılan personele uygulanacak ma"
+  },
+  {
+   "id": "1.5.657/gecici-madde-14",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "14",
+   "title": "İntibak işlerinde uyulacak esas ve ölçüler:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "94 e030d53393f6 İntibak işlerinde uyulacak esas ve ölçüler:\nGeçici Madde 14 – (Mülga: 31/7/1970 "
+  },
+  {
+   "id": "1.5.657/gecici-madde-15",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "15",
+   "title": "Eski hükümlerin kimlere uygulanacağı:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "88 eae51ce4d061 Eski hükümlerin kimlere uygulanacağı:\nGeçici Madde 15 – (Mülga: 31/7/1970 - 1327"
+  },
+  {
+   "id": "1.5.657/gecici-madde-16",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "16",
+   "title": "Ödeneklerle ilgili eski hükümlerin uygulanma süresi:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "104 f4343ce456d6 Ödeneklerle ilgili eski hükümlerin uygulanma süresi:\nGeçici Madde 16 – (Mülga: 2"
+  },
+  {
+   "id": "1.5.657/gecici-madde-17",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "17",
+   "title": "Kademelerde ve kademe içinde intibak:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "88 4543ed138613 Kademelerde ve kademe içinde intibak:\nGeçici Madde 17 – (Mülga: 31/7/1970 - 1327"
+  },
+  {
+   "id": "1.5.657/gecici-madde-18",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "18",
+   "title": "334 sayılı kanundan faydalananların emekli ikramiyesi:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "105 1ef9f192261a 334 sayılı kanundan faydalananların emekli ikramiyesi:\nGeçici Madde 18 – (Mülga:"
+  },
+  {
+   "id": "1.5.657/gecici-madde-19",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "19",
+   "title": "İntibak hükümlerinin şekil ve şartlarının yönetmelikte belirtilmesi:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "119 2350edc8071c İntibak hükümlerinin şekil ve şartlarının yönetmelikte belirtilmesi:\nGeçici Madd"
+  },
+  {
+   "id": "1.5.657/gecici-madde-20",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "20",
+   "title": "Bu Kanunda öngörülen tüzük ve yönetmelikler yürürlüğe konuluncaya kadar eskilerinin hükümlerinin uygulanmasına devam olunacağı:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "179 8c72e38913b1 Bu Kanunda öngörülen tüzük ve yönetmelikler yürürlüğe konuluncaya kadar eskileri"
+  },
+  {
+   "id": "1.5.657/gecici-madde-21",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "21",
+   "title": "Ödemelerin başlangıç tarihi:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "79 ee7d3ce9f402 Ödemelerin başlangıç tarihi:\nGeçici Madde 21 – (Mülga: 31/7/1970 - 1327/87 md.)"
+  },
+  {
+   "id": "1.5.657/gecici-madde-22",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "22",
+   "title": "İntibak ve uygulama komisyonu:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "82 b9391a61e1a9 İntibak ve uygulama komisyonu:\nGeçici Madde 22 – (Mülga: 23/12/1972 – KHK-2/5 md"
+  },
+  {
+   "id": "1.5.657/gecici-madde-23",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "23",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "51 2883a4fe61eb Geçici Madde 23 – (Mülga: 13/2/2011 - 6111/117 md.)"
+  },
+  {
+   "id": "1.5.657/gecici-madde-24",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "24",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "51 524ec370d0de Geçici Madde 24 – (Mülga: 23/12/1972 – KHK-2/5 md.)"
+  },
+  {
+   "id": "1.5.657/gecici-madde-25",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "25",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "75 00ec1327fca7 Geçici Madde 25 – (Ek: 19/3/1969 - 1136/196; Mülga: 26/2/1975 - 1238/6 md.)"
+  },
+  {
+   "id": "1.5.657/gecici-madde-26",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "26",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "154 f3b40d3e7afe Geçici Madde 26 – (12/5/1982 - 2670/43 md. ile gelen Geçici 1 inci md. hükmü olu"
+  },
+  {
+   "id": "1.5.657/gecici-madde-27",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "27",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "153 088dafa1a925 Geçici Madde 27 – (12/5/1982 - 2670/43 md. ile gelen Geçici 2 nci md. hükmü olup"
+  },
+  {
+   "id": "1.5.657/gecici-madde-28",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "28",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "154 9e8b8ce5068b Geçici Madde 28 – (12/5/1982 - 2670/43 md. ile gelen Geçici 3 üncü md. hükmü olu"
+  },
+  {
+   "id": "1.5.657/gecici-madde-29",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "29",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "148 8c34a221eb5e Geçici Madde 29 – (12/5/1982 - 2670/43 md. ile gelen Geçici 4 üncü md. hükmü olu"
+  },
+  {
+   "id": "1.5.657/gecici-madde-30",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "30",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "154 a93aea58f5a1 Geçici Madde 30 – (12/5/1982 - 2670/43 md. ile gelen Geçici 5 inci md. hükmü olu"
+  },
+  {
+   "id": "1.5.657/gecici-madde-31",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "31",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "151 88cb5403df57 Geçici Madde 31 – (16/6/1988 – KHK-331/8 md. ile gelen geçici madde hükmü olup m"
+  },
+  {
+   "id": "1.5.657/gecici-madde-32",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "32",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [
+    "315"
+   ],
+   "text": "84 a2ac4798dc22 Geçici Madde 32[315] – (Ek:12/5/1989 – KHK-368/3 md.; Mülga: 13/2/2011-6111/117 "
+  },
+  {
+   "id": "1.5.657/gecici-madde-33",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "33",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "80 322e0233cfc5 Geçici Madde 33 – (Ek : 4/7/2001 – KHK-631/9 md.; Mülga: 13/2/2011-6111/117 md.)"
+  },
+  {
+   "id": "1.5.657/gecici-madde-34",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "34",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "2717 94f9602dd09a Geçici Madde 34 – (Ek: 29/6/2006 - 5535/3 md.)\n78 inci maddeye göre yurt dışına "
+  },
+  {
+   "id": "1.5.657/gecici-madde-35",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "35",
+   "title": "Avukatlık vekâlet ücreti",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1776 8aed944183bf Avukatlık vekâlet ücreti\nGeçici Madde 35 – (Ek: 1/7/2006 - 5538/6 md.)\nDevlet Su"
+  },
+  {
+   "id": "1.5.657/gecici-madde-36",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "36",
+   "title": "Geçiş hükümleri:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "2553 2326dd094c12 Geçiş hükümleri:\nGeçici Madde 36 – (Ek: 13/2/2011 - 6111/116 md.)\nA) Bu maddenin"
+  },
+  {
+   "id": "1.5.657/gecici-madde-37",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "37",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "4094 f65d231a2239 Geçici Madde 37 – (Ek: 2/6/2011 – KHK-632/1 md.)\nKamu kurum ve kuruluşlarının me"
+  },
+  {
+   "id": "1.5.657/gecici-madde-38",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "38",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "146 b95936c5ffa5 Geçici Madde 38 – (Ek: 3/6/2011 – KHK-643/10 md.) (İptal Madde: Anayasa Mahkemes"
+  },
+  {
+   "id": "1.5.657/gecici-madde-39",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "39",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [
+    "316",
+    "317"
+   ],
+   "text": "2397 6cebd287a470 Geçici Madde 39- (Ek: 11/10/2011 – KHK-666/4 md.)\nAdalet, Dışişleri ve İçişleri "
+  },
+  {
+   "id": "1.5.657/gecici-madde-40",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "40",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "493 219f4a29421c Geçici Madde 40- (Ek: 21/2/2013 - 6428/19 md.)\nSağlık Hizmetleri ve Yardımcı Sağ"
+  },
+  {
+   "id": "1.5.657/gecici-madde-41",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "41",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [
+    "318"
+   ],
+   "text": "10045 1010e55c47d3 Geçici Madde 41 – (Ek: 12/7/2013 - 6495/9 md.)\nKamu kurum ve kuruluşlarının merk"
+  },
+  {
+   "id": "1.5.657/gecici-madde-42",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "42",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "391 82c6e013ee0b Geçici Madde 42- (Ek: 29/1/2016 - 6663/11 md.)\n36 ncı maddenin “Ortak Hükümler” "
+  },
+  {
+   "id": "1.5.657/gecici-madde-43",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "43",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "2393 8c8c8c2f3589 Geçici Madde 43- (Ek: 20/11/2017-KHK-696/18 md.; Aynen kabul: 1/2/2018-7079/18 m"
+  },
+  {
+   "id": "1.5.657/gecici-madde-44",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "44",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "296 7d27c3ae4c0b Geçici Madde 44- (Ek: 20/11/2017-KHK-696/18 md.; Aynen kabul: 1/2/2018-7079/18 m"
+  },
+  {
+   "id": "1.5.657/gecici-madde-45",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "45",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "397 17308a421bfd Geçici Madde 45- (Ek: 2/7/2018 - KHK-703/176 md.)\n(İptal birinci fıkra: Anayasa "
+  },
+  {
+   "id": "1.5.657/gecici-madde-46",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "46",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "401 e586b3899a63 Geçici Madde 46- (Ek:17/1/2019-7161/8 md.)\nBu maddenin yürürlüğe girdiği tarihte"
+  },
+  {
+   "id": "1.5.657/gecici-madde-47",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "47",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [
+    "319"
+   ],
+   "text": "819 f0392b5dd5bf Geçici Madde 47- (Ek:1/7/2022-7417/5 md.)\nBu Kanuna ekli (I) sayılı Ek Gösterge "
+  },
+  {
+   "id": "1.5.657/gecici-madde-48",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "48",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "9943 5d406d06a7dd Geçici Madde 48- (Ek:19/1/2023-7433/3 md.)\nKamu kurum ve kuruluşlarının merkez v"
+  },
+  {
+   "id": "1.5.657/gecici-madde-49",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "49",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "341 43e4cfd9cb57 Geçici Madde 49- (Ek:19/1/2023-7433/4 md.)\nBu maddenin yürürlüğe girdiği tarihte"
+  },
+  {
+   "id": "1.5.657/gecici-madde-50",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "50",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "2881 36f464cb6acd Geçici Madde 50- (Ek:19/1/2023-7433/5 md.)\nKültür ve Turizm Bakanlığı, Devlet Op"
+  },
+  {
+   "id": "1.5.657/gecici-madde-51",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "51",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "482 2481c2e7f1f3 Geçici Madde 51- (Ek:25/12/2024-7537/6 md.)\nEk 41 inci maddenin beşinci fıkrasın"
+  },
+  {
+   "id": "1.5.657/gecici-madde-52",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "52",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler"
+   ],
+   "footnotes": [],
+   "text": "408 efe870ca8e04 Geçici Madde 52- (Ek:25/12/2024-7537/7 md.)\nGeçici 37 nci, geçici 41 inci ve geç"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-1",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "1",
+   "title": "Sınıflara intibak:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "421 cbb5530d6033 Sınıflara intibak:\nEk Geçici Madde 1 – (Ek: 31/7/1970 - 1327/90 md.)\nBu kanuna t"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-2",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "2",
+   "title": "Öğrenim durumu değişmeyenlerin derece ve kademelere intibak:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "5831 a6e49106966f Öğrenim durumu değişmeyenlerin derece ve kademelere intibak:\nEk Geçici Madde 2 –"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-3",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "3",
+   "title": "Öğrenim durumları değişenlerin intibakı:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "752 0bf6e5301c4a Öğrenim durumları değişenlerin intibakı:\nEk Geçici Madde 3 – (Ek: 31/7/1970 - 13"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-4",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "4",
+   "title": "İntibakta esas alınacak derece ve kademeleri ayrıca tespit olunanlar:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "152 8dd8eab5cbde İntibakta esas alınacak derece ve kademeleri ayrıca tespit olunanlar:\nEk Geçici "
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-5",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "5",
+   "title": "İstisnai memuriyet kadrolarında olanların durumu:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "130 07a375931bbd İstisnai memuriyet kadrolarında olanların durumu:\nEk Geçici Madde 5 – (Ek: 31/7/"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-6",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "6",
+   "title": "Sonsuz izinli cami görevlilerinin durumu:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "124 7e05404a0ab1 Sonsuz izinli cami görevlilerinin durumu:\nEk Geçici Madde 6 – (Ek: 31/7/1970 - 1"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-7",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "7",
+   "title": "Hakimler, hakim yardımcıları, savcılar, savcı yardımcıları, Danıştay ve Sayıştay meslek mensupları:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "182 6aed28c74551 Hakimler, hakim yardımcıları, savcılar, savcı yardımcıları, Danıştay ve Sayıştay"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-8",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "8",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "82 a7528ad1a5db Ek Geçici Madde 8 – (Ek: 31/7/1970 - 1327/90 md.; Mülga: 13/2/2011 - 6111/117 md"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-9",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "9",
+   "title": "3659 ve 2847 sayılı kanunlar ile bunların ek ve değişikliklerine tabi kurumlar:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [
+    "320"
+   ],
+   "text": "1818 405adbb6463b 3659 ve 2847 sayılı kanunlar ile bunların ek ve değişikliklerine tabi kurumlar:\n"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-10",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "10",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "83 12073a753149 Ek Geçici Madde 10 – (Ek: 31/7/1970 - 1327/90 md.; Mülga: 11/11/1983 - 2954/64 m"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-11",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "11",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "83 6bb381df8071 Ek Geçici Madde 11 – (Ek: 31/7/1970 - 1327/90 md.; Mülga: 13/2/2011 - 6111/117 m"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-12",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "12",
+   "title": "Tiyatro, opera, bale sanatkarları ve orkestra teknik personeli:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "2879 ec94b91fdf95 Tiyatro, opera, bale sanatkarları ve orkestra teknik personeli:\nEk Geçici Madde "
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-13",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "13",
+   "title": "Belediye Opera ve Tiyatroları, Şehir ve Belediye Konservatuvar ve Orkestrası:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "1875 d1d3664713d1 Belediye Opera ve Tiyatroları, Şehir ve Belediye Konservatuvar ve Orkestrası:\nEk"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-14",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "14",
+   "title": "Cumhurbaşkanlığı senfoni orkestrası üyeleri:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "1196 c5751493aae6 Cumhurbaşkanlığı senfoni orkestrası üyeleri:\nEk Geçici Madde 14 – (Ek: 31/7/1970"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-15",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "15",
+   "title": "Tiyatro, opera, bale sanatkarları ile orkestra teknik personelinin intibakı:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "2433 adb4d093bb2e Tiyatro, opera, bale sanatkarları ile orkestra teknik personelinin intibakı:\nEk "
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-16",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "16",
+   "title": "Devlet sanatçıları ve sanatkarlar:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [
+    "321",
+    "322",
+    "323"
+   ],
+   "text": "1756 37ca14294386 Devlet sanatçıları ve sanatkarlar:[321]\nEk Geçici Madde 16 – (Ek: 31/7/1970 - 13"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-17",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "17",
+   "title": "Genelkurmay Başkanlığı Mehteran Bölüğü Sanatkarları:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "794 a4dc4a4959d4 Genelkurmay Başkanlığı Mehteran Bölüğü Sanatkarları:\nEk Geçici Madde 17 – (Ek: 3"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-18",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "18",
+   "title": "Bu Kanuna tabi kurumlarda işçi statüsünde çalışanlar ile sözleşmeli personel hakkında uygulanacak hükümler:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "191 c772997235cc Bu Kanuna tabi kurumlarda işçi statüsünde çalışanlar ile sözleşmeli personel hak"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-19",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "19",
+   "title": "657 sayılı Kanun kapsamı dışında kalan kurumlar mensuplarına uygulanacak katsayı:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "354 792d9fcdcca8 657 sayılı Kanun kapsamı dışında kalan kurumlar mensuplarına uygulanacak katsayı"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-20",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "20",
+   "title": "Memur Yardımlaşma Kurumu Keseneği:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "119 64aee187b3ac Memur Yardımlaşma Kurumu Keseneği:\nEk Geçici Madde 20 – (Ek: 31/7/1970 - 1327/90"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-21",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "21",
+   "title": "Ek geçici 7, 9, 12,13 ve 14 üncü maddeler kapsamına giren personele, bu kanuna tabi memurlara, ödenenler dışında ödeme yapılamıyacağı ve bunlara uygulanacak diğer hükümler:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "1749 230c8b12de7e Ek geçici 7, 9, 12,13 ve 14 üncü maddeler kapsamına giren personele, bu kanuna t"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-22",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "22",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "81 8783a0e1f55b Ek Geçici Madde 22 – (Ek: 31/7/1970 - 1327/90 md.; Mülga: 13/2/2011-6111/117 md."
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-23",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "23",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "81 33d003a6f909 Ek Geçici Madde 23 – (Ek: 31/7/1970 - 1327/90 md.; Mülga: 13/2/2011-6111/117 md."
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-24",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "24",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "81 3a01317259c6 Ek Geçici Madde 24 – (Ek: 31/7/1970 - 1327/90 md.; Mülga: 13/2/2011-6111/117 md."
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-25",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "25",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "371 9f9d74a79909 Ek Geçici Madde 25 – (Ek: 31/7/1970 - 1327/90 md.)\nYasama organı üyeleriyle dışa"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-26",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "26",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "81 00d7bfae67f3 Ek Geçici Madde 26 – (Ek: 31/7/1970 - 1327/90 md.; Mülga: 13/2/2011-6111/117 md."
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-27",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "27",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "80 9568708a5363 Ek Geçici Madde 27 – (Ek: 31/7/1970 - 1327/90 md.; Mülga 15/5/1975 - 1897/2 md.)"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-28",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "28",
+   "title": "36 ncı maddenin (A) bendinin 11 inci fıkrasında sayılan memurlukları özel kanun, tüzük ve yönetmelik hükümlerine dayanılarak almış bulunanların durumları:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "236 5477ef8ad938 36 ncı maddenin (A) bendinin 11 inci fıkrasında sayılan memurlukları özel kanun,"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-29",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "29",
+   "title": "Doktora Master ve Uzmanlık yapanların intibaklarında değerlendirilecek süre:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "158 56619193538d Doktora Master ve Uzmanlık yapanların intibaklarında değerlendirilecek süre:\nEk "
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-30",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "30",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "81 2a64103f7ba9 Ek Geçici Madde 30 – (Ek: 31/7/1970 - 1327/90 md.; Mülga: 13/2/2011-6111/117 md."
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-31",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "31",
+   "title": "Bu Kanun kapsamı dışında kalan kurumlar personeline 68 inci maddenin uygulanacağı:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "517 bd2f49d643b8 Bu Kanun kapsamı dışında kalan kurumlar personeline 68 inci maddenin uygulanacağ"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-32",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "32",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "81 bc90bd6013d4 Ek Geçici Madde 32 – (Ek: 31/7/1970 - 1327/90 md.; Mülga: 13/2/2011-6111/117 md."
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-33",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "33",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "81 79d15af5773a Ek Geçici Madde 33 – (Ek: 31/7/1970 - 1327/90 md.; Mülga: 13/2/2011-6111/117 md."
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-34",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "34",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "81 521858262080 Ek Geçici Madde 34 – (Ek: 31/7/1970 - 1327/90 md.; Mülga: 13/2/2011-6111/117 md."
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-35",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "35",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "81 6ccb612fa039 Ek Geçici Madde 35 – (Ek: 31/7/1970 - 1327/90 md.; Mülga: 13/2/2011-6111/117 md."
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-36",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "36",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "81 9ebab1446c6d Ek Geçici Madde 36 – (Ek: 31/7/1970 - 1327/90 md.; Mülga: 15/5/1975 - 1897/2 md."
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-37",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "37",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "81 d3afeb26d387 Ek Geçici Madde 37 – (Ek: 31/7/1970 - 1327/90 md.; Mülga: 13/2/2011-6111/117 md."
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-38",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "38",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "118 7f39a2e2ba71 Ek Geçici Madde 38 – (Ek: 1/9/1972 - KHK 1/1. md.; İptal: 23/10/1972 tarihli ve "
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-39",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "39",
+   "title": "Memurlardan üst derecede öğrenim sayılmayan mesleki öğrenim görenlere kademe ilerlemesi uygulanacağı:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "184 d6dd4c4d553f Memurlardan üst derecede öğrenim sayılmayan mesleki öğrenim görenlere kademe ile"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-40",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "40",
+   "title": "Dışişleri Bakanlığı dış kuruluşlarında çalışan hizmetlilerin intibakı:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "153 2d1031575b65 Dışişleri Bakanlığı dış kuruluşlarında çalışan hizmetlilerin intibakı:\nEk Geçici"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-41",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "41",
+   "title": "İntibaklar sırasında görevde olmayanlar hakkında uygulanacak işlem:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "150 a652faad8409 İntibaklar sırasında görevde olmayanlar hakkında uygulanacak işlem:\nEk Geçici Ma"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-42",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "42",
+   "title": "Mecburi hizmetlilerin yükümlülüklerinin ortadan kalkması:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "140 4537991b9e32 Mecburi hizmetlilerin yükümlülüklerinin ortadan kalkması:\nEk Geçici Madde 42 – ("
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-43",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "43",
+   "title": "1, 2, 3 ve 4 üncü derece görevlere 1/12/1971 tarihinden sonra atananların bu görevlerde evvelce geçen sürelerinin değerlendirilmesi:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "215 e3f3731be11c 1, 2, 3 ve 4 üncü derece görevlere 1/12/1971 tarihinden sonra atananların bu gör"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-44",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "44",
+   "title": "Aylık ve yevmiye tutarları arasındaki farkın tanımı:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "135 e8bbedd86062 Aylık ve yevmiye tutarları arasındaki farkın tanımı:\nEk Geçici Madde 44 – (Ek: 2"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-45",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "45",
+   "title": "İntibak işlemlerini yapacak mercii:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "118 290d08569d50 İntibak işlemlerini yapacak mercii:\nEk Geçici Madde 45 – (Ek: 23/12/1972 – KHK-2"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-46",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "46",
+   "title": "68 inci madde uyarınca yapılacak atamalarda dikkate alınacak süreler:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "152 b2c2450018bb 68 inci madde uyarınca yapılacak atamalarda dikkate alınacak süreler:\nEk Geçici "
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-47",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "47",
+   "title": "Toprak ve Tarım Reformu Müsteşarlığı ile Geliştirilecek Haşhaş İkame Bölgesi Teşkilatında çalıştırılacakların istihdam esasları:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "211 dda17d233fef Toprak ve Tarım Reformu Müsteşarlığı ile Geliştirilecek Haşhaş İkame Bölgesi Teş"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-48",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "48",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [
+    "324"
+   ],
+   "text": "485 bcb1ca328077 Ek Geçici Madde 48 – (Ek: 23/12/1972 – KHK-2/4 md.)[324]\nÖzel kanununda değişikl"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-49",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "49",
+   "title": "Ek geçici 8 inci madde kapsamına girenlerin intibakı:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "136 11bae36bd0eb Ek geçici 8 inci madde kapsamına girenlerin intibakı:\nEk Geçici Madde 49 – (Ek: "
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-50",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "50",
+   "title": "Ek geçici 40 ıncı madde kapsamına girenlerin intibakı:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "137 144721803568 Ek geçici 40 ıncı madde kapsamına girenlerin intibakı:\nEk Geçici Madde 50 – (Ek:"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-51",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "51",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "82 9fd88847e24c Ek Geçici Madde 51 – (Ek: 8/10/1973 – KHK-8/22 md.; Mülga: 13/2/2011-6111/117 md"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-52",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "52",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "82 86f1d84a82eb Ek Geçici Madde 52 – (Ek: 8/10/1973 – KHK-8/22 md.; Mülga: 13/2/2011-6111/117 md"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-53",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "53",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "82 c00aa4bf32f0 Ek Geçici Madde 53 – (Ek: 8/10/1973 – KHK-8/22 md.; Mülga: 15/5/1975 - 1897/2 md"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-54",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "54",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "80 2c93c1393bcd Ek Geçici Madde 54 – (Ek: 19/2/1980 - 2261/5 md.; Mülga: 13/2/2011-6111/117 md.)"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-55",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "55",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "157 e7c66072cc04 Ek Geçici Madde 55 – (20/2/1979 - 2182/1 md. ile gelen Ek Geçici 1 inci md. hükm"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-56",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "56",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "156 6c8562274bb8 Ek Geçici Madde 56 – (20/2/1979 - 2182/1 md. ile gelen Ek Geçici 2 nci md. hükmü"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-57",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "57",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "157 c798e25775b8 Ek Geçici Madde 57 – (20/2/1979 - 2182/1 md. ile gelen Ek Geçici 3 üncü md. hükm"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-58",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "58",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "156 d06b093e5c75 Ek Geçici Madde 58 – (26/6/1984 – KHK-241/15 md. ile gelen ek geçici madde hükmü"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-59",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "59",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "983 8b664547067c Ek Geçici Madde 59 – (Ek: 28/12/1994 - 4065/2 md.)\nBu kanuna tabi kurumlarda hal"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-x",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "137 25898f9ded83 Ek Geçici Madde – (Ek: 9/4/1990 – KHK-418/15 md.; İptal: Anayasa Mahkemenin 5/2/"
+  },
+  {
+   "id": "1.5.657/ek-gecici-madde-x~2",
+   "kind": "article",
+   "article_kind": "Ek Geçici Madde",
+   "number": "",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "81 5102f5ed1ecd Ek Geçici Madde – (Ek : 22/9/1991 – KHK-458/1 md.; Mülga: 13/2/2011-6111/117 md."
+  },
+  {
+   "id": "1.5.657/madde-237",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "237",
+   "title": "Yürürlükten kaldırılan hükümler:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [
+    "325"
+   ],
+   "text": "1887 1d3b348a241b Yürürlükten kaldırılan hükümler:\nMadde 237 – Bu kanunun birinci maddesi kapsamın"
+  },
+  {
+   "id": "1.5.657/madde-238",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "238",
+   "title": "Kanunun yürürlüğe girmesi:",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "69 7379c6c4c2d0 Kanunun yürürlüğe girmesi:\nMadde 238 – (Mülga : 23/12/1972 – KHK-2/5)"
+  },
+  {
+   "id": "1.5.657/madde-239",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "239",
+   "title": "",
+   "path": [
+    "KISIM - IX: Geçici Hükümler",
+    "EK GEÇİCİ MADDELER"
+   ],
+   "footnotes": [],
+   "text": "57 b42ec4851d6f Madde 239 – Bu Kanun hükümlerini Bakanlar Kurulu yürütür."
+  },
+  {
+   "id": "1.5.657/annex",
+   "kind": "annex",
+   "article_kind": "",
+   "number": "",
+   "title": "I SAYILI CETVEL (Ek: 9/4/1990-KHK-418/3 md.; İptal: Anayasa Mahkemesinin 5/2/1992 tarihli ve",
+   "path": [
+    "I SAYILI CETVEL: (Ek: 9/4/1990-KHK-418/3 md.; İptal: Anayasa Mahkemesinin 5/2/1992 tarihli ve"
+   ],
+   "footnotes": [
+    "326",
+    "327",
+    "328"
+   ],
+   "text": "11911 ca15deb7890d E.1990/22, K.1992/6 sayılı Kararı ile; Yeniden düzenleme: 18/5/1994-KHK-527/3 md"
+  },
+  {
+   "id": "1.5.657/annex~2",
+   "kind": "annex",
+   "article_kind": "",
+   "number": "",
+   "title": "(Ek cetvel: 9/4/1990 – KHK-418/3 md.; İptal: Anayasa Mahkemesinin 5/2/1992 tarihli ve E.1990/22, K.1992/6 sayı kararı ile; Yeniden düzenleme: 18/5/1994 – KHK-527/3 md.) (Değişik:1/7/2022-7417/6 md.) KADROLARI GENEL İDARE HİZMETLERİ SINIFININ BİRİNCİ",
+   "path": [
+    "(Ek cetvel: 9/4/1990 – KHK-418/3 md.; İptal: Anayasa Mahkemesinin 5/2/1992 tarihli ve E.1990/22, K.1992/6 sayı kararı ile; Yeniden düzenleme: 18/5/1994 – KHK-527/3 md.) (Değişik:1/7/2022-7417/6 md.): KADROLARI GENEL İDARE HİZMETLERİ SINIFININ BİRİNCİ"
+   ],
+   "footnotes": [
+    "329"
+   ],
+   "text": "9741 001adb4ca8b7 DERECESİNDE BULUNANLARIN EK GÖSTERGELERİ\nUNVANI | Derece | Ek Göstergeler\n1- BAŞ"
+  },
+  {
+   "id": "1.5.657/annex~3",
+   "kind": "annex",
+   "article_kind": "",
+   "number": "",
+   "title": "III SAYILI CETVEL SAYIŞTAY BAŞKANI, DAİRE BAŞKAN VE ÜYELERİ İLE SAYIŞTAY MESLEK MENSUPLARI",
+   "path": [
+    "III SAYILI CETVEL: SAYIŞTAY BAŞKANI, DAİRE BAŞKAN VE ÜYELERİ İLE SAYIŞTAY MESLEK MENSUPLARI"
+   ],
+   "footnotes": [],
+   "text": "179 008a8862661d VE SAYIŞTAY SAVCI VE SAVCI YARDIMCILARININ EK GÖSTERGELERİ\n(Ek: 9/4/1990 – KHK-4"
+  },
+  {
+   "id": "1.5.657/annex~4",
+   "kind": "annex",
+   "article_kind": "",
+   "number": "",
+   "title": "IV SAYILI MAKAM TAZMİNATI CETVELİ: (Ek: 9/4/1990 – KHK-418/10 md.; Değişik: 20/3/1997 – KHK-570/10 md.)",
+   "path": [
+    "IV SAYILI MAKAM TAZMİNATI CETVELİ:: (Ek: 9/4/1990 – KHK-418/10 md.; Değişik: 20/3/1997 – KHK-570/10 md.)"
+   ],
+   "footnotes": [
+    "330",
+    "331",
+    "332",
+    "333",
+    "334",
+    "335",
+    "336",
+    "337",
+    "338",
+    "339",
+    "340",
+    "341",
+    "342",
+    "343",
+    "344",
+    "345",
+    "346",
+    "347",
+    "348",
+    "349",
+    "350",
+    "351",
+    "352",
+    "353",
+    "354",
+    "355",
+    "356",
+    "357",
+    "358",
+    "359",
+    "360",
+    "361",
+    "362"
+   ],
+   "text": "6919 afce28efe5d2 Sıra No | Kadro ve Görev Unvanı | Tazminat Göstergeleri\n1 | Başbakanlık Müsteşar"
+  },
+  {
+   "id": "1.5.657/text",
+   "kind": "text",
+   "article_kind": "",
+   "number": "",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN"
+   ],
+   "footnotes": [],
+   "text": "15 a0b42a3ae629 KANUN HÜKÜMLERİ"
+  },
+  {
+   "id": "1.5.657/gecici-madde-1~2",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "1",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "1) 15/5/1975 tarihli ve 1897 sayılı Kanunun geçici maddeleri:"
+   ],
+   "footnotes": [],
+   "text": "695 6b69892bfc5e Geçici Madde 1 – Bu kanundan önce çıkarılan kanun hükmünde kararnamelerin uygula"
+  },
+  {
+   "id": "1.5.657/gecici-madde-2~2",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "2",
+   "title": "Bu Kanuna göre yapılacak intibak esasları:",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "1) 15/5/1975 tarihli ve 1897 sayılı Kanunun geçici maddeleri:"
+   ],
+   "footnotes": [],
+   "text": "248 a225f2a4e337 Bu Kanuna göre yapılacak intibak esasları:\nGeçici Madde 2 – Evvelce 1/3/1970 tar"
+  },
+  {
+   "id": "1.5.657/gecici-madde-3~2",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "3",
+   "title": "Bu Kanun ile yapılan intibaklar sonunda bulunacak derece ve kademe üzerinden yapılacak ödemelere 1/3/1975 tarihinden itibaren başlanacağı:",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "1) 15/5/1975 tarihli ve 1897 sayılı Kanunun geçici maddeleri:"
+   ],
+   "footnotes": [],
+   "text": "1694 e90624805c60 Bu Kanun ile yapılan intibaklar sonunda bulunacak derece ve kademe üzerinden yap"
+  },
+  {
+   "id": "1.5.657/gecici-madde-4~2",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "4",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "1) 15/5/1975 tarihli ve 1897 sayılı Kanunun geçici maddeleri:"
+   ],
+   "footnotes": [],
+   "text": "547 6ee8e39ce969 Geçici Madde 4 – 657 sayılı Devlet Memurları Kanununa 31/7/1970 tarihli ve 1327 "
+  },
+  {
+   "id": "1.5.657/gecici-madde-5~2",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "5",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "1) 15/5/1975 tarihli ve 1897 sayılı Kanunun geçici maddeleri:"
+   ],
+   "footnotes": [],
+   "text": "506 9ae096159cbf Geçici Madde 5 – 1/3/1975 tarihinde görevde bulunan Emniyet Müfettişi, Emniyet M"
+  },
+  {
+   "id": "1.5.657/gecici-madde-6~2",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "6",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "1) 15/5/1975 tarihli ve 1897 sayılı Kanunun geçici maddeleri:"
+   ],
+   "footnotes": [],
+   "text": "295 e0b5cc0e2813 Geçici Madde 6 – Bu Kanunun değişik 33 üncü maddesine göre Genel Kadro Kanunu çı"
+  },
+  {
+   "id": "1.5.657/gecici-madde-7~2",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "7",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "1) 15/5/1975 tarihli ve 1897 sayılı Kanunun geçici maddeleri:"
+   ],
+   "footnotes": [],
+   "text": "261 6ef5588a93c3 Geçici Madde 7 – 36 ncı maddenin (B) bendinin 1 inci fıkrasında sözü edilen yöne"
+  },
+  {
+   "id": "1.5.657/gecici-madde-8~2",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "8",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "1) 15/5/1975 tarihli ve 1897 sayılı Kanunun geçici maddeleri:"
+   ],
+   "footnotes": [],
+   "text": "156 855ebdbf148b Geçici Madde 8 – İntibak hatalarından doğan Devlet alacakları 6183 sayılı Amme A"
+  },
+  {
+   "id": "1.5.657/gecici-madde-9~2",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "9",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "1) 15/5/1975 tarihli ve 1897 sayılı Kanunun geçici maddeleri:"
+   ],
+   "footnotes": [],
+   "text": "371 d950a57feeee Geçici Madde 9 – 197 nci maddeden sonra gelen zam ve tazminatlar başlığı altında"
+  },
+  {
+   "id": "1.5.657/gecici-madde-x",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "2) 2/2/1981 tarihli ve 2381 sayılı Kanunun geçici maddesi:"
+   ],
+   "footnotes": [
+    "363"
+   ],
+   "text": "110 4ba3cefdb4fa Geçici Madde – Halen sonuçlandırılmamış disiplin ve soruşturma işlemlerinde bu K"
+  },
+  {
+   "id": "1.5.657/gecici-madde-x~2",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "3) 20/8/1981 tarihli ve 2509 sayılı Kanunun geçici maddesi:"
+   ],
+   "footnotes": [],
+   "text": "704 13c9aa85e443 Geçici Madde – Adalet Bakanlığında mevcut Bakanlık Başmüşavirliği, Bakanlık Müşa"
+  },
+  {
+   "id": "1.5.657/gecici-madde-1~3",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "1",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "4) 12/2/1982 tarihli ve 2595 sayılı Kanunun geçici maddeleri:"
+   ],
+   "footnotes": [],
+   "text": "203 deb269e03e63 Geçici Madde 1 – Bu Kanun ile Aylık Gösterge Tablosunda yapılmış olan değişiklik"
+  },
+  {
+   "id": "1.5.657/gecici-madde-2~3",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "2",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "4) 12/2/1982 tarihli ve 2595 sayılı Kanunun geçici maddeleri:"
+   ],
+   "footnotes": [],
+   "text": "650 33f98abd5786 Geçici Madde 2 – Genel ve Katma Bütçeli kurumlarda, bunlara bağlı döner sermayel"
+  },
+  {
+   "id": "1.5.657/gecici-madde-3~3",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "3",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "4) 12/2/1982 tarihli ve 2595 sayılı Kanunun geçici maddeleri:"
+   ],
+   "footnotes": [],
+   "text": "611 820b59e9e456 Geçici Madde 3 – Bu Kanunun yürürlüğe girdiği tarihten önce derece yükselmesinde"
+  },
+  {
+   "id": "1.5.657/gecici-madde-4~3",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "4",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "4) 12/2/1982 tarihli ve 2595 sayılı Kanunun geçici maddeleri:"
+   ],
+   "footnotes": [],
+   "text": "1772 39d6b1dbcc80 Geçici Madde 4 – (Değişik: 30/12/1982 – 2771/8 md.) 657 sayılı Devlet Memurları "
+  },
+  {
+   "id": "1.5.657/gecici-madde-5~3",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "5",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "4) 12/2/1982 tarihli ve 2595 sayılı Kanunun geçici maddeleri:"
+   ],
+   "footnotes": [],
+   "text": "742 4853a3f18139 Geçici Madde 5 – Bu Kanunun yürürlüğe girdiği tarihte görevde olup da 657 sayılı"
+  },
+  {
+   "id": "1.5.657/gecici-madde-6~3",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "6",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "4) 12/2/1982 tarihli ve 2595 sayılı Kanunun geçici maddeleri:"
+   ],
+   "footnotes": [],
+   "text": "329 03b720e84854 Geçici Madde 6 – Bu Kanunla 657 sayılı Devlet Memurları Kanununun “Zam ve Tazmin"
+  },
+  {
+   "id": "1.5.657/gecici-madde-7~3",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "7",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "4) 12/2/1982 tarihli ve 2595 sayılı Kanunun geçici maddeleri:"
+   ],
+   "footnotes": [
+    "364"
+   ],
+   "text": "619 67e2e7ca0ad8 Geçici Madde 7 – 1/4/1981 tarih ve 2443 sayılı Kanunda değişiklik yapılıncaya ka"
+  },
+  {
+   "id": "1.5.657/gecici-madde-8~3",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "8",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "4) 12/2/1982 tarihli ve 2595 sayılı Kanunun geçici maddeleri:"
+   ],
+   "footnotes": [],
+   "text": "223 7e6dfc442a2b Geçici Madde 8 – 23/1/1981 tarih ve 2377 sayılı Öğretmenlere Eğitim ve Öğretim T"
+  },
+  {
+   "id": "1.5.657/gecici-madde-9~3",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "9",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "4) 12/2/1982 tarihli ve 2595 sayılı Kanunun geçici maddeleri:"
+   ],
+   "footnotes": [],
+   "text": "689 a65e94a00517 Geçici Madde 9 – Bu Kanuna tabi kurumlarda sürekli işçi statüsü ile çalışanlarla"
+  },
+  {
+   "id": "1.5.657/gecici-madde-10~2",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "10",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "4) 12/2/1982 tarihli ve 2595 sayılı Kanunun geçici maddeleri:"
+   ],
+   "footnotes": [],
+   "text": "370 5dd05144fe87 Geçici Madde 10 – (Ek: 30/12/1982 – 2771/9 md.) 657 sayılı Devlet Memurları Kanu"
+  },
+  {
+   "id": "1.5.657/gecici-madde-5~4",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "5",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "5) 24/2/1988 tarihli ve 3409 sayılı Kanunun geçici maddesi:"
+   ],
+   "footnotes": [],
+   "text": "561 d68a9913be61 Geçici Madde 5 – 12.3.1986 tarihli ve 3268 sayılı Memurlar ve Diğer Kamu Görevli"
+  },
+  {
+   "id": "1.5.657/text~2",
+   "kind": "text",
+   "article_kind": "",
+   "number": "",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN"
+   ],
+   "footnotes": [],
+   "text": "34 fa3d7b69b728 KANUN HÜKMÜNDE KARARNAME HÜKÜMLERİ"
+  },
+  {
+   "id": "1.5.657/gecici-madde-1~4",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "1",
+   "title": "Bu kararnameye göre yapılacak intibakların esasları:",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "1) 23/12/1972 tarihli ve 2 sayılı Kanun Hükmünde Kararnamenin geçici maddeleri:"
+   ],
+   "footnotes": [],
+   "text": "1189 cf8c31a99e91 Bu kararnameye göre yapılacak intibakların esasları:\nGeçici Madde 1 – 30/11/1970"
+  },
+  {
+   "id": "1.5.657/gecici-madde-2~4",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "2",
+   "title": "Bu Kararname ile yapılan intibaklar sonunda memurlar lehine doğan farkların 1/6/1973 den itibaren ödeneceği:",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "1) 23/12/1972 tarihli ve 2 sayılı Kanun Hükmünde Kararnamenin geçici maddeleri:"
+   ],
+   "footnotes": [],
+   "text": "1596 18c2e0b12e03 Bu Kararname ile yapılan intibaklar sonunda memurlar lehine doğan farkların 1/6/"
+  },
+  {
+   "id": "1.5.657/gecici-madde-3~4",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "3",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "2) 30/5/1973 tarihli ve 5 sayılı Kanun Hükmünde Kararnamenin 2 sayılı Kanun Hükmünde Kararnameye eklenen hükümleri:"
+   ],
+   "footnotes": [],
+   "text": "1425 d0a54cd9a2c3 Geçici Madde 3 – Bu Kararname ile getirilen intibak hükümlerine ait işlemlerin 1"
+  },
+  {
+   "id": "1.5.657/gecici-madde-4~4",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "4",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "2) 30/5/1973 tarihli ve 5 sayılı Kanun Hükmünde Kararnamenin 2 sayılı Kanun Hükmünde Kararnameye eklenen hükümleri:"
+   ],
+   "footnotes": [],
+   "text": "1234 53c623652a24 Geçici Madde 4 – A) Bu Kararname ile getirilen intibak hükümlerinin uygulanması "
+  },
+  {
+   "id": "1.5.657/gecici-madde-5~5",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "5",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "2) 30/5/1973 tarihli ve 5 sayılı Kanun Hükmünde Kararnamenin 2 sayılı Kanun Hükmünde Kararnameye eklenen hükümleri:"
+   ],
+   "footnotes": [],
+   "text": "731 302e172bfdbb Geçici Madde 5 – Ek geçici 8 inci madde kapsamına girenlerin ek geçici 49 uncu m"
+  },
+  {
+   "id": "1.5.657/gecici-madde-1~5",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "1",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "3) 8/10/1973 tarihli ve 8 sayılı Kanun Hükmünde Kararnamenin geçici maddesi:"
+   ],
+   "footnotes": [],
+   "text": "465 ca95337b31ed Geçici Madde 1 – Durumları bu Kararname ile değiştirilen veya yeniden getirilen "
+  },
+  {
+   "id": "1.5.657/gecici-madde-1~6",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "1",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "4) 15/1/1974 tarihli ve 9 sayılı Kanun Hükmünde Kararnamenin geçici maddeleri:"
+   ],
+   "footnotes": [],
+   "text": "768 af82db6a8974 Geçici Madde 1 – Bu Kararnamenin yürürlük tarihinde 16 ncı derecede bulunanlar 1"
+  },
+  {
+   "id": "1.5.657/gecici-madde-2~5",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "2",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "4) 15/1/1974 tarihli ve 9 sayılı Kanun Hükmünde Kararnamenin geçici maddeleri:"
+   ],
+   "footnotes": [],
+   "text": "357 56deae0e4de8 Geçici Madde 2 – 23/12/1972 tarihli ve 7/5519 sayılı Bakanlar Kurulu Kararı ile "
+  },
+  {
+   "id": "1.5.657/gecici-madde-1~7",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "1",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "5) 26/6/1984 tarihli ve 241 sayılı Kanun Hükmünde Kararnamenin geçici maddeleri:"
+   ],
+   "footnotes": [],
+   "text": "515 87d819a543a8 Geçici Madde 1 – 233 sayılı Kamu İktisadi Teşebbüsleri Hakkında Kanun Hükmünde K"
+  },
+  {
+   "id": "1.5.657/gecici-madde-2~6",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "2",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "5) 26/6/1984 tarihli ve 241 sayılı Kanun Hükmünde Kararnamenin geçici maddeleri:"
+   ],
+   "footnotes": [],
+   "text": "234 d730fcd961b2 Geçici Madde 2 – Ek göstergeleri yeniden tespit olunan kadrolarda halen görevli "
+  },
+  {
+   "id": "1.5.657/gecici-madde-3~5",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "3",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "5) 26/6/1984 tarihli ve 241 sayılı Kanun Hükmünde Kararnamenin geçici maddeleri:"
+   ],
+   "footnotes": [],
+   "text": "236 3245237e179f Geçici Madde 3 – Bu Kanun Hükmünde Kararname hükümleri uyarınca ek göstergelerin"
+  },
+  {
+   "id": "1.5.657/gecici-madde-4~5",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "4",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "5) 26/6/1984 tarihli ve 241 sayılı Kanun Hükmünde Kararnamenin geçici maddeleri:"
+   ],
+   "footnotes": [],
+   "text": "425 9879161e24fe Geçici Madde 4 – 657 sayılı Devlet Memurları Kanununun değişik 43 üncü maddesini"
+  },
+  {
+   "id": "1.5.657/gecici-madde-5~6",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "5",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "5) 26/6/1984 tarihli ve 241 sayılı Kanun Hükmünde Kararnamenin geçici maddeleri:"
+   ],
+   "footnotes": [],
+   "text": "1312 06c83c4cb372 Geçici Madde 5 – İlgili Kanunlarında gerekli düzenleme yapılıncaya kadar, Başbak"
+  },
+  {
+   "id": "1.5.657/gecici-madde-2~7",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "2",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "6) 29/11/1984 tarihli ve 243 sayılı Kanun Hükmünde Kararnamenin geçici maddesi:"
+   ],
+   "footnotes": [],
+   "text": "251 cbf0d5998763 Geçici Madde 2 – Bu Kanun Hükmünde Kararnamenin öngördüğü yönetmelikler Devlet P"
+  },
+  {
+   "id": "1.5.657/gecici-madde-x~3",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "7) 23/1/1987 tarihli ve 269 sayılı Kanun Hükmünde Kararnamenin geçici maddesi:"
+   ],
+   "footnotes": [
+    "365"
+   ],
+   "text": "110 6952b0d2ab0d Geçici Madde – Gerekli düzenleme yapılıncaya kadar yukarıdaki 2 nci maddedeki or"
+  },
+  {
+   "id": "1.5.657/gecici-madde-x~4",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "8) 18/5/1987 tarihli ve 281 sayılı Kanun Hükmünde Kararnamenin geçici maddesi:"
+   ],
+   "footnotes": [],
+   "text": "712 5c3ce200a732 Geçici Madde – Bu Kanun Hükmünde Kararnamenin yürürlüğe girdiği tarihte, Türkiye"
+  },
+  {
+   "id": "1.5.657/gecici-madde-x~5",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "9) 30/12/1987 tarihli ve 306 sayılı Kanun Hükmünde Kararnamenin geçici maddesi:"
+   ],
+   "footnotes": [],
+   "text": "211 a737c456bfbc Geçici Madde – Gerekli düzenlemeler yapılıncaya kadar bu Kanun Hükmünde Kararnam"
+  },
+  {
+   "id": "1.5.657/gecici-madde-1~8",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "1",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "10) 28/3/1988 tarihli ve 318 sayılı Kanun Hükmünde Kararnamenin geçici maddeleri:"
+   ],
+   "footnotes": [],
+   "text": "636 caabd65920d4 Geçici Madde 1 – 657 sayılı Devlet Memurları Kanununun 36 ncı maddesinin Ortak H"
+  },
+  {
+   "id": "1.5.657/gecici-madde-2~8",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "2",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "10) 28/3/1988 tarihli ve 318 sayılı Kanun Hükmünde Kararnamenin geçici maddeleri:"
+   ],
+   "footnotes": [],
+   "text": "368 772e6ebde385 Geçici Madde 2 – İlgili kanunlarında değişiklik yapılıncaya kadar, 233 sayılı Ka"
+  },
+  {
+   "id": "1.5.657/gecici-madde-x~6",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "11) 23/12/1988 tarihli ve 351 sayılı Kanun Hükmünde Kararnamenin geçici maddesi:"
+   ],
+   "footnotes": [],
+   "text": "343 9ad7a4b215bb Geçici Madde – Müsteşar, Vali ve Emniyet Genel Müdürü (Vali) unvanını almış olup"
+  },
+  {
+   "id": "1.5.657/madde-3~2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "3",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "12) 27/6/1989 tarihli ve 375 sayılı Kanun Hükmünde Kararnamenin hükmü:"
+   ],
+   "footnotes": [],
+   "text": "1457 dba761b5086e Madde 3 – 657 sayılı Devlet Memurları Kanunu, 926 sayılı Türk Silahlı Kuvvetleri"
+  },
+  {
+   "id": "1.5.657/gecici-madde-4~6",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "4",
+   "title": "",
+   "path": [
+    "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
+    "13) 27/12/1991 tarihli ve 475 sayılı Kanun Hükmünde Kararnamenin geçici maddesi:"
+   ],
+   "footnotes": [],
+   "text": "353 54853460beb0 Geçici Madde 4 – 11 inci maddenin (a) bendi ile kaldırılan 657 sayılı Kanunun 59"
+  },
+  {
+   "id": "1.5.657/note",
+   "kind": "note",
+   "article_kind": "",
+   "number": "",
+   "title": "657 SAYILI KANUNDA EK VE DEĞİŞİKLİK YAPAN MEVZUATIN YÜRÜRLÜKTEN KALDIRDIĞI KANUN VE HÜKÜMLERİ GÖSTERİR LİSTE",
+   "path": [],
+   "footnotes": [],
+   "text": "31056 af5214dbdabc 657 SAYILI KANUNDA EK VE DEĞİŞİKLİK YAPAN MEVZUATIN YÜRÜRLÜKTEN KALDIRDIĞI KANUN"
+  }
+ ]
+}

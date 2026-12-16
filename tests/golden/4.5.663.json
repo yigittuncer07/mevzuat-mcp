@@ -1,0 +1,1148 @@
+{
+ "id": "4.5.663",
+ "header": "SAĞLIK ALANINDA BAZI DÜZENLEMELER HAKKINDA\nKANUN HÜKMÜNDE KARARNAME[1]\nKanun Hükmünde Kararnamenin Tarihi : 11/10/2011 No : 663\nYetki Kanununun Tarihi : 6/4/2011 No : 6223\nYayımlandığı Resmî Gazetenin Tarihi : 2/11/2011 No : 28103 Mükerrer\nYayımlandığı Düstur : Tertip : 5 Cilt : 51",
+ "headings": [
+  "0 [4] label: BİRİNCİ BÖLÜM Amaç, Kapsam ve Görevler",
+  "2 [4] label: İKİNCİ BÖLÜM Bakanlık Teşkilatı",
+  "6 [4] label: ÜÇÜNCÜ BÖLÜM Hizmet Birimleri",
+  "23 [4] label: DÖRDÜNCÜ BÖLÜM Yüksek Sağlık Şûrası, Tıpta Uzmanlık Kurulu, Sağlık Meslekleri Kurulu",
+  "27 [4] label: BEŞİNCİ BÖLÜM Taşra Teşkilatı",
+  "29 [4] label: ALTINCI BÖLÜM Bağlı Kuruluşlar",
+  "38 [4] label: YEDİNCİ BÖLÜM Bağlı Kuruluşların Teşkilat Yapısı",
+  "40 [4] label: SEKİZİNCİ BÖLÜM Sorumluluk ve Yetkiler",
+  "45 [4] label: DOKUZUNCU BÖLÜM Personele İlişkin Hükümler",
+  "52 [4] label: ONUNCU BÖLÜM Hizmete İlişkin Hükümler",
+  "62 [4] label: ONBİRİNCİ BÖLÜM Çeşitli ve Son Hükümler",
+  "86 [0] annex: (I) SAYILI CETVEL SAĞLIK BAKANLIĞI TEŞKİLATI",
+  "87 [0] annex: (II) SAYILI CETVEL[20] (Değişik: 15/8/2017-KHK-694/194 md.; Aynen kabul: 1/2/2018-7078/187 md.)",
+  "88 [0] annex: (III) SAYILI CETVEL (Değişik: 15/8/2017-KHK-694/194 md.; Aynen kabul: 1/2/2018-7078/187 md.)"
+ ],
+ "footnotes": [
+  "1 8792ae807613",
+  "2 b134f2f4368d",
+  "3 690a463b8fb2",
+  "4 bf732f2d686d",
+  "5 cfde74adb2cc",
+  "6 5d196a9c1a9a",
+  "7 90ead8748976",
+  "8 bd12acce0fa7",
+  "9 debe87bef13e",
+  "10 031269f9802c",
+  "11 35d875fb1126",
+  "12 d5bbde128b03",
+  "13 cbfb7aa93174",
+  "14 1196dc08914f",
+  "15 94196afa2089",
+  "16 d8bae4fb61b2",
+  "17 fee301f32042",
+  "18 3433a15a9512",
+  "19 b54fe6f9b9f0",
+  "20 674399f7f0f0"
+ ],
+ "chunks": [
+  {
+   "id": "4.5.663/madde-1",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "1",
+   "title": "Amaç ve kapsam",
+   "path": [
+    "BİRİNCİ BÖLÜM: Amaç, Kapsam ve Görevler"
+   ],
+   "footnotes": [],
+   "text": "56 76d35700be6d Amaç ve kapsam\nMADDE 1- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/madde-2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "2",
+   "title": "Görevler",
+   "path": [
+    "BİRİNCİ BÖLÜM: Amaç, Kapsam ve Görevler"
+   ],
+   "footnotes": [],
+   "text": "50 61bb4cdce09d Görevler\nMADDE 2- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/madde-3",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "3",
+   "title": "Teşkilat",
+   "path": [
+    "İKİNCİ BÖLÜM: Bakanlık Teşkilatı"
+   ],
+   "footnotes": [],
+   "text": "50 d0b36b8c4618 Teşkilat\nMADDE 3- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/madde-4",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "4",
+   "title": "Bakan",
+   "path": [
+    "İKİNCİ BÖLÜM: Bakanlık Teşkilatı"
+   ],
+   "footnotes": [],
+   "text": "47 85954f47caf6 Bakan\nMADDE 4- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/madde-5",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "5",
+   "title": "Müsteşar ve Müsteşar Yardımcıları",
+   "path": [
+    "İKİNCİ BÖLÜM: Bakanlık Teşkilatı"
+   ],
+   "footnotes": [],
+   "text": "75 295fce2e7db3 Müsteşar ve Müsteşar Yardımcıları\nMADDE 5- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/madde-6",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "6",
+   "title": "Sağlık Politikaları Kurulu",
+   "path": [
+    "İKİNCİ BÖLÜM: Bakanlık Teşkilatı"
+   ],
+   "footnotes": [],
+   "text": "68 491687faa008 Sağlık Politikaları Kurulu\nMADDE 6- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/madde-7",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "7",
+   "title": "Hizmet birimleri",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Hizmet Birimleri"
+   ],
+   "footnotes": [],
+   "text": "58 73b737bca484 Hizmet birimleri\nMADDE 7- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/madde-8",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "8",
+   "title": "Sağlık Hizmetleri Genel Müdürlüğü",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Hizmet Birimleri"
+   ],
+   "footnotes": [],
+   "text": "75 2104be3d2702 Sağlık Hizmetleri Genel Müdürlüğü\nMADDE 8- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/madde-9",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "9",
+   "title": "Acil Sağlık Hizmetleri Genel Müdürlüğü",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Hizmet Birimleri"
+   ],
+   "footnotes": [],
+   "text": "80 7c7612e45db1 Acil Sağlık Hizmetleri Genel Müdürlüğü\nMADDE 9- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/madde-10",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "10",
+   "title": "Sağlığın Geliştirilmesi Genel Müdürlüğü",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Hizmet Birimleri"
+   ],
+   "footnotes": [],
+   "text": "82 d60075a5bce3 Sağlığın Geliştirilmesi Genel Müdürlüğü\nMADDE 10- (Mülga: 2/7/2018-KHK-703/25 md"
+  },
+  {
+   "id": "4.5.663/madde-11",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "11",
+   "title": "Sağlık Bilgi Sistemleri Genel Müdürlüğü",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Hizmet Birimleri"
+   ],
+   "footnotes": [],
+   "text": "82 ac00d20ecfe1 Sağlık Bilgi Sistemleri Genel Müdürlüğü\nMADDE 11- (Mülga: 2/7/2018-KHK-703/25 md"
+  },
+  {
+   "id": "4.5.663/madde-12",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "12",
+   "title": "Sağlık Araştırmaları Genel Müdürlüğü",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Hizmet Birimleri"
+   ],
+   "footnotes": [],
+   "text": "78 6e4aef0d8aba Sağlık Araştırmaları Genel Müdürlüğü\nMADDE 12- (Mülga: 19/11/2014-6569/45 md.)"
+  },
+  {
+   "id": "4.5.663/madde-13",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "13",
+   "title": "Sağlık Yatırımları Genel Müdürlüğü",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Hizmet Birimleri"
+   ],
+   "footnotes": [],
+   "text": "77 72ccac6e1c64 Sağlık Yatırımları Genel Müdürlüğü\nMADDE 13- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/madde-14",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "14",
+   "title": "Dış İlişkiler ve Avrupa Birliği Genel Müdürlüğü",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Hizmet Birimleri"
+   ],
+   "footnotes": [],
+   "text": "90 9af636089e43 Dış İlişkiler ve Avrupa Birliği Genel Müdürlüğü\nMADDE 14- (Mülga: 2/7/2018-KHK-7"
+  },
+  {
+   "id": "4.5.663/madde-14A",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "14/A",
+   "title": "Halk Sağlığı Genel Müdürlüğü",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Hizmet Birimleri"
+   ],
+   "footnotes": [],
+   "text": "140 bd77f27769f6 Halk Sağlığı Genel Müdürlüğü\nMADDE 14/A- (Ek: 15/8/2017-KHK-694/185 md.; Aynen k"
+  },
+  {
+   "id": "4.5.663/madde-14B",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "14/B",
+   "title": "Kamu Hastaneleri Genel Müdürlüğü",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Hizmet Birimleri"
+   ],
+   "footnotes": [],
+   "text": "144 65b4002fe21b Kamu Hastaneleri Genel Müdürlüğü\nMADDE 14/B- (Ek: 15/8/2017-KHK-694/185 md.; Ayn"
+  },
+  {
+   "id": "4.5.663/madde-15",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "15",
+   "title": "Hukuk Müşavirliği",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Hizmet Birimleri"
+   ],
+   "footnotes": [],
+   "text": "60 2f2f91bebb21 Hukuk Müşavirliği\nMADDE 15- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/madde-16",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "16",
+   "title": "Denetim Hizmetleri Başkanlığı",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Hizmet Birimleri"
+   ],
+   "footnotes": [],
+   "text": "72 0cc70b392569 Denetim Hizmetleri Başkanlığı\nMADDE 16- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/madde-17",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "17",
+   "title": "Strateji Geliştirme Başkanlığı",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Hizmet Birimleri"
+   ],
+   "footnotes": [],
+   "text": "73 7deea65cd938 Strateji Geliştirme Başkanlığı\nMADDE 17- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/madde-18",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "18",
+   "title": "Yönetim Hizmetleri Genel Müdürlüğü",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Hizmet Birimleri"
+   ],
+   "footnotes": [],
+   "text": "77 6736cb7d2651 Yönetim Hizmetleri Genel Müdürlüğü\nMADDE 18- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/madde-19",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "19",
+   "title": "Özel Kalem Müdürlüğü",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Hizmet Birimleri"
+   ],
+   "footnotes": [],
+   "text": "63 de801c9b06e6 Özel Kalem Müdürlüğü\nMADDE 19- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/madde-19A",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "19/A",
+   "title": "Basın ve Halkla İlişkiler Müşavirliği",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Hizmet Birimleri"
+   ],
+   "footnotes": [],
+   "text": "108 d719e6381d55 Basın ve Halkla İlişkiler Müşavirliği\nMADDE 19/A- (Ek: 4/7/2012-6354/15 md.; Mül"
+  },
+  {
+   "id": "4.5.663/madde-20",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "20",
+   "title": "Bakanlık Müşavirleri",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Hizmet Birimleri"
+   ],
+   "footnotes": [],
+   "text": "63 17941d76d880 Bakanlık Müşavirleri\nMADDE 20- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/madde-21",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "21",
+   "title": "Yüksek Sağlık Şûrası",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Yüksek Sağlık Şûrası, Tıpta Uzmanlık Kurulu, Sağlık Meslekleri Kurulu"
+   ],
+   "footnotes": [],
+   "text": "63 c17c871d309a Yüksek Sağlık Şûrası\nMADDE 21- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/madde-22",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "22",
+   "title": "Tıpta Uzmanlık Kurulu",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Yüksek Sağlık Şûrası, Tıpta Uzmanlık Kurulu, Sağlık Meslekleri Kurulu"
+   ],
+   "footnotes": [],
+   "text": "64 e4ec07ad21b7 Tıpta Uzmanlık Kurulu\nMADDE 22- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/madde-23",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "23",
+   "title": "Sağlık Meslekleri Kurulunun görevleri",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Yüksek Sağlık Şûrası, Tıpta Uzmanlık Kurulu, Sağlık Meslekleri Kurulu"
+   ],
+   "footnotes": [
+    "2"
+   ],
+   "text": "5474 d6569bf7a165 Sağlık Meslekleri Kurulunun görevleri[2]\nMADDE 23- (1) (Mülga: 2/7/2018-KHK-703/"
+  },
+  {
+   "id": "4.5.663/madde-24",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "24",
+   "title": "Uzlaştırma prosedürü",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Yüksek Sağlık Şûrası, Tıpta Uzmanlık Kurulu, Sağlık Meslekleri Kurulu"
+   ],
+   "footnotes": [],
+   "text": "58 a051f91aeb8d Uzlaştırma prosedürü\nMADDE 24- (Mülga:2/1/2014-6514/2 md.)"
+  },
+  {
+   "id": "4.5.663/madde-25",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "25",
+   "title": "Taşra teşkilatı",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Taşra Teşkilatı"
+   ],
+   "footnotes": [],
+   "text": "58 5cd848cf469c Taşra teşkilatı\nMADDE 25- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/madde-25A",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "25/A",
+   "title": "Hastane koordinasyon kurulu ve görevleri",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Taşra Teşkilatı"
+   ],
+   "footnotes": [],
+   "text": "1162 b1d78fda6e45 Hastane koordinasyon kurulu ve görevleri\nMADDE 25/A- (Ek: 15/8/2017-KHK-694/188 "
+  },
+  {
+   "id": "4.5.663/madde-26",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "26",
+   "title": "Türkiye Halk Sağlığı Kurumu",
+   "path": [
+    "ALTINCI BÖLÜM: Bağlı Kuruluşlar"
+   ],
+   "footnotes": [],
+   "text": "108 04f8332a6fcb Türkiye Halk Sağlığı Kurumu\nMADDE 26- (Mülga: 15/8/2017-KHK-694/203 md.; Aynen k"
+  },
+  {
+   "id": "4.5.663/madde-27",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "27",
+   "title": "Türkiye İlaç ve Tıbbî Cihaz Kurumu",
+   "path": [
+    "ALTINCI BÖLÜM: Bağlı Kuruluşlar"
+   ],
+   "footnotes": [],
+   "text": "77 af253eee0bbf Türkiye İlaç ve Tıbbî Cihaz Kurumu\nMADDE 27- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/madde-28",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "28",
+   "title": "Türkiye Hudut ve Sahiller Sağlık Genel Müdürlüğü",
+   "path": [
+    "ALTINCI BÖLÜM: Bağlı Kuruluşlar"
+   ],
+   "footnotes": [
+    "3",
+    "4"
+   ],
+   "text": "886 2bd6e059f361 Türkiye Hudut ve Sahiller Sağlık Genel Müdürlüğü\nMADDE 28- (1) (Mülga: 2/7/2018-"
+  },
+  {
+   "id": "4.5.663/madde-29",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "29",
+   "title": "Türkiye Kamu Hastaneleri Kurumu",
+   "path": [
+    "ALTINCI BÖLÜM: Bağlı Kuruluşlar"
+   ],
+   "footnotes": [],
+   "text": "112 3264009b006c Türkiye Kamu Hastaneleri Kurumu\nMADDE 29- (Mülga: 15/8/2017-KHK-694/203 md.; Ayn"
+  },
+  {
+   "id": "4.5.663/madde-30",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "30",
+   "title": "Kamu Hastaneleri Birliklerinin kuruluşu",
+   "path": [
+    "ALTINCI BÖLÜM: Bağlı Kuruluşlar"
+   ],
+   "footnotes": [],
+   "text": "120 b93d82948e8b Kamu Hastaneleri Birliklerinin kuruluşu\nMADDE 30- (Mülga: 15/8/2017-KHK-694/203 "
+  },
+  {
+   "id": "4.5.663/madde-31",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "31",
+   "title": "Genel Sekreterin ve hastane yöneticisinin görev, yetki ve sorumlulukları",
+   "path": [
+    "ALTINCI BÖLÜM: Bağlı Kuruluşlar"
+   ],
+   "footnotes": [],
+   "text": "153 a5ed2e4237d3 Genel Sekreterin ve hastane yöneticisinin görev, yetki ve sorumlulukları\nMADDE 3"
+  },
+  {
+   "id": "4.5.663/madde-32",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "32",
+   "title": "Birlik personelinin niteliği ve statüsü",
+   "path": [
+    "ALTINCI BÖLÜM: Bağlı Kuruluşlar"
+   ],
+   "footnotes": [],
+   "text": "120 c4ba90822506 Birlik personelinin niteliği ve statüsü\nMADDE 32- (Mülga: 15/8/2017-KHK-694/203 "
+  },
+  {
+   "id": "4.5.663/madde-33",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "33",
+   "title": "Sözleşmeli personelin malî hakları ve yükümlülükleri",
+   "path": [
+    "ALTINCI BÖLÜM: Bağlı Kuruluşlar"
+   ],
+   "footnotes": [],
+   "text": "133 8e90c785399e Sözleşmeli personelin malî hakları ve yükümlülükleri\nMADDE 33- (Mülga: 15/8/2017"
+  },
+  {
+   "id": "4.5.663/madde-34",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "34",
+   "title": "Birlik hastanelerinin gruplandırılması ve denetimi",
+   "path": [
+    "ALTINCI BÖLÜM: Bağlı Kuruluşlar"
+   ],
+   "footnotes": [],
+   "text": "131 cae75542e9f4 Birlik hastanelerinin gruplandırılması ve denetimi\nMADDE 34- (Mülga: 15/8/2017-K"
+  },
+  {
+   "id": "4.5.663/madde-35",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "35",
+   "title": "Bağlı kuruluşların teşkilatı",
+   "path": [
+    "YEDİNCİ BÖLÜM: Bağlı Kuruluşların Teşkilat Yapısı"
+   ],
+   "footnotes": [],
+   "text": "71 b32f09ae98ea Bağlı kuruluşların teşkilatı\nMADDE 35- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/madde-36",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "36",
+   "title": "Bağlı kuruluş yöneticilerinin görev, yetki ve sorumlulukları",
+   "path": [
+    "YEDİNCİ BÖLÜM: Bağlı Kuruluşların Teşkilat Yapısı"
+   ],
+   "footnotes": [],
+   "text": "103 cd0511c19878 Bağlı kuruluş yöneticilerinin görev, yetki ve sorumlulukları\nMADDE 36- (Mülga: 2"
+  },
+  {
+   "id": "4.5.663/madde-37",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "37",
+   "title": "Yöneticilerin sorumlulukları",
+   "path": [
+    "SEKİZİNCİ BÖLÜM: Sorumluluk ve Yetkiler"
+   ],
+   "footnotes": [],
+   "text": "71 02efb3634fec Yöneticilerin sorumlulukları\nMADDE 37- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/madde-38",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "38",
+   "title": "Yetki devri",
+   "path": [
+    "SEKİZİNCİ BÖLÜM: Sorumluluk ve Yetkiler"
+   ],
+   "footnotes": [],
+   "text": "54 e801a6fc249a Yetki devri\nMADDE 38- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/madde-39",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "39",
+   "title": "Koordinasyon ve işbirliği",
+   "path": [
+    "SEKİZİNCİ BÖLÜM: Sorumluluk ve Yetkiler"
+   ],
+   "footnotes": [],
+   "text": "68 7dfee09bba7e Koordinasyon ve işbirliği\nMADDE 39- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/madde-40",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "40",
+   "title": "Düzenleme yetkisi",
+   "path": [
+    "SEKİZİNCİ BÖLÜM: Sorumluluk ve Yetkiler"
+   ],
+   "footnotes": [],
+   "text": "60 4466afbfecb8 Düzenleme yetkisi\nMADDE 40- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/madde-41",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "41",
+   "title": "Performans değerlendirmesi",
+   "path": [
+    "SEKİZİNCİ BÖLÜM: Sorumluluk ve Yetkiler"
+   ],
+   "footnotes": [],
+   "text": "69 042f6b17481c Performans değerlendirmesi\nMADDE 41- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/madde-42",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "42",
+   "title": "Atama, personelin niteliği ve mali haklar",
+   "path": [
+    "DOKUZUNCU BÖLÜM: Personele İlişkin Hükümler"
+   ],
+   "footnotes": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "text": "8778 afc4c58668dd Atama, personelin niteliği ve mali haklar[5][6]\nMADDE 42- (Değişik: 15/8/2017-KH"
+  },
+  {
+   "id": "4.5.663/madde-43",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "43",
+   "title": "Kadrolar",
+   "path": [
+    "DOKUZUNCU BÖLÜM: Personele İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "51 f0592deafec9 Kadrolar\nMADDE 43- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/madde-44",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "44",
+   "title": "Uzman ve Denetçi istihdamı",
+   "path": [
+    "DOKUZUNCU BÖLÜM: Personele İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "69 0119a935570e Uzman ve Denetçi istihdamı\nMADDE 44- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/madde-44A",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "44/A",
+   "title": "Ürün denetmenliği",
+   "path": [
+    "DOKUZUNCU BÖLÜM: Personele İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "88 d8abf73e6993 Ürün denetmenliği\nMADDE 44/A- (Ek: 4/7/2012-6354/17 md.; Mülga: 2/7/2018-KHK-703"
+  },
+  {
+   "id": "4.5.663/madde-45",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "45",
+   "title": "Sözleşmeli uzman çalıştırılması",
+   "path": [
+    "DOKUZUNCU BÖLÜM: Personele İlişkin Hükümler"
+   ],
+   "footnotes": [
+    "9"
+   ],
+   "text": "1071 ee3a290c024d Sözleşmeli uzman çalıştırılması\nMADDE 45- (1) Bakanlık ve bağlı kuruluşlarında ö"
+  },
+  {
+   "id": "4.5.663/madde-45A",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "45/A",
+   "title": "Sözleşmeli sağlık personeli istihdamı",
+   "path": [
+    "DOKUZUNCU BÖLÜM: Personele İlişkin Hükümler"
+   ],
+   "footnotes": [
+    "10",
+    "11"
+   ],
+   "text": "3735 33d1682b2e30 Sözleşmeli sağlık personeli istihdamı\nMADDE 45/A- (Ek: 3/10/2016-KHK-676/76 md.;"
+  },
+  {
+   "id": "4.5.663/madde-46",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "46",
+   "title": "Komisyonlarda yer alacaklara yapılacak ödeme",
+   "path": [
+    "DOKUZUNCU BÖLÜM: Personele İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "87 b6eeb1ce67b8 Komisyonlarda yer alacaklara yapılacak ödeme\nMADDE 46- (Mülga: 2/7/2018-KHK-703/"
+  },
+  {
+   "id": "4.5.663/madde-47",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "47",
+   "title": "Bilgi toplama, işleme ve paylaşma yetkisi",
+   "path": [
+    "ONUNCU BÖLÜM: Hizmete İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "84 a74832ffd14e Bilgi toplama, işleme ve paylaşma yetkisi\nMADDE 47- (Mülga: 2/7/2018-KHK-703/25 "
+  },
+  {
+   "id": "4.5.663/madde-48",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "48",
+   "title": "Hizmet binası ve sağlık tesisi yaptırma",
+   "path": [
+    "ONUNCU BÖLÜM: Hizmete İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "82 2a4f7dfd72c1 Hizmet binası ve sağlık tesisi yaptırma\nMADDE 48- (Mülga: 2/7/2018-KHK-703/25 md"
+  },
+  {
+   "id": "4.5.663/madde-49",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "49",
+   "title": "Sağlık Serbest Bölgeleri",
+   "path": [
+    "ONUNCU BÖLÜM: Hizmete İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "67 d0e89b767d29 Sağlık Serbest Bölgeleri\nMadde 49- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/madde-50",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "50",
+   "title": "Tıbbî ürün ve hizmetlerin üretiminin teşvik edilmesi",
+   "path": [
+    "ONUNCU BÖLÜM: Hizmete İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "95 4784d39e2a9b Tıbbî ürün ve hizmetlerin üretiminin teşvik edilmesi\nMadde 50- (Mülga: 2/7/2018-"
+  },
+  {
+   "id": "4.5.663/madde-51",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "51",
+   "title": "Yurt dışı sağlık hizmet birimleri",
+   "path": [
+    "ONUNCU BÖLÜM: Hizmete İlişkin Hükümler"
+   ],
+   "footnotes": [
+    "12",
+    "13"
+   ],
+   "text": "3175 aa03c4477caf Yurt dışı sağlık hizmet birimleri[12]\nMADDE 51- (1) Bakanlık ve bağlı kuruluşlar"
+  },
+  {
+   "id": "4.5.663/madde-52",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "52",
+   "title": "Gönüllü sağlık hizmeti ve sağlık gözlemciliği",
+   "path": [
+    "ONUNCU BÖLÜM: Hizmete İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "88 c57c72e801e0 Gönüllü sağlık hizmeti ve sağlık gözlemciliği\nMADDE 52- (Mülga: 2/7/2018-KHK-703"
+  },
+  {
+   "id": "4.5.663/madde-53",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "53",
+   "title": "Yayın zorunluluğu",
+   "path": [
+    "ONUNCU BÖLÜM: Hizmete İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "60 4db4a165b6d4 Yayın zorunluluğu\nMADDE 53- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/madde-54",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "54",
+   "title": "Hukukî yardım",
+   "path": [
+    "ONUNCU BÖLÜM: Hizmete İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "899 ad862cdf4840 Hukukî yardım\nMADDE 54- (1) Bakanlık ve bağlı kuruluşlarında; sağlık hizmeti sun"
+  },
+  {
+   "id": "4.5.663/madde-55",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "55",
+   "title": "Sağlık personelinin ihtiyaç hâlinde çağrıya uyması",
+   "path": [
+    "ONUNCU BÖLÜM: Hizmete İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "93 d73fbd553e10 Sağlık personelinin ihtiyaç hâlinde çağrıya uyması\nMADDE 55- (Mülga: 2/7/2018-KH"
+  },
+  {
+   "id": "4.5.663/madde-56",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "56",
+   "title": "Uzmanlık eğitimi yaptırılması",
+   "path": [
+    "ONUNCU BÖLÜM: Hizmete İlişkin Hükümler"
+   ],
+   "footnotes": [
+    "14"
+   ],
+   "text": "682 50578ae15d58 Uzmanlık eğitimi yaptırılması[14]\nMADDE 56- (1) Bakanlık veya bağlı kuruluşların"
+  },
+  {
+   "id": "4.5.663/madde-57",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "57",
+   "title": "Ruhsatlandırma ve lisans bedeli",
+   "path": [
+    "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1644 28ed6a0b2fea Ruhsatlandırma ve lisans bedeli\nMADDE 57- (Mülga: 2/7/2018-KHK-703/25 md.) (Yeni"
+  },
+  {
+   "id": "4.5.663/madde-58",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "58",
+   "title": "Atıflar, değiştirilen ve yürürlükten kaldırılan hükümler",
+   "path": [
+    "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [
+    "15",
+    "16",
+    "17",
+    "18",
+    "19"
+   ],
+   "text": "3716 e5891492fa00 Atıflar, değiştirilen ve yürürlükten kaldırılan hükümler\nMADDE 58- (1) (23/4/198"
+  },
+  {
+   "id": "4.5.663/ek-madde-1",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "1",
+   "title": "",
+   "path": [
+    "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1271 451227e48978 EK MADDE 1- (Ek: 15/8/2017-KHK-694/192 md.; Aynen kabul: 1/2/2018-7078/185 md.)\n"
+  },
+  {
+   "id": "4.5.663/ek-madde-2",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "2",
+   "title": "",
+   "path": [
+    "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "4595 83b4a51b26d8 EK MADDE 2- (Ek:26/7/2018-7146/19 md.)\n(1) Uluslararası sağlık hizmetleri alanın"
+  },
+  {
+   "id": "4.5.663/ek-madde-3",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "3",
+   "title": "",
+   "path": [
+    "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "902 97f1003b6b68 EK MADDE 3 – (Ek:21/7/2025-7557/26 md.)\n(1) Bu Kanun Hükmünde Kararnamenin 42 nc"
+  },
+  {
+   "id": "4.5.663/gecici-madde-1",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "1",
+   "title": "",
+   "path": [
+    "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "48 f3c3c7e9d7eb GEÇİCİ MADDE 1- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/gecici-madde-2",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "2",
+   "title": "",
+   "path": [
+    "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "48 762f0ed24a17 GEÇİCİ MADDE 2- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/gecici-madde-3",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "3",
+   "title": "",
+   "path": [
+    "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "48 3f73ba0077c4 GEÇİCİ MADDE 3- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/gecici-madde-4",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "4",
+   "title": "",
+   "path": [
+    "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "48 3bedb9ec6c34 GEÇİCİ MADDE 4- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/gecici-madde-5",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "5",
+   "title": "",
+   "path": [
+    "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "48 f31f20873e29 GEÇİCİ MADDE 5- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/gecici-madde-6",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "6",
+   "title": "",
+   "path": [
+    "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "48 7c396f9ac646 GEÇİCİ MADDE 6- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/gecici-madde-7",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "7",
+   "title": "",
+   "path": [
+    "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "48 ce98857ab142 GEÇİCİ MADDE 7- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/gecici-madde-8",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "8",
+   "title": "",
+   "path": [
+    "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "48 b764528802b3 GEÇİCİ MADDE 8- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/gecici-madde-9",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "9",
+   "title": "",
+   "path": [
+    "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "48 b1141fb0e08c GEÇİCİ MADDE 9- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/gecici-madde-10",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "10",
+   "title": "",
+   "path": [
+    "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "49 8cdcd1e953eb GEÇİCİ MADDE 10- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/gecici-madde-11",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "11",
+   "title": "",
+   "path": [
+    "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "49 bdecf26bee64 GEÇİCİ MADDE 11- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/gecici-madde-12",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "12",
+   "title": "",
+   "path": [
+    "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "49 f378bf9c33df GEÇİCİ MADDE 12- (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/gecici-madde-13",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "13",
+   "title": "",
+   "path": [
+    "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "73 a016a446d80c GEÇİCİ MADDE 13- (Ek: 2/1/2014-6514/8 md; Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/gecici-madde-14",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "14",
+   "title": "",
+   "path": [
+    "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "76 e144918dea17 GEÇİCİ MADDE 14- (Ek: 6/2/2014-6518/122 md.; Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/gecici-madde-15",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "15",
+   "title": "",
+   "path": [
+    "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "125 f5d13a1fb0c7 GEÇİCİ MADDE 15- (Ek: 15/8/2017-KHK-694/193 md.; Değiştirilerek kabul: 1/2/2018-"
+  },
+  {
+   "id": "4.5.663/gecici-madde-16",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "16",
+   "title": "",
+   "path": [
+    "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "759 5cbc5bb0994f GEÇİCİ MADDE 16- (Ek:8/4/2022-7394/38 md.)\n(1) Bu maddenin yürürlüğe girdiği tar"
+  },
+  {
+   "id": "4.5.663/gecici-madde-17",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "17",
+   "title": "",
+   "path": [
+    "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1006 f69c55c29993 GEÇİCİ MADDE 17- (Ek:19/1/2023-7433/7 md.)\n28/11/2022 tarihi itibarıyla Sağlık B"
+  },
+  {
+   "id": "4.5.663/madde-59",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "59",
+   "title": "Yürürlük",
+   "path": [
+    "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "84 b74699ec961b Yürürlük\nMADDE 59- (1) Bu Kanun Hükmünde Kararname yayımı tarihinde yürürlüğe gi"
+  },
+  {
+   "id": "4.5.663/madde-60",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "60",
+   "title": "Yürütme",
+   "path": [
+    "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "86 52d2794cbc8e Yürütme\nMADDE 60- (1) Bu Kanun Hükmünde Kararname hükümlerini Bakanlar Kurulu yü"
+  },
+  {
+   "id": "4.5.663/annex",
+   "kind": "annex",
+   "article_kind": "",
+   "number": "",
+   "title": "(I) SAYILI CETVEL SAĞLIK BAKANLIĞI TEŞKİLATI",
+   "path": [
+    "(I) SAYILI CETVEL: SAĞLIK BAKANLIĞI TEŞKİLATI"
+   ],
+   "footnotes": [],
+   "text": "32 e261adcca94a (Mülga: 2/7/2018-KHK-703/25 md.)"
+  },
+  {
+   "id": "4.5.663/annex~2",
+   "kind": "annex",
+   "article_kind": "",
+   "number": "",
+   "title": "(II) SAYILI CETVEL[20] (Değişik: 15/8/2017-KHK-694/194 md.; Aynen kabul: 1/2/2018-7078/187 md.)",
+   "path": [
+    "(II) SAYILI CETVEL[20]: (Değişik: 15/8/2017-KHK-694/194 md.; Aynen kabul: 1/2/2018-7078/187 md.)"
+   ],
+   "footnotes": [],
+   "text": "567 2e1518e65d61 SÖZLEŞMELİ PERSONEL POZİSYON UNVAN VE SAYILARI\nPOZİSYON UNVANI | POZİSYON SAYISI"
+  },
+  {
+   "id": "4.5.663/annex~3",
+   "kind": "annex",
+   "article_kind": "",
+   "number": "",
+   "title": "(III) SAYILI CETVEL (Değişik: 15/8/2017-KHK-694/194 md.; Aynen kabul: 1/2/2018-7078/187 md.)",
+   "path": [
+    "(III) SAYILI CETVEL: (Değişik: 15/8/2017-KHK-694/194 md.; Aynen kabul: 1/2/2018-7078/187 md.)"
+   ],
+   "footnotes": [],
+   "text": "1157 994bc035507f SÖZLEŞME ÜCRETİ CETVELİ\nUnvanı | Sözleşme Ücreti Oranı (%) | Ek Ödeme Tavan Oran"
+  },
+  {
+   "id": "4.5.663/note",
+   "kind": "note",
+   "article_kind": "",
+   "number": "",
+   "title": "663 SAYILI KHK'YE EK VE DEĞİŞİKLİK GETİREN MEVZUATIN VEYA",
+   "path": [],
+   "footnotes": [],
+   "text": "2503 2951cb9014e7 663 SAYILI KHK'YE EK VE DEĞİŞİKLİK GETİREN MEVZUATIN VEYA\nANAYASA MAHKEMESİ KARA"
+  }
+ ]
+}

@@ -72,19 +72,21 @@ LIST_ITEM = re.compile(r"\(?\d+\)|[a-zçğıöşü]\)|\d+\s*[-–]\s|[A-H]\s*[-�
 HEADER_FIELD = re.compile(r".{0,80}\b(TARIHI?|SAYISI?|NO|NUMARASI|TERTIBI?|CILDI?|CILT|SAYFA)\s*:")
 
 # Start of the editorial end matter.
-NOTE_START = re.compile(r"""
-    _{5,}\s*$
-  | .*(YURURLUGE\s*GIRIS\s*TARIHINI\s*GOSTEREN|EK\s*VE\s*DEGISIKLIK\s*GETIREN|DEGISIKLIK\s*YAPAN)
+NOTE_START = re.compile(r"_{5,}\s*$")
+# The title of the list of amending acts (on a bold or centred line, or a table's first row).
+NOTE_TITLE = re.compile(r"""
+    .*(YURURLUGE\s*GIRIS\s*TARIHINI\s*GOSTEREN|EK\s*VE\s*DEGISIKLIK\s*GETIREN|DEGISIKLIK\s*YAPAN|^DEGISTIREN\s)
   | .*YAYIMLANDIGI\s*RESMI\s*GAZETE.{0,3}NIN\s*$
 """, re.X)
 
 # Start of an annex: "EK-1", "EK 2:", "EK (I)", "EK", "EK LİSTE", "(I) SAYILI CETVEL",
-# "CETVEL", "Eki için tıklayınız" (a link to the annex). Not "Ek ödeme" (an article title).
+# "CETVEL", "Eki için tıklayınız" (a link to the annex). Not "Ek ödeme" (an article title)
+# and not "(Ek:2/12/1999-99/13749 K.)" (an amendment note).
 ANNEX_START = re.compile(r"""
-    \(?EK\s*(?:[-–:]?\s*(?:\(?[IVX]+\)|[IVX]+(?![A-Z])|\d+)|\s*[-–:.]?\s*$|\s+(?:LISTE|CETVEL))
+    \(?EK\s*(?:[-–:]?\s*(?:\(?[IVX]+\)|[IVX]+(?![A-Z])|\d+(?!\d|\s*[/.]\s*\d))|\s*[-–:.]?\s*$|\s+(?:LISTE|CETVEL))
   | EKI\s+ICIN\s+TIKLAYINIZ
   | EKLER\s*:?\s*$
-  | \(?[IVX\d]+\)?\s*SAYILI\s*(CETVEL|LISTE)
+  | \(?[IVX\d]+\)?\s*SAYILI\s.{0,60}?(CETVEL|LISTE)
   | (CETVEL|LISTE)\s*[-–(]?\s*[IVX\d]*\)?\s*$
 """, re.X)
 
@@ -149,6 +151,8 @@ class Document:
 
 def article_start(block):
     """(article_kind, number) if the block starts an article, else None."""
+    if block.article:                       # forced by a patch
+        return block.article
     if block.kind != "p":
         return None
     match = ARTICLE_START.match(fold(block.text))
@@ -271,11 +275,12 @@ def _assign_roles(body, starts, labels, first):
     _unmark_quoted_articles(body, roles, starts)
 
     # Heading names: the short lines after a label, up to the first article's title.
-    # Inside an annex, KISIM/BÖLÜM lines belong to forms and tables: not headings.
+    # Inside an annex, KISIM/BÖLÜM lines belong to forms and tables, not headings;
+    # unless articles follow (an annex written as articles).
     for i in range(n):
         if roles[i] != "label":
             continue
-        if in_annex[i]:
+        if in_annex[i] and "start" not in roles[i + 1:i + 5]:
             roles[i] = "body"
             continue
         j = i + 1
@@ -309,22 +314,22 @@ def _mark_end_matter(body, roles):
     """
     n = len(body)
     in_annex = [False] * n
-    seen_article = in_unmerged = inside = False
+    seen_article = in_unmerged = in_note = inside = False
     for i in range(n):
         if roles[i] == "start":
-            seen_article, inside = True, False
+            seen_article, in_note, inside = True, False, False
             continue
         if not seen_article or roles[i] not in ("body", "label"):
             in_annex[i] = inside
             continue
         block, folded = body[i], fold(body[i].text)
         short_line = block.kind == "p" and len(folded) < 300
-        if NOTE_START.match(folded):
+        if NOTE_START.match(folded) or (not in_note and _is_note_title(block, body[i - 1])):
             roles[i] = "note"
-            in_unmerged, inside = False, True
+            in_unmerged, in_note, inside = False, True, True
         elif short_line and UNMERGED_PROVISIONS.match(folded) and (block.bold or block.center or block.text.isupper()):
             roles[i] = "unmerged"
-            in_unmerged, inside = True, False
+            in_unmerged, in_note, inside = True, False, False
             if i + 1 < n and re.match(r"(HUKUM|GECICI|MADDE)", fold(body[i + 1].text)):
                 roles[i + 1] = "name"           # heading broken over two lines
             previous = body[i - 1]
@@ -335,9 +340,16 @@ def _mark_end_matter(body, roles):
             roles[i] = "source"
         elif short_line and (block.bold or block.center) and ANNEX_START.match(folded):
             roles[i] = "annex"
-            in_unmerged, inside = False, True
+            in_unmerged, in_note, inside = False, False, True
         in_annex[i] = inside
     return in_annex
+
+
+def _is_note_title(block, previous):
+    if len(block.text) > 300 or LIST_ITEM.match(block.text) or not NOTE_TITLE.match(fold(block.text)):
+        return False
+    first_row = block.kind == "row" and not (previous.kind == "row" and previous.table == block.table)
+    return block.bold or block.center or first_row
 
 
 def _unmark_quoted_articles(body, roles, starts):

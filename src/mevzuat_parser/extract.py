@@ -42,6 +42,7 @@ class Block:
     center: bool = False     # the paragraph is centred
     footnote: str = ""       # for kind "footnote": the footnote's id, e.g. "ftn6"
     table: int = 0           # for kind "row": which table (1, 2, ...) of the page it is in
+    article: tuple = None    # set only by a patch: (article kind, number) this block starts
 
     def __repr__(self):
         flags = "".join(f for f, on in (("B", self.bold), ("C", self.center)) if on)

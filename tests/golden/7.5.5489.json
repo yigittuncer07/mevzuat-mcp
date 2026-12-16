@@ -1,0 +1,885 @@
+{
+ "id": "7.5.5489",
+ "header": "TÜRKİYE TAŞKÖMÜRÜ KURUMU GENEL MÜDÜRLÜĞÜ TEFTİŞ KURULU YÖNETMELİĞİ",
+ "headings": [
+  "0 [2] label: BİRİNCİ KISIM",
+  "0 [4] label: BİRİNCİ BÖLÜM Amaç, Kapsam ve Tanımlar",
+  "3 [4] label: İKİNCİ BÖLÜM Teşkilat",
+  "5 [2] label: İKİNCİ KISIM",
+  "5 [4] label: BİRİNCİ BÖLÜM Teftiş Kurulu",
+  "6 [4] label: İKİNCİ BÖLÜM Teftiş Kurulu Başkanı",
+  "8 [4] label: ÜÇÜNCÜ BÖLÜM Müfettişler",
+  "14 [4] label: DÖRDÜNCÜ BÖLÜM Teftiş Kurulu Şube Müdürlüğü",
+  "15 [4] label: BEŞİNCİ BÖLÜM Teftişe Tabi Olanların Sorumlulukları",
+  "16 [2] label: ÜÇÜNCÜ KISIM",
+  "16 [4] label: BİRİNCİ BÖLÜM Teftiş Kurulu Başkanının Atanması, Başkanlığa Vekalet, Kurum Müfettişliğine Giriş",
+  "28 [4] label: İKİNCİ BÖLÜM Müfettiş Yardımcılarının Yetiştirilmesinde Esaslar",
+  "31 [4] label: ÜÇÜNCÜ BÖLÜM Müfettişliğe Tayin",
+  "34 [4] label: DÖRDÜNCÜ BÖLÜM Yükselme, Kıdem ve Müfettişlik Güvencesi",
+  "39 [2] label: DÖRDÜNCÜ KISIM",
+  "39 [4] label: BİRİNCİ BÖLÜM Kurum Müfettişlerinin Çalışma Esasları",
+  "44 [2] label: BEŞİNCİ KISIM",
+  "44 [4] label: BİRİNCİ BÖLÜM Raporlar",
+  "53 [2] label: ALTINCI KISIM",
+  "53 [4] label: BİRİNCİ BÖLÜM Çeşitli Hükümler",
+  "61 [4] label: İKİNCİ BÖLÜM Kaldırılan hükümler-Yürürlük, Yürütme"
+ ],
+ "footnotes": [],
+ "chunks": [
+  {
+   "id": "7.5.5489/madde-1",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "1",
+   "title": "Amaç",
+   "path": [
+    "BİRİNCİ KISIM",
+    "BİRİNCİ BÖLÜM: Amaç, Kapsam ve Tanımlar"
+   ],
+   "footnotes": [],
+   "text": "181 3940d0a1812e Amaç\nMadde 1- Türkiye Taşkömürü Kurumu Genel Müdürlüğü Teftiş Kurulu Başkanlığın"
+  },
+  {
+   "id": "7.5.5489/madde-2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "2",
+   "title": "Kapsam ve Dayanak",
+   "path": [
+    "BİRİNCİ KISIM",
+    "BİRİNCİ BÖLÜM: Amaç, Kapsam ve Tanımlar"
+   ],
+   "footnotes": [],
+   "text": "711 7638317cabbc Kapsam ve Dayanak\nMadde 2 – Bu Yönetmelik; TTK Genel Müdürlüğü Teftiş Kurulunun "
+  },
+  {
+   "id": "7.5.5489/madde-3",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "3",
+   "title": "Tanımlar",
+   "path": [
+    "BİRİNCİ KISIM",
+    "BİRİNCİ BÖLÜM: Amaç, Kapsam ve Tanımlar"
+   ],
+   "footnotes": [],
+   "text": "653 a7d4918627fe Tanımlar\nMadde 3- Bu Yönetmelikte geçen;\nKurum : TTK Genel Müdürlüğünü,\nTeftiş K"
+  },
+  {
+   "id": "7.5.5489/madde-4",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "4",
+   "title": "Teşkilat ve Bağlılık",
+   "path": [
+    "BİRİNCİ KISIM",
+    "İKİNCİ BÖLÜM: Teşkilat"
+   ],
+   "footnotes": [],
+   "text": "281 0bcb90cbe88f Teşkilat ve Bağlılık\nMADDE 4 – (Değişik:RG-26/10/2010-27741)\nTeftiş Kurulu bir B"
+  },
+  {
+   "id": "7.5.5489/madde-5",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "5",
+   "title": "Görev Merkezi",
+   "path": [
+    "BİRİNCİ KISIM",
+    "İKİNCİ BÖLÜM: Teşkilat"
+   ],
+   "footnotes": [],
+   "text": "294 8b640945e355 Görev Merkezi\nMadde 5- TTK Genel Müdürlüğü Teftiş kurulunun görev merkezi Zongul"
+  },
+  {
+   "id": "7.5.5489/madde-6",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "6",
+   "title": "Teftiş Kurulu Başkanlığının Görevleri",
+   "path": [
+    "İKİNCİ KISIM",
+    "BİRİNCİ BÖLÜM: Teftiş Kurulu"
+   ],
+   "footnotes": [],
+   "text": "427 49fcd4650f0a Teftiş Kurulu Başkanlığının Görevleri\nMadde 6- Teftiş Kurulu Başkanlığının görev"
+  },
+  {
+   "id": "7.5.5489/madde-7",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "7",
+   "title": "",
+   "path": [
+    "İKİNCİ KISIM",
+    "İKİNCİ BÖLÜM: Teftiş Kurulu Başkanı"
+   ],
+   "footnotes": [],
+   "text": "2505 480dde0ec847 Madde 7- Teftiş Kurulu Başkanı müfettiş sıfat ve yetkisine sahip olup, aşağıdaki"
+  },
+  {
+   "id": "7.5.5489/madde-8",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "8",
+   "title": "Teftiş Kurulu Başkanına Yardım",
+   "path": [
+    "İKİNCİ KISIM",
+    "İKİNCİ BÖLÜM: Teftiş Kurulu Başkanı"
+   ],
+   "footnotes": [],
+   "text": "157 6d1757e02380 Teftiş Kurulu Başkanına Yardım\nMadde 8- Teftiş Kurulu Başkanı kendisine yardımcı"
+  },
+  {
+   "id": "7.5.5489/madde-9",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "9",
+   "title": "Müfettişlerin Görev,Yetki ve Sorumlulukları",
+   "path": [
+    "İKİNCİ KISIM",
+    "ÜÇÜNCÜ BÖLÜM: Müfettişler"
+   ],
+   "footnotes": [],
+   "text": "2767 53679e9325d8 Müfettişlerin Görev,Yetki ve Sorumlulukları\nMadde 9- TTK Genel Müdürlük Müfettiş"
+  },
+  {
+   "id": "7.5.5489/madde-10",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "10",
+   "title": "Teftiş ve Tahkik Sırasında Memurları Görevden Uzaklaştırmak ve Kanunu Takibat",
+   "path": [
+    "İKİNCİ KISIM",
+    "ÜÇÜNCÜ BÖLÜM: Müfettişler"
+   ],
+   "footnotes": [],
+   "text": "2002 3875847d0fa6 Teftiş ve Tahkik Sırasında Memurları Görevden Uzaklaştırmak ve Kanunu Takibat\nMa"
+  },
+  {
+   "id": "7.5.5489/madde-11",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "11",
+   "title": "Görevlendirme",
+   "path": [
+    "İKİNCİ KISIM",
+    "ÜÇÜNCÜ BÖLÜM: Müfettişler"
+   ],
+   "footnotes": [],
+   "text": "217 b473d8f7b527 Görevlendirme\nMadde 11- Müfettişler Genel Müdürlük Makamının emir ve onayı üzeri"
+  },
+  {
+   "id": "7.5.5489/madde-12",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "12",
+   "title": "Müşterek Çalışmalar",
+   "path": [
+    "İKİNCİ KISIM",
+    "ÜÇÜNCÜ BÖLÜM: Müfettişler"
+   ],
+   "footnotes": [],
+   "text": "590 6a00e80e1794 Müşterek Çalışmalar\nMadde 12- Yıllık teftiş, tetkik ve soruşturma programlarının"
+  },
+  {
+   "id": "7.5.5489/madde-13",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "13",
+   "title": "İşlerin Süresinde Bitirilmemesi ve İşin Devri",
+   "path": [
+    "İKİNCİ KISIM",
+    "ÜÇÜNCÜ BÖLÜM: Müfettişler"
+   ],
+   "footnotes": [],
+   "text": "998 63e0b3a2f4f9 İşlerin Süresinde Bitirilmemesi ve İşin Devri\nMadde 13- a) Müfettişler kendileri"
+  },
+  {
+   "id": "7.5.5489/madde-14",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "14",
+   "title": "Müfettişlerin Riayet Edecekleri Hususlar",
+   "path": [
+    "İKİNCİ KISIM",
+    "ÜÇÜNCÜ BÖLÜM: Müfettişler"
+   ],
+   "footnotes": [],
+   "text": "616 e030a874b14e Müfettişlerin Riayet Edecekleri Hususlar\nMadde 14- Müfettişler bulundukları yerl"
+  },
+  {
+   "id": "7.5.5489/madde-15",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "15",
+   "title": "Teftiş Kurulu Şube Müdürü ile Diğer Görevlilerin Görev Yetki ve Sorumlulukları",
+   "path": [
+    "İKİNCİ KISIM",
+    "DÖRDÜNCÜ BÖLÜM: Teftiş Kurulu Şube Müdürlüğü"
+   ],
+   "footnotes": [],
+   "text": "1117 d53e1758d668 Teftiş Kurulu Şube Müdürü ile Diğer Görevlilerin Görev Yetki ve Sorumlulukları\nM"
+  },
+  {
+   "id": "7.5.5489/madde-16",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "16",
+   "title": "",
+   "path": [
+    "İKİNCİ KISIM",
+    "BEŞİNCİ BÖLÜM: Teftişe Tabi Olanların Sorumlulukları"
+   ],
+   "footnotes": [],
+   "text": "1281 9631cc51eb1a Madde 16- a) Teftişe veya tahkike tabi birimlerde görevli amir, memur ve persone"
+  },
+  {
+   "id": "7.5.5489/madde-17",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "17",
+   "title": "Teftiş Kurulu Başkanının Atanması",
+   "path": [
+    "ÜÇÜNCÜ KISIM",
+    "BİRİNCİ BÖLÜM: Teftiş Kurulu Başkanının Atanması, Başkanlığa Vekalet, Kurum Müfettişliğine Giriş"
+   ],
+   "footnotes": [],
+   "text": "213 1e2d3a4df08a Teftiş Kurulu Başkanının Atanması\nMadde 17- (Değişik:RG-3/6/2019-30793) Teftiş K"
+  },
+  {
+   "id": "7.5.5489/madde-18",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "18",
+   "title": "Başkanlığa Vekalet",
+   "path": [
+    "ÜÇÜNCÜ KISIM",
+    "BİRİNCİ BÖLÜM: Teftiş Kurulu Başkanının Atanması, Başkanlığa Vekalet, Kurum Müfettişliğine Giriş"
+   ],
+   "footnotes": [],
+   "text": "265 6bc239653315 Başkanlığa Vekalet\nMadde 18- (Değişik:RG-3/6/2019-30793)\nTeftiş Kurulu Başkanını"
+  },
+  {
+   "id": "7.5.5489/madde-19",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "19",
+   "title": "Kurum Müfettişliğine Giriş",
+   "path": [
+    "ÜÇÜNCÜ KISIM",
+    "BİRİNCİ BÖLÜM: Teftiş Kurulu Başkanının Atanması, Başkanlığa Vekalet, Kurum Müfettişliğine Giriş"
+   ],
+   "footnotes": [],
+   "text": "282 3d8702e37c42 Kurum Müfettişliğine Giriş\nMadde 19- (Değişik:RG-3/6/2019-30793)\nMesleğe, özel y"
+  },
+  {
+   "id": "7.5.5489/madde-20",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "20",
+   "title": "Müfettiş Yardımcılığı Giriş Sınavı Kurulu",
+   "path": [
+    "ÜÇÜNCÜ KISIM",
+    "BİRİNCİ BÖLÜM: Teftiş Kurulu Başkanının Atanması, Başkanlığa Vekalet, Kurum Müfettişliğine Giriş"
+   ],
+   "footnotes": [],
+   "text": "1051 9f9797465c71 Müfettiş Yardımcılığı Giriş Sınavı Kurulu\nMADDE 20 – (Değişik:RG-26/10/2010-2774"
+  },
+  {
+   "id": "7.5.5489/madde-21",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "21",
+   "title": "Müfettiş Yardımcığı Giriş Sınavı İlanı",
+   "path": [
+    "ÜÇÜNCÜ KISIM",
+    "BİRİNCİ BÖLÜM: Teftiş Kurulu Başkanının Atanması, Başkanlığa Vekalet, Kurum Müfettişliğine Giriş"
+   ],
+   "footnotes": [],
+   "text": "369 c06a8afebfdc Müfettiş Yardımcığı Giriş Sınavı İlanı\nMADDE 21 – (Değişik:RG-26/10/2010-27741)\n"
+  },
+  {
+   "id": "7.5.5489/madde-22",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "22",
+   "title": "Müfettiş Yardımcılığı Giriş Sınavı Şartları",
+   "path": [
+    "ÜÇÜNCÜ KISIM",
+    "BİRİNCİ BÖLÜM: Teftiş Kurulu Başkanının Atanması, Başkanlığa Vekalet, Kurum Müfettişliğine Giriş"
+   ],
+   "footnotes": [],
+   "text": "1126 8a6634e1fabb Müfettiş Yardımcılığı Giriş Sınavı Şartları\nMadde 22- Kurum Müfettiş Yardımcılığ"
+  },
+  {
+   "id": "7.5.5489/madde-23",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "23",
+   "title": "Müfettiş Yardımcılığı Giriş Sınavı İşlemleri",
+   "path": [
+    "ÜÇÜNCÜ KISIM",
+    "BİRİNCİ BÖLÜM: Teftiş Kurulu Başkanının Atanması, Başkanlığa Vekalet, Kurum Müfettişliğine Giriş"
+   ],
+   "footnotes": [],
+   "text": "1085 4f5fb3078bc2 Müfettiş Yardımcılığı Giriş Sınavı İşlemleri\nMADDE 23 – (Değişik:RG-26/10/2010-2"
+  },
+  {
+   "id": "7.5.5489/madde-24",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "24",
+   "title": "Müfettiş Yardımcılığı Giriş Sınavı Yerleri",
+   "path": [
+    "ÜÇÜNCÜ KISIM",
+    "BİRİNCİ BÖLÜM: Teftiş Kurulu Başkanının Atanması, Başkanlığa Vekalet, Kurum Müfettişliğine Giriş"
+   ],
+   "footnotes": [],
+   "text": "237 8e97911dfaef Müfettiş Yardımcılığı Giriş Sınavı Yerleri\nMadde 24- Yazılı ve sözlü sınavlar Zo"
+  },
+  {
+   "id": "7.5.5489/madde-25",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "25",
+   "title": "Müfettiş Yardımcılığı Giriş Sınavı Adaylık Belgesi",
+   "path": [
+    "ÜÇÜNCÜ KISIM",
+    "BİRİNCİ BÖLÜM: Teftiş Kurulu Başkanının Atanması, Başkanlığa Vekalet, Kurum Müfettişliğine Giriş"
+   ],
+   "footnotes": [],
+   "text": "242 b9d7a400ff3f Müfettiş Yardımcılığı Giriş Sınavı Adaylık Belgesi\nMadde 25- Müfettiş Yardımcılı"
+  },
+  {
+   "id": "7.5.5489/madde-26",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "26",
+   "title": "Müfettiş Yardımcılığı Giriş Sınavı Konuları",
+   "path": [
+    "ÜÇÜNCÜ KISIM",
+    "BİRİNCİ BÖLÜM: Teftiş Kurulu Başkanının Atanması, Başkanlığa Vekalet, Kurum Müfettişliğine Giriş"
+   ],
+   "footnotes": [],
+   "text": "1711 70dffa1f85bd Müfettiş Yardımcılığı Giriş Sınavı Konuları\nMADDE 26 – (Değişik:RG-26/10/2010-27"
+  },
+  {
+   "id": "7.5.5489/madde-27",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "27",
+   "title": "Müfettiş Yardımcılığı Giriş Sınav Notlarının Değerlendirilmesi",
+   "path": [
+    "ÜÇÜNCÜ KISIM",
+    "BİRİNCİ BÖLÜM: Teftiş Kurulu Başkanının Atanması, Başkanlığa Vekalet, Kurum Müfettişliğine Giriş"
+   ],
+   "footnotes": [],
+   "text": "1874 9527d2ba660f Müfettiş Yardımcılığı Giriş Sınav Notlarının Değerlendirilmesi\nMADDE 27 – (Değiş"
+  },
+  {
+   "id": "7.5.5489/madde-28",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "28",
+   "title": "Yeterlilik Sınavında Önce Kurulda Çıkarılma",
+   "path": [
+    "ÜÇÜNCÜ KISIM",
+    "BİRİNCİ BÖLÜM: Teftiş Kurulu Başkanının Atanması, Başkanlığa Vekalet, Kurum Müfettişliğine Giriş"
+   ],
+   "footnotes": [],
+   "text": "267 4bda1a70c65f Yeterlilik Sınavında Önce Kurulda Çıkarılma\nMadde 28- Müfettiş yardımcılığı döne"
+  },
+  {
+   "id": "7.5.5489/madde-29",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "29",
+   "title": "",
+   "path": [
+    "ÜÇÜNCÜ KISIM",
+    "İKİNCİ BÖLÜM: Müfettiş Yardımcılarının Yetiştirilmesinde Esaslar"
+   ],
+   "footnotes": [],
+   "text": "525 e748a41bb7a5 Madde 29- Müfettiş Yardımcılarının yetiştirilmesinde şu esaslara uyulur:\na) Şahs"
+  },
+  {
+   "id": "7.5.5489/madde-30",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "30",
+   "title": "Müfettiş Yardımcıları Yetiştirme Programı",
+   "path": [
+    "ÜÇÜNCÜ KISIM",
+    "İKİNCİ BÖLÜM: Müfettiş Yardımcılarının Yetiştirilmesinde Esaslar"
+   ],
+   "footnotes": [],
+   "text": "1077 ac19cb02bfa7 Müfettiş Yardımcıları Yetiştirme Programı\nMadde 30- Müfettiş yardımcıları 3 yıll"
+  },
+  {
+   "id": "7.5.5489/madde-31",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "31",
+   "title": "Yeterlilik Sınavı ve Sınav Notlarının Değerlendirilmesi",
+   "path": [
+    "ÜÇÜNCÜ KISIM",
+    "İKİNCİ BÖLÜM: Müfettiş Yardımcılarının Yetiştirilmesinde Esaslar"
+   ],
+   "footnotes": [],
+   "text": "1081 a11d65e78ea5 Yeterlilik Sınavı ve Sınav Notlarının Değerlendirilmesi\nMADDE 31 – (Başlığıyla b"
+  },
+  {
+   "id": "7.5.5489/madde-32",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "32",
+   "title": "Müfettişlik Yeterlik Sınavı Kurulu ve Sınav Programı",
+   "path": [
+    "ÜÇÜNCÜ KISIM",
+    "ÜÇÜNCÜ BÖLÜM: Müfettişliğe Tayin"
+   ],
+   "footnotes": [],
+   "text": "617 d409e91272b6 Müfettişlik Yeterlik Sınavı Kurulu ve Sınav Programı\nMadde 32- Müfettişlik yeter"
+  },
+  {
+   "id": "7.5.5489/madde-33",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "33",
+   "title": "Yetişme Notu",
+   "path": [
+    "ÜÇÜNCÜ KISIM",
+    "ÜÇÜNCÜ BÖLÜM: Müfettişliğe Tayin"
+   ],
+   "footnotes": [],
+   "text": "670 14f6f552f3a6 Yetişme Notu\nMadde 33- Yetişme notu, müfettiş yardımcılarının staj süresince;\na)"
+  },
+  {
+   "id": "7.5.5489/madde-34",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "34",
+   "title": "Yeterlik Sınavını Kazanamayanlar ve Sınava Girmeyenler",
+   "path": [
+    "ÜÇÜNCÜ KISIM",
+    "ÜÇÜNCÜ BÖLÜM: Müfettişliğe Tayin"
+   ],
+   "footnotes": [],
+   "text": "264 b18af4ec6b18 Yeterlik Sınavını Kazanamayanlar ve Sınava Girmeyenler\nMadde 34- Yeterlik sınavı"
+  },
+  {
+   "id": "7.5.5489/madde-35",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "35",
+   "title": "Müfettişlerin Terfii",
+   "path": [
+    "ÜÇÜNCÜ KISIM",
+    "DÖRDÜNCÜ BÖLÜM: Yükselme, Kıdem ve Müfettişlik Güvencesi"
+   ],
+   "footnotes": [],
+   "text": "288 6e087d058fb6 Müfettişlerin Terfii\nMadde 35- Yeterlik sınavını başarı ile verip müfettişliğe t"
+  },
+  {
+   "id": "7.5.5489/madde-36",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "36",
+   "title": "Başmüfettişliğe Terfii",
+   "path": [
+    "ÜÇÜNCÜ KISIM",
+    "DÖRDÜNCÜ BÖLÜM: Yükselme, Kıdem ve Müfettişlik Güvencesi"
+   ],
+   "footnotes": [],
+   "text": "353 1ef8cccc0e01 Başmüfettişliğe Terfii\nMadde 36- Kurum Başmüfettişlerine terfide esas; mesleki y"
+  },
+  {
+   "id": "7.5.5489/madde-37",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "37",
+   "title": "Müfettişlerin Kıdemi",
+   "path": [
+    "ÜÇÜNCÜ KISIM",
+    "DÖRDÜNCÜ BÖLÜM: Yükselme, Kıdem ve Müfettişlik Güvencesi"
+   ],
+   "footnotes": [],
+   "text": "982 aa93ec692f28 Müfettişlerin Kıdemi\nMadde 37- (Değişik fıkra:RG-26/10/2010-27741) Müfettişlik k"
+  },
+  {
+   "id": "7.5.5489/madde-38",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "38",
+   "title": "Teftiş Kurulundan Nakil ve İstifa Suretiyle Ayrılan Müfettişlerin Tekrar Kabulleri",
+   "path": [
+    "ÜÇÜNCÜ KISIM",
+    "DÖRDÜNCÜ BÖLÜM: Yükselme, Kıdem ve Müfettişlik Güvencesi"
+   ],
+   "footnotes": [],
+   "text": "585 985c26279d06 Teftiş Kurulundan Nakil ve İstifa Suretiyle Ayrılan Müfettişlerin Tekrar Kabulle"
+  },
+  {
+   "id": "7.5.5489/madde-39",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "39",
+   "title": "Müfettişlik Güvencesi",
+   "path": [
+    "ÜÇÜNCÜ KISIM",
+    "DÖRDÜNCÜ BÖLÜM: Yükselme, Kıdem ve Müfettişlik Güvencesi"
+   ],
+   "footnotes": [],
+   "text": "457 891edd8f3f50 Müfettişlik Güvencesi\nMadde 39- Teftiş hizmetleri, diğer idari görevlerden ayrı "
+  },
+  {
+   "id": "7.5.5489/madde-40",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "40",
+   "title": "Çalışma Esasları",
+   "path": [
+    "DÖRDÜNCÜ KISIM",
+    "BİRİNCİ BÖLÜM: Kurum Müfettişlerinin Çalışma Esasları"
+   ],
+   "footnotes": [],
+   "text": "870 8fbd39c1c6d9 Çalışma Esasları\nMadde 40- Müfettişler;\nKurum merkezi ve bağlı birimlerinde teft"
+  },
+  {
+   "id": "7.5.5489/madde-41",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "41",
+   "title": "Teftiş Programları",
+   "path": [
+    "DÖRDÜNCÜ KISIM",
+    "BİRİNCİ BÖLÜM: Kurum Müfettişlerinin Çalışma Esasları"
+   ],
+   "footnotes": [],
+   "text": "908 8cdd6cd62e58 Teftiş Programları\nMadde 41- Teftiş programları teftişe tabi birimlerin her yıl "
+  },
+  {
+   "id": "7.5.5489/madde-42",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "42",
+   "title": "Teftiş İşleri",
+   "path": [
+    "DÖRDÜNCÜ KISIM",
+    "BİRİNCİ BÖLÜM: Kurum Müfettişlerinin Çalışma Esasları"
+   ],
+   "footnotes": [],
+   "text": "249 c04120cb0ee4 Teftiş İşleri\nMadde 42- Teftiş Kurulu Teşkilatı ile Müessese ve işletmelerin ve "
+  },
+  {
+   "id": "7.5.5489/madde-43",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "43",
+   "title": "Yabancı Memleketlerde Staj",
+   "path": [
+    "DÖRDÜNCÜ KISIM",
+    "BİRİNCİ BÖLÜM: Kurum Müfettişlerinin Çalışma Esasları"
+   ],
+   "footnotes": [],
+   "text": "1120 0b608c8fa380 Yabancı Memleketlerde Staj\nMadde 43- Müfettişler mesleki bilgi ve görgülerinin a"
+  },
+  {
+   "id": "7.5.5489/madde-44",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "44",
+   "title": "Yabancı Dil Sınavı",
+   "path": [
+    "DÖRDÜNCÜ KISIM",
+    "BİRİNCİ BÖLÜM: Kurum Müfettişlerinin Çalışma Esasları"
+   ],
+   "footnotes": [],
+   "text": "56 bea62c9d7369 Yabancı Dil Sınavı\nMadde 44- (Mülga:RG-26/10/2010-27741)"
+  },
+  {
+   "id": "7.5.5489/madde-46",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "46",
+   "title": "Rapor Çeşitleri",
+   "path": [
+    "BEŞİNCİ KISIM",
+    "BİRİNCİ BÖLÜM: Raporlar"
+   ],
+   "footnotes": [],
+   "text": "482 3a20dd3566ab Rapor Çeşitleri\nMadde 46- Müfettişler çalışmalarının sonuçlarını işin özelliğine"
+  },
+  {
+   "id": "7.5.5489/madde-47",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "47",
+   "title": "Cevaplı Teftiş Raporları",
+   "path": [
+    "BEŞİNCİ KISIM",
+    "BİRİNCİ BÖLÜM: Raporlar"
+   ],
+   "footnotes": [],
+   "text": "1338 2c619cd41d5f Cevaplı Teftiş Raporları\nMadde 47-a) (Değişik:RG-3/6/2019-30793) Cevaplı teftiş "
+  },
+  {
+   "id": "7.5.5489/madde-48",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "48",
+   "title": "Cevaplı Teftiş Raporlarının cevaplandırılması",
+   "path": [
+    "BEŞİNCİ KISIM",
+    "BİRİNCİ BÖLÜM: Raporlar"
+   ],
+   "footnotes": [],
+   "text": "997 2e9fd13be294 Cevaplı Teftiş Raporlarının cevaplandırılması\nMadde 48- Cevaplı raporlar müfetti"
+  },
+  {
+   "id": "7.5.5489/madde-49",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "49",
+   "title": "Müfettişin Son Mütalaası",
+   "path": [
+    "BEŞİNCİ KISIM",
+    "BİRİNCİ BÖLÜM: Raporlar"
+   ],
+   "footnotes": [],
+   "text": "660 a0aa5bc8238d Müfettişin Son Mütalaası\nMadde 49- (Değişik birinci fıkra:RG-3/6/2019-30793) Rap"
+  },
+  {
+   "id": "7.5.5489/madde-50",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "50",
+   "title": "Cevaplı Raporla İlgili Teftiş Kurulu Başkanlığınca Yapılacak İşlem",
+   "path": [
+    "BEŞİNCİ KISIM",
+    "BİRİNCİ BÖLÜM: Raporlar"
+   ],
+   "footnotes": [],
+   "text": "671 e64dcd883636 Cevaplı Raporla İlgili Teftiş Kurulu Başkanlığınca Yapılacak İşlem\nMadde 50- (De"
+  },
+  {
+   "id": "7.5.5489/madde-51",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "51",
+   "title": "Genel Raporlar",
+   "path": [
+    "BEŞİNCİ KISIM",
+    "BİRİNCİ BÖLÜM: Raporlar"
+   ],
+   "footnotes": [],
+   "text": "975 7a6d7f6abf53 Genel Raporlar\nMadde 51- (Değişik birinci fıkra:RG-3/6/2019-30793) Genel rapor t"
+  },
+  {
+   "id": "7.5.5489/madde-52",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "52",
+   "title": "Tetkik Raporları",
+   "path": [
+    "BEŞİNCİ KISIM",
+    "BİRİNCİ BÖLÜM: Raporlar"
+   ],
+   "footnotes": [],
+   "text": "523 aec33f931367 Tetkik Raporları\nMadde 52- (Değişik:RG-3/6/2019-30793)\nTetkik raporları; Genel M"
+  },
+  {
+   "id": "7.5.5489/madde-53",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "53",
+   "title": "Tahkikat Raporları",
+   "path": [
+    "BEŞİNCİ KISIM",
+    "BİRİNCİ BÖLÜM: Raporlar"
+   ],
+   "footnotes": [],
+   "text": "1282 21ddb0aeb3a3 Tahkikat Raporları\nMadde 53- (Değişik birinci fıkra:RG-3/6/2019-30793) Tahkikat "
+  },
+  {
+   "id": "7.5.5489/madde-54",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "54",
+   "title": "Raporların Tevdii",
+   "path": [
+    "BEŞİNCİ KISIM",
+    "BİRİNCİ BÖLÜM: Raporlar"
+   ],
+   "footnotes": [],
+   "text": "1058 a44427d5176e Raporların Tevdii\nMadde 54- Düzenlenen raporların asılları kanunen verilmesi ger"
+  },
+  {
+   "id": "7.5.5489/madde-55",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "55",
+   "title": "Aylık Yolluk ve Diğer Hakların Alınması",
+   "path": [
+    "ALTINCI KISIM",
+    "BİRİNCİ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "595 6a92e548396c Aylık Yolluk ve Diğer Hakların Alınması\nMadde 55- Müfettişler aylık ve yolluk gü"
+  },
+  {
+   "id": "7.5.5489/madde-56",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "56",
+   "title": "Çalışma ve Hakediş Cetveli",
+   "path": [
+    "ALTINCI KISIM",
+    "BİRİNCİ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1123 ff9c9c0f896b Çalışma ve Hakediş Cetveli\nMadde -56 a) Müfettişler çalışmalarını aylık, yolluk "
+  },
+  {
+   "id": "7.5.5489/madde-57",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "57",
+   "title": "Görev Yerine Varış ve Ayrılışlarının Bildirilmesi",
+   "path": [
+    "ALTINCI KISIM",
+    "BİRİNCİ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "539 e7ad8c5a976a Görev Yerine Varış ve Ayrılışlarının Bildirilmesi\nMadde 57- (Değişik:RG-3/6/2019"
+  },
+  {
+   "id": "7.5.5489/madde-58",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "58",
+   "title": "İzin Kullanılması",
+   "path": [
+    "ALTINCI KISIM",
+    "BİRİNCİ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "242 a82bb157cd50 İzin Kullanılması\nMadde 58- (Değişik:RG-3/6/2019-30793)\nMüfettişlerin yıllık izi"
+  },
+  {
+   "id": "7.5.5489/madde-59",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "59",
+   "title": "Müfettişlik Mühür ve Belgeleri, Demirbaşlar",
+   "path": [
+    "ALTINCI KISIM",
+    "BİRİNCİ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "645 f065ee768972 Müfettişlik Mühür ve Belgeleri, Demirbaşlar\nMadde 59- (Değişik:RG-3/6/2019-30793"
+  },
+  {
+   "id": "7.5.5489/madde-60",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "60",
+   "title": "Haberleşme",
+   "path": [
+    "ALTINCI KISIM",
+    "BİRİNCİ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1035 aecf3dcc7613 Haberleşme\nMADDE 60 – (Değişik:RG-26/10/2010-27741)\nHaberleşme, aşağıdaki esasla"
+  },
+  {
+   "id": "7.5.5489/madde-61",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "61",
+   "title": "Kayıt ve Dosya İşleri",
+   "path": [
+    "ALTINCI KISIM",
+    "BİRİNCİ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "701 4078c5ed3901 Kayıt ve Dosya İşleri\nMadde 61- a) Müfettişler yazdıkları rapor ve diğer yazılar"
+  },
+  {
+   "id": "7.5.5489/madde-62",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "62",
+   "title": "Teknik Müfettiş Yardımcısı Alınması İçin Gerekli Esaslar",
+   "path": [
+    "ALTINCI KISIM",
+    "BİRİNCİ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "94 de5c0198e689 Teknik Müfettiş Yardımcısı Alınması İçin Gerekli Esaslar\nMadde 62- (Mülga:RG-26/"
+  },
+  {
+   "id": "7.5.5489/madde-63",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "63",
+   "title": "Kaldırılan Hükümler",
+   "path": [
+    "ALTINCI KISIM",
+    "İKİNCİ BÖLÜM: Kaldırılan hükümler-Yürürlük, Yürütme"
+   ],
+   "footnotes": [],
+   "text": "183 d884fb99197f Kaldırılan Hükümler\nMadde 63- 23 Kasım 1991 tarih 21060 sayılı Resmi Gazetede ya"
+  },
+  {
+   "id": "7.5.5489/gecici-madde-1",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "1",
+   "title": "",
+   "path": [
+    "ALTINCI KISIM",
+    "İKİNCİ BÖLÜM: Kaldırılan hükümler-Yürürlük, Yürütme"
+   ],
+   "footnotes": [],
+   "text": "539 1c974adc345c Geçici Madde 1 — (Ek: RG-24/02/2004-25383)\nBu Yönetmeliğin 22 nci maddesinin (d)"
+  },
+  {
+   "id": "7.5.5489/madde-64",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "64",
+   "title": "Yürürlük",
+   "path": [
+    "ALTINCI KISIM",
+    "İKİNCİ BÖLÜM: Kaldırılan hükümler-Yürürlük, Yürütme"
+   ],
+   "footnotes": [],
+   "text": "66 b638995d3c43 Yürürlük\nMadde 64- Bu yönetmelik yayımı tarihinde yürürlüğe girer."
+  },
+  {
+   "id": "7.5.5489/madde-65",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "65",
+   "title": "Yürütme",
+   "path": [
+    "ALTINCI KISIM",
+    "İKİNCİ BÖLÜM: Kaldırılan hükümler-Yürürlük, Yürütme"
+   ],
+   "footnotes": [],
+   "text": "69 678fbf9bd626 Yürütme\nMadde 65- Bu yönetmelik hükümlerini TTK Genel Müdürü yürütür."
+  },
+  {
+   "id": "7.5.5489/note",
+   "kind": "note",
+   "article_kind": "",
+   "number": "",
+   "title": "Yönetmeliğin Yayımlandığı Resmî Gazete’nin",
+   "path": [],
+   "footnotes": [],
+   "text": "194 27f7e96d403f Yönetmeliğin Yayımlandığı Resmî Gazete’nin\nTarihi | Sayısı\n5/10/1993 | 21719\nYön"
+  }
+ ]
+}

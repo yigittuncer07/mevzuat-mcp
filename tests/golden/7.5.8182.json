@@ -1,0 +1,3055 @@
+{
+ "id": "7.5.8182",
+ "header": "KARAYOLLARI TRAFİK YÖNETMELİĞİ",
+ "headings": [
+  "0 [2] label: BİRİNCİ KISIM Genel Esaslar",
+  "0 [4] label: BİRİNCİ BÖLÜM Amaç ve Kapsam",
+  "2 [4] label: İKİNCİ BÖLÜM Tanımlar",
+  "3 [2] label: İKİNCİ KISIM Kurullar, Kuruluşlar, Komisyonlar, Görev ve Yetkileri",
+  "3 [4] label: BİRİNCİ BÖLÜM Görevli Kurullar ve Kuruluşlar",
+  "5 [4] label: İKİNCİ BÖLÜM Emniyet Genel Müdürlüğü",
+  "7 [4] label: ÜÇÜNCÜ BÖLÜM Jandarma Genel Komutanlığı",
+  "9 [4] label: DÖRDÜNCÜ BÖLÜM Bakanlıklar",
+  "14 [4] label: BEŞİNCİ BÖLÜM Belediyeler",
+  "16 [4] label: ALTINCI BÖLÜM Komisyonlar İl ve İlçe Trafik Komisyonlarının Kuruluşu İle Görev ve Yetkileri",
+  "18 [2] label: ÜÇÜNCÜ KISIM Karayolu Trafik Güvenliği, Trafik İşaretleri, Yapı ve Tesisler",
+  "18 [4] label: BİRİNCİ BÖLÜM Karayolu Trafik Güvenliği",
+  "22 [4] label: İKİNCİ BÖLÜM Trafik İşaretleri",
+  "25 [4] label: ÜÇÜNCÜ BÖLÜM Yapı ve Tesisler",
+  "27 [2] label: DÖRDÜNCÜ KISIM Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+  "27 [4] label: BİRİNCİ BÖLÜM Araçların Tescil İşlemleri",
+  "35 [4] label: İKİNCİ BÖLÜM Tescile Dair Diğer İşlemler",
+  "44 [4] label: ÜÇÜNCÜ BÖLÜM Geçici Trafik Belgeleri",
+  "53 [4] label: DÖRDÜNCÜ BÖLÜM Tescil Plakaları",
+  "60 [4] label: BEŞİNCİ BÖLÜM Araçlara Ait Ayırım ve Tanınma İşaretleri ile Diğer İşaretler ve Şartlar",
+  "67 [4] label: ALTINCI BÖLÜM Araçların Teknik Şartlara Uygunluğu ve Muayenesi İle Muayeneye Yetkili Kuruluşlar",
+  "69 [4] label: YEDİNCİ BÖLÜM Araçların Tesciline Dair Diğer Esaslar",
+  "75 [2] label: BEŞİNCİ KISIM Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
+  "75 [4] label: BİRİNCİ BÖLÜM Sürücü Belgeleri, Müracaat Esasları ve Verilme Şartları",
+  "77 [4] label: İKİNCİ BÖLÜM Sürücü Belgesi Alacakların Sağlık Muayenelerine Ait Esaslar",
+  "82 [4] label: ÜÇÜNCÜ BÖLÜM Sürücü Belgelerinin Düzenlenmesi ve Verilmesi Esasları",
+  "86 [4] label: DÖRDÜNCÜ BÖLÜM Sürücü Belgelerine Dair Esaslar",
+  "93 [4] label: BEŞİNCİ BÖLÜM Sürücü Belgelerine Ait Diğer Hükümler",
+  "95 [2] label: ALTINCI KISIM Trafik Kuralları",
+  "95 [4] label: BİRİNCİ BÖLÜM Genel Kurallar",
+  "98 [4] label: İKİNCİ BÖLÜM Uyuşturucu ve Keyif Verici Maddeler İle Alkollü İçkilerin Etkisiyle Araç Sürme Yasağı",
+  "99 [4] label: ÜÇÜNCÜ BÖLÜM Araç Kullanma Sürelerine Uyma Mecburiyeti ve Denetleme Esasları",
+  "101 [4] label: DÖRDÜNCÜ BÖLÜM Hız Kuralları",
+  "103 [4] label: BEŞİNCİ BÖLÜM Sürücülerin Uyacağı Diğer Kurallar",
+  "112 [4] label: ALTINCI BÖLÜM Durma, Duraklama ve Parketme Kuralları",
+  "127 [4] label: YEDİNCİ BÖLÜM Araçların Işıklandırılması ve Kullanılması Esasları",
+  "129 [4] label: SEKİZİNCİ BÖLÜM Araçların Boyutları, Ölçü ve Ağırlıkları İle Yüklenmesi Esasları",
+  "139 [4] label: DOKUZUNCU BÖLÜM Yayalar-Hayvanla Çekilen veya Elle Sürülen Araçlar-Hayvan Sürücüleri ve Yarışlar Hakkında Kurallar",
+  "142 [4] label: ONUNCU BÖLÜM Çeşitli Kurallar",
+  "153 [2] label: YEDİNCİ KISIM Trafik Kazaları",
+  "160 [2] label: SEKİZİNCİ KISIM Hukuki Sorumluluk ve Sigorta",
+  "161 [2] label: DOKUZUNCU KISIM Adli Kovuşturma ve Cezaların Uygulanması",
+  "161 [4] label: BİRİNCİ BÖLÜM Adli Kovuşturma",
+  "162 [4] label: İKİNCİ BÖLÜM Cezaların Uygulanması",
+  "170 [2] label: ONUNCU KISIM Trafik Eğitimi-Sürücü Kursları-Çocuk Trafik Eğitim Parkları",
+  "170 [4] label: BİRİNCİ BÖLÜM Trafik Eğitimi ve Denetimi",
+  "172 [4] label: İKİNCİ BÖLÜM Sürücü Kursları ve Çocuk Trafik Eğitim Parkları",
+  "174 [2] label: ONBİRİNCİ KISIM Çeşitli Hükümler",
+  "180 [2] label: ONİKİNCİ KISIM Kaldırılan ve Son Hükümler",
+  "180 [0] annex: Ekler",
+  "186 [11] subheading: Geçici Maddeler",
+  "202 [0] annex: 1 SAYILI CETVEL (Değişik:RG-21/3/2012-28240)",
+  "203 [0] annex: 2 SAYILI CETVEL (Değişik:RG-21/3/2012-28240)",
+  "204 [0] annex: 3 SAYILI CETVEL (Mülga:RG-18/05/2007-26526)",
+  "205 [0] annex: 4 SAYILI CETVEL PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR",
+  "230 [0] annex: EK-1* RUHSAT BAŞVURU DİLEKÇESİ",
+  "231 [0] annex: EK-2*",
+  "232 [0] annex: EK-3*",
+  "233 [0] annex: EK-4*"
+ ],
+ "footnotes": [],
+ "chunks": [
+  {
+   "id": "7.5.8182/madde-1",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "1",
+   "title": "Amaç",
+   "path": [
+    "BİRİNCİ KISIM: Genel Esaslar",
+    "BİRİNCİ BÖLÜM: Amaç ve Kapsam"
+   ],
+   "footnotes": [],
+   "text": "379 a62d7817f890 Amaç\nMadde 1- Bu Yönetmeliğin amacı, 2918 sayılı Karayolları Trafik Kanunu uyarı"
+  },
+  {
+   "id": "7.5.8182/madde-2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "2",
+   "title": "Kapsam ve Dayanak",
+   "path": [
+    "BİRİNCİ KISIM: Genel Esaslar",
+    "BİRİNCİ BÖLÜM: Amaç ve Kapsam"
+   ],
+   "footnotes": [],
+   "text": "809 2338f94426ce Kapsam ve Dayanak\nMadde 2- Bu Yönetmelik, 2918 sayılı Karayolları Trafik Kanunun"
+  },
+  {
+   "id": "7.5.8182/madde-3",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "3",
+   "title": "Tanımlar",
+   "path": [
+    "BİRİNCİ KISIM: Genel Esaslar",
+    "İKİNCİ BÖLÜM: Tanımlar"
+   ],
+   "footnotes": [],
+   "text": "26552 28d79f2569b5 Tanımlar\nMadde 3- 2918 sayılı Kanunda ve bu Yönetmelikte kullanılan terimlerin t"
+  },
+  {
+   "id": "7.5.8182/madde-4",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "4",
+   "title": "Karayolu Güvenliği Yüksek Kurulu Ve Karayolu Trafik Güvenliği Kurulu",
+   "path": [
+    "İKİNCİ KISIM: Kurullar, Kuruluşlar, Komisyonlar, Görev ve Yetkileri",
+    "BİRİNCİ BÖLÜM: Görevli Kurullar ve Kuruluşlar"
+   ],
+   "footnotes": [],
+   "text": "4047 de22da4fdbd9 Karayolu Güvenliği Yüksek Kurulu Ve Karayolu Trafik Güvenliği Kurulu\nMadde 4-Kar"
+  },
+  {
+   "id": "7.5.8182/madde-5",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "5",
+   "title": "Askeri Mahallerde Trafiğin Düzenlenmesi",
+   "path": [
+    "İKİNCİ KISIM: Kurullar, Kuruluşlar, Komisyonlar, Görev ve Yetkileri",
+    "BİRİNCİ BÖLÜM: Görevli Kurullar ve Kuruluşlar"
+   ],
+   "footnotes": [],
+   "text": "1205 dd8159d3e9d4 Askeri Mahallerde Trafiğin Düzenlenmesi\nMadde 5- Silahlı Kuvvetlere ait her çeşi"
+  },
+  {
+   "id": "7.5.8182/madde-6",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "6",
+   "title": "Trafik Zabıtası Kuruluşları, Görev ve Yetkileri",
+   "path": [
+    "İKİNCİ KISIM: Kurullar, Kuruluşlar, Komisyonlar, Görev ve Yetkileri",
+    "İKİNCİ BÖLÜM: Emniyet Genel Müdürlüğü"
+   ],
+   "footnotes": [],
+   "text": "84 5534f56805c6 Trafik Zabıtası Kuruluşları, Görev ve Yetkileri\nMadde 6 – (Mülga:RG-4/11/2025-33"
+  },
+  {
+   "id": "7.5.8182/madde-7",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "7",
+   "title": "Trafik Zabıtası Dışındaki Polis Hizmet Birimlerinin Görev ve Yetkileri",
+   "path": [
+    "İKİNCİ KISIM: Kurullar, Kuruluşlar, Komisyonlar, Görev ve Yetkileri",
+    "İKİNCİ BÖLÜM: Emniyet Genel Müdürlüğü"
+   ],
+   "footnotes": [],
+   "text": "106 de47dbfe938d Trafik Zabıtası Dışındaki Polis Hizmet Birimlerinin Görev ve Yetkileri\nMadde 7- "
+  },
+  {
+   "id": "7.5.8182/madde-8",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "8",
+   "title": "Jandarma Teşkilatı Trafik Birimleri",
+   "path": [
+    "İKİNCİ KISIM: Kurullar, Kuruluşlar, Komisyonlar, Görev ve Yetkileri",
+    "ÜÇÜNCÜ BÖLÜM: Jandarma Genel Komutanlığı"
+   ],
+   "footnotes": [],
+   "text": "71 aa404901a860 Jandarma Teşkilatı Trafik Birimleri\nMadde 8- (Mülga:RG-4/11/2025-33067)"
+  },
+  {
+   "id": "7.5.8182/madde-9",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "9",
+   "title": "Trafik Hizmetlerinde Jandarma Teşkilatının Görev ve Yetkileri",
+   "path": [
+    "İKİNCİ KISIM: Kurullar, Kuruluşlar, Komisyonlar, Görev ve Yetkileri",
+    "ÜÇÜNCÜ BÖLÜM: Jandarma Genel Komutanlığı"
+   ],
+   "footnotes": [],
+   "text": "97 cf2280a6f271 Trafik Hizmetlerinde Jandarma Teşkilatının Görev ve Yetkileri\nMadde 9- (Mülga:RG"
+  },
+  {
+   "id": "7.5.8182/madde-10",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "10",
+   "title": "Milli Eğitim Bakanlığının Görev ve Yetkileri",
+   "path": [
+    "İKİNCİ KISIM: Kurullar, Kuruluşlar, Komisyonlar, Görev ve Yetkileri",
+    "DÖRDÜNCÜ BÖLÜM: Bakanlıklar"
+   ],
+   "footnotes": [],
+   "text": "913 717ebe658b84 Milli Eğitim Bakanlığının Görev ve Yetkileri\nMadde 10- Milli Eğitim Bakanlığının"
+  },
+  {
+   "id": "7.5.8182/madde-11",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "11",
+   "title": "(Değişik başlık:RG-1/9/2010-27689) Karayolları Genel Müdürlüğünün görev ve yetkileri",
+   "path": [
+    "İKİNCİ KISIM: Kurullar, Kuruluşlar, Komisyonlar, Görev ve Yetkileri",
+    "DÖRDÜNCÜ BÖLÜM: Bakanlıklar"
+   ],
+   "footnotes": [],
+   "text": "2233 2a01f0e15ac7 (Değişik başlık:RG-1/9/2010-27689) Karayolları Genel Müdürlüğünün görev ve yetki"
+  },
+  {
+   "id": "7.5.8182/madde-12",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "12",
+   "title": "Sağlık Bakanlığının Görev ve Yetkileri8",
+   "path": [
+    "İKİNCİ KISIM: Kurullar, Kuruluşlar, Komisyonlar, Görev ve Yetkileri",
+    "DÖRDÜNCÜ BÖLÜM: Bakanlıklar"
+   ],
+   "footnotes": [],
+   "text": "1076 1fcc17b2b2ea Sağlık Bakanlığının Görev ve Yetkileri8\nMadde 12- (Değişik:RG-9/9/2011-28049)\nSa"
+  },
+  {
+   "id": "7.5.8182/madde-13",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "13",
+   "title": "Ulaştırma Bakanlığının Görev ve Yetkileri",
+   "path": [
+    "İKİNCİ KISIM: Kurullar, Kuruluşlar, Komisyonlar, Görev ve Yetkileri",
+    "DÖRDÜNCÜ BÖLÜM: Bakanlıklar"
+   ],
+   "footnotes": [],
+   "text": "882 c6f7f2f5234a Ulaştırma Bakanlığının Görev ve Yetkileri\nMADDE 13 – (Değişik:RG-1/9/2010-27689)"
+  },
+  {
+   "id": "7.5.8182/madde-14",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "14",
+   "title": "Tarım ve Köyişleri ve Orman Bakanlıklarının Görev ve Yetkileri",
+   "path": [
+    "İKİNCİ KISIM: Kurullar, Kuruluşlar, Komisyonlar, Görev ve Yetkileri",
+    "DÖRDÜNCÜ BÖLÜM: Bakanlıklar"
+   ],
+   "footnotes": [],
+   "text": "1373 026631389361 Tarım ve Köyişleri ve Orman Bakanlıklarının Görev ve Yetkileri\nMadde 14- Tarım v"
+  },
+  {
+   "id": "7.5.8182/madde-15",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "15",
+   "title": "Belediyelerin Trafik Birimleri",
+   "path": [
+    "İKİNCİ KISIM: Kurullar, Kuruluşlar, Komisyonlar, Görev ve Yetkileri",
+    "BEŞİNCİ BÖLÜM: Belediyeler"
+   ],
+   "footnotes": [],
+   "text": "668 f7e3a3a145b9 Belediyelerin Trafik Birimleri\nMadde 15- Belediye başkanlıkları; Karayolları Tra"
+  },
+  {
+   "id": "7.5.8182/madde-16",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "16",
+   "title": "Belediyelerin Görev ve Yetkileri",
+   "path": [
+    "İKİNCİ KISIM: Kurullar, Kuruluşlar, Komisyonlar, Görev ve Yetkileri",
+    "BEŞİNCİ BÖLÜM: Belediyeler"
+   ],
+   "footnotes": [],
+   "text": "2836 0af5483eb9fa Belediyelerin Görev ve Yetkileri\nMadde 16- Belediye trafik hizmet birimlerinin g"
+  },
+  {
+   "id": "7.5.8182/madde-17",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "17",
+   "title": "İl ve İlçe Trafik Komisyonları",
+   "path": [
+    "İKİNCİ KISIM: Kurullar, Kuruluşlar, Komisyonlar, Görev ve Yetkileri",
+    "ALTINCI BÖLÜM: Komisyonlar İl ve İlçe Trafik Komisyonlarının Kuruluşu İle Görev ve Yetkileri"
+   ],
+   "footnotes": [],
+   "text": "1451 72e8a06d53be İl ve İlçe Trafik Komisyonları\nMadde 17- İl sınırları içinde mahalli ihtiyaç ve "
+  },
+  {
+   "id": "7.5.8182/madde-18",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "18",
+   "title": "İl ve İlçe Trafik Komisyonunun Görev ve Yetkileri",
+   "path": [
+    "İKİNCİ KISIM: Kurullar, Kuruluşlar, Komisyonlar, Görev ve Yetkileri",
+    "ALTINCI BÖLÜM: Komisyonlar İl ve İlçe Trafik Komisyonlarının Kuruluşu İle Görev ve Yetkileri"
+   ],
+   "footnotes": [],
+   "text": "1912 9959d8eb56bc İl ve İlçe Trafik Komisyonunun Görev ve Yetkileri\nMadde 18- İl ve ilçe trafik ko"
+  },
+  {
+   "id": "7.5.8182/madde-19",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "19",
+   "title": "Yükümlülük",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Karayolu Trafik Güvenliği, Trafik İşaretleri, Yapı ve Tesisler",
+    "BİRİNCİ BÖLÜM: Karayolu Trafik Güvenliği"
+   ],
+   "footnotes": [],
+   "text": "274 782bc865b214 Yükümlülük\nMADDE 19 – (Değişik:RG-1/9/2010-27689)\nİlgili bütün kuruluşlar, yapım"
+  },
+  {
+   "id": "7.5.8182/madde-20",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "20",
+   "title": "Karayolu Yapısında Yapılacak Çalışmalar",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Karayolu Trafik Güvenliği, Trafik İşaretleri, Yapı ve Tesisler",
+    "BİRİNCİ BÖLÜM: Karayolu Trafik Güvenliği"
+   ],
+   "footnotes": [],
+   "text": "595 1eed6aff5bd3 Karayolu Yapısında Yapılacak Çalışmalar\nMADDE 20 – (Değişik:RG-1/9/2010-27689)\nK"
+  },
+  {
+   "id": "7.5.8182/madde-21",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "21",
+   "title": "Karayolu Yapısının ve Trafik İşaretlerinin Korunması",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Karayolu Trafik Güvenliği, Trafik İşaretleri, Yapı ve Tesisler",
+    "BİRİNCİ BÖLÜM: Karayolu Trafik Güvenliği"
+   ],
+   "footnotes": [],
+   "text": "1252 617a9be453d9 Karayolu Yapısının ve Trafik İşaretlerinin Korunması\nMadde 21- Karayolu yapısı v"
+  },
+  {
+   "id": "7.5.8182/madde-22",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "22",
+   "title": "Karayolu Sınırı İçinde veya Dışındaki Levhalar, Işıklar, İşaretleme ve Benzerleri",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Karayolu Trafik Güvenliği, Trafik İşaretleri, Yapı ve Tesisler",
+    "BİRİNCİ BÖLÜM: Karayolu Trafik Güvenliği"
+   ],
+   "footnotes": [],
+   "text": "867 71847362f4ff Karayolu Sınırı İçinde veya Dışındaki Levhalar, Işıklar, İşaretleme ve Benzerler"
+  },
+  {
+   "id": "7.5.8182/madde-23",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "23",
+   "title": "Trafik İşaretlerinin Nitelikleri",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Karayolu Trafik Güvenliği, Trafik İşaretleri, Yapı ve Tesisler",
+    "İKİNCİ BÖLÜM: Trafik İşaretleri"
+   ],
+   "footnotes": [],
+   "text": "931 e9553d8612f9 Trafik İşaretlerinin Nitelikleri\nMadde 23- Karayolundan yararlananlara yol, traf"
+  },
+  {
+   "id": "7.5.8182/madde-24",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "24",
+   "title": "Trafik İşareti Koymaya Yetkililer",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Karayolu Trafik Güvenliği, Trafik İşaretleri, Yapı ve Tesisler",
+    "İKİNCİ BÖLÜM: Trafik İşaretleri"
+   ],
+   "footnotes": [],
+   "text": "804 66d085b2bc61 Trafik İşareti Koymaya Yetkililer\nMadde 24- (Değişik birinci fıkra:RG-1/9/2010-2"
+  },
+  {
+   "id": "7.5.8182/madde-25",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "25",
+   "title": "Görevli Kişilerin Trafiği Yönetme Hareketleri",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Karayolu Trafik Güvenliği, Trafik İşaretleri, Yapı ve Tesisler",
+    "İKİNCİ BÖLÜM: Trafik İşaretleri"
+   ],
+   "footnotes": [],
+   "text": "2201 16df1f861794 Görevli Kişilerin Trafiği Yönetme Hareketleri\nMadde 25- Taşıt ve yaya trafiğinin"
+  },
+  {
+   "id": "7.5.8182/madde-26",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "26",
+   "title": "Belediye Sınırları Dışında Karayolu Kenarındaki Yapı ve Tesisler",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Karayolu Trafik Güvenliği, Trafik İşaretleri, Yapı ve Tesisler",
+    "ÜÇÜNCÜ BÖLÜM: Yapı ve Tesisler"
+   ],
+   "footnotes": [],
+   "text": "1057 b24c4b241270 Belediye Sınırları Dışında Karayolu Kenarındaki Yapı ve Tesisler\nMadde 26- (Deği"
+  },
+  {
+   "id": "7.5.8182/madde-27",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "27",
+   "title": "Belediye Sınırları İçinde Bulunan Karayolu Kenarındaki Yapı ve Tesisler",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Karayolu Trafik Güvenliği, Trafik İşaretleri, Yapı ve Tesisler",
+    "ÜÇÜNCÜ BÖLÜM: Yapı ve Tesisler"
+   ],
+   "footnotes": [],
+   "text": "997 6e5140332075 Belediye Sınırları İçinde Bulunan Karayolu Kenarındaki Yapı ve Tesisler\nMadde 27"
+  },
+  {
+   "id": "7.5.8182/madde-28",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "28",
+   "title": "Araçların Tescil Mecburiyeti",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "BİRİNCİ BÖLÜM: Araçların Tescil İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "65 bfcb1c348473 Araçların Tescil Mecburiyeti\nMadde 28- (Mülga:RG-4/11/2025-33067)"
+  },
+  {
+   "id": "7.5.8182/madde-29",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "29",
+   "title": "Tescile Yetkili Kuruluşlar, Tescil İçin Müracaat Etme ve Bildirme Mecburiyeti ile Süreleri",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "BİRİNCİ BÖLÜM: Araçların Tescil İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "127 9f6ab994ca3f Tescile Yetkili Kuruluşlar, Tescil İçin Müracaat Etme ve Bildirme Mecburiyeti il"
+  },
+  {
+   "id": "7.5.8182/madde-30",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "30",
+   "title": "Araç ve sürücülere ilişkin verilerin paylaşımı",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "BİRİNCİ BÖLÜM: Araçların Tescil İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "861 590c6f899a7f Araç ve sürücülere ilişkin verilerin paylaşımı\nMadde 30- (Başlığı ile Birlikte D"
+  },
+  {
+   "id": "7.5.8182/madde-31",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "31",
+   "title": "Yeni Kayıt",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "BİRİNCİ BÖLÜM: Araçların Tescil İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "48 45dffa73679e Yeni Kayıt\nMADDE 31 – (Mülga:RG-4/11/2025-33067)"
+  },
+  {
+   "id": "7.5.8182/madde-32",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "32",
+   "title": "Tescil Belgesi ve Geçerliliği",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "BİRİNCİ BÖLÜM: Araçların Tescil İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "67 44b497ee8275 Tescil Belgesi ve Geçerliliği\nMADDE 32 – (Mülga:RG-4/11/2025-33067)"
+  },
+  {
+   "id": "7.5.8182/madde-33",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "33",
+   "title": "Motorlu araç trafik belgesi ve geçerliliği",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "BİRİNCİ BÖLÜM: Araçların Tescil İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "79 dc82f216f54f Motorlu araç trafik belgesi ve geçerliliği\nMadde 33- (Mülga:RG-4/11/2025-33067)"
+  },
+  {
+   "id": "7.5.8182/madde-34",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "34",
+   "title": "İş Makinelerinin Tescil ve Trafik Belgeleri İle Tescil Plakaları",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "BİRİNCİ BÖLÜM: Araçların Tescil İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "101 495c65816b9d İş Makinelerinin Tescil ve Trafik Belgeleri İle Tescil Plakaları\nMadde 34- (Mülg"
+  },
+  {
+   "id": "7.5.8182/madde-35",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "35",
+   "title": "Motorsuz Taşıtların Tescili",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "BİRİNCİ BÖLÜM: Araçların Tescil İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "64 f19beca146bb Motorsuz Taşıtların Tescili\nMadde 35- (Mülga:RG-4/11/2025-33067)"
+  },
+  {
+   "id": "7.5.8182/madde-36",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "36",
+   "title": "Satış ve Devirler",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "İKİNCİ BÖLÜM: Tescile Dair Diğer İşlemler"
+   ],
+   "footnotes": [],
+   "text": "55 7e2e6ef249ff Satış ve Devirler\nMADDE 36 – (Mülga:RG-4/11/2025-33067)"
+  },
+  {
+   "id": "7.5.8182/madde-37",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "37",
+   "title": "Satış veya devir işlemi yapılan araçların tescil işlemleri",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "İKİNCİ BÖLÜM: Tescile Dair Diğer İşlemler"
+   ],
+   "footnotes": [],
+   "text": "96 36f7da5375a4 Satış veya devir işlemi yapılan araçların tescil işlemleri\nMadde 37 – (Mülga:RG-"
+  },
+  {
+   "id": "7.5.8182/madde-38",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "38",
+   "title": "Araçların Tescilinin Başka İl’e Nakli",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "İKİNCİ BÖLÜM: Tescile Dair Diğer İşlemler"
+   ],
+   "footnotes": [],
+   "text": "79 5c41179211dd Araçların Tescilinin Başka İl’e Nakli\nMadde 38 – (Mülga:RG-18/7/2008-26940) (4)"
+  },
+  {
+   "id": "7.5.8182/madde-39",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "39",
+   "title": "Araçların Hurdaya Çıkarılması",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "İKİNCİ BÖLÜM: Tescile Dair Diğer İşlemler"
+   ],
+   "footnotes": [],
+   "text": "66 8f35f93ad4ac Araçların Hurdaya Çıkarılması\nMadde 39 -(Mülga:RG-4/11/2025-33067)"
+  },
+  {
+   "id": "7.5.8182/madde-40",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "40",
+   "title": "Hurdaya çıkarılan, satılan veya devredilen resmi taşıtlar",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "İKİNCİ BÖLÜM: Tescile Dair Diğer İşlemler"
+   ],
+   "footnotes": [],
+   "text": "95 3d24a3cf8f39 Hurdaya çıkarılan, satılan veya devredilen resmi taşıtlar\nMadde 40 – (Mülga:RG-4"
+  },
+  {
+   "id": "7.5.8182/madde-41",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "41",
+   "title": "Araçların Trafikten Çekilmesi ve Trafikten Çekilen Araçların Yeniden Trafiğe Çıkarılmaları",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "İKİNCİ BÖLÜM: Tescile Dair Diğer İşlemler"
+   ],
+   "footnotes": [],
+   "text": "128 738aa3964327 Araçların Trafikten Çekilmesi ve Trafikten Çekilen Araçların Yeniden Trafiğe Çık"
+  },
+  {
+   "id": "7.5.8182/madde-42",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "42",
+   "title": "Çekici ve Römorkların Tescili",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "İKİNCİ BÖLÜM: Tescile Dair Diğer İşlemler"
+   ],
+   "footnotes": [],
+   "text": "65 6f60c93ed4c3 Çekici ve Römorkların Tescili\nMadde 42-(Mülga:RG-4/11/2025-33067)"
+  },
+  {
+   "id": "7.5.8182/madde-43",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "43",
+   "title": "Çalınan araçlar hakkında yapılacak işlemler",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "İKİNCİ BÖLÜM: Tescile Dair Diğer İşlemler"
+   ],
+   "footnotes": [],
+   "text": "81 371d0a015663 Çalınan araçlar hakkında yapılacak işlemler\nMADDE 43 – (Mülga:RG-4/11/2025-33067"
+  },
+  {
+   "id": "7.5.8182/madde-44",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "44",
+   "title": "Çalınan, kaybedilen, kullanılamaz hale gelen, bilgileri değişen belge ve plakalar",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "İKİNCİ BÖLÜM: Tescile Dair Diğer İşlemler"
+   ],
+   "footnotes": [],
+   "text": "119 84b1ac44ffb8 Çalınan, kaybedilen, kullanılamaz hale gelen, bilgileri değişen belge ve plakala"
+  },
+  {
+   "id": "7.5.8182/madde-45",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "45",
+   "title": "Geçici Trafik Belgelerinin Verilme Esasları",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "ÜÇÜNCÜ BÖLÜM: Geçici Trafik Belgeleri"
+   ],
+   "footnotes": [],
+   "text": "118 65c9ef08848d Geçici Trafik Belgelerinin Verilme Esasları\nMadde 45- (Mülga:RG-4/11/2025-33067)"
+  },
+  {
+   "id": "7.5.8182/madde-46",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "46",
+   "title": "",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "ÜÇÜNCÜ BÖLÜM: Geçici Trafik Belgeleri"
+   ],
+   "footnotes": [],
+   "text": "63 6cb4c6b527da Madde 46 – (Mülga:RG-4/11/2025-33067)\n“B” Geçici Trafik Belgesi"
+  },
+  {
+   "id": "7.5.8182/madde-47",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "47",
+   "title": "",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "ÜÇÜNCÜ BÖLÜM: Geçici Trafik Belgeleri"
+   ],
+   "footnotes": [],
+   "text": "62 6fe0bf5c91a6 Madde 47- (Mülga:RG-4/11/2025-33067)\n“C” Geçici Trafik Belgesi"
+  },
+  {
+   "id": "7.5.8182/madde-48",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "48",
+   "title": "",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "ÜÇÜNCÜ BÖLÜM: Geçici Trafik Belgeleri"
+   ],
+   "footnotes": [],
+   "text": "62 36dd3f47acb7 Madde 48- (Mülga:RG-4/11/2025-33067)\n“D” Geçici Trafik Belgesi"
+  },
+  {
+   "id": "7.5.8182/madde-49",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "49",
+   "title": "",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "ÜÇÜNCÜ BÖLÜM: Geçici Trafik Belgeleri"
+   ],
+   "footnotes": [],
+   "text": "62 b71f01fda967 Madde 49- (Mülga:RG-4/11/2025-33067)\n“E” Geçici Trafik Belgesi"
+  },
+  {
+   "id": "7.5.8182/madde-50",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "50",
+   "title": "",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "ÜÇÜNCÜ BÖLÜM: Geçici Trafik Belgeleri"
+   ],
+   "footnotes": [],
+   "text": "62 0d80b35a5395 Madde 50- (Mülga:RG-4/11/2025-33067)\n“F” Geçici Trafik Belgesi"
+  },
+  {
+   "id": "7.5.8182/madde-51",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "51",
+   "title": "",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "ÜÇÜNCÜ BÖLÜM: Geçici Trafik Belgeleri"
+   ],
+   "footnotes": [],
+   "text": "35 7effc948524c Madde 51-(Mülga:RG-4/11/2025-33067)"
+  },
+  {
+   "id": "7.5.8182/madde-51A",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "51/A",
+   "title": "Ülkelerindeki olağanüstü haller nedeniyle ülkemize giriş yapan yabancılara ait araçlara geçici trafik belgesi ve tescil plakası verilmesi",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "ÜÇÜNCÜ BÖLÜM: Geçici Trafik Belgeleri"
+   ],
+   "footnotes": [],
+   "text": "202 5e5d4e265faa Ülkelerindeki olağanüstü haller nedeniyle ülkemize giriş yapan yabancılara ait a"
+  },
+  {
+   "id": "7.5.8182/madde-52",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "52",
+   "title": "Günlü ve Saatli Olarak Trafiğe Geçici Çıkış İzni Verilmesi",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "ÜÇÜNCÜ BÖLÜM: Geçici Trafik Belgeleri"
+   ],
+   "footnotes": [],
+   "text": "96 21a489233c38 Günlü ve Saatli Olarak Trafiğe Geçici Çıkış İzni Verilmesi\nMadde 52 - (Mülga:RG-"
+  },
+  {
+   "id": "7.5.8182/madde-53",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "53",
+   "title": "Nitelik ve Ölçüleri",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "DÖRDÜNCÜ BÖLÜM: Tescil Plakaları"
+   ],
+   "footnotes": [],
+   "text": "6163 2b952f077daf Nitelik ve Ölçüleri\nMadde 53- (Değişik:RG-9/9/2011-28049)\nTescil plakalarının ni"
+  },
+  {
+   "id": "7.5.8182/madde-54",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "54",
+   "title": "Tescil plakalarının takılma yerleri ve sayıları",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "DÖRDÜNCÜ BÖLÜM: Tescil Plakaları"
+   ],
+   "footnotes": [],
+   "text": "84 b4fa51e64afd Tescil plakalarının takılma yerleri ve sayıları\nMADDE 54 –(Mülga:RG-4/11/2025-33"
+  },
+  {
+   "id": "7.5.8182/madde-55",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "55",
+   "title": "Harf ve Rakam Grupları",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "DÖRDÜNCÜ BÖLÜM: Tescil Plakaları"
+   ],
+   "footnotes": [],
+   "text": "59 7d31dec06c8e Harf ve Rakam Grupları\nMadde 55- (Mülga:RG-4/11/2025-33067)"
+  },
+  {
+   "id": "7.5.8182/madde-56",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "56",
+   "title": "Plaka Zeminleri İle Harf Ve Rakam Gruplarının Renkleri",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "DÖRDÜNCÜ BÖLÜM: Tescil Plakaları"
+   ],
+   "footnotes": [],
+   "text": "91 abef1a9f50f8 Plaka Zeminleri İle Harf Ve Rakam Gruplarının Renkleri\nMadde 56- (Mülga:RG-4/11/"
+  },
+  {
+   "id": "7.5.8182/madde-57",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "57",
+   "title": "Tescil Plaka Sıra Numarası Verilmesi ve Bu Numarayı Taşıyan Tescil Plakalarının Kullanılması",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "DÖRDÜNCÜ BÖLÜM: Tescil Plakaları"
+   ],
+   "footnotes": [],
+   "text": "129 61042eb42992 Tescil Plaka Sıra Numarası Verilmesi ve Bu Numarayı Taşıyan Tescil Plakalarının "
+  },
+  {
+   "id": "7.5.8182/madde-58",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "58",
+   "title": "Özel Tahsisli Plaka Verilecekler",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "DÖRDÜNCÜ BÖLÜM: Tescil Plakaları"
+   ],
+   "footnotes": [],
+   "text": "69 ff9e6b89ab5f Özel Tahsisli Plaka Verilecekler\nMADDE 58- (Mülga:RG-4/11/2025-33067)"
+  },
+  {
+   "id": "7.5.8182/madde-59",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "59",
+   "title": "Ad, Soyad veya Ticari Ünvana Göre Verilecek Plakalar",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "DÖRDÜNCÜ BÖLÜM: Tescil Plakaları"
+   ],
+   "footnotes": [],
+   "text": "89 54c54493789b Ad, Soyad veya Ticari Ünvana Göre Verilecek Plakalar\nMadde 59- (Mülga:RG-4/11/20"
+  },
+  {
+   "id": "7.5.8182/madde-60",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "60",
+   "title": "Ayırım İşaretleri",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "BEŞİNCİ BÖLÜM: Araçlara Ait Ayırım ve Tanınma İşaretleri ile Diğer İşaretler ve Şartlar"
+   ],
+   "footnotes": [],
+   "text": "877 b8355936879c Ayırım İşaretleri\nMadde 60 - Belirli araçlarda, bu Yönetmeliğe bağlı 1 ve 2 sayı"
+  },
+  {
+   "id": "7.5.8182/madde-61",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "61",
+   "title": "Araç tanıtım numaraları",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "BEŞİNCİ BÖLÜM: Araçlara Ait Ayırım ve Tanınma İşaretleri ile Diğer İşaretler ve Şartlar"
+   ],
+   "footnotes": [],
+   "text": "61 8b472267d87b Araç tanıtım numaraları\nMADDE 61 – (Mülga:RG-4/11/2025-33067)"
+  },
+  {
+   "id": "7.5.8182/madde-62",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "62",
+   "title": "Devlet Malı Araçların Ayırım İşaretleri ve Tescil Plakaları",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "BEŞİNCİ BÖLÜM: Araçlara Ait Ayırım ve Tanınma İşaretleri ile Diğer İşaretler ve Şartlar"
+   ],
+   "footnotes": [],
+   "text": "503 04bee0d7cc12 Devlet Malı Araçların Ayırım İşaretleri ve Tescil Plakaları\nMadde 62- Devlet mal"
+  },
+  {
+   "id": "7.5.8182/madde-63",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "63",
+   "title": "Araçlara Ait Teknik Şartlar ve Araçların Karayoluna Uygunluğu",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "BEŞİNCİ BÖLÜM: Araçlara Ait Ayırım ve Tanınma İşaretleri ile Diğer İşaretler ve Şartlar"
+   ],
+   "footnotes": [],
+   "text": "2524 2be26662cf1e Araçlara Ait Teknik Şartlar ve Araçların Karayoluna Uygunluğu\nMadde 63- (Değişik"
+  },
+  {
+   "id": "7.5.8182/madde-64",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "64",
+   "title": "Araçlarda Bulundurulması Mecburi Gereçler",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "BEŞİNCİ BÖLÜM: Araçlara Ait Ayırım ve Tanınma İşaretleri ile Diğer İşaretler ve Şartlar"
+   ],
+   "footnotes": [],
+   "text": "737 6cf8c6364df6 Araçlarda Bulundurulması Mecburi Gereçler\nMadde 64- (Değişik:RG-21/3/2012-28240)"
+  },
+  {
+   "id": "7.5.8182/madde-65",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "65",
+   "title": "Araçların Üzerinde Yapılan Değişiklikleri ve Adres Değişikliklerini Bildirme",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "BEŞİNCİ BÖLÜM: Araçlara Ait Ayırım ve Tanınma İşaretleri ile Diğer İşaretler ve Şartlar"
+   ],
+   "footnotes": [],
+   "text": "1701 f220341f1903 Araçların Üzerinde Yapılan Değişiklikleri ve Adres Değişikliklerini Bildirme\nMAD"
+  },
+  {
+   "id": "7.5.8182/madde-66",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "66",
+   "title": "Taşınması Özel İzne Bağlı Yükler",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "BEŞİNCİ BÖLÜM: Araçlara Ait Ayırım ve Tanınma İşaretleri ile Diğer İşaretler ve Şartlar"
+   ],
+   "footnotes": [],
+   "text": "373 c001a7b27006 Taşınması Özel İzne Bağlı Yükler\nMadde 66- Ağırlık ve boyutları bakımından özell"
+  },
+  {
+   "id": "7.5.8182/madde-67",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "67",
+   "title": "Araçların Teknik Şartlara Uygunluğu ve Muayeneleri",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "ALTINCI BÖLÜM: Araçların Teknik Şartlara Uygunluğu ve Muayenesi İle Muayeneye Yetkili Kuruluşlar"
+   ],
+   "footnotes": [],
+   "text": "1417 1f9ed9c20f5d Araçların Teknik Şartlara Uygunluğu ve Muayeneleri\nMADDE 67 – (Değişik: RG-18/05"
+  },
+  {
+   "id": "7.5.8182/madde-68",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "68",
+   "title": "Muayeneye Yetkili Kuruluşlar",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "ALTINCI BÖLÜM: Araçların Teknik Şartlara Uygunluğu ve Muayenesi İle Muayeneye Yetkili Kuruluşlar"
+   ],
+   "footnotes": [],
+   "text": "1113 7f1c0789c612 Muayeneye Yetkili Kuruluşlar\nMADDE 68 – (Değişik: RG-18/05/2007-26526)\nAraçların"
+  },
+  {
+   "id": "7.5.8182/madde-69",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "69",
+   "title": "Mülkiyeti Muhafaza Kaydıyla Araçların Satış ve Tescilleri",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "YEDİNCİ BÖLÜM: Araçların Tesciline Dair Diğer Esaslar"
+   ],
+   "footnotes": [],
+   "text": "94 e1cf9388ead9 Mülkiyeti Muhafaza Kaydıyla Araçların Satış ve Tescilleri\nMadde 69- (Mülga:RG-4/"
+  },
+  {
+   "id": "7.5.8182/madde-70",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "70",
+   "title": "Milli Emlak Müdürlüğü ve Memurluklarınca Satışı Yapılan Araçlar Hakkında Yapılacak İşlemler",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "YEDİNCİ BÖLÜM: Araçların Tesciline Dair Diğer Esaslar"
+   ],
+   "footnotes": [],
+   "text": "132 638b09a2d243 Milli Emlak Müdürlüğü ve Memurluklarınca Satışı Yapılan Araçlar Hakkında Yapılac"
+  },
+  {
+   "id": "7.5.8182/madde-71",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "71",
+   "title": "Toplu İthal Edilen Araçların Satıldıktan Sonraki Tescilleri",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "YEDİNCİ BÖLÜM: Araçların Tesciline Dair Diğer Esaslar"
+   ],
+   "footnotes": [],
+   "text": "96 af82f546da36 Toplu İthal Edilen Araçların Satıldıktan Sonraki Tescilleri\nMadde 71- (Mülga:RG-"
+  },
+  {
+   "id": "7.5.8182/madde-72",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "72",
+   "title": "Tanıtıcı İşaretlerle İlgili Olarak Adli Makamlara İntikal Ettirilen Kişilerin Araçları Hakkında Yapılacak İşlemler",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "YEDİNCİ BÖLÜM: Araçların Tesciline Dair Diğer Esaslar"
+   ],
+   "footnotes": [],
+   "text": "151 03dd8c8a1909 Tanıtıcı İşaretlerle İlgili Olarak Adli Makamlara İntikal Ettirilen Kişilerin Ar"
+  },
+  {
+   "id": "7.5.8182/madde-73",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "73",
+   "title": "Zapt, müsadere veya tasfiye kararı alınan araçlar hakkında yapılacak işlemler",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "YEDİNCİ BÖLÜM: Araçların Tesciline Dair Diğer Esaslar"
+   ],
+   "footnotes": [],
+   "text": "115 0cbf39dbf9ff Zapt, müsadere veya tasfiye kararı alınan araçlar hakkında yapılacak işlemler\nMa"
+  },
+  {
+   "id": "7.5.8182/madde-74",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "74",
+   "title": "Reşit Olmayan Küçükler Adına Araç Tescili",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
+    "YEDİNCİ BÖLÜM: Araçların Tesciline Dair Diğer Esaslar"
+   ],
+   "footnotes": [],
+   "text": "78 b1da7071fdfe Reşit Olmayan Küçükler Adına Araç Tescili\nMadde 74- (Mülga:RG-4/11/2025-33067)"
+  },
+  {
+   "id": "7.5.8182/madde-75",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "75",
+   "title": "Sürücü Belgelerinin Sınıfları",
+   "path": [
+    "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
+    "BİRİNCİ BÖLÜM: Sürücü Belgeleri, Müracaat Esasları ve Verilme Şartları"
+   ],
+   "footnotes": [],
+   "text": "3621 fdf0b9d0a5d0 Sürücü Belgelerinin Sınıfları\nMadde 75- (Değişik:RG-17/4/2015-29329) (11)\nSürücü"
+  },
+  {
+   "id": "7.5.8182/madde-76",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "76",
+   "title": "Sürücü Adaylarında Aranacak Şartlar",
+   "path": [
+    "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
+    "BİRİNCİ BÖLÜM: Sürücü Belgeleri, Müracaat Esasları ve Verilme Şartları"
+   ],
+   "footnotes": [],
+   "text": "5690 e354546c59bf Sürücü Adaylarında Aranacak Şartlar\nMadde 76-(Değişik:RG-17/4/2015-29329)(11)\nSü"
+  },
+  {
+   "id": "7.5.8182/madde-77",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "77",
+   "title": "Sağlık Muayenesine Ait Esaslar",
+   "path": [
+    "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
+    "İKİNCİ BÖLÜM: Sürücü Belgesi Alacakların Sağlık Muayenelerine Ait Esaslar"
+   ],
+   "footnotes": [],
+   "text": "69 49a1405be6ab Sağlık Muayenesine Ait Esaslar\nMadde 77- (Mülga: RG-18/05/2007-26526)"
+  },
+  {
+   "id": "7.5.8182/madde-78",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "78",
+   "title": "Sağlık Kurulunca Düzenlenecek Sürücü Olur Raporları",
+   "path": [
+    "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
+    "İKİNCİ BÖLÜM: Sürücü Belgesi Alacakların Sağlık Muayenelerine Ait Esaslar"
+   ],
+   "footnotes": [],
+   "text": "90 ba87b7927c73 Sağlık Kurulunca Düzenlenecek Sürücü Olur Raporları\nMadde 78- (Mülga: RG-18/05/2"
+  },
+  {
+   "id": "7.5.8182/madde-79",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "79",
+   "title": "Psiko-teknik Değerlendirme ve Psikiyatri Uzmanı Muayenesi",
+   "path": [
+    "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
+    "İKİNCİ BÖLÜM: Sürücü Belgesi Alacakların Sağlık Muayenelerine Ait Esaslar"
+   ],
+   "footnotes": [],
+   "text": "3013 cc0a3c213cd2 Psiko-teknik Değerlendirme ve Psikiyatri Uzmanı Muayenesi\nMadde 79- (Değişik:RG-"
+  },
+  {
+   "id": "7.5.8182/madde-80",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "80",
+   "title": "Uluslararası Sürücü Belgesi",
+   "path": [
+    "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
+    "İKİNCİ BÖLÜM: Sürücü Belgesi Alacakların Sağlık Muayenelerine Ait Esaslar"
+   ],
+   "footnotes": [],
+   "text": "924 432c896d78a3 Uluslararası Sürücü Belgesi\nMADDE 80 – (Değişik:RG-25/5/2012-28303)(*)\nUluslarar"
+  },
+  {
+   "id": "7.5.8182/madde-80~2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "80",
+   "title": "",
+   "path": [
+    "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
+    "İKİNCİ BÖLÜM: Sürücü Belgesi Alacakların Sağlık Muayenelerine Ait Esaslar"
+   ],
+   "footnotes": [],
+   "text": "412 2aecf233ed7e Madde 80- Uluslararası sürücü belgesi, sınıflarına uyan araçların sürülebilmesi "
+  },
+  {
+   "id": "7.5.8182/madde-81",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "81",
+   "title": "Sürücü belgelerinin düzenlenmesi, kişiselleştirilmesi ve teslimiyle ilgili usul ve esaslar",
+   "path": [
+    "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
+    "ÜÇÜNCÜ BÖLÜM: Sürücü Belgelerinin Düzenlenmesi ve Verilmesi Esasları"
+   ],
+   "footnotes": [],
+   "text": "3589 15b5659e01a3 Sürücü belgelerinin düzenlenmesi, kişiselleştirilmesi ve teslimiyle ilgili usul "
+  },
+  {
+   "id": "7.5.8182/madde-82",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "82",
+   "title": "",
+   "path": [
+    "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
+    "ÜÇÜNCÜ BÖLÜM: Sürücü Belgelerinin Düzenlenmesi ve Verilmesi Esasları"
+   ],
+   "footnotes": [],
+   "text": "1585 4effcbb060b1 Madde 82- (Değişik fıkra:RG-17/4/2015-29329) G sınıfı hariç diğer sürücü belgele"
+  },
+  {
+   "id": "7.5.8182/madde-83",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "83",
+   "title": "Zayi Edilen Veya Yıpranan Sürücü Belgelerinin Değiştirilmesi",
+   "path": [
+    "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
+    "ÜÇÜNCÜ BÖLÜM: Sürücü Belgelerinin Düzenlenmesi ve Verilmesi Esasları"
+   ],
+   "footnotes": [],
+   "text": "1410 eb49a3bb0811 Zayi Edilen Veya Yıpranan Sürücü Belgelerinin Değiştirilmesi\nMadde 83 – (Değişik"
+  },
+  {
+   "id": "7.5.8182/madde-84",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "84",
+   "title": "Askeri Araç Sürücülerinin Sınavları ve Belgelerinin Verilmesi",
+   "path": [
+    "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
+    "ÜÇÜNCÜ BÖLÜM: Sürücü Belgelerinin Düzenlenmesi ve Verilmesi Esasları"
+   ],
+   "footnotes": [],
+   "text": "613 aea9dc6e6036 Askeri Araç Sürücülerinin Sınavları ve Belgelerinin Verilmesi\nMadde 84- Er ve er"
+  },
+  {
+   "id": "7.5.8182/madde-85",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "85",
+   "title": "Araçların Sürülmesinde Yetki Durumu",
+   "path": [
+    "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
+    "DÖRDÜNCÜ BÖLÜM: Sürücü Belgelerine Dair Esaslar"
+   ],
+   "footnotes": [],
+   "text": "2655 eb61254c5e2b Araçların Sürülmesinde Yetki Durumu\nMadde 85- (Değişik:RG-17/4/2015-29329) (11)\n"
+  },
+  {
+   "id": "7.5.8182/madde-86",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "86",
+   "title": "Römork Takarak Araç Kullanma",
+   "path": [
+    "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
+    "DÖRDÜNCÜ BÖLÜM: Sürücü Belgelerine Dair Esaslar"
+   ],
+   "footnotes": [],
+   "text": "242 f9cc20fc3eb5 Römork Takarak Araç Kullanma\nMadde 86- (Değişik:RG-17/4/2015-29329) (11)\nB, C, C"
+  },
+  {
+   "id": "7.5.8182/madde-87",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "87",
+   "title": "Sürücü belgelerinin geçerlilik süresi ve yenilenmesi",
+   "path": [
+    "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
+    "DÖRDÜNCÜ BÖLÜM: Sürücü Belgelerine Dair Esaslar"
+   ],
+   "footnotes": [],
+   "text": "1217 120e1063c6d1 Sürücü belgelerinin geçerlilik süresi ve yenilenmesi\nMadde 87- (Başlığı ile birl"
+  },
+  {
+   "id": "7.5.8182/madde-88",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "88",
+   "title": "Dış ülkelerden alınan sürücü belgeleri ile ülkemizde araç kullanılması ve bu belgelerin ülkemiz sürücü belgesiyle değiştirilmesi",
+   "path": [
+    "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
+    "DÖRDÜNCÜ BÖLÜM: Sürücü Belgelerine Dair Esaslar"
+   ],
+   "footnotes": [],
+   "text": "1805 6da92535021e Dış ülkelerden alınan sürücü belgeleri ile ülkemizde araç kullanılması ve bu bel"
+  },
+  {
+   "id": "7.5.8182/madde-89",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "89",
+   "title": "Adres Değişikliklerini Bildirme ve Sürücü Belgelerini Bulundurma Zorunluluğu",
+   "path": [
+    "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
+    "DÖRDÜNCÜ BÖLÜM: Sürücü Belgelerine Dair Esaslar"
+   ],
+   "footnotes": [],
+   "text": "458 27bd005212b6 Adres Değişikliklerini Bildirme ve Sürücü Belgelerini Bulundurma Zorunluluğu\nMad"
+  },
+  {
+   "id": "7.5.8182/madde-90",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "90",
+   "title": "Sürücü belgelerinin trafik görevlilerince geri alınması halleri ile şartları",
+   "path": [
+    "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
+    "DÖRDÜNCÜ BÖLÜM: Sürücü Belgelerine Dair Esaslar"
+   ],
+   "footnotes": [],
+   "text": "1551 fc41cbb6c547 Sürücü belgelerinin trafik görevlilerince geri alınması halleri ile şartları\nMad"
+  },
+  {
+   "id": "7.5.8182/madde-91",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "91",
+   "title": "Sürücü Belgelerinin Yetkililerce İncelenmek Üzere Geçici Olarak Alınması Halleri ve Şartları",
+   "path": [
+    "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
+    "DÖRDÜNCÜ BÖLÜM: Sürücü Belgelerine Dair Esaslar"
+   ],
+   "footnotes": [],
+   "text": "1548 d1c6f72be919 Sürücü Belgelerinin Yetkililerce İncelenmek Üzere Geçici Olarak Alınması Halleri"
+  },
+  {
+   "id": "7.5.8182/madde-92",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "92",
+   "title": "Yabancı Kişilerin Türkiye’de Tescilli Araçları Kullanma Yetkisi",
+   "path": [
+    "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
+    "BEŞİNCİ BÖLÜM: Sürücü Belgelerine Ait Diğer Hükümler"
+   ],
+   "footnotes": [],
+   "text": "503 82b528429816 Yabancı Kişilerin Türkiye’de Tescilli Araçları Kullanma Yetkisi\nMadde 92- Türkiy"
+  },
+  {
+   "id": "7.5.8182/madde-93",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "93",
+   "title": "Sürücü belgelerinin şekil ve içeriği",
+   "path": [
+    "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
+    "BEŞİNCİ BÖLÜM: Sürücü Belgelerine Ait Diğer Hükümler"
+   ],
+   "footnotes": [],
+   "text": "361 775370152a3c Sürücü belgelerinin şekil ve içeriği\nMadde 93- (Başlığı ile birlikte değişik:RG-"
+  },
+  {
+   "id": "7.5.8182/madde-94",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "94",
+   "title": "Karayollarında Trafiğin Akışı ve Karayolunun Kullanılması",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "BİRİNCİ BÖLÜM: Genel Kurallar"
+   ],
+   "footnotes": [],
+   "text": "2228 525d18787080 Karayollarında Trafiğin Akışı ve Karayolunun Kullanılması\nMadde 94- Karayolların"
+  },
+  {
+   "id": "7.5.8182/madde-95",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "95",
+   "title": "Trafik İşaretlerine Uyma",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "BİRİNCİ BÖLÜM: Genel Kurallar"
+   ],
+   "footnotes": [],
+   "text": "569 a76c2a30671d Trafik İşaretlerine Uyma\nMadde 95- Araç ve hayvan sürücüleri ile yayalar yolu ku"
+  },
+  {
+   "id": "7.5.8182/madde-96",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "96",
+   "title": "Trafiğin Yönetimi",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "BİRİNCİ BÖLÜM: Genel Kurallar"
+   ],
+   "footnotes": [],
+   "text": "1413 5bce58f26f8d Trafiğin Yönetimi\nMadde 96- Trafiğin yönetimine dair esas ve usuller aşağıda gös"
+  },
+  {
+   "id": "7.5.8182/madde-97",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "97",
+   "title": "Alkol, uyuşturucu veya uyarıcı maddeler etkisi altında araç sürme yasağı",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "İKİNCİ BÖLÜM: Uyuşturucu ve Keyif Verici Maddeler İle Alkollü İçkilerin Etkisiyle Araç Sürme Yasağı"
+   ],
+   "footnotes": [],
+   "text": "10394 5ffbb3e9173a Alkol, uyuşturucu veya uyarıcı maddeler etkisi altında araç sürme yasağı\nMadde 9"
+  },
+  {
+   "id": "7.5.8182/madde-98",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "98",
+   "title": "Araç Kullanma ve Dinlenme Sürelerine Uyma Mecburiyeti ve Denetleme Esasları",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "ÜÇÜNCÜ BÖLÜM: Araç Kullanma Sürelerine Uyma Mecburiyeti ve Denetleme Esasları"
+   ],
+   "footnotes": [],
+   "text": "5263 a21be46af41a Araç Kullanma ve Dinlenme Sürelerine Uyma Mecburiyeti ve Denetleme Esasları\nMadd"
+  },
+  {
+   "id": "7.5.8182/madde-99",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "99",
+   "title": "Takoğraf Cihazı ile Sürücü Çalışma Belgesi Bulundurma ve Kullanma Zorunluluğu",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "ÜÇÜNCÜ BÖLÜM: Araç Kullanma Sürelerine Uyma Mecburiyeti ve Denetleme Esasları"
+   ],
+   "footnotes": [],
+   "text": "3359 070e85437914 Takoğraf Cihazı ile Sürücü Çalışma Belgesi Bulundurma ve Kullanma Zorunluluğu\nMa"
+  },
+  {
+   "id": "7.5.8182/madde-100",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "100",
+   "title": "Hız sınırları",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "DÖRDÜNCÜ BÖLÜM: Hız Kuralları"
+   ],
+   "footnotes": [],
+   "text": "3528 56968b56463a Hız sınırları\nMADDE 100 – (Değişik:RG-1/9/2010-27689)\nKarayolları Trafik Kanunun"
+  },
+  {
+   "id": "7.5.8182/madde-101",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "101",
+   "title": "Hız Sınırlarına Uyma ve Hızın Gerekli Şartlara Uygunluğunu Sağlama",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "DÖRDÜNCÜ BÖLÜM: Hız Kuralları"
+   ],
+   "footnotes": [],
+   "text": "2767 175cc6337840 Hız Sınırlarına Uyma ve Hızın Gerekli Şartlara Uygunluğunu Sağlama\nMadde 101- Sü"
+  },
+  {
+   "id": "7.5.8182/madde-102",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "102",
+   "title": "Dönüşler (Doğrultu Değiştirme)",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "BEŞİNCİ BÖLÜM: Sürücülerin Uyacağı Diğer Kurallar"
+   ],
+   "footnotes": [],
+   "text": "2380 833abe54733b Dönüşler (Doğrultu Değiştirme)\nMadde 102- Aksine bir işaret yoksa dönüş yaparak "
+  },
+  {
+   "id": "7.5.8182/madde-103",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "103",
+   "title": "Geçme Kuralları",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "BEŞİNCİ BÖLÜM: Sürücülerin Uyacağı Diğer Kurallar"
+   ],
+   "footnotes": [],
+   "text": "1809 68ff12a76802 Geçme Kuralları\nMadde 103- Geçmede aşağıdaki kurallar uygulanır.\na) Sürücüler ön"
+  },
+  {
+   "id": "7.5.8182/madde-104",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "104",
+   "title": "Geçmenin Yasak Olduğu Yerler",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "BEŞİNCİ BÖLÜM: Sürücülerin Uyacağı Diğer Kurallar"
+   ],
+   "footnotes": [],
+   "text": "417 1f5a12db7a11 Geçmenin Yasak Olduğu Yerler\nMadde 104- Sürücülerin;\na) Geçmenin herhangi bir tr"
+  },
+  {
+   "id": "7.5.8182/madde-105",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "105",
+   "title": "Geçilen Araç Sürücüsünün Uyacağı Kurallar",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "BEŞİNCİ BÖLÜM: Sürücülerin Uyacağı Diğer Kurallar"
+   ],
+   "footnotes": [],
+   "text": "897 bfc6c1324c49 Geçilen Araç Sürücüsünün Uyacağı Kurallar\nMadde 105- Geçilen araç sürücüleri;\na)"
+  },
+  {
+   "id": "7.5.8182/madde-106",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "106",
+   "title": "Gelen Trafikle Karşılaşmada Geçiş Kolaylığı Sağlama",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "BEŞİNCİ BÖLÜM: Sürücülerin Uyacağı Diğer Kurallar"
+   ],
+   "footnotes": [],
+   "text": "1143 669d4f08e4e9 Gelen Trafikle Karşılaşmada Geçiş Kolaylığı Sağlama\nMadde 106- Araç Sürücüleri;\n"
+  },
+  {
+   "id": "7.5.8182/madde-107",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "107",
+   "title": "Araçlar Arasındaki Mesafe",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "BEŞİNCİ BÖLÜM: Sürücülerin Uyacağı Diğer Kurallar"
+   ],
+   "footnotes": [],
+   "text": "776 e860f72e2a70 Araçlar Arasındaki Mesafe\nMadde 107- Sürücüler, önlerinde giden araçları güvenli"
+  },
+  {
+   "id": "7.5.8182/madde-108",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "108",
+   "title": "Yavaş Sürme ve Yavaşlama",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "BEŞİNCİ BÖLÜM: Sürücülerin Uyacağı Diğer Kurallar"
+   ],
+   "footnotes": [],
+   "text": "432 c09d9459bfe0 Yavaş Sürme ve Yavaşlama\nMadde 108- Araç sürücülerinin;\na) Araçlarını zorunlu bi"
+  },
+  {
+   "id": "7.5.8182/madde-109",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "109",
+   "title": "Kavşaklarda Geçiş Hakkı",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "BEŞİNCİ BÖLÜM: Sürücülerin Uyacağı Diğer Kurallar"
+   ],
+   "footnotes": [],
+   "text": "2052 0bef2a4c3216 Kavşaklarda Geçiş Hakkı\nMadde 109- (Değişik: RG-02/11/2000-24218)\nKavşaklarda aş"
+  },
+  {
+   "id": "7.5.8182/madde-110",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "110",
+   "title": "İndirme, Bindirme ve Kapıların Açılması Kuralları",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "BEŞİNCİ BÖLÜM: Sürücülerin Uyacağı Diğer Kurallar"
+   ],
+   "footnotes": [],
+   "text": "643 7f7ce831acf5 İndirme, Bindirme ve Kapıların Açılması Kuralları\nMadde 110- Aksine bir işaret b"
+  },
+  {
+   "id": "7.5.8182/madde-111",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "111",
+   "title": "Durma",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "ALTINCI BÖLÜM: Durma, Duraklama ve Parketme Kuralları"
+   ],
+   "footnotes": [],
+   "text": "272 7e425c93b948 Durma\nMadde 111- Araçların;\nGörevli kişilerce, verilen dur emrinde, sesli, işare"
+  },
+  {
+   "id": "7.5.8182/madde-112",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "112",
+   "title": "Duraklama",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "ALTINCI BÖLÜM: Durma, Duraklama ve Parketme Kuralları"
+   ],
+   "footnotes": [],
+   "text": "293 bcca17797dd3 Duraklama\nMadde 112- Durma halleri dışında yolcu indirip bindirmek, yük yüklemek"
+  },
+  {
+   "id": "7.5.8182/madde-113",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "113",
+   "title": "Duraklamanın Yasak Olduğu Yerler",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "ALTINCI BÖLÜM: Durma, Duraklama ve Parketme Kuralları"
+   ],
+   "footnotes": [],
+   "text": "907 0b843c5c6125 Duraklamanın Yasak Olduğu Yerler\nMadde 113- Taşıt yolu üzerinde;\na) Duraklamanın"
+  },
+  {
+   "id": "7.5.8182/madde-114",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "114",
+   "title": "Parketme",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "ALTINCI BÖLÜM: Durma, Duraklama ve Parketme Kuralları"
+   ],
+   "footnotes": [],
+   "text": "223 bc7e1d9d6153 Parketme\nMadde 114- Parketme araçların durma ve duraklama halleri dışında, genel"
+  },
+  {
+   "id": "7.5.8182/madde-115",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "115",
+   "title": "Parketmenin Yasak Olduğu Yer ve Haller",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "ALTINCI BÖLÜM: Durma, Duraklama ve Parketme Kuralları"
+   ],
+   "footnotes": [],
+   "text": "2327 1cddc755c1a6 Parketmenin Yasak Olduğu Yer ve Haller\nMadde 115- Araçların, aşağıda gösterilen "
+  },
+  {
+   "id": "7.5.8182/madde-116",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "116",
+   "title": "Yerleşim Birimleri Dışında, Arızi Hallerde Durma ve Parketmede Alınacak Tedbirler",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "ALTINCI BÖLÜM: Durma, Duraklama ve Parketme Kuralları"
+   ],
+   "footnotes": [],
+   "text": "694 84957fbc000a Yerleşim Birimleri Dışında, Arızi Hallerde Durma ve Parketmede Alınacak Tedbirle"
+  },
+  {
+   "id": "7.5.8182/madde-117",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "117",
+   "title": "Duraklamada Alınacak Önlemler",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "ALTINCI BÖLÜM: Durma, Duraklama ve Parketme Kuralları"
+   ],
+   "footnotes": [],
+   "text": "665 d0243310cd1e Duraklamada Alınacak Önlemler\nMadde 117- Duraklamalarda;\na) Duraklama için en uy"
+  },
+  {
+   "id": "7.5.8182/madde-118",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "118",
+   "title": "Parketmede Alınacak Tedbirler",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "ALTINCI BÖLÜM: Durma, Duraklama ve Parketme Kuralları"
+   ],
+   "footnotes": [],
+   "text": "543 5acc20b30060 Parketmede Alınacak Tedbirler\nMadde 118- Araçların parkedilmesinde aşağıdaki esa"
+  },
+  {
+   "id": "7.5.8182/madde-119",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "119",
+   "title": "Parketme Yasaklarına Uymayan Araçlardan Hangilerinin Kaldırılacağı ve Kaldırmaya Yetkililer",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "ALTINCI BÖLÜM: Durma, Duraklama ve Parketme Kuralları"
+   ],
+   "footnotes": [],
+   "text": "1864 0105c2fb18b5 Parketme Yasaklarına Uymayan Araçlardan Hangilerinin Kaldırılacağı ve Kaldırmaya"
+  },
+  {
+   "id": "7.5.8182/madde-120",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "120",
+   "title": "Araçların Kaldırılması Esas ve Usulleri",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "ALTINCI BÖLÜM: Durma, Duraklama ve Parketme Kuralları"
+   ],
+   "footnotes": [],
+   "text": "245 4a6199611cbf Araçların Kaldırılması Esas ve Usulleri\nMadde 120- Yasak yerlere parkedilmiş ara"
+  },
+  {
+   "id": "7.5.8182/madde-121",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "121",
+   "title": "Araçları Kaldıran ve Çekenler ile Araç Sahiplerinin Sorumluluğu",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "ALTINCI BÖLÜM: Durma, Duraklama ve Parketme Kuralları"
+   ],
+   "footnotes": [],
+   "text": "1484 90f2866d58e8 Araçları Kaldıran ve Çekenler ile Araç Sahiplerinin Sorumluluğu\nMadde 121- Araçl"
+  },
+  {
+   "id": "7.5.8182/madde-122",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "122",
+   "title": "Araçların çekilmesi, kurtarılması ve götürülmesi ile çekilen, trafikten men edilen ve muhafaza altına alınan araçların bırakılacağı otoparkların belirlenmesi ve bu işlemlere dair masrafların tespiti",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "ALTINCI BÖLÜM: Durma, Duraklama ve Parketme Kuralları"
+   ],
+   "footnotes": [],
+   "text": "3650 0ee944d96c19 Araçların çekilmesi, kurtarılması ve götürülmesi ile çekilen, trafikten men edil"
+  },
+  {
+   "id": "7.5.8182/madde-123",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "123",
+   "title": "Yasak Yerlerde ve Hallerde Parkedilmiş Araçların Tescil Plakalarının Sökülemeyeceği",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "ALTINCI BÖLÜM: Durma, Duraklama ve Parketme Kuralları"
+   ],
+   "footnotes": [],
+   "text": "322 ce71f15530dc Yasak Yerlerde ve Hallerde Parkedilmiş Araçların Tescil Plakalarının Sökülemeyec"
+  },
+  {
+   "id": "7.5.8182/madde-124",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "124",
+   "title": "Yerleşim Birimleri İçindeki Karayollarında Parkedemiyecek Araçlar",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "ALTINCI BÖLÜM: Durma, Duraklama ve Parketme Kuralları"
+   ],
+   "footnotes": [],
+   "text": "538 d0e0ea171227 Yerleşim Birimleri İçindeki Karayollarında Parkedemiyecek Araçlar\nMadde 124 - Bi"
+  },
+  {
+   "id": "7.5.8182/madde-125",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "125",
+   "title": "Araçların trafikten men edilmesi veya muhafaza altına alınması ile sürücülerin araç sürmekten men edilmesi",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "ALTINCI BÖLÜM: Durma, Duraklama ve Parketme Kuralları"
+   ],
+   "footnotes": [],
+   "text": "12394 86fbf74d0eaf Araçların trafikten men edilmesi veya muhafaza altına alınması ile sürücülerin a"
+  },
+  {
+   "id": "7.5.8182/madde-126",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "126",
+   "title": "Araçların Işıklandırılması",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "YEDİNCİ BÖLÜM: Araçların Işıklandırılması ve Kullanılması Esasları"
+   ],
+   "footnotes": [],
+   "text": "553 357f48600a18 Araçların Işıklandırılması\nMadde 126- Karayollarında trafiğe çıkan bütün araçlar"
+  },
+  {
+   "id": "7.5.8182/madde-127",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "127",
+   "title": "Araç Işıklarının Kullanılması",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "YEDİNCİ BÖLÜM: Araçların Işıklandırılması ve Kullanılması Esasları"
+   ],
+   "footnotes": [],
+   "text": "2265 0ed027f7a785 Araç Işıklarının Kullanılması\nMadde 127- Araçların sürülmesi sırasında ışıkların"
+  },
+  {
+   "id": "7.5.8182/madde-128",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "128",
+   "title": "Araçların Boyutları ve Ağırlıkları",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "SEKİZİNCİ BÖLÜM: Araçların Boyutları, Ölçü ve Ağırlıkları İle Yüklenmesi Esasları"
+   ],
+   "footnotes": [],
+   "text": "9479 0c09c2ac2bd0 Araçların Boyutları ve Ağırlıkları\nMadde 128-(Değişik:RG-17/4/2015-29329)\nKarayo"
+  },
+  {
+   "id": "7.5.8182/madde-129",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "129",
+   "title": "Karayollarında Trafiğe Çıkarılacak Yüklü ve Yüksüz Araçlarda Uyulacak Ölçü ve Boyutlar",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "SEKİZİNCİ BÖLÜM: Araçların Boyutları, Ölçü ve Ağırlıkları İle Yüklenmesi Esasları"
+   ],
+   "footnotes": [],
+   "text": "501 0fffc708a606 Karayollarında Trafiğe Çıkarılacak Yüklü ve Yüksüz Araçlarda Uyulacak Ölçü ve Bo"
+  },
+  {
+   "id": "7.5.8182/madde-130",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "130",
+   "title": "Kamyon, Kamyonet ve Römorklarla Yolcu Taşınabilmesi Esasları",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "SEKİZİNCİ BÖLÜM: Araçların Boyutları, Ölçü ve Ağırlıkları İle Yüklenmesi Esasları"
+   ],
+   "footnotes": [],
+   "text": "1225 729890aa1d5a Kamyon, Kamyonet ve Römorklarla Yolcu Taşınabilmesi Esasları\nMadde 130- Kamyon, "
+  },
+  {
+   "id": "7.5.8182/madde-131",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "131",
+   "title": "Lastik Tekerlekli Tarım Traktörlerinin Karayolunu Kullanmaları ve Yük ve İnsan Taşıması Esasları",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "SEKİZİNCİ BÖLÜM: Araçların Boyutları, Ölçü ve Ağırlıkları İle Yüklenmesi Esasları"
+   ],
+   "footnotes": [],
+   "text": "1134 3f3b62dc2097 Lastik Tekerlekli Tarım Traktörlerinin Karayolunu Kullanmaları ve Yük ve İnsan T"
+  },
+  {
+   "id": "7.5.8182/madde-132",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "132",
+   "title": "Tehlikeli Maddelerin Taşınması",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "SEKİZİNCİ BÖLÜM: Araçların Boyutları, Ölçü ve Ağırlıkları İle Yüklenmesi Esasları"
+   ],
+   "footnotes": [],
+   "text": "4418 b0ba6fd83171 Tehlikeli Maddelerin Taşınması\nMadde 132- Bu Yönetmeliğe göre, fiziksel ve kimya"
+  },
+  {
+   "id": "7.5.8182/madde-133",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "133",
+   "title": "Çeken ve Çekilen Araçlar",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "SEKİZİNCİ BÖLÜM: Araçların Boyutları, Ölçü ve Ağırlıkları İle Yüklenmesi Esasları"
+   ],
+   "footnotes": [],
+   "text": "1581 4614da31922d Çeken ve Çekilen Araçlar\nMadde 133- Herhangi bir nedenle çekilerek götürülmesi g"
+  },
+  {
+   "id": "7.5.8182/madde-134",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "134",
+   "title": "Araçların Yüklenmesi Kuralları",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "SEKİZİNCİ BÖLÜM: Araçların Boyutları, Ölçü ve Ağırlıkları İle Yüklenmesi Esasları"
+   ],
+   "footnotes": [],
+   "text": "69 832f7a0d9f97 Araçların Yüklenmesi Kuralları\nMADDE 134 – (Mülga:RG-19/2/2014-28918)"
+  },
+  {
+   "id": "7.5.8182/madde-135",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "135",
+   "title": "Karayolunda Bozulup Kalan Araçlar",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "SEKİZİNCİ BÖLÜM: Araçların Boyutları, Ölçü ve Ağırlıkları İle Yüklenmesi Esasları"
+   ],
+   "footnotes": [],
+   "text": "1668 e1f567bab7fa Karayolunda Bozulup Kalan Araçlar\nMadde 135- Herhangi bir arıza veya trafik kaza"
+  },
+  {
+   "id": "7.5.8182/madde-136",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "136",
+   "title": "Bisiklet, Motorlu bisiklet, Motosiklet ve Sürücüleri ile İlgili Kurallar",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "SEKİZİNCİ BÖLÜM: Araçların Boyutları, Ölçü ve Ağırlıkları İle Yüklenmesi Esasları"
+   ],
+   "footnotes": [],
+   "text": "1761 31d976b58fcb Bisiklet, Motorlu bisiklet, Motosiklet ve Sürücüleri ile İlgili Kurallar\nMadde 1"
+  },
+  {
+   "id": "7.5.8182/madde-137",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "137",
+   "title": "Araçların Manevralarına Dair Kurallar",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "SEKİZİNCİ BÖLÜM: Araçların Boyutları, Ölçü ve Ağırlıkları İle Yüklenmesi Esasları"
+   ],
+   "footnotes": [],
+   "text": "3032 457a12321b54 Araçların Manevralarına Dair Kurallar\nMadde 137- Araç sürücülerinin; parketmiş a"
+  },
+  {
+   "id": "7.5.8182/madde-138",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "138",
+   "title": "Yayalar",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "DOKUZUNCU BÖLÜM: Yayalar-Hayvanla Çekilen veya Elle Sürülen Araçlar-Hayvan Sürücüleri ve Yarışlar Hakkında Kurallar"
+   ],
+   "footnotes": [],
+   "text": "3538 136c9c4a0ad4 Yayalar\nMadde 138- Yayaların uyacakları kurallar aşağıda belirtilmiştir.\na) Yaya"
+  },
+  {
+   "id": "7.5.8182/madde-139",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "139",
+   "title": "Hayvanla Çekilen ve Elle Sürülen Araçları Sürenler ile Hayvan Sürücüleri",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "DOKUZUNCU BÖLÜM: Yayalar-Hayvanla Çekilen veya Elle Sürülen Araçlar-Hayvan Sürücüleri ve Yarışlar Hakkında Kurallar"
+   ],
+   "footnotes": [],
+   "text": "1491 2ed87c62c299 Hayvanla Çekilen ve Elle Sürülen Araçları Sürenler ile Hayvan Sürücüleri\nMadde 1"
+  },
+  {
+   "id": "7.5.8182/madde-140",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "140",
+   "title": "Yarış ve Koşular",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "DOKUZUNCU BÖLÜM: Yayalar-Hayvanla Çekilen veya Elle Sürülen Araçlar-Hayvan Sürücüleri ve Yarışlar Hakkında Kurallar"
+   ],
+   "footnotes": [],
+   "text": "952 41374c661ed0 Yarış ve Koşular\nMadde 140- Karayollarında yapılacak yarış ve koşularda trafik g"
+  },
+  {
+   "id": "7.5.8182/madde-141",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "141",
+   "title": "Geçiş Üstünlüğüne Sahip Araçlar",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "ONUNCU BÖLÜM: Çeşitli Kurallar"
+   ],
+   "footnotes": [],
+   "text": "68 ec5a997445ac Geçiş Üstünlüğüne Sahip Araçlar\nMadde 141- (Mülga:RG-2/2/2021-31383)"
+  },
+  {
+   "id": "7.5.8182/madde-142",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "142",
+   "title": "Geçiş Üstünlüğü Bulunan Araçların İşaretini Alan Araç Sürücülerinin Uyacağı Kurallar",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "ONUNCU BÖLÜM: Çeşitli Kurallar"
+   ],
+   "footnotes": [],
+   "text": "634 9a3f242d9f5f Geçiş Üstünlüğü Bulunan Araçların İşaretini Alan Araç Sürücülerinin Uyacağı Kura"
+  },
+  {
+   "id": "7.5.8182/madde-143",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "143",
+   "title": "Gördükleri Hizmet Bakımından Özel Hükümler Uygulanacak Araçlar",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "ONUNCU BÖLÜM: Çeşitli Kurallar"
+   ],
+   "footnotes": [],
+   "text": "772 b37ef7f16b1d Gördükleri Hizmet Bakımından Özel Hükümler Uygulanacak Araçlar\nMadde 143- Karayo"
+  },
+  {
+   "id": "7.5.8182/madde-144",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "144",
+   "title": "Ses, Müzik, Görüntü ve Haberleşme Cihazları",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "ONUNCU BÖLÜM: Çeşitli Kurallar"
+   ],
+   "footnotes": [],
+   "text": "2434 4e8362acdaee Ses, Müzik, Görüntü ve Haberleşme Cihazları\nMadde 144- Araçlarda ses, müzik, gör"
+  },
+  {
+   "id": "7.5.8182/madde-145",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "145",
+   "title": "Tedbirsiz ve Saygısız Araç Sürme",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "ONUNCU BÖLÜM: Çeşitli Kurallar"
+   ],
+   "footnotes": [],
+   "text": "875 14dfe2f06b17 Tedbirsiz ve Saygısız Araç Sürme\nMadde 145- Karayollarında, kamunun rahat ve huz"
+  },
+  {
+   "id": "7.5.8182/madde-146",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "146",
+   "title": "Yaya ve Okul Geçitleri",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "ONUNCU BÖLÜM: Çeşitli Kurallar"
+   ],
+   "footnotes": [],
+   "text": "444 70e7572ac835 Yaya ve Okul Geçitleri\nMadde 146- Yaya ve okul geçitlerinde aşağıdaki kurallar u"
+  },
+  {
+   "id": "7.5.8182/madde-147",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "147",
+   "title": "Okul Taşıtları",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "ONUNCU BÖLÜM: Çeşitli Kurallar"
+   ],
+   "footnotes": [],
+   "text": "1165 b932b24d5dc3 Okul Taşıtları\nMadde 147- Okul Taşıtlarının DUR ışıklı işaretinin kullanılması v"
+  },
+  {
+   "id": "7.5.8182/madde-148",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "148",
+   "title": "Demiryolu Geçitleri",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "ONUNCU BÖLÜM: Çeşitli Kurallar"
+   ],
+   "footnotes": [],
+   "text": "595 07f5ef828f61 Demiryolu Geçitleri\nMadde 148- Demiryolu geçitlerinde aşağıdaki kurallar uygulan"
+  },
+  {
+   "id": "7.5.8182/madde-149",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "149",
+   "title": "Çocuk, (Değişik ibare:RG-17/4/2015-29329) Hasta ve Engelli Taşıtları, Gözleri Görmeyen Yayalar, Yürüyüş Kolları",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "ONUNCU BÖLÜM: Çeşitli Kurallar"
+   ],
+   "footnotes": [],
+   "text": "704 abd41cbfe6b7 Çocuk, (Değişik ibare:RG-17/4/2015-29329) Hasta ve Engelli Taşıtları, Gözleri Gö"
+  },
+  {
+   "id": "7.5.8182/madde-150",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "150",
+   "title": "Sürücülerin ve Yolcuların Koruyucu Tertibat Kullanma Mecburiyeti",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "ONUNCU BÖLÜM: Çeşitli Kurallar"
+   ],
+   "footnotes": [],
+   "text": "6149 148cb22c17df Sürücülerin ve Yolcuların Koruyucu Tertibat Kullanma Mecburiyeti\nMadde 150 – (De"
+  },
+  {
+   "id": "7.5.8182/madde-151",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "151",
+   "title": "Karayolu Üzeri Park Yerlerinden Ücret Almaya Yetkililer",
+   "path": [
+    "ALTINCI KISIM: Trafik Kuralları",
+    "ONUNCU BÖLÜM: Çeşitli Kurallar"
+   ],
+   "footnotes": [],
+   "text": "1420 a3dd0c84c468 Karayolu Üzeri Park Yerlerinden Ücret Almaya Yetkililer\nMadde 151- Karayolu üzer"
+  },
+  {
+   "id": "7.5.8182/madde-152",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "152",
+   "title": "Trafik Kazalarına karışanlar",
+   "path": [
+    "YEDİNCİ KISIM: Trafik Kazaları"
+   ],
+   "footnotes": [],
+   "text": "2971 68ed40abc1a9 Trafik Kazalarına karışanlar\nMADDE 152- (Değişik:RG-21/3/2012-28240)\nBir trafik "
+  },
+  {
+   "id": "7.5.8182/madde-153",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "153",
+   "title": "Trafik Kazalarında Yükümlülük",
+   "path": [
+    "YEDİNCİ KISIM: Trafik Kazaları"
+   ],
+   "footnotes": [],
+   "text": "896 619002799648 Trafik Kazalarında Yükümlülük\nMadde 153- Karayollarında meydana gelen trafik kaz"
+  },
+  {
+   "id": "7.5.8182/madde-154",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "154",
+   "title": "Trafik Kazalarına El Konulması",
+   "path": [
+    "YEDİNCİ KISIM: Trafik Kazaları"
+   ],
+   "footnotes": [],
+   "text": "1171 bb20d97e247d Trafik Kazalarına El Konulması\nMadde 154- Trafik kazalarına el konulmasında aşağ"
+  },
+  {
+   "id": "7.5.8182/madde-155",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "155",
+   "title": "Trafik Kazalarına El Koyanların Görev ve Yetkileri",
+   "path": [
+    "YEDİNCİ KISIM: Trafik Kazaları"
+   ],
+   "footnotes": [],
+   "text": "1308 673ecf3e2d1d Trafik Kazalarına El Koyanların Görev ve Yetkileri\nMadde 155- Trafik kazalarına "
+  },
+  {
+   "id": "7.5.8182/madde-156",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "156",
+   "title": "Trafik Kazalarına İlişkin İşlemler",
+   "path": [
+    "YEDİNCİ KISIM: Trafik Kazaları"
+   ],
+   "footnotes": [],
+   "text": "3352 d19bbdc26f46 Trafik Kazalarına İlişkin İşlemler\nMADDE 156 – (Değişik:RG-21/3/2012-28240)\nTraf"
+  },
+  {
+   "id": "7.5.8182/madde-157",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "157",
+   "title": "Trafik Kazalarında Asli Kusur Sayılan Haller ve Sürücü Kusurlarının Tespiti",
+   "path": [
+    "YEDİNCİ KISIM: Trafik Kazaları"
+   ],
+   "footnotes": [],
+   "text": "2150 e72973206e5c Trafik Kazalarında Asli Kusur Sayılan Haller ve Sürücü Kusurlarının Tespiti\nMADD"
+  },
+  {
+   "id": "7.5.8182/madde-158",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "158",
+   "title": "Kaza İnceleme (Tahkik) Görevlileri ve Bilirkişiler",
+   "path": [
+    "YEDİNCİ KISIM: Trafik Kazaları"
+   ],
+   "footnotes": [],
+   "text": "743 6235fcc77bf4 Kaza İnceleme (Tahkik) Görevlileri ve Bilirkişiler\nMadde 158- Adli mevzuat hüküm"
+  },
+  {
+   "id": "7.5.8182/madde-159",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "159",
+   "title": "İşleten ve Araç İşleticisinin Bağlı Olduğu Teşebbüs Sahibinin Hukuki Sorumluluğu ve Sigorta",
+   "path": [
+    "SEKİZİNCİ KISIM: Hukuki Sorumluluk ve Sigorta"
+   ],
+   "footnotes": [],
+   "text": "727 36af1dced35e İşleten ve Araç İşleticisinin Bağlı Olduğu Teşebbüs Sahibinin Hukuki Sorumluluğu"
+  },
+  {
+   "id": "7.5.8182/madde-160",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "160",
+   "title": "Trafik kural ihlallerine istinaden verilen idari yaptırımlara itiraz ve bu davalara bakacak mahkemeler",
+   "path": [
+    "DOKUZUNCU KISIM: Adli Kovuşturma ve Cezaların Uygulanması",
+    "BİRİNCİ BÖLÜM: Adli Kovuşturma"
+   ],
+   "footnotes": [],
+   "text": "973 f2e516ad2b56 Trafik kural ihlallerine istinaden verilen idari yaptırımlara itiraz ve bu daval"
+  },
+  {
+   "id": "7.5.8182/madde-161",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "161",
+   "title": "Trafik idari para cezası karar tutanağı ve mülki amire sevk tutanağı düzenlenmesi",
+   "path": [
+    "DOKUZUNCU KISIM: Adli Kovuşturma ve Cezaların Uygulanması",
+    "İKİNCİ BÖLÜM: Cezaların Uygulanması"
+   ],
+   "footnotes": [],
+   "text": "1805 8a2f49147406 Trafik idari para cezası karar tutanağı ve mülki amire sevk tutanağı düzenlenmes"
+  },
+  {
+   "id": "7.5.8182/madde-162",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "162",
+   "title": "Tutanak Düzenleyenlerin Yükümlülüğü",
+   "path": [
+    "DOKUZUNCU KISIM: Adli Kovuşturma ve Cezaların Uygulanması",
+    "İKİNCİ BÖLÜM: Cezaların Uygulanması"
+   ],
+   "footnotes": [],
+   "text": "1388 fd220122e6e1 Tutanak Düzenleyenlerin Yükümlülüğü\nMadde 162- (Değişik:RG-17/4/2015-29329)\nTuta"
+  },
+  {
+   "id": "7.5.8182/madde-163",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "163",
+   "title": "Diplomatik Muafiyeti Olanlar Hakkında Suç veya Ceza Tutanağı Düzenlemesi",
+   "path": [
+    "DOKUZUNCU KISIM: Adli Kovuşturma ve Cezaların Uygulanması",
+    "İKİNCİ BÖLÜM: Cezaların Uygulanması"
+   ],
+   "footnotes": [],
+   "text": "434 bf061e00e774 Diplomatik Muafiyeti Olanlar Hakkında Suç veya Ceza Tutanağı Düzenlemesi\nMadde 1"
+  },
+  {
+   "id": "7.5.8182/madde-164",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "164",
+   "title": "Para Cezalarının Ödeme Şekli",
+   "path": [
+    "DOKUZUNCU KISIM: Adli Kovuşturma ve Cezaların Uygulanması",
+    "İKİNCİ BÖLÜM: Cezaların Uygulanması"
+   ],
+   "footnotes": [],
+   "text": "748 717587fe6431 Para Cezalarının Ödeme Şekli\nMadde 164- (Mülga fıkra:RG-17/4/2015-29329)\n(Değişi"
+  },
+  {
+   "id": "7.5.8182/madde-165",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "165",
+   "title": "Para Cezalarının Ödeme Süresi",
+   "path": [
+    "DOKUZUNCU KISIM: Adli Kovuşturma ve Cezaların Uygulanması",
+    "İKİNCİ BÖLÜM: Cezaların Uygulanması"
+   ],
+   "footnotes": [],
+   "text": "1062 b0454010e00d Para Cezalarının Ödeme Süresi\nMADDE 165 – (Değişik: RG-18/05/2007-26526)\n(Değişi"
+  },
+  {
+   "id": "7.5.8182/madde-166",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "166",
+   "title": "Tescil Plakalarına Göre Tutanak Düzenlenmesi",
+   "path": [
+    "DOKUZUNCU KISIM: Adli Kovuşturma ve Cezaların Uygulanması",
+    "İKİNCİ BÖLÜM: Cezaların Uygulanması"
+   ],
+   "footnotes": [],
+   "text": "1538 3bd1f94372b4 Tescil Plakalarına Göre Tutanak Düzenlenmesi\nMadde 166- 2918 sayılı Karayolları "
+  },
+  {
+   "id": "7.5.8182/madde-167",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "167",
+   "title": "Ceza Puanı Uygulaması ve Sürücü Belgelerinin Geçici Olarak Geri Alınması (Değişik başlık: RG-02/11/2000-24218)",
+   "path": [
+    "DOKUZUNCU KISIM: Adli Kovuşturma ve Cezaların Uygulanması",
+    "İKİNCİ BÖLÜM: Cezaların Uygulanması"
+   ],
+   "footnotes": [],
+   "text": "2553 9a01b4fe83c5 Ceza Puanı Uygulaması ve Sürücü Belgelerinin Geçici Olarak Geri Alınması (Değişi"
+  },
+  {
+   "id": "7.5.8182/madde-168",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "168",
+   "title": "Sürücü Belgesi Alındıktan Sonra Çeşitli Suçlardan Mahkum Olanların Sürücü Belgelerinin Geri Alınması Esasları",
+   "path": [
+    "DOKUZUNCU KISIM: Adli Kovuşturma ve Cezaların Uygulanması",
+    "İKİNCİ BÖLÜM: Cezaların Uygulanması"
+   ],
+   "footnotes": [],
+   "text": "1579 5d646295779a Sürücü Belgesi Alındıktan Sonra Çeşitli Suçlardan Mahkum Olanların Sürücü Belgel"
+  },
+  {
+   "id": "7.5.8182/madde-169",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "169",
+   "title": "Trafik Eğitimi ve Denetiminde Genel Esaslar",
+   "path": [
+    "ONUNCU KISIM: Trafik Eğitimi-Sürücü Kursları-Çocuk Trafik Eğitim Parkları",
+    "BİRİNCİ BÖLÜM: Trafik Eğitimi ve Denetimi"
+   ],
+   "footnotes": [],
+   "text": "344 c0c5a3e13155 Trafik Eğitimi ve Denetiminde Genel Esaslar\nMadde 169- Öğretim kurumları dışında"
+  },
+  {
+   "id": "7.5.8182/madde-170",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "170",
+   "title": "Karayolu Trafik Günü ve Haftası",
+   "path": [
+    "ONUNCU KISIM: Trafik Eğitimi-Sürücü Kursları-Çocuk Trafik Eğitim Parkları",
+    "BİRİNCİ BÖLÜM: Trafik Eğitimi ve Denetimi"
+   ],
+   "footnotes": [],
+   "text": "410 e5834735309a Karayolu Trafik Günü ve Haftası\nMadde 170- Trafik düzeni ve güvenliği bakımından"
+  },
+  {
+   "id": "7.5.8182/madde-171",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "171",
+   "title": "Sürücü Kursları",
+   "path": [
+    "ONUNCU KISIM: Trafik Eğitimi-Sürücü Kursları-Çocuk Trafik Eğitim Parkları",
+    "İKİNCİ BÖLÜM: Sürücü Kursları ve Çocuk Trafik Eğitim Parkları"
+   ],
+   "footnotes": [],
+   "text": "277 8bd50cecbe73 Sürücü Kursları\nMadde 171- Motorlu taşıt sürücüsü yetiştirmek, yetişmiş olanlara"
+  },
+  {
+   "id": "7.5.8182/madde-172",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "172",
+   "title": "Çocuk Trafik Eğitim Parkları",
+   "path": [
+    "ONUNCU KISIM: Trafik Eğitimi-Sürücü Kursları-Çocuk Trafik Eğitim Parkları",
+    "İKİNCİ BÖLÜM: Sürücü Kursları ve Çocuk Trafik Eğitim Parkları"
+   ],
+   "footnotes": [],
+   "text": "420 a4c0cd5e0fec Çocuk Trafik Eğitim Parkları\nMadde 172- Okul öncesi çocuklara ve ilköğretim öğre"
+  },
+  {
+   "id": "7.5.8182/madde-173",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "173",
+   "title": "Olağanüstü Hallerde ve Savaşta Karayolu Trafiğinin Düzenlenmesi ve Denetimi",
+   "path": [
+    "ONBİRİNCİ KISIM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1185 a16b9df4b8ca Olağanüstü Hallerde ve Savaşta Karayolu Trafiğinin Düzenlenmesi ve Denetimi\nMadd"
+  },
+  {
+   "id": "7.5.8182/madde-174",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "174",
+   "title": "Terkedilen, Hasara Uğrayan veya Uzun Süre Parkedilen Araçlar",
+   "path": [
+    "ONBİRİNCİ KISIM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1517 dccf486a9b98 Terkedilen, Hasara Uğrayan veya Uzun Süre Parkedilen Araçlar\nMadde 174 – (Değişi"
+  },
+  {
+   "id": "7.5.8182/madde-175",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "175",
+   "title": "Trafik Hizmetleri Geliştirme Fonu",
+   "path": [
+    "ONBİRİNCİ KISIM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "73 70e787ba86ad Trafik Hizmetleri Geliştirme Fonu\nMadde 175- (Mülga: RG-18/05/2007-26526)"
+  },
+  {
+   "id": "7.5.8182/madde-176",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "176",
+   "title": "Basılı Kağıt ve Tescil Plakalarının Basım ve Dağıtımı",
+   "path": [
+    "ONBİRİNCİ KISIM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "2238 7e2391b781b8 Basılı Kağıt ve Tescil Plakalarının Basım ve Dağıtımı\nMadde 176- Karayolları Tra"
+  },
+  {
+   "id": "7.5.8182/madde-177",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "177",
+   "title": "Araçların Trafiğe Çıkarılmalarında Kısıtlama ve Yasaklamalar",
+   "path": [
+    "ONBİRİNCİ KISIM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "843 9600dd89f682 Araçların Trafiğe Çıkarılmalarında Kısıtlama ve Yasaklamalar\nMadde 177- Trafiğin"
+  },
+  {
+   "id": "7.5.8182/madde-178",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "178",
+   "title": "Okul Geçidi Görevlisi",
+   "path": [
+    "ONBİRİNCİ KISIM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "6980 a62e13205709 Okul Geçidi Görevlisi\nMADDE 178 – (Değişik:RG-21/3/2012-28240)\nİlk ve orta derec"
+  },
+  {
+   "id": "7.5.8182/madde-179",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "179",
+   "title": "",
+   "path": [
+    "Ekler"
+   ],
+   "footnotes": [],
+   "text": "69 c9f5f37e7d1f Madde 179- Bu Yönetmelik ekinde yer alan ekler; Yönetmeliğe dahildir."
+  },
+  {
+   "id": "7.5.8182/madde-180",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "180",
+   "title": "Kaldırılan Hükümler",
+   "path": [
+    "Ekler"
+   ],
+   "footnotes": [],
+   "text": "236 b7d594c892ca Kaldırılan Hükümler\nMadde 180- (Değişik ibare:RG-25/5/2012-28303) 16/6/1985 tari"
+  },
+  {
+   "id": "7.5.8182/ek-madde-1",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "1",
+   "title": "",
+   "path": [
+    "Ekler"
+   ],
+   "footnotes": [],
+   "text": "287 63526d406aef Ek Madde 1-(Ek: RG-11/04/2003-25076)\nAvrupa Birliği mevzuatına uyum sürecinde, ü"
+  },
+  {
+   "id": "7.5.8182/ek-madde-2",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "2",
+   "title": "Belediyelerce kurulan elektronik sistemlerin Emniyet Genel Müdürlüğünce kullanılması",
+   "path": [
+    "Ekler"
+   ],
+   "footnotes": [],
+   "text": "1057 a57875af2efb Belediyelerce kurulan elektronik sistemlerin Emniyet Genel Müdürlüğünce kullanıl"
+  },
+  {
+   "id": "7.5.8182/ek-madde-3",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "3",
+   "title": "Aday sürücülük",
+   "path": [
+    "Ekler"
+   ],
+   "footnotes": [],
+   "text": "1529 a43dcdd1368e Aday sürücülük\nEk Madde 3 ‒ (Ek:RG-17/4/2015-29329) (11)\nBu maddenin yürürlüğe g"
+  },
+  {
+   "id": "7.5.8182/ek-madde-4",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "4",
+   "title": "",
+   "path": [
+    "Ekler"
+   ],
+   "footnotes": [],
+   "text": "1412 0f61658fe3a1 Ek Madde 4- (Ek:RG-29/11/2024-32737)\n1 sayılı Cetvelin C) Hususiyetlerine Göre A"
+  },
+  {
+   "id": "7.5.8182/gecici-madde-1",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "1",
+   "title": "",
+   "path": [
+    "Ekler",
+    "Geçici Maddeler"
+   ],
+   "footnotes": [],
+   "text": "42 eff6e9102fdc GEÇİCİ MADDE 1- (Mülga:RG-4/11/2025-33067)"
+  },
+  {
+   "id": "7.5.8182/gecici-madde-2",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "2",
+   "title": "",
+   "path": [
+    "Ekler",
+    "Geçici Maddeler"
+   ],
+   "footnotes": [],
+   "text": "42 c5c14824abc2 GEÇİCİ MADDE 2- (Mülga:RG-4/11/2025-33067)"
+  },
+  {
+   "id": "7.5.8182/gecici-madde-3",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "3",
+   "title": "",
+   "path": [
+    "Ekler",
+    "Geçici Maddeler"
+   ],
+   "footnotes": [],
+   "text": "342 e8f68fd1972e GEÇİCİ MADDE 3- 2918 sayılı Karayolları Trafik Kanununun 41 inci maddesinin 4199"
+  },
+  {
+   "id": "7.5.8182/gecici-madde-4",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "4",
+   "title": "",
+   "path": [
+    "Ekler",
+    "Geçici Maddeler"
+   ],
+   "footnotes": [],
+   "text": "292 f44047b479e6 GEÇİCİ MADDE 4 – (Ek: RG-18/05/2007-26526) (Değişik:RG-9/6/2008-26901)\nBu Yönetm"
+  },
+  {
+   "id": "7.5.8182/gecici-madde-5",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "5",
+   "title": "",
+   "path": [
+    "Ekler",
+    "Geçici Maddeler"
+   ],
+   "footnotes": [],
+   "text": "68 a475aa29806f GEÇİCİ MADDE 5 – (Ek: RG-25/1/2008-26767) (Mülga:RG-4/11/2025-33067)"
+  },
+  {
+   "id": "7.5.8182/gecici-madde-6",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "6",
+   "title": "(Değişik ibare:RG-17/4/2015-29329) Engelli işaretinin plakalar üzerinden kaldırılması",
+   "path": [
+    "Ekler",
+    "Geçici Maddeler"
+   ],
+   "footnotes": [],
+   "text": "152 1b019b728e87 (Değişik ibare:RG-17/4/2015-29329) Engelli işaretinin plakalar üzerinden kaldırı"
+  },
+  {
+   "id": "7.5.8182/gecici-madde-7",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "7",
+   "title": "Geçiş hükümleri",
+   "path": [
+    "Ekler",
+    "Geçici Maddeler"
+   ],
+   "footnotes": [],
+   "text": "380 a6bb82d7b557 Geçiş hükümleri\nGEÇİCİ MADDE 7 – (Ek:RG-21/3/2012-28240)\nBu maddenin yayımı tari"
+  },
+  {
+   "id": "7.5.8182/gecici-madde-8",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "8",
+   "title": "",
+   "path": [
+    "Ekler",
+    "Geçici Maddeler"
+   ],
+   "footnotes": [],
+   "text": "206 c4a9bd4e319f GEÇİCİ MADDE 8 – (Ek:RG-25/5/2012-28303) (*)\nUluslararası sürücü belgelerinin ve"
+  },
+  {
+   "id": "7.5.8182/gecici-madde-9",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "9",
+   "title": "",
+   "path": [
+    "Ekler",
+    "Geçici Maddeler"
+   ],
+   "footnotes": [],
+   "text": "68 2a2b7b4b3a8f GEÇİCİ MADDE 9 – (Ek:RG-22/11/2014-29183) (Mülga:RG-4/11/2025-33067)"
+  },
+  {
+   "id": "7.5.8182/gecici-madde-10",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "10",
+   "title": "",
+   "path": [
+    "Ekler",
+    "Geçici Maddeler"
+   ],
+   "footnotes": [],
+   "text": "3716 8536af69aa5d Geçici Madde 10 ‒ (Ek:RG-17/4/2015-29329) (11)\nBu maddenin yürürlüğe girdiği tar"
+  },
+  {
+   "id": "7.5.8182/gecici-madde-11",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "11",
+   "title": "",
+   "path": [
+    "Ekler",
+    "Geçici Maddeler"
+   ],
+   "footnotes": [],
+   "text": "548 47c291e2d667 GEÇİCİ MADDE 11 – (Ek:RG-13/4/2016-29683)\nBu maddenin yürürlüğe girdiği tarihten"
+  },
+  {
+   "id": "7.5.8182/gecici-madde-12",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "12",
+   "title": "",
+   "path": [
+    "Ekler",
+    "Geçici Maddeler"
+   ],
+   "footnotes": [],
+   "text": "889 0d31b4d26db4 GEÇİCİ MADDE 12- (Ek:RG-29/11/2024-32737) (Değişik:RG-19/8/2025-32991)(17)\n1 say"
+  },
+  {
+   "id": "7.5.8182/gecici-madde-13",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "13",
+   "title": "",
+   "path": [
+    "Ekler",
+    "Geçici Maddeler"
+   ],
+   "footnotes": [],
+   "text": "526 0a71cf0e132e GEÇİCİ MADDE 13- (Ek:RG-29/11/2024-32737) (Değişik:RG-19/8/2025-32991)\n18/2/2025"
+  },
+  {
+   "id": "7.5.8182/gecici-madde-181",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "181",
+   "title": "Yürürlük",
+   "path": [
+    "Ekler",
+    "Geçici Maddeler"
+   ],
+   "footnotes": [],
+   "text": "67 b63ea8e9d786 Yürürlük\nMadde 181- Bu Yönetmelik yayımı tarihinde yürürlüğe girer."
+  },
+  {
+   "id": "7.5.8182/gecici-madde-182",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "182",
+   "title": "Yürütme",
+   "path": [
+    "Ekler",
+    "Geçici Maddeler"
+   ],
+   "footnotes": [],
+   "text": "4264 aabcabaf8ab7 Yürütme\nMADDE 182 – (Değişik:RG-25/5/2012-28303)\nBu Yönetmelik hükümlerini İçişl"
+  },
+  {
+   "id": "7.5.8182/note",
+   "kind": "note",
+   "article_kind": "",
+   "number": "",
+   "title": "Yönetmeliğin Yayımlandığı Resmî Gazete’nin",
+   "path": [],
+   "footnotes": [],
+   "text": "491 62902e834186 Yönetmeliğin Yayımlandığı Resmî Gazete’nin\nTarihi | Sayısı\n18/7/1997 | 23053\nYön"
+  },
+  {
+   "id": "7.5.8182/annex",
+   "kind": "annex",
+   "article_kind": "",
+   "number": "",
+   "title": "1 SAYILI CETVEL (Değişik:RG-21/3/2012-28240)",
+   "path": [
+    "1 SAYILI CETVEL: (Değişik:RG-21/3/2012-28240)"
+   ],
+   "footnotes": [],
+   "text": "17152 6336a45a7171 ARAÇLARDA BULUNDURULMASI GEREKEN TEBHİZAT İLE BUNLARIN NİTELİKLERİNİ GÖSTEREN CE"
+  },
+  {
+   "id": "7.5.8182/annex~2",
+   "kind": "annex",
+   "article_kind": "",
+   "number": "",
+   "title": "2 SAYILI CETVEL (Değişik:RG-21/3/2012-28240)",
+   "path": [
+    "2 SAYILI CETVEL: (Değişik:RG-21/3/2012-28240)"
+   ],
+   "footnotes": [],
+   "text": "2896 cdaa5726a797 ARAÇLARDA BULUNDURULMASI İHTİYARİ TEÇHİZAT İLE BUNLARIN NİTELİKLERİNİ GÖSTEREN C"
+  },
+  {
+   "id": "7.5.8182/annex~3",
+   "kind": "annex",
+   "article_kind": "",
+   "number": "",
+   "title": "3 SAYILI CETVEL (Mülga:RG-18/05/2007-26526)",
+   "path": [
+    "3 SAYILI CETVEL: (Mülga:RG-18/05/2007-26526)"
+   ],
+   "footnotes": [],
+   "text": "28 d9e9bf1154ca (Değişik:RG-15/5/2015-29356)"
+  },
+  {
+   "id": "7.5.8182/madde-1~2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "1",
+   "title": "Amaç",
+   "path": [
+    "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
+   ],
+   "footnotes": [],
+   "text": "339 17a9a678538b Amaç\nMADDE 1- (1) Sürücülerin sahip oldukları güvenli araç kullanmalarını sağlay"
+  },
+  {
+   "id": "7.5.8182/madde-2~2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "2",
+   "title": "Kapsam",
+   "path": [
+    "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
+   ],
+   "footnotes": [],
+   "text": "264 70918602059f Kapsam\nMADDE 2- (1)Kamu ve özel sağlık kurum/kuruluşları bünyesinde veya müstaki"
+  },
+  {
+   "id": "7.5.8182/madde-3~2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "3",
+   "title": "Tanımlar",
+   "path": [
+    "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
+   ],
+   "footnotes": [],
+   "text": "1024 3886eb446df9 Tanımlar\nMADDE 3 – (1) Bu Usul ve Esaslarda geçen;\na) Bakan: Sağlık Bakanını,\nb)"
+  },
+  {
+   "id": "7.5.8182/madde-4~2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "4",
+   "title": "Merkez açmaya ve uygulama yapmaya yetkili kişiler",
+   "path": [
+    "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
+   ],
+   "footnotes": [],
+   "text": "309 9bc5cf459c2f Merkez açmaya ve uygulama yapmaya yetkili kişiler\nMADDE 4 – (1) Merkez; gerçek v"
+  },
+  {
+   "id": "7.5.8182/madde-5~2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "5",
+   "title": "Merkezin bina standartları",
+   "path": [
+    "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
+   ],
+   "footnotes": [],
+   "text": "1584 c47df783cf59 Merkezin bina standartları\nMADDE 5- (1) Merkez müstakil binalarda veya binanın b"
+  },
+  {
+   "id": "7.5.8182/madde-6~2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "6",
+   "title": "Merkez ismi",
+   "path": [
+    "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
+   ],
+   "footnotes": [],
+   "text": "436 124aa397745d Merkez ismi\nMADDE 6- (1) Merkezin tabelasında, basılı ve elektronik ortam matery"
+  },
+  {
+   "id": "7.5.8182/madde-7~2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "7",
+   "title": "Personel durumu",
+   "path": [
+    "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
+   ],
+   "footnotes": [],
+   "text": "983 7077cbdde59a Personel durumu\nMADDE 7- (1) Merkezlerde çalışma saatleri içerisinde aşağıdaki p"
+  },
+  {
+   "id": "7.5.8182/madde-8~2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "8",
+   "title": "Merkezlerin ruhsatlandırılması",
+   "path": [
+    "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
+   ],
+   "footnotes": [],
+   "text": "1481 78c8e4660d38 Merkezlerin ruhsatlandırılması\nMADDE 8- (1) Psiko-teknik değerlendirme merkezi a"
+  },
+  {
+   "id": "7.5.8182/madde-9~2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "9",
+   "title": "Başvurunun değerlendirilmesi",
+   "path": [
+    "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
+   ],
+   "footnotes": [],
+   "text": "470 34585126e7de Başvurunun değerlendirilmesi\nMADDE 9- (1) Müdürlükçe, başvuru tarihinden itibare"
+  },
+  {
+   "id": "7.5.8182/madde-10~2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "10",
+   "title": "Psiko-teknik değerlendirme uygulama eğitiminin özellikleri, komisyon oluşturulması ve komisyonun görevleri",
+   "path": [
+    "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
+   ],
+   "footnotes": [],
+   "text": "3622 425a80f67c40 Psiko-teknik değerlendirme uygulama eğitiminin özellikleri, komisyon oluşturulma"
+  },
+  {
+   "id": "7.5.8182/madde-11~2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "11",
+   "title": "Psiko-teknik değerlendirme merkezlerinde tutulması gereken kayıtlar",
+   "path": [
+    "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
+   ],
+   "footnotes": [],
+   "text": "1355 45b1778eceee Psiko-teknik değerlendirme merkezlerinde tutulması gereken kayıtlar\nMADDE 11- (1"
+  },
+  {
+   "id": "7.5.8182/madde-12~2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "12",
+   "title": "Psiko-teknik değerlendirmede incelenecek sürücü özellikleri",
+   "path": [
+    "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
+   ],
+   "footnotes": [],
+   "text": "3051 7de923020cc8 Psiko-teknik değerlendirmede incelenecek sürücü özellikleri\nMADDE 12- (1) Psiko-"
+  },
+  {
+   "id": "7.5.8182/madde-13~2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "13",
+   "title": "Test sonuçlarının değerlendirilmesi",
+   "path": [
+    "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
+   ],
+   "footnotes": [],
+   "text": "513 c75002fdbec7 Test sonuçlarının değerlendirilmesi\nMADDE 13 – (1) Tüm test sistemleri, bu cetve"
+  },
+  {
+   "id": "7.5.8182/madde-14~2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "14",
+   "title": "Psiko-teknik değerlendirmede kullanılacak testlerin genel özellikleri",
+   "path": [
+    "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
+   ],
+   "footnotes": [],
+   "text": "1697 076ec2e027d1 Psiko-teknik değerlendirmede kullanılacak testlerin genel özellikleri\nMADDE 14 –"
+  },
+  {
+   "id": "7.5.8182/madde-15~2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "15",
+   "title": "Bilgisayar destekli test sistemlerinin özellikleri",
+   "path": [
+    "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
+   ],
+   "footnotes": [],
+   "text": "1901 d15e84efdef1 Bilgisayar destekli test sistemlerinin özellikleri\nMADDE 15- (1) Bilgisayar dest"
+  },
+  {
+   "id": "7.5.8182/madde-16~2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "16",
+   "title": "Psiko-teknik değerlendirme test sonuçları",
+   "path": [
+    "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
+   ],
+   "footnotes": [],
+   "text": "807 afb838c329d6 Psiko-teknik değerlendirme test sonuçları\nMADDE 16- (1) Psiko-teknik değerlendir"
+  },
+  {
+   "id": "7.5.8182/madde-17~2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "17",
+   "title": "Psiko-teknik değerlendirme raporu",
+   "path": [
+    "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
+   ],
+   "footnotes": [],
+   "text": "724 51126ebbed04 Psiko-teknik değerlendirme raporu\nMADDE 17- (1) Test sonuçlarını içeren standart"
+  },
+  {
+   "id": "7.5.8182/madde-18~2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "18",
+   "title": "Psiko-teknik değerlendirme süresi",
+   "path": [
+    "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
+   ],
+   "footnotes": [],
+   "text": "125 61947f4b1fc4 Psiko-teknik değerlendirme süresi\nMADDE 18- (1) Sürücülere uygulanacak psiko-tek"
+  },
+  {
+   "id": "7.5.8182/madde-19~2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "19",
+   "title": "Psiko-teknik değerlendirme ücreti",
+   "path": [
+    "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
+   ],
+   "footnotes": [],
+   "text": "317 5df9180663b7 Psiko-teknik değerlendirme ücreti\nMADDE 19- (1) Özel ve resmi kuruluşlarda sürüc"
+  },
+  {
+   "id": "7.5.8182/madde-20~2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "20",
+   "title": "Psiko-teknik değerlendirme merkezlerinin denetimi",
+   "path": [
+    "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
+   ],
+   "footnotes": [],
+   "text": "819 1cda2611245b Psiko-teknik değerlendirme merkezlerinin denetimi\nMADDE 20- (1) Psiko-teknik değ"
+  },
+  {
+   "id": "7.5.8182/madde-21~2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "21",
+   "title": "Ruhsatlandırılmış merkezin devri veya başka bir yere nakli",
+   "path": [
+    "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
+   ],
+   "footnotes": [],
+   "text": "1542 47d9986c9b92 Ruhsatlandırılmış merkezin devri veya başka bir yere nakli\nMADDE 21- (1) Ruhsatl"
+  },
+  {
+   "id": "7.5.8182/madde-22~2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "22",
+   "title": "Ruhsatın askıya alınması ve ruhsat iptali",
+   "path": [
+    "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
+   ],
+   "footnotes": [],
+   "text": "759 62be9cd35be9 Ruhsatın askıya alınması ve ruhsat iptali\nMADDE 22- (1) Sorumlu psikoloğu ayrıla"
+  },
+  {
+   "id": "7.5.8182/madde-23~2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "23",
+   "title": "Yasaklar ve yaptırımlar",
+   "path": [
+    "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
+   ],
+   "footnotes": [],
+   "text": "1397 692ac51cdb27 Yasaklar ve yaptırımlar\nMADDE 23- (1) Merkezin sahipleri ile sorumlu psikologlar"
+  },
+  {
+   "id": "7.5.8182/madde-24~2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "24",
+   "title": "Psikiyatri uzmanı muayenesi",
+   "path": [
+    "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
+   ],
+   "footnotes": [],
+   "text": "875 4e278b0317b1 Psikiyatri uzmanı muayenesi\nMADDE 24- (1) Psikiyatri uzmanı muayenesinde, önceli"
+  },
+  {
+   "id": "7.5.8182/gecici-madde-1~2",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "1",
+   "title": "",
+   "path": [
+    "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
+   ],
+   "footnotes": [],
+   "text": "397 c78800920da9 GEÇİCİ MADDE 1- (1) Bu maddenin yürürlüğe girdiği tarihten önce faaliyette bulun"
+  },
+  {
+   "id": "7.5.8182/annex~4",
+   "kind": "annex",
+   "article_kind": "",
+   "number": "",
+   "title": "EK-1* RUHSAT BAŞVURU DİLEKÇESİ",
+   "path": [
+    "EK-1*: RUHSAT BAŞVURU DİLEKÇESİ"
+   ],
+   "footnotes": [],
+   "text": "315 9db29f5646ec İL SAĞLIK MÜDÜRLÜĞÜNE\nMerkezin\nAdı\nAdresi\nSahibi/Sahipleri\nÇalışma Saatleri\nKull"
+  },
+  {
+   "id": "7.5.8182/annex~5",
+   "kind": "annex",
+   "article_kind": "",
+   "number": "",
+   "title": "EK-2*",
+   "path": [
+    "EK-2*"
+   ],
+   "footnotes": [],
+   "text": "718 26b9cbc1afad T.C.\n.............. VALİLİĞİ\nİL SAĞLIK MÜDÜRLÜĞÜ\nRuhsatın\nTarih :\nNumarası:\nPSİK"
+  },
+  {
+   "id": "7.5.8182/annex~6",
+   "kind": "annex",
+   "article_kind": "",
+   "number": "",
+   "title": "EK-3*",
+   "path": [
+    "EK-3*"
+   ],
+   "footnotes": [],
+   "text": "670 a44323dbfd63 T.C.\n.............. VALİLİĞİ\nİL SAĞLIK MÜDÜRLÜĞÜ\nYetki Belgesinin\nTarihi:\nNumara"
+  },
+  {
+   "id": "7.5.8182/annex~7",
+   "kind": "annex",
+   "article_kind": "",
+   "number": "",
+   "title": "EK-4*",
+   "path": [
+    "EK-4*"
+   ],
+   "footnotes": [],
+   "text": "3282 69804a95e57d T.C.\n………..VALİLİĞİ\nİl Sağlık Müdürlüğü\nPSİKO-TEKNİK DEĞERLENDİRME MERKEZLERİ\nDEN"
+  }
+ ]
+}

@@ -1,0 +1,578 @@
+{
+ "id": "4.5.660",
+ "header": "KAMU GÖZETİMİ, MUHASEBE VE DENETİM STANDARTLARI\nKURUMUNUN TEŞKİLAT VE GÖREVLERİ HAKKINDA\nKANUN HÜKMÜNDE KARARNAME\nKanun Hükmünde Kararnamenin Tarihi : 26/9/2011 No : 660\nYetki Kanununun Tarihi : 6/4/2011 No : 6223\nYayımlandığı Resmî Gazete Tarihi : 2/11/2011 No : 28103\nYayımlandığı Düstur : Tertip : 5 Cilt : 51",
+ "headings": [
+  "0 [4] label: BİRİNCİ BÖLÜM Amaç, Kapsam ve Tanımlar",
+  "2 [4] label: İKİNCİ BÖLÜM Kurum ve Kurul",
+  "9 [4] label: ÜÇÜNCÜ BÖLÜM Başkanlık",
+  "22 [4] label: DÖRDÜNCÜ BÖLÜM Denetim ve İnceleme",
+  "25 [4] label: BEŞİNCİ BÖLÜM Çeşitli Hükümler",
+  "32 [4] label: ALTINCI BÖLÜM Geçici ve Son Hükümler",
+  "39 [0] unmerged: İŞLENEMEYEN HÜKÜMLER",
+  "39 [1] source: 1- 3/11/2022 tarihli ve 7420 sayılı Kanunun 46 ncı maddesi;[20]",
+  "40 [1] source: 2- 9/12/2025 tarihli ve 33102 sayılı Resmî Gazete’de yayımlanan 2025/471 sayılı Cumhurbaşkanı Kararı:[21]"
+ ],
+ "footnotes": [
+  "1 7ad5446f9420",
+  "2 a4ca7fb71ac2",
+  "3 d5a965835fc0",
+  "4 5997813e920f",
+  "5 9b7c4f96c6ba",
+  "6 5db7eeed0038",
+  "7 f99e30bac601",
+  "8 a9edd594742e",
+  "9 00fc21ef41b8",
+  "10 199ed9e28476",
+  "11 f3f311fa6a94",
+  "12 3bf9710ad064",
+  "13 9e64dc64643c",
+  "14 fc4c3851448c",
+  "15 f38334ae814f",
+  "16 c7ceb3fbd1a6",
+  "17 d41acf13fda5",
+  "18 2df5daf24075",
+  "19 b9b7ef0ba06a",
+  "20 dd3e07d77322",
+  "21 3e6a99bc53a8"
+ ],
+ "chunks": [
+  {
+   "id": "4.5.660/madde-1",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "1",
+   "title": "Amaç ve kapsam",
+   "path": [
+    "BİRİNCİ BÖLÜM: Amaç, Kapsam ve Tanımlar"
+   ],
+   "footnotes": [],
+   "text": "588 bd2944c63cd5 Amaç ve kapsam\nMADDE 1 ‒ (1) Bu Kanun Hükmünde Kararnamenin amacı; uluslararası "
+  },
+  {
+   "id": "4.5.660/madde-2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "2",
+   "title": "Tanımlar",
+   "path": [
+    "BİRİNCİ BÖLÜM: Amaç, Kapsam ve Tanımlar"
+   ],
+   "footnotes": [],
+   "text": "2776 cdd9a555a8e7 Tanımlar\nMADDE 2 ‒ (1) Bu Kanun Hükmünde Kararnamenin uygulanmasında;\na) Bağımsı"
+  },
+  {
+   "id": "4.5.660/madde-3",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "3",
+   "title": "Kurumun teşkilatı",
+   "path": [
+    "İKİNCİ BÖLÜM: Kurum ve Kurul"
+   ],
+   "footnotes": [
+    "1"
+   ],
+   "text": "479 5cf80324fc5c Kurumun teşkilatı[1]\nMADDE 3 ‒ (1) Bu Kanun Hükmünde Kararnamede belirtilen göre"
+  },
+  {
+   "id": "4.5.660/madde-4",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "4",
+   "title": "Kurulun oluşumu",
+   "path": [
+    "İKİNCİ BÖLÜM: Kurum ve Kurul"
+   ],
+   "footnotes": [
+    "2"
+   ],
+   "text": "1143 3a97eec56da5 Kurulun oluşumu\nMADDE 4 ‒ (1) (Değişik: 2/7/2018 – KHK/703/169 md.) (İptal fıkra"
+  },
+  {
+   "id": "4.5.660/madde-5",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "5",
+   "title": "Görev süreleri",
+   "path": [
+    "İKİNCİ BÖLÜM: Kurum ve Kurul"
+   ],
+   "footnotes": [
+    "3",
+    "4"
+   ],
+   "text": "796 aa10e73de026 Görev süreleri[3]\nMADDE 5 ‒ (1) (Mülga birinci ve ikinci cümleler: 2/7/2018 - KH"
+  },
+  {
+   "id": "4.5.660/madde-6",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "6",
+   "title": "Yasaklar",
+   "path": [
+    "İKİNCİ BÖLÜM: Kurum ve Kurul"
+   ],
+   "footnotes": [],
+   "text": "1914 607faaba74e1 Yasaklar\nMADDE 6 ‒ (1) Kurul Başkan ve üyeleri, bilimsel amaçlı ders ve konferan"
+  },
+  {
+   "id": "4.5.660/madde-7",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "7",
+   "title": "Yemin",
+   "path": [
+    "İKİNCİ BÖLÜM: Kurum ve Kurul"
+   ],
+   "footnotes": [],
+   "text": "426 5e54ef7f74b6 Yemin\nMADDE 7 ‒ (1) Kurul Başkan ve üyeleri, Yargıtay Birinci Başkanlık Kurulu h"
+  },
+  {
+   "id": "4.5.660/madde-8",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "8",
+   "title": "Kurulun çalışma esasları",
+   "path": [
+    "İKİNCİ BÖLÜM: Kurum ve Kurul"
+   ],
+   "footnotes": [
+    "5",
+    "6",
+    "7"
+   ],
+   "text": "2485 cf1119313e51 Kurulun çalışma esasları[5]\nMADDE 8 ‒ (1) Kurul görevini yaparken bağımsızdır. H"
+  },
+  {
+   "id": "4.5.660/madde-9",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "9",
+   "title": "Kurulun görev ve yetkileri",
+   "path": [
+    "İKİNCİ BÖLÜM: Kurum ve Kurul"
+   ],
+   "footnotes": [
+    "8"
+   ],
+   "text": "5169 f8b83a227588 Kurulun görev ve yetkileri\nMADDE 9 ‒ (1) Kurulun görev ve yetkileri şunlardır:\na"
+  },
+  {
+   "id": "4.5.660/madde-10",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "10",
+   "title": "Başkanlık",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Başkanlık"
+   ],
+   "footnotes": [],
+   "text": "191 bf1473a51210 Başkanlık\nMADDE 10 ‒ (1) Başkanlık, Kurul kararlarını uygulamakla ve diğer konul"
+  },
+  {
+   "id": "4.5.660/madde-11",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "11",
+   "title": "Başkan",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Başkanlık"
+   ],
+   "footnotes": [],
+   "text": "401 c5556d5d059f Başkan\nMADDE 11 ‒ (1) Kurul Başkanı, Kurumun da Başkanı olup, Kurumun genel yöne"
+  },
+  {
+   "id": "4.5.660/madde-12",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "12",
+   "title": "Başkanın görev ve yetkileri",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Başkanlık"
+   ],
+   "footnotes": [
+    "9"
+   ],
+   "text": "1401 2d4b2cd8d789 Başkanın görev ve yetkileri\nMADDE 12 ‒ (1) Başkanın görev ve yetkileri şunlardır"
+  },
+  {
+   "id": "4.5.660/madde-13",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "13",
+   "title": "Başkan Yardımcıları",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Başkanlık"
+   ],
+   "footnotes": [
+    "10"
+   ],
+   "text": "404 98e1ccd96f4c Başkan Yardımcıları[10]\nMADDE 13 ‒ (1) Başkana görevlerinde yardımcı olmak üzere"
+  },
+  {
+   "id": "4.5.660/madde-14",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "14",
+   "title": "Hizmet birimleri",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Başkanlık"
+   ],
+   "footnotes": [
+    "11"
+   ],
+   "text": "616 0834001406e3 Hizmet birimleri\nMADDE 14 ‒ (1) (Değişik: 3/11/2022-7420/43 md.) Kurumun hizmet "
+  },
+  {
+   "id": "4.5.660/madde-15",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "15",
+   "title": "Kurum personelinin statüsü",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Başkanlık"
+   ],
+   "footnotes": [],
+   "text": "1035 b8a191ffd2ba Kurum personelinin statüsü\nMADDE 15 ‒ (1) Kurumun Başkan Yardımcıları, Daire Baş"
+  },
+  {
+   "id": "4.5.660/madde-16",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "16",
+   "title": "Meslek personeli",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Başkanlık"
+   ],
+   "footnotes": [
+    "12"
+   ],
+   "text": "397 76755ad8327e Meslek personeli\nMADDE 16 ‒ (1) Meslek personeli, uzman ve uzman yardımcılarında"
+  },
+  {
+   "id": "4.5.660/madde-17",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "17",
+   "title": "Ücretler, mali ve diğer sosyal haklar",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Başkanlık"
+   ],
+   "footnotes": [
+    "13"
+   ],
+   "text": "815 40dd02298c6d Ücretler, mali ve diğer sosyal haklar[13]\nMADDE 17 ‒ (1) Kurul Başkan ve üyeleri"
+  },
+  {
+   "id": "4.5.660/madde-18",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "18",
+   "title": "Emeklilik ve hizmet sürelerinin değerlendirilmesi",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Başkanlık"
+   ],
+   "footnotes": [
+    "14"
+   ],
+   "text": "2017 2edc56552ea3 Emeklilik ve hizmet sürelerinin değerlendirilmesi[14]\nMADDE 18 ‒ (1) Kurul Başka"
+  },
+  {
+   "id": "4.5.660/madde-19",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "19",
+   "title": "Kurumun bütçesi",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Başkanlık"
+   ],
+   "footnotes": [],
+   "text": "411 ff36df4e3d7b Kurumun bütçesi\nMADDE 19 ‒ (1) Kurumun gelirlerinin, giderlerini karşılaması esa"
+  },
+  {
+   "id": "4.5.660/madde-20",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "20",
+   "title": "Kurumun iç ve dış denetimi",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Başkanlık"
+   ],
+   "footnotes": [],
+   "text": "810 12f7089233d8 Kurumun iç ve dış denetimi\nMADDE 20 ‒ (1) Kurumun iç denetimi, Kurulca belirlene"
+  },
+  {
+   "id": "4.5.660/madde-21",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "21",
+   "title": "Hizmet satın alınması ve geçici komisyon oluşturulması",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Başkanlık"
+   ],
+   "footnotes": [],
+   "text": "1253 772711c38f9c Hizmet satın alınması ve geçici komisyon oluşturulması\nMADDE 21 ‒ (1) Geçici vey"
+  },
+  {
+   "id": "4.5.660/madde-22",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "22",
+   "title": "Kadrolar",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Başkanlık"
+   ],
+   "footnotes": [
+    "15",
+    "16"
+   ],
+   "text": "640 1a264161e4ba Kadrolar[15]\nMADDE 22 ‒ (1) Kurumda istihdam edilecek personele ilişkin kadro un"
+  },
+  {
+   "id": "4.5.660/madde-23",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "23",
+   "title": "Kamu yararını ilgilendiren kuruluşların bağımsız denetimi",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Denetim ve İnceleme"
+   ],
+   "footnotes": [],
+   "text": "950 e2a4184488b5 Kamu yararını ilgilendiren kuruluşların bağımsız denetimi\nMADDE 23 ‒ (1) Kamu ya"
+  },
+  {
+   "id": "4.5.660/madde-24",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "24",
+   "title": "Denetimden doğan sorumluluk",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Denetim ve İnceleme"
+   ],
+   "footnotes": [],
+   "text": "685 2196f0a612ae Denetimden doğan sorumluluk\nMADDE 24 ‒ (1) Bağımsız denetim kuruluşları ve bağım"
+  },
+  {
+   "id": "4.5.660/madde-25",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "25",
+   "title": "Kurumca yapılacak incelemeler",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Denetim ve İnceleme"
+   ],
+   "footnotes": [
+    "17"
+   ],
+   "text": "4232 443c308e1098 Kurumca yapılacak incelemeler\nMADDE 25 ‒ (1) Kurumca yapılacak seçilmiş denetim "
+  },
+  {
+   "id": "4.5.660/madde-26",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "26",
+   "title": "Diğer hükümler",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [
+    "18"
+   ],
+   "text": "1054 2d068a48f11c Diğer hükümler[18]\nMADDE 26 ‒ (1) Kanuni defterlerin Kurulca yayımlanan Türkiye "
+  },
+  {
+   "id": "4.5.660/madde-27",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "27",
+   "title": "Düzenleyici işlemler",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [
+    "19"
+   ],
+   "text": "665 1f7f5f195b84 Düzenleyici işlemler\nMADDE 27 ‒ (1) Kurul; 9 uncu maddenin birinci fıkrasının (b"
+  },
+  {
+   "id": "4.5.660/madde-28",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "28",
+   "title": "Tebligat",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "161 3547af462ea1 Tebligat\nMADDE 28 ‒ (1) Bu Kanun Hükmünde Kararname uyarınca yapılacak tebligatl"
+  },
+  {
+   "id": "4.5.660/madde-29",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "29",
+   "title": "Görüşlerin bildirilmesi",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "367 6b6309104842 Görüşlerin bildirilmesi\nMADDE 29 ‒ (1) İlgili kanunlardaki özel hükümler saklı k"
+  },
+  {
+   "id": "4.5.660/madde-30",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "30",
+   "title": "Kurul kararlarına karşı yargı yolu",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "258 dbe94030a437 Kurul kararlarına karşı yargı yolu\nMADDE 30 ‒ (1) (Değişik: 2/7/2012-6352/71 md."
+  },
+  {
+   "id": "4.5.660/madde-31",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "31",
+   "title": "Türk Ticaret Kanununun uygulanması",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "208 0d4493e63873 Türk Ticaret Kanununun uygulanması\nMADDE 31 ‒ (1) Bu Kanun Hükmünde Kararnamede "
+  },
+  {
+   "id": "4.5.660/madde-32",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "32",
+   "title": "Değiştirilen ve yürürlükten kaldırılan hükümler",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "369 7786f8577452 Değiştirilen ve yürürlükten kaldırılan hükümler\nMADDE 32 ‒ (1) (10/12/2003 tarih"
+  },
+  {
+   "id": "4.5.660/gecici-madde-1",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "1",
+   "title": "Mevcut standartların ve diğer düzenlemelerin geçerliliği",
+   "path": [
+    "ALTINCI BÖLÜM: Geçici ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1479 70cf4f581e33 Mevcut standartların ve diğer düzenlemelerin geçerliliği\nGEÇİCİ MADDE 1 ‒ (1) Bu"
+  },
+  {
+   "id": "4.5.660/gecici-madde-2",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "2",
+   "title": "İlk Kurul üyelerinin atanması",
+   "path": [
+    "ALTINCI BÖLÜM: Geçici ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "527 95b9ae859dfc İlk Kurul üyelerinin atanması\nGEÇİCİ MADDE 2 ‒ (1) 4 üncü maddede öngörülen atam"
+  },
+  {
+   "id": "4.5.660/gecici-madde-3",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "3",
+   "title": "İlk atanan üyelerin yenilenmesi",
+   "path": [
+    "ALTINCI BÖLÜM: Geçici ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "742 d5aad93de720 İlk atanan üyelerin yenilenmesi\nGEÇİCİ MADDE 3 ‒ (1) (Değişik birinci cümle: 25/"
+  },
+  {
+   "id": "4.5.660/gecici-madde-4",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "4",
+   "title": "Uzman personel istihdamı",
+   "path": [
+    "ALTINCI BÖLÜM: Geçici ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1641 9d981c4aa0a8 Uzman personel istihdamı\nGEÇİCİ MADDE 4 ‒ (1) Bu Kanun Hükmünde Kararnamenin yür"
+  },
+  {
+   "id": "4.5.660/gecici-madde-5",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "5",
+   "title": "Hak ve alacakların devri",
+   "path": [
+    "ALTINCI BÖLÜM: Geçici ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "406 6d9a2f5bb57b Hak ve alacakların devri\nGEÇİCİ MADDE 5 ‒ (1) Bu Kanun Hükmünde Kararnamenin yür"
+  },
+  {
+   "id": "4.5.660/madde-33",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "33",
+   "title": "Yürürlük",
+   "path": [
+    "ALTINCI BÖLÜM: Geçici ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "85 16c3ed9fb31a Yürürlük\nMADDE 33 ‒ (1) Bu Kanun Hükmünde Kararname yayımı tarihinde yürürlüğe g"
+  },
+  {
+   "id": "4.5.660/madde-34",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "34",
+   "title": "Yürütme",
+   "path": [
+    "ALTINCI BÖLÜM: Geçici ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "87 2d59c61ac980 Yürütme\nMADDE 34 ‒ (1) Bu Kanun Hükmünde Kararname hükümlerini Bakanlar Kurulu y"
+  },
+  {
+   "id": "4.5.660/madde-46",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "46",
+   "title": "",
+   "path": [
+    "İŞLENEMEYEN HÜKÜMLER",
+    "1- 3/11/2022 tarihli ve 7420 sayılı Kanunun 46 ncı maddesi;[20]"
+   ],
+   "footnotes": [],
+   "text": "130 1de7ed7b8257 MADDE 46- Ekli listede yer alan kadrolar ihdas edilerek 660 sayılı Kanun Hükmünd"
+  },
+  {
+   "id": "4.5.660/text",
+   "kind": "text",
+   "article_kind": "",
+   "number": "",
+   "title": "",
+   "path": [
+    "İŞLENEMEYEN HÜKÜMLER",
+    "2- 9/12/2025 tarihli ve 33102 sayılı Resmî Gazete’de yayımlanan 2025/471 sayılı Cumhurbaşkanı Kararı:[21]"
+   ],
+   "footnotes": [],
+   "text": "326 80c939abafd8 Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumuna ait boş kadrolarda ekli"
+  },
+  {
+   "id": "4.5.660/note",
+   "kind": "note",
+   "article_kind": "",
+   "number": "",
+   "title": "660 SAYILI KHK’YE EK VE DEĞİŞİKLİK GETİREN MEVZUATIN",
+   "path": [],
+   "footnotes": [],
+   "text": "966 1682c167d07e 660 SAYILI KHK’YE EK VE DEĞİŞİKLİK GETİREN MEVZUATIN\nYÜRÜRLÜĞE GİRİŞ TARİHİNİ GÖ"
+  }
+ ]
+}

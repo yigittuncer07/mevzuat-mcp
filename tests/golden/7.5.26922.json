@@ -1,0 +1,959 @@
+{
+ "id": "7.5.26922",
+ "header": "GAZİANTEP BÜYÜKŞEHİR BELEDİYESİ\nİMAR YÖNETMELİĞİ",
+ "headings": [
+  "0 [4] label: BİRİNCİ BÖLÜM Amaç, Kapsam, Dayanak ve Tanımlar",
+  "4 [4] label: İKİNCİ BÖLÜM Genel İlkeler",
+  "5 [4] label: ÜÇÜNCÜ BÖLÜM Arsalara İlişkin Hükümler",
+  "8 [4] label: DÖRDÜNCÜ BÖLÜM Yapılaşmaya İlişkin Hükümler",
+  "28 [4] label: BEŞİNCİ BÖLÜM Yapılara İlişkin Hükümler",
+  "55 [4] label: ALTINCI BÖLÜM Projeler ve Yapı İzin Belgeleri",
+  "68 [4] label: YEDİNCİ BÖLÜM Denetime Dair Hükümler",
+  "70 [4] label: SEKİZİNCİ BÖLÜM Yönetmeliğin Uygulanmasına İlişkin Esaslar",
+  "71 [4] label: DOKUZUNCU BÖLÜM Çeşitli ve Son Hükümler"
+ ],
+ "footnotes": [
+  "1 5d9c514998ff",
+  "2 b1ff29cf958d"
+ ],
+ "chunks": [
+  {
+   "id": "7.5.26922/madde-1",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "1",
+   "title": "Amaç",
+   "path": [
+    "BİRİNCİ BÖLÜM: Amaç, Kapsam, Dayanak ve Tanımlar"
+   ],
+   "footnotes": [],
+   "text": "246 c138fa031c3d Amaç\nMADDE 1 – (1) Bu Yönetmeliğin amacı, Gaziantep Büyükşehir Belediyesi sınırl"
+  },
+  {
+   "id": "7.5.26922/madde-2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "2",
+   "title": "Kapsam",
+   "path": [
+    "BİRİNCİ BÖLÜM: Amaç, Kapsam, Dayanak ve Tanımlar"
+   ],
+   "footnotes": [],
+   "text": "135 6ad5369296a2 Kapsam\nMADDE 2 – (1) Bu Yönetmelik, Gaziantep Büyükşehir Belediyesi sınırları iç"
+  },
+  {
+   "id": "7.5.26922/madde-3",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "3",
+   "title": "Dayanak",
+   "path": [
+    "BİRİNCİ BÖLÜM: Amaç, Kapsam, Dayanak ve Tanımlar"
+   ],
+   "footnotes": [],
+   "text": "383 dfc0e96f4771 Dayanak\nMADDE 3 – (Değişik:RG-2/8/2025-32974)\n(1) Bu Yönetmelik, 3/7/2005 tarihl"
+  },
+  {
+   "id": "7.5.26922/madde-4",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "4",
+   "title": "Tanımlar",
+   "path": [
+    "BİRİNCİ BÖLÜM: Amaç, Kapsam, Dayanak ve Tanımlar"
+   ],
+   "footnotes": [],
+   "text": "2086 1613c70497da Tanımlar\nMADDE 4 – (Değişik:RG-2/8/2025-32974)\n(1) Planlı Alanlar İmar Yönetmeli"
+  },
+  {
+   "id": "7.5.26922/madde-5",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "5",
+   "title": "Genel İlkeler",
+   "path": [
+    "İKİNCİ BÖLÜM: Genel İlkeler"
+   ],
+   "footnotes": [],
+   "text": "145 8a169535748d Genel İlkeler\nMADDE 5 – (Değişik:RG-2/8/2025-32974)\n(1) Genel ilkelere yönelik o"
+  },
+  {
+   "id": "7.5.26922/madde-6",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "6",
+   "title": "Parsel büyüklükleri",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Arsalara İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "2651 26beb0e09edf Parsel büyüklükleri\nMADDE 6 – (1) İmar planında gösterilen çeşitli bölgelerde im"
+  },
+  {
+   "id": "7.5.26922/madde-7",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "7",
+   "title": "İfraz ve tevhit",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Arsalara İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "4512 7c6f22806d9e İfraz ve tevhit\nMADDE 7 – (1) Parselasyon planı bulunan yerlerde, daha sonra pla"
+  },
+  {
+   "id": "7.5.26922/madde-8",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "8",
+   "title": "Parsellerde yapılanma şartları",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Arsalara İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1357 d6da53602d31 Parsellerde yapılanma şartları\nMADDE 8 – (1) Parselasyon planına göre müstakil y"
+  },
+  {
+   "id": "7.5.26922/madde-9",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "9",
+   "title": "Yol genişliklerine göre bina kat adetleri",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1577 0b1e67650bd0 Yol genişliklerine göre bina kat adetleri\nMADDE 9 – (1) 1/10/2017 tarihinden önc"
+  },
+  {
+   "id": "7.5.26922/madde-10",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "10",
+   "title": "Binalara kot verilmesine ilişkin esaslar",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "739 8b0bf28f2c2f Binalara kot verilmesine ilişkin esaslar\nMADDE 10 – (1) İmar planlarında aksine "
+  },
+  {
+   "id": "7.5.26922/madde-11",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "11",
+   "title": "Yoldan kotlandırma",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "2852 ebe8c378b708 Yoldan kotlandırma\nMADDE 11 – (1) Binalara parselin (Ek ibare:RG-2/8/2025-32974)"
+  },
+  {
+   "id": "7.5.26922/madde-12",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "12",
+   "title": "Tabii zeminden kotlandırma",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1102 79a8179d40ca Tabii zeminden kotlandırma\nMADDE 12 – (Değişik:RG-2/8/2025-32974)\n(1) Arazinin m"
+  },
+  {
+   "id": "7.5.26922/madde-13",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "13",
+   "title": "Köşe başı parsellerde kotlandırma",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "385 5850cb445667 Köşe başı parsellerde kotlandırma\nMADDE 13 – (1) Köşe başı parsellerde;\na) Parse"
+  },
+  {
+   "id": "7.5.26922/madde-14",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "14",
+   "title": "İki yola bakan ara parsellerde kotlandırma",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "385 8eb7671ce23d İki yola bakan ara parsellerde kotlandırma\nMADDE 14 – (1) Parselin cepheli olduğ"
+  },
+  {
+   "id": "7.5.26922/madde-15",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "15",
+   "title": "Bahçe tesviyelerine ilişkin esaslar",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1934 5315520173db Bahçe tesviyelerine ilişkin esaslar\nMADDE 15 – (1) Tabii zemin veya tesviye edil"
+  },
+  {
+   "id": "7.5.26922/madde-16",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "16",
+   "title": "Ön bahçelerin tesviyesi",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1500 5faa10ed4721 Ön bahçelerin tesviyesi\nMADDE 16 – (1) Yoldan kot alan parsellerde;\na) % 15’ten "
+  },
+  {
+   "id": "7.5.26922/madde-17",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "17",
+   "title": "Yan bahçelerin tesviyesi",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "564 1670aaf24472 Yan bahçelerin tesviyesi\nMADDE 17 – (1) Arka bahçe tesviye kotunun ±0.00 kotunda"
+  },
+  {
+   "id": "7.5.26922/madde-18",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "18",
+   "title": "Arka bahçelerin tesviyesi",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1610 417683d61e7b Arka bahçelerin tesviyesi\nMADDE 18 – (1) Bahçe düzenlemesi yapılırken engelli ra"
+  },
+  {
+   "id": "7.5.26922/madde-19",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "19",
+   "title": "Parsel kullanım fonksiyonlarına göre yapılaşma koşulları",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "235 4d9a758c751e Parsel kullanım fonksiyonlarına göre yapılaşma koşulları\nMADDE 19 – (Değişik:RG-"
+  },
+  {
+   "id": "7.5.26922/madde-20",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "20",
+   "title": "Taban alanı",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "144 2ac42c2f859f Taban alanı\nMADDE 20 – (Değişik:RG-2/8/2025-32974)\n(1) Taban alanına ilişkin ola"
+  },
+  {
+   "id": "7.5.26922/madde-21",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "21",
+   "title": "Katlar alanı",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1046 51c016a14753 Katlar alanı\nMADDE 21 – (1) Katlar alanı; bodrum kat, asma kat, çatı arası piyes"
+  },
+  {
+   "id": "7.5.26922/madde-22",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "22",
+   "title": "Katlar alanı hesabına dâhil edilmeyen kullanımlar",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "4096 6352cf52bb29 Katlar alanı hesabına dâhil edilmeyen kullanımlar\nMADDE 22 – (Değişik:RG-2/8/202"
+  },
+  {
+   "id": "7.5.26922/madde-23",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "23",
+   "title": "Bahçe mesafeleri",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
+   ],
+   "footnotes": [
+    "1"
+   ],
+   "text": "4738 d1bb6002b65a Bahçe mesafeleri[1]\nMADDE 23 – (1) Uygulama imar planında, aksine bir hüküm bulu"
+  },
+  {
+   "id": "7.5.26922/madde-24",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "24",
+   "title": "Bir parselde birden fazla bina yapılması",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "683 4090d67960be Bir parselde birden fazla bina yapılması\nMADDE 24 – (1) Uygulama imar planında a"
+  },
+  {
+   "id": "7.5.26922/madde-25",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "25",
+   "title": "Eksik katlı bina yapılması",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1668 36852a46e3aa Eksik katlı bina yapılması\nMADDE 25 – (1) Planla veya bu Yönetmelikle belirlenen"
+  },
+  {
+   "id": "7.5.26922/madde-26",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "26",
+   "title": "Yapılaşmada idarenin yükümlülükleri",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "2785 96c890a26320 Yapılaşmada idarenin yükümlülükleri\nMADDE 26 – (1) İdareler; tasarrufu altındaki"
+  },
+  {
+   "id": "7.5.26922/madde-27",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "27",
+   "title": "Yapıların Estetiğinde Belediye Yetkisi",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1593 6bb5e2f6b069 Yapıların Estetiğinde Belediye Yetkisi\nMADDE 27 – (Değişik:RG-2/8/2025-32974)\n(1"
+  },
+  {
+   "id": "7.5.26922/madde-28",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "28",
+   "title": "Otopark Uygulamaları ve Raylı Sistem Güzergahları",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "738 36096040972e Otopark Uygulamaları ve Raylı Sistem Güzergahları\nMADDE 28 – (1) İmar planlarınd"
+  },
+  {
+   "id": "7.5.26922/madde-29",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "29",
+   "title": "Yapı ünite fonksiyonlarına göre yapılaşma koşulları",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1059 73fda149124a Yapı ünite fonksiyonlarına göre yapılaşma koşulları\nMADDE 29 – (1) Yapıda aşağıd"
+  },
+  {
+   "id": "7.5.26922/madde-30",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "30",
+   "title": "Kat yükseklikleri",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "2598 ddd7d86cd2ce Kat yükseklikleri\nMADDE 30 – (1) (Değişik:RG-2/8/2025-32974) Kat yükseklikleri u"
+  },
+  {
+   "id": "7.5.26922/madde-31",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "31",
+   "title": "Yapı piyesleri ve ölçüleri",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1860 69180c19f753 Yapı piyesleri ve ölçüleri\nMADDE 31 – (1) Her müstakil konutta en az aşağıdaki p"
+  },
+  {
+   "id": "7.5.26922/madde-32",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "32",
+   "title": "Bina girişleri ve rampaları",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "2701 5243302ca786 Bina girişleri ve rampaları\nMADDE 32 – (1) Bina giriş koridoru genişliği, ana me"
+  },
+  {
+   "id": "7.5.26922/madde-33",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "33",
+   "title": "Merdivenler",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "2329 ff7ce9230a55 Merdivenler\nMADDE 33 – (1) Merdiven kolu ve sahanlıklar:\na) Ortak merdiven kolu "
+  },
+  {
+   "id": "7.5.26922/madde-34",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "34",
+   "title": "Işıklıklar ve hava bacaları",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "2230 6bfbca4c016f Işıklıklar ve hava bacaları\nMADDE 34 – (1) Her müstakil ev veya dairede, en az 1"
+  },
+  {
+   "id": "7.5.26922/madde-35",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "35",
+   "title": "Bacalar",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "2504 6bbb5b749e6a Bacalar\nMADDE 35 – (1) Kaloriferli binaların konut olarak kullanılan bağımsız bö"
+  },
+  {
+   "id": "7.5.26922/madde-36",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "36",
+   "title": "Asansörler",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "3518 03704e66f4a4 Asansörler\nMADDE 36 – (1) Tek bağımsız bölümlü konutlar hariç uygulama imar plan"
+  },
+  {
+   "id": "7.5.26922/madde-37",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "37",
+   "title": "Akaryakıt servis istasyonları",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1161 40f65bf5cdf2 Akaryakıt servis istasyonları\nMADDE 37 – (1) İmar planlarında akaryakıt servis i"
+  },
+  {
+   "id": "7.5.26922/madde-38",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "38",
+   "title": "Su depoları",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1213 47d5a4b199c6 Su depoları\nMADDE 38 – (1) Bu Yönetmelikte belirtilen;\na) Çok yüksek yapılarda 3"
+  },
+  {
+   "id": "7.5.26922/madde-39",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "39",
+   "title": "Fosseptikler",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "727 396365488898 Fosseptikler\nMADDE 39 – (1) Genel olarak pis su kuyuları ile fosseptikler komşu "
+  },
+  {
+   "id": "7.5.26922/madde-40",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "40",
+   "title": "Korkuluklar",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1240 641271f475f6 Korkuluklar\nMADDE 40 – (1) Binalarda; balkon, teras, galeri boşluğu, sahanlıklar"
+  },
+  {
+   "id": "7.5.26922/madde-41",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "41",
+   "title": "Kapı ve pencereler",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1666 c2322826479f Kapı ve pencereler\nMADDE 41 – (1) Bütün yapılarda;\na) Kapı yükseklikleri 2.10 me"
+  },
+  {
+   "id": "7.5.26922/madde-42",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "42",
+   "title": "Çatılar",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
+   ],
+   "footnotes": [
+    "2"
+   ],
+   "text": "6102 7ede1e9a2746 Çatılar[2]\nMADDE 42 – (1) Çatıların, civarındaki cadde ve sokakların mimari kara"
+  },
+  {
+   "id": "7.5.26922/madde-43",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "43",
+   "title": "Çıkmalar",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "2743 032bce46a84e Çıkmalar\nMADDE 43 – (1) Binalarda taban alanı dışında kendi bahçe hudutları dışı"
+  },
+  {
+   "id": "7.5.26922/madde-44",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "44",
+   "title": "Saçaklar",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "380 0952d9d2ed55 Saçaklar\nMADDE 44 – (1) Uygulama imar planında belirlenmemiş ise 1.00 metreyi ge"
+  },
+  {
+   "id": "7.5.26922/madde-45",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "45",
+   "title": "Bahçe duvarları ve istinat duvarları",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1045 f5dcae5b4aa4 Bahçe duvarları ve istinat duvarları\nMADDE 45- (Başlığı ile Birlikte Değişik:RG-"
+  },
+  {
+   "id": "7.5.26922/madde-46",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "46",
+   "title": "Kapıcı dairesi, bekçi odası ve kontrol kulübeleri",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "3139 4b05786db523 Kapıcı dairesi, bekçi odası ve kontrol kulübeleri\nMADDE 46 – (1) Kapıcı dairesi "
+  },
+  {
+   "id": "7.5.26922/madde-47",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "47",
+   "title": "Portikler",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "463 59099c47c89c Portikler\nMADDE 47 – (1) Portikli yapıların yapılacağı cadde ve sokaklar uygulam"
+  },
+  {
+   "id": "7.5.26922/madde-48",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "48",
+   "title": "Fırınlar",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1577 57dd18105595 Fırınlar\nMADDE 48 – (1) 14/7/2005 tarihli ve 2005/9207 sayılı Bakanlar Kurulu Ka"
+  },
+  {
+   "id": "7.5.26922/madde-49",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "49",
+   "title": "Pasajlar ve alışveriş merkezleri",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1244 bf3448369c76 Pasajlar ve alışveriş merkezleri\nMADDE 49 – (1) Ticaret bölgelerinde yapılacak p"
+  },
+  {
+   "id": "7.5.26922/madde-50",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "50",
+   "title": "Tuvaletler",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1698 cee643d9de3c Tuvaletler\nMADDE 50 – (1) Yarısı kadınlar, yarısı erkekler için olmak üzere; iş "
+  },
+  {
+   "id": "7.5.26922/madde-51",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "51",
+   "title": "Çay ocakları",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "409 5b3b5d02171b Çay ocakları\nMADDE 51 – (1) Büro, iş hanı, alışveriş merkezi, pasaj gibi ticari "
+  },
+  {
+   "id": "7.5.26922/madde-52",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "52",
+   "title": "Yığma, ahşap ve kâgir yapılarda aranan şartlar",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "488 44e94a5ccd26 Yığma, ahşap ve kâgir yapılarda aranan şartlar\nMADDE 52 – (1) Binalar, güncel te"
+  },
+  {
+   "id": "7.5.26922/madde-53",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "53",
+   "title": "Bodrumlar",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "2943 d19c15bc8921 Bodrumlar\nMADDE 53 – (1) Katı yakıt kullanan sobalı binaların bodrum veya zemin "
+  },
+  {
+   "id": "7.5.26922/madde-54",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "54",
+   "title": "Müştemilatlar",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1137 ec29475b2026 Müştemilatlar\nMADDE 54 – (1) Binaların müştemilat kısımları, mümkün ise binanın "
+  },
+  {
+   "id": "7.5.26922/madde-55",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "55",
+   "title": "Paratonerler",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
+   ],
+   "footnotes": [],
+   "text": "220 c04b88af073d Paratonerler\nMADDE 55 – (1) İçinde patlayıcı madde bulundurulan yerlerle, sivri "
+  },
+  {
+   "id": "7.5.26922/madde-56",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "56",
+   "title": "Projeler ve yapı izin belgelerine ilişkin hususlar",
+   "path": [
+    "ALTINCI BÖLÜM: Projeler ve Yapı İzin Belgeleri"
+   ],
+   "footnotes": [],
+   "text": "1612 dafd1f1cfa6e Projeler ve yapı izin belgelerine ilişkin hususlar\nMADDE 56- (Başlığı ile Birlik"
+  },
+  {
+   "id": "7.5.26922/madde-57",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "57",
+   "title": "Yapı ruhsatı işlemleri",
+   "path": [
+    "ALTINCI BÖLÜM: Projeler ve Yapı İzin Belgeleri"
+   ],
+   "footnotes": [],
+   "text": "59 143cba2638f8 Yapı ruhsatı işlemleri\nMADDE 57 – (Mülga:RG-2/8/2025-32974)"
+  },
+  {
+   "id": "7.5.26922/madde-58",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "58",
+   "title": "Kamu alanlarında yapılacak yapılarda ruhsat",
+   "path": [
+    "ALTINCI BÖLÜM: Projeler ve Yapı İzin Belgeleri"
+   ],
+   "footnotes": [],
+   "text": "80 f2546453bbcc Kamu alanlarında yapılacak yapılarda ruhsat\nMADDE 58 – (Mülga:RG-2/8/2025-32974)"
+  },
+  {
+   "id": "7.5.26922/madde-59",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "59",
+   "title": "Yapı projeleri",
+   "path": [
+    "ALTINCI BÖLÜM: Projeler ve Yapı İzin Belgeleri"
+   ],
+   "footnotes": [],
+   "text": "51 814a76e3240c Yapı projeleri\nMADDE 59 – (Mülga:RG-2/8/2025-32974)"
+  },
+  {
+   "id": "7.5.26922/madde-60",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "60",
+   "title": "Esaslı tadilat",
+   "path": [
+    "ALTINCI BÖLÜM: Projeler ve Yapı İzin Belgeleri"
+   ],
+   "footnotes": [],
+   "text": "51 5e2aba4a32c4 Esaslı tadilat\nMADDE 60 – (Mülga:RG-2/8/2025-32974)"
+  },
+  {
+   "id": "7.5.26922/madde-61",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "61",
+   "title": "Yapı ruhsatı gerekmeyen inşai faaliyetler",
+   "path": [
+    "ALTINCI BÖLÜM: Projeler ve Yapı İzin Belgeleri"
+   ],
+   "footnotes": [],
+   "text": "78 60eb0af41e93 Yapı ruhsatı gerekmeyen inşai faaliyetler\nMADDE 61 – (Mülga:RG-2/8/2025-32974)"
+  },
+  {
+   "id": "7.5.26922/madde-62",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "62",
+   "title": "İstinat duvarları",
+   "path": [
+    "ALTINCI BÖLÜM: Projeler ve Yapı İzin Belgeleri"
+   ],
+   "footnotes": [],
+   "text": "54 cb04a93bc4a5 İstinat duvarları\nMADDE 62 – (Mülga:RG-2/8/2025-32974)"
+  },
+  {
+   "id": "7.5.26922/madde-63",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "63",
+   "title": "Muvakkat yapı",
+   "path": [
+    "ALTINCI BÖLÜM: Projeler ve Yapı İzin Belgeleri"
+   ],
+   "footnotes": [],
+   "text": "50 de54962ba330 Muvakkat yapı\nMADDE 63 – (Mülga:RG-2/8/2025-32974)"
+  },
+  {
+   "id": "7.5.26922/madde-64",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "64",
+   "title": "Elektronik haberleşme istasyonları",
+   "path": [
+    "ALTINCI BÖLÜM: Projeler ve Yapı İzin Belgeleri"
+   ],
+   "footnotes": [],
+   "text": "71 07341c02c34f Elektronik haberleşme istasyonları\nMADDE 64 – (Mülga:RG-2/8/2025-32974)"
+  },
+  {
+   "id": "7.5.26922/madde-65",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "65",
+   "title": "Şantiye binaları",
+   "path": [
+    "ALTINCI BÖLÜM: Projeler ve Yapı İzin Belgeleri"
+   ],
+   "footnotes": [],
+   "text": "53 c54ddcb39a9c Şantiye binaları\nMADDE 65 – (Mülga:RG-2/8/2025-32974)"
+  },
+  {
+   "id": "7.5.26922/madde-66",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "66",
+   "title": "Yapı kullanma izni",
+   "path": [
+    "ALTINCI BÖLÜM: Projeler ve Yapı İzin Belgeleri"
+   ],
+   "footnotes": [],
+   "text": "55 f71b691ec49f Yapı kullanma izni\nMADDE 66 – (Mülga:RG-2/8/2025-32974)"
+  },
+  {
+   "id": "7.5.26922/madde-67",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "67",
+   "title": "Yapı kullanma izinlerinde başvuru sahibinden bilgi ve belge istenmesine ilişkin esaslar",
+   "path": [
+    "ALTINCI BÖLÜM: Projeler ve Yapı İzin Belgeleri"
+   ],
+   "footnotes": [],
+   "text": "124 b8d0415aa4e4 Yapı kullanma izinlerinde başvuru sahibinden bilgi ve belge istenmesine ilişkin "
+  },
+  {
+   "id": "7.5.26922/madde-68",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "68",
+   "title": "Mimari estetik komisyonları",
+   "path": [
+    "ALTINCI BÖLÜM: Projeler ve Yapı İzin Belgeleri"
+   ],
+   "footnotes": [],
+   "text": "64 78b824f62936 Mimari estetik komisyonları\nMADDE 68 – (Mülga:RG-2/8/2025-32974)"
+  },
+  {
+   "id": "7.5.26922/madde-69",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "69",
+   "title": "Bakanlığın denetim yetkisi",
+   "path": [
+    "YEDİNCİ BÖLÜM: Denetime Dair Hükümler"
+   ],
+   "footnotes": [],
+   "text": "178 011b26baa94b Bakanlığın denetim yetkisi\nMADDE 69 – (Değişik:RG-2/8/2025-32974)\n(1) Bakanlığın"
+  },
+  {
+   "id": "7.5.26922/madde-70",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "70",
+   "title": "Fenni mesuliyet",
+   "path": [
+    "YEDİNCİ BÖLÜM: Denetime Dair Hükümler"
+   ],
+   "footnotes": [],
+   "text": "168 e6dc10641c33 Fenni mesuliyet\nMADDE 70 – (Değişik:RG-2/8/2025-32974)\n(1) Fenni mesuliyet hizme"
+  },
+  {
+   "id": "7.5.26922/madde-71",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "71",
+   "title": "Yönetmeliğin uygulanmasına ilişkin esaslar",
+   "path": [
+    "SEKİZİNCİ BÖLÜM: Yönetmeliğin Uygulanmasına İlişkin Esaslar"
+   ],
+   "footnotes": [],
+   "text": "470 3b5476d79df6 Yönetmeliğin uygulanmasına ilişkin esaslar\nMADDE 71 – (Değişik:RG-2/8/2025-32974"
+  },
+  {
+   "id": "7.5.26922/gecici-madde-1",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "1",
+   "title": "Bakanlık denetçilerinin yetkilendirilmesi ve özellikleri",
+   "path": [
+    "DOKUZUNCU BÖLÜM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "239 e1609630527a Bakanlık denetçilerinin yetkilendirilmesi ve özellikleri\nGEÇİCİ MADDE 1 – (Değiş"
+  },
+  {
+   "id": "7.5.26922/gecici-madde-2",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "2",
+   "title": "Mevcut teşekkül",
+   "path": [
+    "DOKUZUNCU BÖLÜM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "156 5bd8634c908e Mevcut teşekkül\nGEÇİCİ MADDE 2 – (Değişik:RG-2/8/2025-32974)\n(1) Mevcut teşekkül"
+  },
+  {
+   "id": "7.5.26922/gecici-madde-3",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "3",
+   "title": "Mevcut yapı ruhsatı başvuruları",
+   "path": [
+    "DOKUZUNCU BÖLÜM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "189 d1214101c3c9 Mevcut yapı ruhsatı başvuruları\nGEÇİCİ MADDE 3 – (Değişik:RG-2/8/2025-32974)\n(1)"
+  },
+  {
+   "id": "7.5.26922/gecici-madde-4",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "4",
+   "title": "Mevcut haberleşme istasyonları",
+   "path": [
+    "DOKUZUNCU BÖLÜM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "181 546e72029eb0 Mevcut haberleşme istasyonları\nGEÇİCİ MADDE 4- (Ek:RG-2/8/2025-32974)\n(1) Mevcut"
+  },
+  {
+   "id": "7.5.26922/madde-72",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "72",
+   "title": "Yürürlük",
+   "path": [
+    "DOKUZUNCU BÖLÜM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "71 bcf55ec9efdc Yürürlük\nMADDE 72 – (1) Bu Yönetmelik yayımı tarihinde yürürlüğe girer."
+  },
+  {
+   "id": "7.5.26922/madde-73",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "73",
+   "title": "Yürütme",
+   "path": [
+    "DOKUZUNCU BÖLÜM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "108 a8860b110439 Yürütme\nMADDE 73 – (1) Bu Yönetmelik hükümlerini Büyükşehir Belediye Başkanı yür"
+  },
+  {
+   "id": "7.5.26922/note",
+   "kind": "note",
+   "article_kind": "",
+   "number": "",
+   "title": "Yönetmeliğin Yayımlandığı Resmî Gazete’nin",
+   "path": [],
+   "footnotes": [],
+   "text": "194 7a5b04b3ac2d Yönetmeliğin Yayımlandığı Resmî Gazete’nin\nTarihi | Sayısı\n1/11/2018 | 30582\nYön"
+  }
+ ]
+}

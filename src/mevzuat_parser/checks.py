@@ -6,6 +6,7 @@ the source, in order. The other checks look for signs of a wrong structure
 something to look at, not always a bug.
 """
 
+import hashlib
 import html
 import re
 import unicodedata
@@ -108,11 +109,14 @@ def structure_issues(record):
 
     for chunk in articles:
         lines = chunk["text"].split("\n")
-        start = next(i for i, line in enumerate(lines) if article_start(Block(line)))
+        # The start line; for an article start forced by a patch, the line after the title.
+        start = next((i for i, line in enumerate(lines) if article_start(Block(line))),
+                     1 if chunk["title"] else 0)
         for line in lines[start + 1:]:
             if LOOSE_ARTICLE_START.match(fold(line)) and " | " not in line:
                 issues.append(("missed_start", chunk["id"], line[:100]))
-        after_label = lines[start][ARTICLE_START.match(fold(lines[start])).end():]
+        label = ARTICLE_START.match(fold(lines[start]))
+        after_label = lines[start][label.end():] if label else lines[start]
         if not (after_label.strip() or lines[start + 1:]):
             issues.append(("empty_article", chunk["id"], lines[start][:80]))
         if len(chunk["title"]) > 150 or chunk["title"].endswith("."):
@@ -126,3 +130,25 @@ def structure_issues(record):
             issues.append((f"large_{chunk['kind']}", chunk["id"], chunk["text"][:80]))
     return issues
 
+
+
+# --- golden snapshots ----------------------------------------------------------
+
+def snapshot(record):
+    """A compact, readable summary of a parsed document for the golden tests.
+
+    Every chunk keeps its place, kind, number, title and path, plus a hash of its
+    text, so any change in how the text is cut shows up as a diff."""
+    def digest(text):
+        return hashlib.sha1(text.encode()).hexdigest()[:12]
+
+    return {
+        "id": record["id"],
+        "header": record["header"],
+        "headings": [f"{h['before_chunk']} [{h['level']}] {h['kind']}: {h['text']}" for h in record["headings"]],
+        "footnotes": [f"{n['id']} {digest(n['text'])}" for n in record["footnotes"]],
+        "chunks": [{"id": c["id"], "kind": c["kind"], "article_kind": c["article_kind"], "number": c["number"],
+                    "title": c["title"], "path": c["path"], "footnotes": [n["id"] for n in c["footnotes"]],
+                    "text": f"{len(c['text'])} {digest(c['text'])} {c['text'][:80]}"}
+                   for c in record["chunks"]],
+    }

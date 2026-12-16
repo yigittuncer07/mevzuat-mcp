@@ -9,6 +9,8 @@ with a comment saying what is wrong with the source. The helpers below cover the
 usual cases.
 """
 
+from dataclasses import replace
+
 from .extract import Block
 
 PATCHES = {}
@@ -49,4 +51,15 @@ def split_block(blocks, index, before):
                              ] + blocks[index + 1:]
 
 
+def mark_article(blocks, starts_with, article_kind, number):
+    """Make the block starting with the given text an article start the rules missed."""
+    index = find(blocks, starts_with)
+    return blocks[:index] + [replace(blocks[index], article=(article_kind, number))] + blocks[index + 1:]
+
+
 # --- patches ---------------------------------------------------------------
+
+@patch("7.5.5489")
+def dash_before_number(blocks):
+    # "Madde -56 a) Müfettişler ...": the dash is typed before the number.
+    return mark_article(blocks, "Madde -56 a)", "Madde", "56")

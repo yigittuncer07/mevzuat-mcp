@@ -1,0 +1,930 @@
+{
+ "id": "1.5.5235",
+ "header": "ADLÎ YARGI İLK DERECE MAHKEMELERİ İLE BÖLGE ADLİYE\nMAHKEMELERİNİN KURULUŞ, GÖREV VE YETKİLERİ\nHAKKINDA KANUN\nKanun Numarası : 5235\nKabul Tarihi : 26/9/2004\nYayımlandığı Resmî Gazete : Tarih: 7/10/2004 Sayı: 25606\nYayımlandığı Düstur : Tertip: 5 Cilt: 43",
+ "headings": [
+  "0 [2] label: BİRİNCİ KISIM Genel Hükümler",
+  "3 [2] label: İKİNCİ KISIM Adlî Yargı İlk Derece Mahkemeleri",
+  "3 [4] label: BİRİNCİ BÖLÜM Hukuk Mahkemeleri",
+  "7 [4] label: İKİNCİ BÖLÜM Ceza Mahkemeleri",
+  "15 [4] label: ÜÇÜNCÜ BÖLÜM Cumhuriyet Başsavcılığı",
+  "22 [4] label: DÖRDÜNCÜ BÖLÜM Ortak Hükümler",
+  "24 [2] label: ÜÇÜNCÜ KISIM Bölge Adliye Mahkemeleri",
+  "24 [4] label: BİRİNCİ BÖLÜM Kuruluş",
+  "32 [4] label: İKİNCİ BÖLÜM Görevler",
+  "43 [4] label: ÜÇÜNCÜ BÖLÜM Nitelik ve Atama",
+  "46 [4] label: DÖRDÜNCÜ BÖLÜM Ortak Hükümler",
+  "49 [2] label: DÖRDÜNCÜ KISIM Son Hükümler",
+  "64 [0] unmerged: 26/9/2004 TARİHLİ VE 5235 SAYILI KANUNA İŞLENEMEYEN HÜKÜMLER",
+  "64 [1] source: 1-9/2/2011 tarihli ve 6110 sayılı Kanunun Geçici Maddesi:"
+ ],
+ "footnotes": [
+  "1 5e0aee617a5b",
+  "2 a07b49e1402d",
+  "3 df64e6a22cbe",
+  "4 1db8a9d6ce9a",
+  "5 5a08d6144062",
+  "6 d3045fccf2b9",
+  "7 9c0bd9c81ad3",
+  "8 b1310aade1bc",
+  "9 22ee561d1896",
+  "10 f123ac94d4a8",
+  "11 c6124cf1bd76",
+  "12 1100f8a35dc7",
+  "13 57b4d2e559c5",
+  "14 a8e184e8c67a",
+  "15 e8f98d577148",
+  "16 796600610d4f",
+  "17 2087cea31b99",
+  "18 a2353de6e6ed",
+  "19 0911017fd499",
+  "20 9a139582b701",
+  "21 d4fcffb0f4cb",
+  "22 29320108358f",
+  "23 57a65e135be4",
+  "24 1ddb773e137a",
+  "25 4244ae82e2d6"
+ ],
+ "chunks": [
+  {
+   "id": "1.5.5235/madde-1",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "1",
+   "title": "Amaç ve kapsam",
+   "path": [
+    "BİRİNCİ KISIM: Genel Hükümler"
+   ],
+   "footnotes": [],
+   "text": "139 a99928d2609f Amaç ve kapsam\nMadde 1- Bu Kanun, adlî yargı ilk derece mahkemeleri ile bölge ad"
+  },
+  {
+   "id": "1.5.5235/madde-2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "2",
+   "title": "İlk derece mahkemeleri",
+   "path": [
+    "BİRİNCİ KISIM: Genel Hükümler"
+   ],
+   "footnotes": [],
+   "text": "96 b7d493e3f20f İlk derece mahkemeleri\nMadde 2- Adlî yargı ilk derece mahkemeleri, hukuk ve ceza"
+  },
+  {
+   "id": "1.5.5235/madde-3",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "3",
+   "title": "Bölge adliye mahkemeleri",
+   "path": [
+    "BİRİNCİ KISIM: Genel Hükümler"
+   ],
+   "footnotes": [],
+   "text": "101 2cdfb88afdbe Bölge adliye mahkemeleri\nMadde 3 - Adlî yargı ikinci derece mahkemeleri, bölge a"
+  },
+  {
+   "id": "1.5.5235/madde-4",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "4",
+   "title": "Hukuk mahkemeleri",
+   "path": [
+    "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
+    "BİRİNCİ BÖLÜM: Hukuk Mahkemeleri"
+   ],
+   "footnotes": [],
+   "text": "140 aa0eb84b5b9c Hukuk mahkemeleri\nMadde 4- Hukuk mahkemeleri, sulh hukuk ve asliye hukuk mahkeme"
+  },
+  {
+   "id": "1.5.5235/madde-5",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "5",
+   "title": "Hukuk mahkemelerinin kuruluşu",
+   "path": [
+    "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
+    "BİRİNCİ BÖLÜM: Hukuk Mahkemeleri"
+   ],
+   "footnotes": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "text": "3097 715616e114da Hukuk mahkemelerinin kuruluşu\nMadde 5- Hukuk mahkemeleri, her il merkezi ile böl"
+  },
+  {
+   "id": "1.5.5235/madde-6",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "6",
+   "title": "Hukuk mahkemelerinin görevleri",
+   "path": [
+    "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
+    "BİRİNCİ BÖLÜM: Hukuk Mahkemeleri"
+   ],
+   "footnotes": [],
+   "text": "437 c6104166f62c Hukuk mahkemelerinin görevleri\nMadde 6- Sulh hukuk mahkemeleri, 18.6.1927 tarihl"
+  },
+  {
+   "id": "1.5.5235/madde-7",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "7",
+   "title": "Hukuk mahkemelerinin yargı çevresi",
+   "path": [
+    "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
+    "BİRİNCİ BÖLÜM: Hukuk Mahkemeleri"
+   ],
+   "footnotes": [],
+   "text": "787 2521fc8cde1c Hukuk mahkemelerinin yargı çevresi\nMadde 7- Hukuk mahkemelerinin yargı çevresi, "
+  },
+  {
+   "id": "1.5.5235/madde-8",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "8",
+   "title": "Ceza mahkemeleri",
+   "path": [
+    "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
+    "İKİNCİ BÖLÜM: Ceza Mahkemeleri"
+   ],
+   "footnotes": [
+    "5"
+   ],
+   "text": "142 b3356f55cccc Ceza mahkemeleri\nMadde 8- Ceza mahkemeleri, (…)[5] asliye ceza ve ağır ceza mahk"
+  },
+  {
+   "id": "1.5.5235/madde-9",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "9",
+   "title": "Ceza mahkemelerinin kuruluşu",
+   "path": [
+    "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
+    "İKİNCİ BÖLÜM: Ceza Mahkemeleri"
+   ],
+   "footnotes": [
+    "6"
+   ],
+   "text": "1231 354a59b3e2c0 Ceza mahkemelerinin kuruluşu\nMadde 9- Ceza mahkemeleri, her il merkezi ile bölge"
+  },
+  {
+   "id": "1.5.5235/madde-10",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "10",
+   "title": "Sulh ceza hâkimliği",
+   "path": [
+    "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
+    "İKİNCİ BÖLÜM: Ceza Mahkemeleri"
+   ],
+   "footnotes": [
+    "7"
+   ],
+   "text": "1610 d86fb33224ac Sulh ceza hâkimliği[7]\nMadde 10- (Değişik: 18/6/2014–6545/48 md.)\nKanunların ayr"
+  },
+  {
+   "id": "1.5.5235/madde-11",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "11",
+   "title": "Asliye ceza mahkemesinin görevi",
+   "path": [
+    "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
+    "İKİNCİ BÖLÜM: Ceza Mahkemeleri"
+   ],
+   "footnotes": [
+    "8"
+   ],
+   "text": "228 39476f078980 Asliye ceza mahkemesinin görevi\nMadde 11- Kanunların ayrıca görevli kıldığı hâll"
+  },
+  {
+   "id": "1.5.5235/madde-12",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "12",
+   "title": "Ağır ceza mahkemesinin görevi",
+   "path": [
+    "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
+    "İKİNCİ BÖLÜM: Ceza Mahkemeleri"
+   ],
+   "footnotes": [
+    "9"
+   ],
+   "text": "887 97df4b200bcf Ağır ceza mahkemesinin görevi\nMadde 12- (Değişik: 21/2/2014 – 6526/2 md.)\nKanunl"
+  },
+  {
+   "id": "1.5.5235/madde-13",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "13",
+   "title": "Diğer ceza mahkemelerinin görevleri",
+   "path": [
+    "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
+    "İKİNCİ BÖLÜM: Ceza Mahkemeleri"
+   ],
+   "footnotes": [],
+   "text": "118 2dcad95581c3 Diğer ceza mahkemelerinin görevleri\nMadde 13- Diğer ceza mahkemeleri, özel kanun"
+  },
+  {
+   "id": "1.5.5235/madde-14",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "14",
+   "title": "Mahkemenin görevinin belirlenmesi",
+   "path": [
+    "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
+    "İKİNCİ BÖLÜM: Ceza Mahkemeleri"
+   ],
+   "footnotes": [],
+   "text": "210 84dad88779a5 Mahkemenin görevinin belirlenmesi\nMadde 14- Mahkemelerin görevlerinin belirlenme"
+  },
+  {
+   "id": "1.5.5235/madde-15",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "15",
+   "title": "Ceza mahkemelerinin yargı çevresi",
+   "path": [
+    "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
+    "İKİNCİ BÖLÜM: Ceza Mahkemeleri"
+   ],
+   "footnotes": [],
+   "text": "1198 511adcdb9c44 Ceza mahkemelerinin yargı çevresi\nMadde 15- Ceza mahkemelerinin yargı çevresi, b"
+  },
+  {
+   "id": "1.5.5235/madde-16",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "16",
+   "title": "Cumhuriyet başsavcılığının kuruluşu",
+   "path": [
+    "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
+    "ÜÇÜNCÜ BÖLÜM: Cumhuriyet Başsavcılığı"
+   ],
+   "footnotes": [],
+   "text": "428 9bc56aa6eb55 Cumhuriyet başsavcılığının kuruluşu\nMadde 16- Mahkeme kuruluşu bulunan her il me"
+  },
+  {
+   "id": "1.5.5235/madde-17",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "17",
+   "title": "Cumhuriyet başsavcılığının görevleri",
+   "path": [
+    "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
+    "ÜÇÜNCÜ BÖLÜM: Cumhuriyet Başsavcılığı"
+   ],
+   "footnotes": [],
+   "text": "468 a00dec2873ec Cumhuriyet başsavcılığının görevleri\nMadde 17- Cumhuriyet başsavcılığının görevl"
+  },
+  {
+   "id": "1.5.5235/madde-18",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "18",
+   "title": "Cumhuriyet başsavcısının görevleri",
+   "path": [
+    "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
+    "ÜÇÜNCÜ BÖLÜM: Cumhuriyet Başsavcılığı"
+   ],
+   "footnotes": [],
+   "text": "1027 edbdf3c366a2 Cumhuriyet başsavcısının görevleri\nMadde 18- Cumhuriyet başsavcısının görevleri "
+  },
+  {
+   "id": "1.5.5235/madde-19",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "19",
+   "title": "Cumhuriyet başsavcıvekilinin görevleri",
+   "path": [
+    "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
+    "ÜÇÜNCÜ BÖLÜM: Cumhuriyet Başsavcılığı"
+   ],
+   "footnotes": [],
+   "text": "596 4c75a5556a9a Cumhuriyet başsavcıvekilinin görevleri\nMadde 19- Cumhuriyet başsavcıvekilinin gö"
+  },
+  {
+   "id": "1.5.5235/madde-20",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "20",
+   "title": "Cumhuriyet savcısının görevleri",
+   "path": [
+    "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
+    "ÜÇÜNCÜ BÖLÜM: Cumhuriyet Başsavcılığı"
+   ],
+   "footnotes": [],
+   "text": "504 d375aadbc8a6 Cumhuriyet savcısının görevleri\nMadde 20- Cumhuriyet savcısının görevleri şunlar"
+  },
+  {
+   "id": "1.5.5235/madde-21",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "21",
+   "title": "Cumhuriyet savcılarının yetkisi",
+   "path": [
+    "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
+    "ÜÇÜNCÜ BÖLÜM: Cumhuriyet Başsavcılığı"
+   ],
+   "footnotes": [],
+   "text": "1823 ee655a7d9af3 Cumhuriyet savcılarının yetkisi\nMadde 21- Cumhuriyet savcıları, bulundukları il "
+  },
+  {
+   "id": "1.5.5235/madde-22",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "22",
+   "title": "Duruşmalarda Cumhuriyet başsavcılığını temsil",
+   "path": [
+    "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
+    "ÜÇÜNCÜ BÖLÜM: Cumhuriyet Başsavcılığı"
+   ],
+   "footnotes": [],
+   "text": "311 e54a7ffed51c Duruşmalarda Cumhuriyet başsavcılığını temsil\nMadde 22- Kanunlarda Cumhuriyet sa"
+  },
+  {
+   "id": "1.5.5235/madde-23",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "23",
+   "title": "Adlî yargı ilk derece mahkemesi adalet komisyonu",
+   "path": [
+    "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
+    "DÖRDÜNCÜ BÖLÜM: Ortak Hükümler"
+   ],
+   "footnotes": [],
+   "text": "350 e26931d128b1 Adlî yargı ilk derece mahkemesi adalet komisyonu\nMadde 23- Ağır ceza mahkemeleri"
+  },
+  {
+   "id": "1.5.5235/madde-24",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "24",
+   "title": "Müdürlükler",
+   "path": [
+    "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
+    "DÖRDÜNCÜ BÖLÜM: Ortak Hükümler"
+   ],
+   "footnotes": [],
+   "text": "297 2f796ef049d3 Müdürlükler\nMadde 24- Her mahkemede bir yazı işleri müdürlüğü kurulur.\nHer Cumhu"
+  },
+  {
+   "id": "1.5.5235/madde-25",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "25",
+   "title": "Kuruluş",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
+    "BİRİNCİ BÖLÜM: Kuruluş"
+   ],
+   "footnotes": [],
+   "text": "505 b0236d096745 Kuruluş\nMadde 25- Bölge adliye mahkemeleri, bölgelerin coğrafi durumları ve iş y"
+  },
+  {
+   "id": "1.5.5235/madde-26",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "26",
+   "title": "Bölge adliye mahkemelerinin oluşumu",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
+    "BİRİNCİ BÖLÜM: Kuruluş"
+   ],
+   "footnotes": [
+    "10"
+   ],
+   "text": "277 a91eeb5091b6 Bölge adliye mahkemelerinin oluşumu\nMadde 26- Bölge adliye mahkemeleri, başkanlı"
+  },
+  {
+   "id": "1.5.5235/madde-27",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "27",
+   "title": "Bölge adliye mahkemesi başkanlığı",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
+    "BİRİNCİ BÖLÜM: Kuruluş"
+   ],
+   "footnotes": [],
+   "text": "149 931d0d49015b Bölge adliye mahkemesi başkanlığı\nMadde 27- Her bölge adliye mahkemesinde bir ba"
+  },
+  {
+   "id": "1.5.5235/madde-28",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "28",
+   "title": "Bölge adliye mahkemesi ceza daireleri başkanlar kurulu ve hukuk daireleri başkanlar kurulu",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
+    "BİRİNCİ BÖLÜM: Kuruluş"
+   ],
+   "footnotes": [
+    "11"
+   ],
+   "text": "528 ad0159ca0798 Bölge adliye mahkemesi ceza daireleri başkanlar kurulu ve hukuk daireleri başkan"
+  },
+  {
+   "id": "1.5.5235/madde-29",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "29",
+   "title": "Bölge adliye mahkemesi daireleri",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
+    "BİRİNCİ BÖLÜM: Kuruluş"
+   ],
+   "footnotes": [],
+   "text": "371 e3f3fda39713 Bölge adliye mahkemesi daireleri\nMadde 29- Bölge adliye mahkemeleri, hukuk ve ce"
+  },
+  {
+   "id": "1.5.5235/madde-30",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "30",
+   "title": "Bölge adliye mahkemesi Cumhuriyet başsavcılığı",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
+    "BİRİNCİ BÖLÜM: Kuruluş"
+   ],
+   "footnotes": [
+    "12"
+   ],
+   "text": "518 17a865fdec1a Bölge adliye mahkemesi Cumhuriyet başsavcılığı\nMadde 30- Her bölge adliye mahkem"
+  },
+  {
+   "id": "1.5.5235/madde-31",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "31",
+   "title": "Bölge adliye mahkemesi adalet komisyonu",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
+    "BİRİNCİ BÖLÜM: Kuruluş"
+   ],
+   "footnotes": [],
+   "text": "660 bf0ee269585e Bölge adliye mahkemesi adalet komisyonu\nMadde 31- Her bölge adliye mahkemesinde "
+  },
+  {
+   "id": "1.5.5235/madde-32",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "32",
+   "title": "Müdürlükler",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
+    "BİRİNCİ BÖLÜM: Kuruluş"
+   ],
+   "footnotes": [],
+   "text": "477 a07a5cf10b76 Müdürlükler\nMadde 32- Bölge adliye mahkemesi başkanlığında, dairelerinde, Cumhur"
+  },
+  {
+   "id": "1.5.5235/madde-33",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "33",
+   "title": "Bölge adliye mahkemelerinin görevleri",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
+    "İKİNCİ BÖLÜM: Görevler"
+   ],
+   "footnotes": [],
+   "text": "316 db05bc530e5e Bölge adliye mahkemelerinin görevleri\nMadde 33- Bölge adliye mahkemelerinin göre"
+  },
+  {
+   "id": "1.5.5235/madde-34",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "34",
+   "title": "Başkanın görevleri",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
+    "İKİNCİ BÖLÜM: Görevler"
+   ],
+   "footnotes": [
+    "13",
+    "14"
+   ],
+   "text": "1066 7ddde2d94028 Başkanın görevleri[13]\nMadde 34- Bölge adliye mahkemesi başkanının görevleri şun"
+  },
+  {
+   "id": "1.5.5235/madde-35",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "35",
+   "title": "Başkanlar kurulunun görevleri",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
+    "İKİNCİ BÖLÜM: Görevler"
+   ],
+   "footnotes": [
+    "15",
+    "16"
+   ],
+   "text": "1768 0ece1f2918ce Başkanlar kurulunun görevleri[15]\nMadde 35- Bölge adliye mahkemesi ceza daireler"
+  },
+  {
+   "id": "1.5.5235/madde-35A",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "35/A",
+   "title": "Hukuk daireleri iş bölümü incelemesi",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
+    "İKİNCİ BÖLÜM: Görevler"
+   ],
+   "footnotes": [],
+   "text": "882 957f9a0bec47 Hukuk daireleri iş bölümü incelemesi\nMADDE 35/A- (Ek:7/11/2024-7531/13 md.)\nİsti"
+  },
+  {
+   "id": "1.5.5235/madde-36",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "36",
+   "title": "Hukuk dairelerinin görevleri",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
+    "İKİNCİ BÖLÜM: Görevler"
+   ],
+   "footnotes": [],
+   "text": "813 2444e66a4783 Hukuk dairelerinin görevleri\nMadde 36- Bölge adliye mahkemesi hukuk dairelerinin"
+  },
+  {
+   "id": "1.5.5235/madde-37",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "37",
+   "title": "Ceza dairelerinin görevleri",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
+    "İKİNCİ BÖLÜM: Görevler"
+   ],
+   "footnotes": [],
+   "text": "688 da1899cb63be Ceza dairelerinin görevleri\nMadde 37- Bölge adliye mahkemesi ceza dairelerinin g"
+  },
+  {
+   "id": "1.5.5235/madde-38",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "38",
+   "title": "Daire başkanlarının görevleri",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
+    "İKİNCİ BÖLÜM: Görevler"
+   ],
+   "footnotes": [],
+   "text": "755 683b606fbecc Daire başkanlarının görevleri\nMadde 38- Bölge adliye mahkemesi daire başkanların"
+  },
+  {
+   "id": "1.5.5235/madde-39",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "39",
+   "title": "Üyelerin görevleri",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
+    "İKİNCİ BÖLÜM: Görevler"
+   ],
+   "footnotes": [],
+   "text": "511 6346f8395b9d Üyelerin görevleri\nMadde 39- Bölge adliye mahkemesi üyelerinin görevleri şunlard"
+  },
+  {
+   "id": "1.5.5235/madde-40",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "40",
+   "title": "Cumhuriyet başsavcısının görevleri",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
+    "İKİNCİ BÖLÜM: Görevler"
+   ],
+   "footnotes": [
+    "17",
+    "18"
+   ],
+   "text": "1411 723c496da8e0 Cumhuriyet başsavcısının görevleri\nMadde 40- Bölge adliye mahkemesi Cumhuriyet b"
+  },
+  {
+   "id": "1.5.5235/madde-41",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "41",
+   "title": "Cumhuriyet savcılarının görevleri",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
+    "İKİNCİ BÖLÜM: Görevler"
+   ],
+   "footnotes": [
+    "19"
+   ],
+   "text": "414 dd226ab26b19 Cumhuriyet savcılarının görevleri\nMadde 41- Bölge adliye mahkemesi Cumhuriyet sa"
+  },
+  {
+   "id": "1.5.5235/madde-42",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "42",
+   "title": "Bölge adliye mahkemesi adalet komisyonunun görevleri",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
+    "İKİNCİ BÖLÜM: Görevler"
+   ],
+   "footnotes": [],
+   "text": "357 910837456427 Bölge adliye mahkemesi adalet komisyonunun görevleri\nMadde 42- Bölge adliye mahk"
+  },
+  {
+   "id": "1.5.5235/madde-43",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "43",
+   "title": "Bölge adliye mahkemesi başkanı, daire başkanları ve üyelerin nitelikleri ve atanmaları",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
+    "ÜÇÜNCÜ BÖLÜM: Nitelik ve Atama"
+   ],
+   "footnotes": [],
+   "text": "459 c860d3dcc54b Bölge adliye mahkemesi başkanı, daire başkanları ve üyelerin nitelikleri ve atan"
+  },
+  {
+   "id": "1.5.5235/madde-44",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "44",
+   "title": "Cumhuriyet başsavcısı, başsavcıvekili ve savcılarının nitelikleri ve atanmaları",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
+    "ÜÇÜNCÜ BÖLÜM: Nitelik ve Atama"
+   ],
+   "footnotes": [
+    "20"
+   ],
+   "text": "547 db7fc44bcd6c Cumhuriyet başsavcısı, başsavcıvekili ve savcılarının nitelikleri ve atanmaları["
+  },
+  {
+   "id": "1.5.5235/madde-45",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "45",
+   "title": "İstek üzerine atama",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
+    "ÜÇÜNCÜ BÖLÜM: Nitelik ve Atama"
+   ],
+   "footnotes": [],
+   "text": "1328 0b2001da5c6c İstek üzerine atama\nMadde 45- (Değişik birinci fıkra: 18/6/2014–6545/52 md.) Yar"
+  },
+  {
+   "id": "1.5.5235/madde-46",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "46",
+   "title": "Toplantı ve karar",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
+    "DÖRDÜNCÜ BÖLÜM: Ortak Hükümler"
+   ],
+   "footnotes": [
+    "21"
+   ],
+   "text": "779 25d56f41be3e Toplantı ve karar\nMadde 46- Her daire, bir başkan ve iki üyenin katılmasıyla top"
+  },
+  {
+   "id": "1.5.5235/madde-47",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "47",
+   "title": "Soruşturma ve kovuşturma usulü",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
+    "DÖRDÜNCÜ BÖLÜM: Ortak Hükümler"
+   ],
+   "footnotes": [
+    "22"
+   ],
+   "text": "2531 fde3b3352913 Soruşturma ve kovuşturma usulü\nMadde 47- Bölge adliye mahkemesi başkanı, daire b"
+  },
+  {
+   "id": "1.5.5235/madde-48",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "48",
+   "title": "Denetleme",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
+    "DÖRDÜNCÜ BÖLÜM: Ortak Hükümler"
+   ],
+   "footnotes": [
+    "23"
+   ],
+   "text": "273 768e8d60430b Denetleme\nMadde 48- Bölge adliye mahkemeleri ve bölge adliye mahkemeleri Cumhuri"
+  },
+  {
+   "id": "1.5.5235/madde-49-50",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "49-50",
+   "title": "Değiştirilen hükümler",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "134 89a5aa69244f Değiştirilen hükümler\nMadde 49-50 – (24.2.1983 tarihli ve 2802 sayılı Hâkimler v"
+  },
+  {
+   "id": "1.5.5235/madde-51",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "51",
+   "title": "",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "95 fbd72f8b35d5 Madde 51- (4.2.1983 tarihli ve 2797 sayılı Yargıtay Kanunu ile ilgili olup yerin"
+  },
+  {
+   "id": "1.5.5235/madde-52",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "52",
+   "title": "",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "93 716d8dee31ba Madde 52- (2.7.1964 tarihli ve 492 sayılı Harçlar Kanunu ile ilgili olup yerine "
+  },
+  {
+   "id": "1.5.5235/madde-53",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "53",
+   "title": "",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Son Hükümler"
+   ],
+   "footnotes": [
+    "24"
+   ],
+   "text": "334 e57f57459614 Madde 53- Bu Kanunla kurulan bölge adliye mahkemelerinin ihtiyaçları için Adalet"
+  },
+  {
+   "id": "1.5.5235/madde-54",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "54",
+   "title": "Kaldırılan hükümler",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "357 c784e96e3baa Kaldırılan hükümler\nMadde 54- 8.4.1924 tarihli ve 469 sayılı Mehakimi Şer'iyenin"
+  },
+  {
+   "id": "1.5.5235/ek-madde-1",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "1",
+   "title": "Yargı çevresinin değişmesi",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1124 520e8ccd2fba Yargı çevresinin değişmesi\nEk Madde 1- (Ek: 15/8/2017-KHK-694/136 md.; Aynen kab"
+  },
+  {
+   "id": "1.5.5235/gecici-madde-1",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "1",
+   "title": "",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "297 6a5611a15ab0 Geçici Madde 1- Bu Kanunun yürürlüğe girdiği tarihte görüşülmekte olan dava ve i"
+  },
+  {
+   "id": "1.5.5235/gecici-madde-2",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "2",
+   "title": "",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "591 78dedc9b8d43 Geçici Madde 2- Adalet Bakanlığı, bu Kanunun yürürlüğe girdiği tarihten itibaren"
+  },
+  {
+   "id": "1.5.5235/gecici-madde-3",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "3",
+   "title": "",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "466 66a0343df53f Geçici Madde 3- Bu Kanunun yürürlüğe girdiği tarihten başlayarak en geç iki yıl "
+  },
+  {
+   "id": "1.5.5235/gecici-madde-4",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "4",
+   "title": "",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "594 7bd9c88307b6 Geçici Madde 4- (Ek: 17/4/2013-6460/11 md.)\nBu maddeyi ihdas eden Kanunla, bu Ka"
+  },
+  {
+   "id": "1.5.5235/gecici-madde-5",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "5",
+   "title": "",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "506 ebbbd120af35 Geçici Madde 5- (Ek: 18/6/2014-6545/55 md.)\nBu maddeyi ihdas eden Kanunla, 5235 "
+  },
+  {
+   "id": "1.5.5235/gecici-madde-6",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "6",
+   "title": "",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "716 33b656dc5e74 Geçici Madde 6- (Ek: 1/7/2016-6723/31 md.)\nBu Kanunun yürürlüğe girdiği tarihe k"
+  },
+  {
+   "id": "1.5.5235/gecici-madde-7",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "7",
+   "title": "",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "519 f423c06f4864 Geçici Madde 7- (Ek:24/12/2025-7571/13 md.)\nBu maddenin yürürlüğe girdiği tariht"
+  },
+  {
+   "id": "1.5.5235/madde-55",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "55",
+   "title": "Yürürlük",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Son Hükümler"
+   ],
+   "footnotes": [
+    "25"
+   ],
+   "text": "73 9b52460176b3 Yürürlük\nMadde 55- Bu Kanun 1 Haziran 2005 tarihinde yürürlüğe girer.[25]"
+  },
+  {
+   "id": "1.5.5235/madde-56",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "56",
+   "title": "Yürütme",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "63 b789fd0f5109 Yürütme\nMadde 56- Bu Kanun hükümlerini Bakanlar Kurulu yürütür."
+  },
+  {
+   "id": "1.5.5235/gecici-madde-3~2",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "3",
+   "title": "",
+   "path": [
+    "26/9/2004 TARİHLİ VE 5235 SAYILI KANUNA İŞLENEMEYEN HÜKÜMLER",
+    "1-9/2/2011 tarihli ve 6110 sayılı Kanunun Geçici Maddesi:"
+   ],
+   "footnotes": [],
+   "text": "472 564a42670241 Geçici Madde 3 – (1) Bu Kanunla, 5235 sayılı Kanunun 5 inci maddesinde yapılan d"
+  },
+  {
+   "id": "1.5.5235/note",
+   "kind": "note",
+   "article_kind": "",
+   "number": "",
+   "title": "5235 SAYILI KANUNA EK VE DEĞİŞİKLİK GETİREN MEVZUATIN VEYA",
+   "path": [],
+   "footnotes": [],
+   "text": "1063 7e4905681844 5235 SAYILI KANUNA EK VE DEĞİŞİKLİK GETİREN MEVZUATIN VEYA\nANAYASA MAHKEMESİ KAR"
+  }
+ ]
+}

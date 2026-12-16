@@ -1,0 +1,729 @@
+{
+ "id": "3.5.76913",
+ "header": "DEVLET MEMURLARININ TEDAVİ YARDIMI VE\nCENAZE GİDERLERİ YÖNETMELİĞİ\nBakanlar Kurulu Kararının Tarihi : 27.7.1973 No : 7/6913\nDayandığı Kanunun Tarihi : 14.7.1965 No : 657\nYayımlandığı Resmî Gazetenin Tarihi : 11.8.1973 No : 14622\nYayımlandığı Düsturun Tertibi : 5 Cildi : 12 Sayfa : 2926",
+ "headings": [
+  "0 [4] label: I. BÖLÜM Konu ve kapsam",
+  "2 [4] label: II. BÖLÜM Tedavi ve yol giderlerinin kimler için, hangi hal ve şartlarda sağlanacağı",
+  "7 [4] label: III. BÖLÜM Hastalık halinde başvurma ve bunun üzerine yürütülecek işlem",
+  "15 [4] label: IV. BÖLÜM Raporların düzenlenmesi",
+  "18 [4] label: V. BÖLÜM Tedavi giderleri",
+  "18 [7] label: I. Kesim Yurt içinde",
+  "28 [7] label: 2. Kesim Yurt dışında",
+  "30 [7] label: 3. Kesim Özel hükümler",
+  "37 [4] label: VI. BÖLÜM Sağlık karnesi",
+  "44 [4] label: VII. BÖLÜM Cenaze Giderlerinin Kimler İçin Hangi Hal ve Şartlarda Ne Şekilde Karşılanacağı",
+  "47 [4] label: VIII. BÖLÜM Çeşitli Hükümler, Yürürlük, Yürütme",
+  "54 [0] unmerged: 27/7/1973 TARİHLİ VE 7/6913 SAYILI BAKANLAR KURULU KARARI İLE YÜRÜRLÜĞE KONAN YÖNETMELİĞE İŞLENEMEYEN HÜKÜMLER",
+  "54 [1] source: 1 – 14/5/2001 tarihli ve 2001/2473 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konan Yönetmeliğin hükmüdür:"
+ ],
+ "footnotes": [
+  "1 122ee01efbd5",
+  "2 a741657b7e77",
+  "3 0ba73cdd9e7a",
+  "4 e62d3398e8db",
+  "5 1b1bfb44dc63",
+  "6 333bce7e3990"
+ ],
+ "chunks": [
+  {
+   "id": "3.5.76913/madde-1",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "1",
+   "title": "Konu:",
+   "path": [
+    "I. BÖLÜM: Konu ve kapsam"
+   ],
+   "footnotes": [],
+   "text": "509 fb812749dc04 Konu:\nMadde 1 – 14/7/1965 tarihli 657 sayılı \"Devlet Memurları Kanunu\"nun 23/5/1"
+  },
+  {
+   "id": "3.5.76913/madde-2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "2",
+   "title": "Kapsam:",
+   "path": [
+    "I. BÖLÜM: Konu ve kapsam"
+   ],
+   "footnotes": [],
+   "text": "379 acc3c05a609b Kapsam:\nMadde 2 – Bu Yönetmelik, tedavi yardımı ve yol giderleri ile cenaze masr"
+  },
+  {
+   "id": "3.5.76913/madde-3",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "3",
+   "title": "Tedavi ve yol giderlerinden yararlanacak olanlar:",
+   "path": [
+    "II. BÖLÜM: Tedavi ve yol giderlerinin kimler için, hangi hal ve şartlarda sağlanacağı"
+   ],
+   "footnotes": [],
+   "text": "2796 5e9c46a0a135 Tedavi ve yol giderlerinden yararlanacak olanlar:\nMadde 3 – (Değişik: 19/1/1983 "
+  },
+  {
+   "id": "3.5.76913/madde-4",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "4",
+   "title": "Yurt dışında tedavinin sağlanması yolları:",
+   "path": [
+    "II. BÖLÜM: Tedavi ve yol giderlerinin kimler için, hangi hal ve şartlarda sağlanacağı"
+   ],
+   "footnotes": [],
+   "text": "671 c4aef976f754 Yurt dışında tedavinin sağlanması yolları:\nMadde 4 – Yurt dışında tedavi ve yol "
+  },
+  {
+   "id": "3.5.76913/madde-5",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "5",
+   "title": "Yurt içinde tedavinin mümkün olmaması hali:",
+   "path": [
+    "II. BÖLÜM: Tedavi ve yol giderlerinin kimler için, hangi hal ve şartlarda sağlanacağı"
+   ],
+   "footnotes": [],
+   "text": "85 e0d674e71689 Yurt içinde tedavinin mümkün olmaması hali:\nMadde 5 – (Mülga: 9/7/1999 - 99/1314"
+  },
+  {
+   "id": "3.5.76913/madde-6",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "6",
+   "title": "Yurt içinde tedavinin yapılacağı resmi veya özel sağlık kurumları ile kuruluşları:",
+   "path": [
+    "II. BÖLÜM: Tedavi ve yol giderlerinin kimler için, hangi hal ve şartlarda sağlanacağı"
+   ],
+   "footnotes": [],
+   "text": "658 62fc10259970 Yurt içinde tedavinin yapılacağı resmi veya özel sağlık kurumları ile kuruluşlar"
+  },
+  {
+   "id": "3.5.76913/madde-7",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "7",
+   "title": "Tedavi şekilleri:",
+   "path": [
+    "II. BÖLÜM: Tedavi ve yol giderlerinin kimler için, hangi hal ve şartlarda sağlanacağı"
+   ],
+   "footnotes": [],
+   "text": "296 b866153647fd Tedavi şekilleri:\nMadde 7 – Hastanın yataklı bir tedavi kurumunda yatırılarak te"
+  },
+  {
+   "id": "3.5.76913/madde-8",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "8",
+   "title": "Memurun yurt içinde ve görevinin bulunduğu yerde hastalanması hali:",
+   "path": [
+    "III. BÖLÜM: Hastalık halinde başvurma ve bunun üzerine yürütülecek işlem"
+   ],
+   "footnotes": [],
+   "text": "2360 5b161e880d55 Memurun yurt içinde ve görevinin bulunduğu yerde hastalanması hali:\nMadde 8 – Me"
+  },
+  {
+   "id": "3.5.76913/madde-9",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "9",
+   "title": "Memurun, yurt içinde, görevinin bulunduğu yer dışında hastalanması hali:",
+   "path": [
+    "III. BÖLÜM: Hastalık halinde başvurma ve bunun üzerine yürütülecek işlem"
+   ],
+   "footnotes": [],
+   "text": "771 289823cb7fd9 Memurun, yurt içinde, görevinin bulunduğu yer dışında hastalanması hali:\nMadde 9"
+  },
+  {
+   "id": "3.5.76913/madde-10",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "10",
+   "title": "Hastanın gönderildiği resmi sağlık kurumunda tedavinin sağlanamaması hali:",
+   "path": [
+    "III. BÖLÜM: Hastalık halinde başvurma ve bunun üzerine yürütülecek işlem"
+   ],
+   "footnotes": [],
+   "text": "589 5174f0ae31c4 Hastanın gönderildiği resmi sağlık kurumunda tedavinin sağlanamaması hali:\nMadde"
+  },
+  {
+   "id": "3.5.76913/madde-11",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "11",
+   "title": "Muayene ve tedavi sonucunun bildirilmesi:",
+   "path": [
+    "III. BÖLÜM: Hastalık halinde başvurma ve bunun üzerine yürütülecek işlem"
+   ],
+   "footnotes": [],
+   "text": "1283 e368b718c80a Muayene ve tedavi sonucunun bildirilmesi:\nMadde 11 – Hasta memurun muayene ve te"
+  },
+  {
+   "id": "3.5.76913/madde-12",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "12",
+   "title": "Yurtdışında bulunanların hastalanması hali:",
+   "path": [
+    "III. BÖLÜM: Hastalık halinde başvurma ve bunun üzerine yürütülecek işlem"
+   ],
+   "footnotes": [],
+   "text": "2275 84912755d429 Yurtdışında bulunanların hastalanması hali:\nMadde 12 – (Değişik: 19/1/1983 - 83/"
+  },
+  {
+   "id": "3.5.76913/madde-13",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "13",
+   "title": "Memurun eşi ve bakmakla yükümlü olduğu ana, baba ve aile yardımı ödeneğine müstehak çocuklarının hastalanması hali:",
+   "path": [
+    "III. BÖLÜM: Hastalık halinde başvurma ve bunun üzerine yürütülecek işlem"
+   ],
+   "footnotes": [],
+   "text": "1131 6b1f97f90a46 Memurun eşi ve bakmakla yükümlü olduğu ana, baba ve aile yardımı ödeneğine müste"
+  },
+  {
+   "id": "3.5.76913/madde-14",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "14",
+   "title": "Hastalığın devamı halinde:",
+   "path": [
+    "III. BÖLÜM: Hastalık halinde başvurma ve bunun üzerine yürütülecek işlem"
+   ],
+   "footnotes": [],
+   "text": "275 ae6fb715c393 Hastalığın devamı halinde:\nMadde 14 – Hastanın bulunduğu yerde sağlık kurumu yok"
+  },
+  {
+   "id": "3.5.76913/madde-15",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "15",
+   "title": "Acil vakalar:",
+   "path": [
+    "III. BÖLÜM: Hastalık halinde başvurma ve bunun üzerine yürütülecek işlem"
+   ],
+   "footnotes": [],
+   "text": "643 48ecaf3a1c9e Acil vakalar:\nMadde 15 – Acil vakalarda, yukarıdaki maddelerde söz konusu edilen"
+  },
+  {
+   "id": "3.5.76913/madde-16",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "16",
+   "title": "Genel olarak raporların düzenlenmesi:",
+   "path": [
+    "IV. BÖLÜM: Raporların düzenlenmesi"
+   ],
+   "footnotes": [],
+   "text": "481 4f4fefc56a1f Genel olarak raporların düzenlenmesi:\nMadde 16 – Tedavi sonucunda düzenlenen rap"
+  },
+  {
+   "id": "3.5.76913/madde-17",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "17",
+   "title": "Sağlık durumu dolayısiyle naklen tayinin gerektiği hallerde düzenlenecek rapor:",
+   "path": [
+    "IV. BÖLÜM: Raporların düzenlenmesi"
+   ],
+   "footnotes": [],
+   "text": "536 b279a46d7746 Sağlık durumu dolayısiyle naklen tayinin gerektiği hallerde düzenlenecek rapor:\n"
+  },
+  {
+   "id": "3.5.76913/madde-18",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "18",
+   "title": "Fizik tedaviyi öngören raporların düzenlenmesi:",
+   "path": [
+    "IV. BÖLÜM: Raporların düzenlenmesi"
+   ],
+   "footnotes": [],
+   "text": "506 413355dba501 Fizik tedaviyi öngören raporların düzenlenmesi:\nMadde 18 – Fizik tedaviye (Mekan"
+  },
+  {
+   "id": "3.5.76913/madde-19",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "19",
+   "title": "Resmi sağlık kuruluşlarında tedavi:",
+   "path": [
+    "V. BÖLÜM: Tedavi giderleri",
+    "I. Kesim: Yurt içinde"
+   ],
+   "footnotes": [],
+   "text": "2365 1e403a13406a Resmi sağlık kuruluşlarında tedavi:\nMadde 19 – (Değişik: 19/1/1983 - 83/6022 K.)"
+  },
+  {
+   "id": "3.5.76913/madde-20",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "20",
+   "title": "Resmi sağlık kurumlarında tedavi:",
+   "path": [
+    "V. BÖLÜM: Tedavi giderleri",
+    "I. Kesim: Yurt içinde"
+   ],
+   "footnotes": [],
+   "text": "545 044013d523c9 Resmi sağlık kurumlarında tedavi:\nMadde 20 – Tedavi resmi sağlık kurumlarında sa"
+  },
+  {
+   "id": "3.5.76913/madde-21",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "21",
+   "title": "Tedavide yatak ayrılması:",
+   "path": [
+    "V. BÖLÜM: Tedavi giderleri",
+    "I. Kesim: Yurt içinde"
+   ],
+   "footnotes": [],
+   "text": "1704 b5d26629172d Tedavide yatak ayrılması:\nMadde 21 – (Değişik: 20/5/1975 - 7/10036 K.)\nResmi sağ"
+  },
+  {
+   "id": "3.5.76913/madde-22",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "22",
+   "title": "Özel sağlık kuruluşlarında tedavi:",
+   "path": [
+    "V. BÖLÜM: Tedavi giderleri",
+    "I. Kesim: Yurt içinde"
+   ],
+   "footnotes": [],
+   "text": "692 cc969aef01ae Özel sağlık kuruluşlarında tedavi:\nMadde 22 – Tedavi özel sağlık kuruluşlarında "
+  },
+  {
+   "id": "3.5.76913/madde-23",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "23",
+   "title": "Özel sağlık kurumlarında tedavi:",
+   "path": [
+    "V. BÖLÜM: Tedavi giderleri",
+    "I. Kesim: Yurt içinde"
+   ],
+   "footnotes": [],
+   "text": "724 3f79f18b986e Özel sağlık kurumlarında tedavi:\nMadde 23 – Tedavi özel sağlık kurumlarında sağl"
+  },
+  {
+   "id": "3.5.76913/madde-24",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "24",
+   "title": "Sağlık memuru, hemşire veya ebe tarafından ilk sağlık yardımı ve bakımının yapılması hali:",
+   "path": [
+    "V. BÖLÜM: Tedavi giderleri",
+    "I. Kesim: Yurt içinde"
+   ],
+   "footnotes": [],
+   "text": "393 571662f28e5c Sağlık memuru, hemşire veya ebe tarafından ilk sağlık yardımı ve bakımının yapıl"
+  },
+  {
+   "id": "3.5.76913/madde-25",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "25",
+   "title": "Acil vakalarda:",
+   "path": [
+    "V. BÖLÜM: Tedavi giderleri",
+    "I. Kesim: Yurt içinde"
+   ],
+   "footnotes": [],
+   "text": "704 9c26f7d0b322 Acil vakalarda:\nMadde 25 – Vakanın acil olması nedeniyle, gerekli başvurma ve yo"
+  },
+  {
+   "id": "3.5.76913/madde-26",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "26",
+   "title": "Başka yerde tedavi:",
+   "path": [
+    "V. BÖLÜM: Tedavi giderleri",
+    "I. Kesim: Yurt içinde"
+   ],
+   "footnotes": [],
+   "text": "1683 0f45c077068d Başka yerde tedavi:\nMadde 26 – Hasta memurun tedavi için bulunduğu yarden başka "
+  },
+  {
+   "id": "3.5.76913/madde-27",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "27",
+   "title": "Eşlik etme zorunluğu:",
+   "path": [
+    "V. BÖLÜM: Tedavi giderleri",
+    "I. Kesim: Yurt içinde"
+   ],
+   "footnotes": [],
+   "text": "1054 186684d09086 Eşlik etme zorunluğu:\nMadde 27 – Yatakta tedavi edilenlerin, hastalıkları gereği"
+  },
+  {
+   "id": "3.5.76913/madde-28",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "28",
+   "title": "İçmece ve kaplıca tedavisi:",
+   "path": [
+    "V. BÖLÜM: Tedavi giderleri",
+    "I. Kesim: Yurt içinde"
+   ],
+   "footnotes": [],
+   "text": "770 8d6705d1a346 İçmece ve kaplıca tedavisi:\nMadde 28 – (Değişik: 19/1/1983 - 83/6022 K.)\nSağlık "
+  },
+  {
+   "id": "3.5.76913/madde-29",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "29",
+   "title": "Tedavi ile ilgili gider belgeleri:",
+   "path": [
+    "V. BÖLÜM: Tedavi giderleri",
+    "2. Kesim: Yurt dışında"
+   ],
+   "footnotes": [],
+   "text": "894 425fa1a8a431 Tedavi ile ilgili gider belgeleri:\nMadde 29 – Yurt dışında tedavi, sigorta siste"
+  },
+  {
+   "id": "3.5.76913/madde-30",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "30",
+   "title": "Tedavi giderlerinin ödenmesi:",
+   "path": [
+    "V. BÖLÜM: Tedavi giderleri",
+    "2. Kesim: Yurt dışında"
+   ],
+   "footnotes": [],
+   "text": "363 586bc6362ebe Tedavi giderlerinin ödenmesi:\nMadde 30 – Misyon şefliğince, Devlet Muhasebesi Ge"
+  },
+  {
+   "id": "3.5.76913/madde-31",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "31",
+   "title": "Diş hastalıklarının tedavisi:",
+   "path": [
+    "V. BÖLÜM: Tedavi giderleri",
+    "3. Kesim: Özel hükümler"
+   ],
+   "footnotes": [],
+   "text": "291 b1c093a08e55 Diş hastalıklarının tedavisi:\nMadde 31 – (Değişik: 19/1/1983 - 83/6022 K.)\nDiş h"
+  },
+  {
+   "id": "3.5.76913/madde-32",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "32",
+   "title": "Doğum:",
+   "path": [
+    "V. BÖLÜM: Tedavi giderleri",
+    "3. Kesim: Özel hükümler"
+   ],
+   "footnotes": [],
+   "text": "431 cc862070551b Doğum:\nMadde 32 – (Değişik: 19/1/1983 - 83/6022 K.)\nDevlet Memurlarından çocuğu "
+  },
+  {
+   "id": "3.5.76913/madde-33",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "33",
+   "title": "Gözlük:",
+   "path": [
+    "V. BÖLÜM: Tedavi giderleri",
+    "3. Kesim: Özel hükümler"
+   ],
+   "footnotes": [],
+   "text": "546 5fa0f6f8cbc1 Gözlük:\nMadde 33 – (Değişik: 19/1/1983 - 83/6022 K.)\nGöz hastalıkları uzmanları "
+  },
+  {
+   "id": "3.5.76913/madde-34",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "34",
+   "title": "İşitme cihazı:",
+   "path": [
+    "V. BÖLÜM: Tedavi giderleri",
+    "3. Kesim: Özel hükümler"
+   ],
+   "footnotes": [],
+   "text": "389 481a4781676a İşitme cihazı:\nMadde 34 – İşitmenin cihaz ile düzeltilmesinin kabil olduğu resmi"
+  },
+  {
+   "id": "3.5.76913/madde-35",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "35",
+   "title": "Çeşitli protezler:",
+   "path": [
+    "V. BÖLÜM: Tedavi giderleri",
+    "3. Kesim: Özel hükümler"
+   ],
+   "footnotes": [],
+   "text": "718 8aa1c1ba9ce0 Çeşitli protezler:\nMadde 35 – (Değişik: 19/1/1983 - 83/6022 K.)\nSağlık kurumları"
+  },
+  {
+   "id": "3.5.76913/madde-36",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "36",
+   "title": "Estetik bakımdan yapılan müdahaleler:",
+   "path": [
+    "V. BÖLÜM: Tedavi giderleri",
+    "3. Kesim: Özel hükümler"
+   ],
+   "footnotes": [],
+   "text": "120 1a7a26373cc7 Estetik bakımdan yapılan müdahaleler:\nMadde 36 – Estetik bakımdan yapılan tıbbi "
+  },
+  {
+   "id": "3.5.76913/madde-37",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "37",
+   "title": "Sağlık karnesine işleme:",
+   "path": [
+    "V. BÖLÜM: Tedavi giderleri",
+    "3. Kesim: Özel hükümler"
+   ],
+   "footnotes": [],
+   "text": "378 fc23c1e9e615 Sağlık karnesine işleme:\nMadde 37 – Bu Yönetmeliğin 31 inci maddesine göre sağla"
+  },
+  {
+   "id": "3.5.76913/madde-38",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "38",
+   "title": "Sağlık karnesi:",
+   "path": [
+    "VI. BÖLÜM: Sağlık karnesi"
+   ],
+   "footnotes": [],
+   "text": "548 4e285b45c2e0 Sağlık karnesi:\nMadde 38 – (Değişik: 14/5/2001 - 2001/2473 K.)\nBu Yönetmeliğin t"
+  },
+  {
+   "id": "3.5.76913/madde-39",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "39",
+   "title": "Sağlık dosyası:",
+   "path": [
+    "VI. BÖLÜM: Sağlık karnesi"
+   ],
+   "footnotes": [],
+   "text": "397 a2b5b910b3d6 Sağlık dosyası:\nMadde 39 – Her Devlet memuru için, kurumların özlük işlerini yür"
+  },
+  {
+   "id": "3.5.76913/madde-40",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "40",
+   "title": "Bakmakla yükümlü olduğu kişileri bildirme:",
+   "path": [
+    "VI. BÖLÜM: Sağlık karnesi"
+   ],
+   "footnotes": [
+    "1"
+   ],
+   "text": "1009 198c0c743e97 Bakmakla yükümlü olduğu kişileri bildirme:\nMadde 40 – Her Devlet memuru, tedavi "
+  },
+  {
+   "id": "3.5.76913/madde-41",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "41",
+   "title": "Sağlık karnesini gösterme yükümlülüğü:",
+   "path": [
+    "VI. BÖLÜM: Sağlık karnesi"
+   ],
+   "footnotes": [],
+   "text": "180 c0f10a0ac75c Sağlık karnesini gösterme yükümlülüğü:\nMadde 41 – Şahıs, yurt içinde sağlık muay"
+  },
+  {
+   "id": "3.5.76913/madde-42",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "42",
+   "title": "Sağlık karnesinin işlenmesi:",
+   "path": [
+    "VI. BÖLÜM: Sağlık karnesi"
+   ],
+   "footnotes": [],
+   "text": "578 64b992fe166f Sağlık karnesinin işlenmesi:\nMadde 42 – Memurların ve tedavi yardımından yararla"
+  },
+  {
+   "id": "3.5.76913/madde-43",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "43",
+   "title": "Sağlık karnesinin yenilenmesi:",
+   "path": [
+    "VI. BÖLÜM: Sağlık karnesi"
+   ],
+   "footnotes": [],
+   "text": "462 05222d232cfd Sağlık karnesinin yenilenmesi:\nMadde 43 – Zamanla dolan veya kaybedilen sağlık k"
+  },
+  {
+   "id": "3.5.76913/madde-44",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "44",
+   "title": "Sağlık karnesinin iptali:",
+   "path": [
+    "VI. BÖLÜM: Sağlık karnesi"
+   ],
+   "footnotes": [],
+   "text": "303 bcbc769bc67e Sağlık karnesinin iptali:\nMadde 44 – Memurun herhangi bir sebeple Devlet Memuru "
+  },
+  {
+   "id": "3.5.76913/madde-45",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "45",
+   "title": "Kimlere ait cenaze masraflarının verileceği:",
+   "path": [
+    "VII. BÖLÜM: Cenaze Giderlerinin Kimler İçin Hangi Hal ve Şartlarda Ne Şekilde Karşılanacağı"
+   ],
+   "footnotes": [
+    "2"
+   ],
+   "text": "637 cd02d02c3ed7 Kimlere ait cenaze masraflarının verileceği:\nMadde 45 – Devlet memurlarının ölüm"
+  },
+  {
+   "id": "3.5.76913/madde-46",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "46",
+   "title": "Cenaze giderleri:",
+   "path": [
+    "VII. BÖLÜM: Cenaze Giderlerinin Kimler İçin Hangi Hal ve Şartlarda Ne Şekilde Karşılanacağı"
+   ],
+   "footnotes": [],
+   "text": "1330 2f3cc9c9eb9c Cenaze giderleri:\nMadde 46 – Cenaze giderleri; ölüm olayının meydana geldiği yer"
+  },
+  {
+   "id": "3.5.76913/madde-47",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "47",
+   "title": "Cenazelerin yurda getirilmesi için zaruri giderler:",
+   "path": [
+    "VII. BÖLÜM: Cenaze Giderlerinin Kimler İçin Hangi Hal ve Şartlarda Ne Şekilde Karşılanacağı"
+   ],
+   "footnotes": [],
+   "text": "465 44635abccf27 Cenazelerin yurda getirilmesi için zaruri giderler:\nMadde 47 – Yurt dışında ölen"
+  },
+  {
+   "id": "3.5.76913/madde-48",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "48",
+   "title": "Devlet Memurları Kanunu Kapsamı dışında olanların durumu:",
+   "path": [
+    "VIII. BÖLÜM: Çeşitli Hükümler, Yürürlük, Yürütme"
+   ],
+   "footnotes": [],
+   "text": "319 adb91397aad8 Devlet Memurları Kanunu Kapsamı dışında olanların durumu:\nMadde 48 – (Değişik: 2"
+  },
+  {
+   "id": "3.5.76913/madde-49",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "49",
+   "title": "Yürürlükten kaldırma:",
+   "path": [
+    "VIII. BÖLÜM: Çeşitli Hükümler, Yürürlük, Yürütme"
+   ],
+   "footnotes": [],
+   "text": "532 1ead9a112644 Yürürlükten kaldırma:\nMadde 49 – (Değişik: 20/5/1975 - 7/10036 K.)\n18/12/1962 ta"
+  },
+  {
+   "id": "3.5.76913/ek-madde-1",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "1",
+   "title": "",
+   "path": [
+    "VIII. BÖLÜM: Çeşitli Hükümler, Yürürlük, Yürütme"
+   ],
+   "footnotes": [],
+   "text": "474 5d525081b13a Ek Madde 1 – (Değişik: 19/1/1983 - 83/6022 K.)\nBu Yönetmelikte öngörülen yurtiçi"
+  },
+  {
+   "id": "3.5.76913/ek-madde-2",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "2",
+   "title": "Özel sağlık kurum ve kuruluşlarında tedavi:",
+   "path": [
+    "VIII. BÖLÜM: Çeşitli Hükümler, Yürürlük, Yürütme"
+   ],
+   "footnotes": [
+    "3"
+   ],
+   "text": "940 665b793d770c Özel sağlık kurum ve kuruluşlarında tedavi:[3]\nEk Madde 2 – (Ek: 3/4/2003-2003/5"
+  },
+  {
+   "id": "3.5.76913/ek-madde-3",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "3",
+   "title": "Sendika yöneticisi kamu görevlilerinin hastane sevk işlemleri",
+   "path": [
+    "VIII. BÖLÜM: Çeşitli Hükümler, Yürürlük, Yürütme"
+   ],
+   "footnotes": [],
+   "text": "328 cbb5c5a07180 Sendika yöneticisi kamu görevlilerinin hastane sevk işlemleri\nEk Madde 3 – (Ek: "
+  },
+  {
+   "id": "3.5.76913/madde-50",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "50",
+   "title": "Yürürlük:",
+   "path": [
+    "VIII. BÖLÜM: Çeşitli Hükümler, Yürürlük, Yürütme"
+   ],
+   "footnotes": [],
+   "text": "70 847869ae99cb Yürürlük:\nMadde 50 – Bu Yönetmelik 1/9/1973 tarihinde yürürlüğe girer."
+  },
+  {
+   "id": "3.5.76913/madde-51",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "51",
+   "title": "Yürütme:",
+   "path": [
+    "VIII. BÖLÜM: Çeşitli Hükümler, Yürürlük, Yürütme"
+   ],
+   "footnotes": [
+    "4",
+    "5",
+    "6"
+   ],
+   "text": "8628 546e2ba72684 Yürütme:\nMadde 51 – Bu Yönetmelik hükümlerini Bakanları Kurulu yürütür.\nFORMUN K"
+  },
+  {
+   "id": "3.5.76913/gecici-madde-1",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "1",
+   "title": "",
+   "path": [
+    "27/7/1973 TARİHLİ VE 7/6913 SAYILI BAKANLAR KURULU KARARI İLE YÜRÜRLÜĞE KONAN YÖNETMELİĞE İŞLENEMEYEN HÜKÜMLER",
+    "1 – 14/5/2001 tarihli ve 2001/2473 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konan Yönetmeliğin hükmüdür:"
+   ],
+   "footnotes": [],
+   "text": "223 9e346844c233 Geçici Madde 1 – Kendinden kopyalı reçete olarak düzenlenecek olan sağlık karnel"
+  },
+  {
+   "id": "3.5.76913/note",
+   "kind": "note",
+   "article_kind": "",
+   "number": "",
+   "title": "27/7/1973 TARİH VE 7/6913 SAYILI BAKANLAR KURULU KARARI İLE YÜRÜRLÜĞE KONULAN YÖNETMELİĞE EK VE DEĞİŞİKLİK GETİREN YÖNETMELİKLERİN YÜRÜRLÜĞE GİRİŞ TARİHLERİNİ GÖSTEREN ÇİZELGE",
+   "path": [],
+   "footnotes": [],
+   "text": "639 39836f729865 27/7/1973 TARİH VE 7/6913 SAYILI BAKANLAR KURULU KARARI İLE YÜRÜRLÜĞE KONULAN YÖ"
+  }
+ ]
+}

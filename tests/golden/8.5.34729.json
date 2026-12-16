@@ -1,0 +1,634 @@
+{
+ "id": "8.5.34729",
+ "header": "KIRIKKALE ÜNİVERSİTESİ ÖN LİSANS VE LİSANS\nEĞİTİM-ÖĞRETİM YÖNETMELİĞİ",
+ "headings": [
+  "0 [4] label: BİRİNCİ BÖLÜM Amaç, Kapsam, Dayanak ve Tanımlar",
+  "4 [4] label: İKİNCİ BÖLÜM Eğitim-Öğretim ile İlgili Esaslar",
+  "13 [4] label: ÜÇÜNCÜ BÖLÜM Öğrenci Kabul-Kayıt İşlemleri",
+  "21 [4] label: DÖRDÜNCÜ BÖLÜM Dersler, Ders Kaydı, Ders Muafiyeti ve Devam Durumu",
+  "29 [4] label: BEŞİNCİ BÖLÜM Sınavlar ve Değerlendirme",
+  "37 [4] label: ALTINCI BÖLÜM Mezuniyet, Onur ve Yüksek Onur, Diploma, Ön Lisansa İntibak",
+  "41 [4] label: YEDİNCİ BÖLÜM Çeşitli ve Son Hükümler",
+  "47 [51] subheading: Geçici hükümler"
+ ],
+ "footnotes": [
+  "1 7093eeb64d40"
+ ],
+ "chunks": [
+  {
+   "id": "8.5.34729/madde-1",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "1",
+   "title": "Amaç",
+   "path": [
+    "BİRİNCİ BÖLÜM: Amaç, Kapsam, Dayanak ve Tanımlar"
+   ],
+   "footnotes": [],
+   "text": "246 006fe662a293 Amaç\nMADDE 1 – (1) Bu Yönetmeliğin amacı; Kırıkkale Üniversitesine bağlı fakülte"
+  },
+  {
+   "id": "8.5.34729/madde-2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "2",
+   "title": "Kapsam",
+   "path": [
+    "BİRİNCİ BÖLÜM: Amaç, Kapsam, Dayanak ve Tanımlar"
+   ],
+   "footnotes": [],
+   "text": "195 6996b6682a6d Kapsam\nMADDE 2 – (1) Bu Yönetmelik; Kırıkkale Üniversitesine bağlı fakülte, yüks"
+  },
+  {
+   "id": "8.5.34729/madde-3",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "3",
+   "title": "Dayanak",
+   "path": [
+    "BİRİNCİ BÖLÜM: Amaç, Kapsam, Dayanak ve Tanımlar"
+   ],
+   "footnotes": [],
+   "text": "158 c3abaf633401 Dayanak\nMADDE 3 – (1) Bu Yönetmelik; 4/11/1981 tarihli ve 2547 sayılı Yükseköğre"
+  },
+  {
+   "id": "8.5.34729/madde-4",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "4",
+   "title": "Tanımlar",
+   "path": [
+    "BİRİNCİ BÖLÜM: Amaç, Kapsam, Dayanak ve Tanımlar"
+   ],
+   "footnotes": [],
+   "text": "2216 f805d508c1d2 Tanımlar\nMADDE 4 – (1) Bu Yönetmelikte geçen;\na) AKTS: Avrupa Kredi Transfer Sis"
+  },
+  {
+   "id": "8.5.34729/madde-5",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "5",
+   "title": "Eğitim-öğretim türleri",
+   "path": [
+    "İKİNCİ BÖLÜM: Eğitim-Öğretim ile İlgili Esaslar"
+   ],
+   "footnotes": [],
+   "text": "402 3725c9044e26 Eğitim-öğretim türleri\nMADDE 5 – (1) Birimlerde örgün (normal) eğitim-öğretim ya"
+  },
+  {
+   "id": "8.5.34729/madde-6",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "6",
+   "title": "Eğitim-öğretim süreleri",
+   "path": [
+    "İKİNCİ BÖLÜM: Eğitim-Öğretim ile İlgili Esaslar"
+   ],
+   "footnotes": [],
+   "text": "1755 e0703fd5ae60 Eğitim-öğretim süreleri\nMADDE 6 – (1) Eğitim-öğretim süreleri, yabancı dil hazır"
+  },
+  {
+   "id": "8.5.34729/madde-7",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "7",
+   "title": "Eğitim-öğretim dönemleri ve akademik takvim",
+   "path": [
+    "İKİNCİ BÖLÜM: Eğitim-Öğretim ile İlgili Esaslar"
+   ],
+   "footnotes": [],
+   "text": "1261 61b82952d5f0 Eğitim-öğretim dönemleri ve akademik takvim\nMADDE 7 – (1) Bir eğitim-öğretim yıl"
+  },
+  {
+   "id": "8.5.34729/madde-8",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "8",
+   "title": "Sınıf veya ders geçme",
+   "path": [
+    "İKİNCİ BÖLÜM: Eğitim-Öğretim ile İlgili Esaslar"
+   ],
+   "footnotes": [],
+   "text": "135 9ed055b3458f Sınıf veya ders geçme\nMADDE 8 – (1) Birimler, birim kurul kararı ve Senatonun on"
+  },
+  {
+   "id": "8.5.34729/madde-9",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "9",
+   "title": "Hazırlık sınıfı, yeterlik ve muafiyet sınavları",
+   "path": [
+    "İKİNCİ BÖLÜM: Eğitim-Öğretim ile İlgili Esaslar"
+   ],
+   "footnotes": [],
+   "text": "1781 f21f5e0df2a9 Hazırlık sınıfı, yeterlik ve muafiyet sınavları\nMADDE 9 – (1) Birim kurulunun ön"
+  },
+  {
+   "id": "8.5.34729/madde-10",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "10",
+   "title": "Yan dal programı",
+   "path": [
+    "İKİNCİ BÖLÜM: Eğitim-Öğretim ile İlgili Esaslar"
+   ],
+   "footnotes": [],
+   "text": "752 dfc9e4ce0b05 Yan dal programı\nMADDE 10 – (1) Yan dal programı; ilgili bölüm kurulunun isteği,"
+  },
+  {
+   "id": "8.5.34729/madde-11",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "11",
+   "title": "Çift ana dal programı",
+   "path": [
+    "İKİNCİ BÖLÜM: Eğitim-Öğretim ile İlgili Esaslar"
+   ],
+   "footnotes": [],
+   "text": "2080 42ae78e4dcfe Çift ana dal programı\nMADDE 11 – (1) (Değişik:RG-11/7/2026-33307) ÇAP; ilgili bö"
+  },
+  {
+   "id": "8.5.34729/madde-12",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "12",
+   "title": "Yatay geçişler",
+   "path": [
+    "İKİNCİ BÖLÜM: Eğitim-Öğretim ile İlgili Esaslar"
+   ],
+   "footnotes": [],
+   "text": "994 b76b3db2983f Yatay geçişler\nMADDE 12 – (1) Birimlere, Üniversite içinden ve dışından yapılaca"
+  },
+  {
+   "id": "8.5.34729/madde-13",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "13",
+   "title": "Dikey geçişler",
+   "path": [
+    "İKİNCİ BÖLÜM: Eğitim-Öğretim ile İlgili Esaslar"
+   ],
+   "footnotes": [],
+   "text": "412 fda0223d5af0 Dikey geçişler\nMADDE 13 – (1) Ön lisans programlarından mezun olanlar, YÖK karar"
+  },
+  {
+   "id": "8.5.34729/madde-14",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "14",
+   "title": "Üniversiteye kabul ve kayıt",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Öğrenci Kabul-Kayıt İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "2431 4fe35863ea89 Üniversiteye kabul ve kayıt\nMADDE 14 – (1) Birimlerde yürütülen ön lisans ve lis"
+  },
+  {
+   "id": "8.5.34729/madde-15",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "15",
+   "title": "Danışman tayini",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Öğrenci Kabul-Kayıt İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "493 38a909511e43 Danışman tayini\nMADDE 15 – (1) Kayıt yaptıran öğrencilere; eğitim-öğretim konula"
+  },
+  {
+   "id": "8.5.34729/madde-16",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "16",
+   "title": "Katkı payı, öğrenim ücreti",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Öğrenci Kabul-Kayıt İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "873 600aa9c2ddb5 Katkı payı, öğrenim ücreti\nMADDE 16 – (1) Öğrencilerin, öğrencilik haklarından y"
+  },
+  {
+   "id": "8.5.34729/madde-17",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "17",
+   "title": "Kayıt yenileme",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Öğrenci Kabul-Kayıt İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "659 4b1bacb42033 Kayıt yenileme\nMADDE 17 – (1) Öğrenciler; akademik takvimde belirtilen süre için"
+  },
+  {
+   "id": "8.5.34729/madde-18",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "18",
+   "title": "Öğrenci kimlik kartı",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Öğrenci Kabul-Kayıt İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "358 4acfa1254ab7 Öğrenci kimlik kartı\nMADDE 18 – (1) Üniversiteye kesin kayıt yaptıran veya kaydı"
+  },
+  {
+   "id": "8.5.34729/madde-19",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "19",
+   "title": "Kayıt dondurma",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Öğrenci Kabul-Kayıt İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "1280 c63071b20561 Kayıt dondurma\nMADDE 19 – (1) Kayıt dondurma ile ilgili talepler, ders ekle-bıra"
+  },
+  {
+   "id": "8.5.34729/madde-20",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "20",
+   "title": "Kayıt silme veya sildirme",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Öğrenci Kabul-Kayıt İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "1216 4df3e3039f59 Kayıt silme veya sildirme\nMADDE 20 – (1) Azami süreler içinde katkı payı veya öğ"
+  },
+  {
+   "id": "8.5.34729/madde-21",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "21",
+   "title": "Adres bildirme ve tebligat",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Öğrenci Kabul-Kayıt İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "884 5fe7b67848ac Adres bildirme ve tebligat\nMADDE 21 – (1) Öğrenciler kayıt sırasında, kendileriy"
+  },
+  {
+   "id": "8.5.34729/madde-22",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "22",
+   "title": "Dersler ile ilgili esaslar",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Dersler, Ders Kaydı, Ders Muafiyeti ve Devam Durumu"
+   ],
+   "footnotes": [],
+   "text": "2740 e70b42b1147f Dersler ile ilgili esaslar\nMADDE 22 – (1) Üniversite birimlerinde dersler, yarıy"
+  },
+  {
+   "id": "8.5.34729/madde-23",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "23",
+   "title": "Ders kayıt ve ders tekrarı",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Dersler, Ders Kaydı, Ders Muafiyeti ve Devam Durumu"
+   ],
+   "footnotes": [],
+   "text": "3267 f6ddd018ad92 Ders kayıt ve ders tekrarı\nMADDE 23 – (1) Öğrenciler; her yarıyıl en az 15 AKTS’"
+  },
+  {
+   "id": "8.5.34729/madde-24",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "24",
+   "title": "Zorunlu, ortak zorunlu, kurul/komite ve seçmeli dersler",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Dersler, Ders Kaydı, Ders Muafiyeti ve Devam Durumu"
+   ],
+   "footnotes": [],
+   "text": "2189 d34a0b139906 Zorunlu, ortak zorunlu, kurul/komite ve seçmeli dersler\nMADDE 24 – (1) Müfredatt"
+  },
+  {
+   "id": "8.5.34729/madde-25",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "25",
+   "title": "Ön koşullu dersler",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Dersler, Ders Kaydı, Ders Muafiyeti ve Devam Durumu"
+   ],
+   "footnotes": [],
+   "text": "315 6eab783ad756 Ön koşullu dersler\nMADDE 25 – (1) Bir derse kayıt hakkını kazanabilmek için, alt"
+  },
+  {
+   "id": "8.5.34729/madde-26",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "26",
+   "title": "Ders muafiyeti",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Dersler, Ders Kaydı, Ders Muafiyeti ve Devam Durumu"
+   ],
+   "footnotes": [],
+   "text": "1277 b2b0dc3d6f20 Ders muafiyeti\nMADDE 26 – (1) (Değişik:RG-11/7/2026-33307) Öğrenci; kayıt sildir"
+  },
+  {
+   "id": "8.5.34729/madde-27",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "27",
+   "title": "Ders alma, transfer etme, değişim programı ve özel öğrenci",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Dersler, Ders Kaydı, Ders Muafiyeti ve Devam Durumu"
+   ],
+   "footnotes": [],
+   "text": "1786 11aedd979f35 Ders alma, transfer etme, değişim programı ve özel öğrenci\nMADDE 27 – (1) Öğrenc"
+  },
+  {
+   "id": "8.5.34729/madde-28",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "28",
+   "title": "İşyeri eğitimi, bitirme ödevi, bitirme projesi, bitirme tasarım projesi ve staj",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Dersler, Ders Kaydı, Ders Muafiyeti ve Devam Durumu"
+   ],
+   "footnotes": [],
+   "text": "495 07d4487f26c9 İşyeri eğitimi, bitirme ödevi, bitirme projesi, bitirme tasarım projesi ve staj\n"
+  },
+  {
+   "id": "8.5.34729/madde-29",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "29",
+   "title": "Devam durumu",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Dersler, Ders Kaydı, Ders Muafiyeti ve Devam Durumu"
+   ],
+   "footnotes": [],
+   "text": "1677 da7446c6a213 Devam durumu\nMADDE 29 – (1) Öğrenciler; teorik derslere en az %70, uygulamalı de"
+  },
+  {
+   "id": "8.5.34729/madde-30",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "30",
+   "title": "Sınavların şekline ve yapılışına ilişkin esaslar",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Sınavlar ve Değerlendirme"
+   ],
+   "footnotes": [],
+   "text": "1675 57064742599b Sınavların şekline ve yapılışına ilişkin esaslar\nMADDE 30 – (1) Sınavlar yazılı "
+  },
+  {
+   "id": "8.5.34729/madde-31",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "31",
+   "title": "Sınavlara girme şartları",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Sınavlar ve Değerlendirme"
+   ],
+   "footnotes": [],
+   "text": "680 00f1ea256eb5 Sınavlara girme şartları\nMADDE 31 – (Değişik:RG-11/7/2026-33307)\n(1) Bir dersin "
+  },
+  {
+   "id": "8.5.34729/madde-32",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "32",
+   "title": "Sınav programı",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Sınavlar ve Değerlendirme"
+   ],
+   "footnotes": [],
+   "text": "296 0b25dfac21cc Sınav programı\nMADDE 32 – (1) Ara, yarıyıl/yıl sonu ve bütünleme sınavı programl"
+  },
+  {
+   "id": "8.5.34729/madde-33",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "33",
+   "title": "Sınav türleri",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Sınavlar ve Değerlendirme"
+   ],
+   "footnotes": [
+    "1"
+   ],
+   "text": "6863 23e317826a17 Sınav türleri\nMADDE 33 – (1) Ara (yıl içi) sınavlar:\na) Yıl içinde yapılan sınav"
+  },
+  {
+   "id": "8.5.34729/madde-34",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "34",
+   "title": "Sınav değerlendirme esasları",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Sınavlar ve Değerlendirme"
+   ],
+   "footnotes": [],
+   "text": "4256 8056a26dfaa0 Sınav değerlendirme esasları\nMADDE 34 – (1) Birimlerde; seviye tespit sınavları "
+  },
+  {
+   "id": "8.5.34729/madde-35",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "35",
+   "title": "Ağırlıklı ortalamalar",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Sınavlar ve Değerlendirme"
+   ],
+   "footnotes": [],
+   "text": "955 42cc29c8f160 Ağırlıklı ortalamalar\nMADDE 35 – (1) Ağırlıklı not; bir dersin AKTS kredisiyle, "
+  },
+  {
+   "id": "8.5.34729/madde-36",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "36",
+   "title": "Kredi hesabı",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Sınavlar ve Değerlendirme"
+   ],
+   "footnotes": [],
+   "text": "695 9f7ed18ee55a Kredi hesabı\nMADDE 36 – (1) Eğitim-öğretim faaliyetleri, ulusal kredi esası üzer"
+  },
+  {
+   "id": "8.5.34729/madde-37",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "37",
+   "title": "Sınav notuna itiraz ve ilan edilen notun değiştirilmesi",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Sınavlar ve Değerlendirme"
+   ],
+   "footnotes": [],
+   "text": "814 b842b50314e4 Sınav notuna itiraz ve ilan edilen notun değiştirilmesi\nMADDE 37 – (1) Öğrencile"
+  },
+  {
+   "id": "8.5.34729/madde-38",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "38",
+   "title": "Mezuniyet",
+   "path": [
+    "ALTINCI BÖLÜM: Mezuniyet, Onur ve Yüksek Onur, Diploma, Ön Lisansa İntibak"
+   ],
+   "footnotes": [],
+   "text": "1423 436a88607bba Mezuniyet\nMADDE 38 – (1) (Değişik:RG-11/7/2026-33307) Bu Yönetmelikte belirtilen"
+  },
+  {
+   "id": "8.5.34729/madde-39",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "39",
+   "title": "Onur ve yüksek onur öğrencileri",
+   "path": [
+    "ALTINCI BÖLÜM: Mezuniyet, Onur ve Yüksek Onur, Diploma, Ön Lisansa İntibak"
+   ],
+   "footnotes": [],
+   "text": "313 1aa1ba1e165c Onur ve yüksek onur öğrencileri\nMADDE 39 – (Değişik:RG-11/7/2026-33307)\n(1) Öğre"
+  },
+  {
+   "id": "8.5.34729/madde-40",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "40",
+   "title": "Diplomalar",
+   "path": [
+    "ALTINCI BÖLÜM: Mezuniyet, Onur ve Yüksek Onur, Diploma, Ön Lisansa İntibak"
+   ],
+   "footnotes": [],
+   "text": "348 224deb37cf0f Diplomalar\nMADDE 40 – (1) Mezun olan öğrencilere;\na) İki yıl süreli eğitim-öğret"
+  },
+  {
+   "id": "8.5.34729/madde-41",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "41",
+   "title": "Ön lisansa intibak",
+   "path": [
+    "ALTINCI BÖLÜM: Mezuniyet, Onur ve Yüksek Onur, Diploma, Ön Lisansa İntibak"
+   ],
+   "footnotes": [],
+   "text": "905 40994cbda266 Ön lisansa intibak\nMADDE 41 – (1) En az sekiz yarıyıl süreli bir eğitim-öğretim "
+  },
+  {
+   "id": "8.5.34729/madde-42",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "42",
+   "title": "Haklı ve geçerli mazeretler",
+   "path": [
+    "YEDİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1070 196297ce6e7c Haklı ve geçerli mazeretler\nMADDE 42 – (1) Bu Yönetmeliğin uygulanmasında haklı "
+  },
+  {
+   "id": "8.5.34729/madde-43",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "43",
+   "title": "Engelli öğrenciler",
+   "path": [
+    "YEDİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1087 64c2dc339fa9 Engelli öğrenciler\nMADDE 43 – (1) Engellilik durumu ve derecesi, sağlık raporu i"
+  },
+  {
+   "id": "8.5.34729/madde-44",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "44",
+   "title": "Disiplin işleri",
+   "path": [
+    "YEDİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "354 332336a8a245 Disiplin işleri\nMADDE 44 – (1) (Değişik:RG-11/7/2026-33307) Öğrencilerin disipli"
+  },
+  {
+   "id": "8.5.34729/madde-45",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "45",
+   "title": "Lisans tamamlama",
+   "path": [
+    "YEDİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "187 e2e2c0e350b0 Lisans tamamlama\nMADDE 45 – (1) Her türlü lisans tamamlamaya (ön lisans-lisans, "
+  },
+  {
+   "id": "8.5.34729/madde-46",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "46",
+   "title": "Yönetmelikte hüküm bulunmayan haller",
+   "path": [
+    "YEDİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "135 8a5fe47fe4c1 Yönetmelikte hüküm bulunmayan haller\nMADDE 46 – (1) Bu Yönetmelikte hüküm bulunm"
+  },
+  {
+   "id": "8.5.34729/madde-47",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "47",
+   "title": "Yürürlükten kaldırılan yönetmelikler",
+   "path": [
+    "YEDİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "720 2e6ff874d6c3 Yürürlükten kaldırılan yönetmelikler\nMADDE 47 – (1) 16/8/2009 tarihli ve 27321 s"
+  },
+  {
+   "id": "8.5.34729/gecici-madde-1",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "1",
+   "title": "",
+   "path": [
+    "YEDİNCİ BÖLÜM: Çeşitli ve Son Hükümler",
+    "Geçici hükümler"
+   ],
+   "footnotes": [],
+   "text": "296 8ff0e22ce510 GEÇİCİ MADDE 1 – (1) Bu Yönetmeliğin yayımı tarihinden önce Üniversiteye kayıtlı"
+  },
+  {
+   "id": "8.5.34729/gecici-madde-48",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "48",
+   "title": "Yürürlük",
+   "path": [
+    "YEDİNCİ BÖLÜM: Çeşitli ve Son Hükümler",
+    "Geçici hükümler"
+   ],
+   "footnotes": [],
+   "text": "71 ae4958ba2e53 Yürürlük\nMADDE 48 – (1) Bu Yönetmelik yayımı tarihinde yürürlüğe girer."
+  },
+  {
+   "id": "8.5.34729/gecici-madde-49",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "49",
+   "title": "Yürütme",
+   "path": [
+    "YEDİNCİ BÖLÜM: Çeşitli ve Son Hükümler",
+    "Geçici hükümler"
+   ],
+   "footnotes": [],
+   "text": "88 db5edcc7010d Yürütme\nMADDE 49 – (1) Bu Yönetmelik hükümlerini Kırıkkale Üniversitesi Rektörü "
+  },
+  {
+   "id": "8.5.34729/note",
+   "kind": "note",
+   "article_kind": "",
+   "number": "",
+   "title": "Yönetmeliğin Yayımlandığı Resmî Gazete’nin",
+   "path": [],
+   "footnotes": [],
+   "text": "192 12f9a1c35330 Yönetmeliğin Yayımlandığı Resmî Gazete’nin\nTarihi | Sayısı\n26/7/2020 | 31197\nYön"
+  }
+ ]
+}

@@ -1,0 +1,715 @@
+{
+ "id": "8.5.7385",
+ "header": "YÜZÜNCÜ YIL ÜNİVERSİTESİ ARŞİV HİZMETLERİ YÖNETMELİĞİ",
+ "headings": [
+  "0 [2] label: BİRİNCİ KISIM Amaç, Kapsam ve Tarifler",
+  "6 [2] label: İKİNCİ KISIM Arşiv Malzemesi ile Arşivlik Malzemenin Korunması, Birim ve Üniversite Arşivinde Saklanması ve Yararlanma",
+  "11 [2] label: ÜÇÜNCÜ KISIM Birim Arşivi İşlemleri",
+  "21 [31] subheading: Üniversite Arşivi İşlemleri",
+  "31 [2] label: DÖRDÜNCÜ KISIM Muhafazasına Lüzum Kalmayan ve İmha Edilecek Malzeme Ayıklama ve İmha Komisyonları",
+  "37 [2] label: BEŞİNCİ KISIM İmha İşlemleri",
+  "44 [2] label: ALTINCI KISIM Çeşitli ve Son Hükümler",
+  "52 [0] annex: Ek: 1 ARŞİV YER DAMGASI (Evrakın arka yüzüne)",
+  "53 [0] annex: Ek: 2",
+  "54 [0] annex: Ek: 3 ETİKET (Kutu veya klâsörün sırt kısmına)",
+  "55 [0] annex: Ek: 4",
+  "56 [0] annex: Ek: 5"
+ ],
+ "footnotes": [],
+ "chunks": [
+  {
+   "id": "8.5.7385/madde-1",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "1",
+   "title": "Amaç",
+   "path": [
+    "BİRİNCİ KISIM: Amaç, Kapsam ve Tarifler"
+   ],
+   "footnotes": [],
+   "text": "527 8d66a7710e89 Amaç\nMadde 1 — Bu Yönetmeliğin amacı, Yüzüncü Yıl Üniversitesi merkez ve taşra t"
+  },
+  {
+   "id": "8.5.7385/madde-2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "2",
+   "title": "Kapsam",
+   "path": [
+    "BİRİNCİ KISIM: Amaç, Kapsam ve Tarifler"
+   ],
+   "footnotes": [],
+   "text": "105 06e9fa106518 Kapsam\nMadde 2 — Bu Yönetmelik, Yüzüncü Yıl Üniversitesinin merkez ve taşra teşk"
+  },
+  {
+   "id": "8.5.7385/madde-3",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "3",
+   "title": "Hukuki Dayanak",
+   "path": [
+    "BİRİNCİ KISIM: Amaç, Kapsam ve Tarifler"
+   ],
+   "footnotes": [],
+   "text": "383 2cca2e49fbe5 Hukuki Dayanak\nMadde 3 — Bu Yönetmelik 28/09/1988 tarih ve 3473 sayılı \"Muhafaza"
+  },
+  {
+   "id": "8.5.7385/madde-4",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "4",
+   "title": "Tarifler",
+   "path": [
+    "BİRİNCİ KISIM: Amaç, Kapsam ve Tarifler"
+   ],
+   "footnotes": [],
+   "text": "2563 1db49e4e923b Tarifler\nMadde 4 — Bu Yönetmelikte adı geçen;\na) Arşiv Malzemesi: Türk Devlet ve"
+  },
+  {
+   "id": "8.5.7385/madde-5",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "5",
+   "title": "Görev ve Sorumluluk",
+   "path": [
+    "BİRİNCİ KISIM: Amaç, Kapsam ve Tarifler"
+   ],
+   "footnotes": [],
+   "text": "115 1258ffdec723 Görev ve Sorumluluk\nMadde 5 — Yüzüncü Yıl Üniversitesi arşiv hizmet ve faaliyetl"
+  },
+  {
+   "id": "8.5.7385/madde-6",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "6",
+   "title": "Arşiv Hizmetlerinde Görevlendirilecek Personel",
+   "path": [
+    "BİRİNCİ KISIM: Amaç, Kapsam ve Tarifler"
+   ],
+   "footnotes": [],
+   "text": "411 51345097fad7 Arşiv Hizmetlerinde Görevlendirilecek Personel\nMadde 6 — Üniversite arşiv hizmet"
+  },
+  {
+   "id": "8.5.7385/madde-7",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "7",
+   "title": "Koruma Yükümlülüğü",
+   "path": [
+    "İKİNCİ KISIM: Arşiv Malzemesi ile Arşivlik Malzemenin Korunması, Birim ve Üniversite Arşivinde Saklanması ve Yararlanma"
+   ],
+   "footnotes": [],
+   "text": "884 7de1c073b026 Koruma Yükümlülüğü\nMadde 7 — Rektörlük, gerek birim arşivlerinde gerekse ünivers"
+  },
+  {
+   "id": "8.5.7385/madde-8",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "8",
+   "title": "Üniversite ve Birim Arşivleri",
+   "path": [
+    "İKİNCİ KISIM: Arşiv Malzemesi ile Arşivlik Malzemenin Korunması, Birim ve Üniversite Arşivinde Saklanması ve Yararlanma"
+   ],
+   "footnotes": [],
+   "text": "417 c876a08e67a2 Üniversite ve Birim Arşivleri\nMadde 8 — Rektörlük merkezinde uzun süre saklanaca"
+  },
+  {
+   "id": "8.5.7385/madde-9",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "9",
+   "title": "Arşiv Malzemesinin Gizliliği",
+   "path": [
+    "İKİNCİ KISIM: Arşiv Malzemesi ile Arşivlik Malzemenin Korunması, Birim ve Üniversite Arşivinde Saklanması ve Yararlanma"
+   ],
+   "footnotes": [],
+   "text": "327 88c22a910139 Arşiv Malzemesinin Gizliliği\nMadde 9 — Birimler elinde bulunan ve işlem gördüğü "
+  },
+  {
+   "id": "8.5.7385/madde-10",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "10",
+   "title": "Arşivlerden Yararlanma",
+   "path": [
+    "İKİNCİ KISIM: Arşiv Malzemesi ile Arşivlik Malzemenin Korunması, Birim ve Üniversite Arşivinde Saklanması ve Yararlanma"
+   ],
+   "footnotes": [],
+   "text": "381 8ab30b4de68d Arşivlerden Yararlanma\nMadde 10 — Arşiv malzemesinin aslı hiçbir sebep ve suretl"
+  },
+  {
+   "id": "8.5.7385/madde-11",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "11",
+   "title": "Yararlanma Usul ve Esasları",
+   "path": [
+    "İKİNCİ KISIM: Arşiv Malzemesi ile Arşivlik Malzemenin Korunması, Birim ve Üniversite Arşivinde Saklanması ve Yararlanma"
+   ],
+   "footnotes": [],
+   "text": "349 a50edfd944ed Yararlanma Usul ve Esasları\nMadde 11 — Üniversite arşivindeki araştırmaya açık a"
+  },
+  {
+   "id": "8.5.7385/madde-12",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "12",
+   "title": "Birim Arşivine Verilecek Malzemenin Ayırımı ve Hazırlanması",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "1692 afd7729a3398 Birim Arşivine Verilecek Malzemenin Ayırımı ve Hazırlanması\nMadde 12 — Her yılın"
+  },
+  {
+   "id": "8.5.7385/madde-13",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "13",
+   "title": "Uygunluk Kontrolü",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "1410 57f9f525f2de Uygunluk Kontrolü\nMadde 13 — Ayırım sonucu, işlemi tamamlanmış ve birim arşivine"
+  },
+  {
+   "id": "8.5.7385/madde-14",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "14",
+   "title": "Malzemenin Birim Arşivine Devri",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "597 e6a645e56ba0 Malzemenin Birim Arşivine Devri\nMadde 14 — İlgili birimlerce, her türlü işlemi t"
+  },
+  {
+   "id": "8.5.7385/madde-15",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "15",
+   "title": "Birim Arşivine Devredilmesi Gerekmeyen Malzeme",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "230 21bbb5e457c1 Birim Arşivine Devredilmesi Gerekmeyen Malzeme\nMadde 15 — Resmî Gazete, kitap, b"
+  },
+  {
+   "id": "8.5.7385/madde-16",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "16",
+   "title": "Malzemenin Birim Arşivinde Tasnifi ve Yerleştirilmesi",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "616 eee966d03607 Malzemenin Birim Arşivinde Tasnifi ve Yerleştirilmesi\nMadde 16 — Arşiv malzemesi"
+  },
+  {
+   "id": "8.5.7385/madde-17",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "17",
+   "title": "Malzemenin Birim Arşivinde Saklanma Süresi",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "153 b4b6f0f07ddd Malzemenin Birim Arşivinde Saklanma Süresi\nMadde 17 — Arşivlik malzemenin merkez"
+  },
+  {
+   "id": "8.5.7385/madde-18",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "18",
+   "title": "Birim Arşivinden Yararlanma",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "229 0cc394f38c93 Birim Arşivinden Yararlanma\nMadde 18 — Birimlerce, gerektiğinde görülmek veya in"
+  },
+  {
+   "id": "8.5.7385/madde-19",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "19",
+   "title": "Birim Arşivinde Ayıklama ve İmha",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "294 f2d162828da0 Birim Arşivinde Ayıklama ve İmha\nMadde 19 — Merkez birim arşivlerinde ayıklama v"
+  },
+  {
+   "id": "8.5.7385/madde-20",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "20",
+   "title": "Üniversite Arşivine Devredilecek Malzemenin Ayrılması",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "318 e2084087e92b Üniversite Arşivine Devredilecek Malzemenin Ayrılması\nMadde 20 — Merkez Teşkilat"
+  },
+  {
+   "id": "8.5.7385/madde-21",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "21",
+   "title": "Üniversite Arşivine Devretme",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "196 d6d8f20895b3 Üniversite Arşivine Devretme\nMadde 21 — Merkez Teşkilatı birim arşivlerinde sakl"
+  },
+  {
+   "id": "8.5.7385/madde-22",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "22",
+   "title": "Uygunluk Kontrolü",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri",
+    "Üniversite Arşivi İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "178 9eb886975e1d Uygunluk Kontrolü\nMadde 22 — Üniversite arşivine devredilecek arşivlik malzeme, "
+  },
+  {
+   "id": "8.5.7385/madde-23",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "23",
+   "title": "Üniversite Arşivinde Ayıklama ve İmha",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri",
+    "Üniversite Arşivi İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "429 99e747464165 Üniversite Arşivinde Ayıklama ve İmha\nMadde 23 — Üniversite arşivinde yapılacak "
+  },
+  {
+   "id": "8.5.7385/madde-24",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "24",
+   "title": "Damgalama",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri",
+    "Üniversite Arşivi İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "453 ee706586726e Damgalama\nMadde 24 — Üniversite arşivine devredilen malzeme, siyah ıstampa mürek"
+  },
+  {
+   "id": "8.5.7385/madde-25",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "25",
+   "title": "Malzemenin Üniversite Arşivinde Tasnifi ve Yerleştirilmesi",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri",
+    "Üniversite Arşivi İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "6264 a694599b0da1 Malzemenin Üniversite Arşivinde Tasnifi ve Yerleştirilmesi\nMadde 25 — Arşivlik m"
+  },
+  {
+   "id": "8.5.7385/madde-26",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "26",
+   "title": "Elektronik Ortamlarda Kaydedilen Arşiv Malzemesi",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri",
+    "Üniversite Arşivi İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "412 2d6ffd6373e7 Elektronik Ortamlarda Kaydedilen Arşiv Malzemesi\nMadde 26 — Elektronik ortamlard"
+  },
+  {
+   "id": "8.5.7385/madde-27",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "27",
+   "title": "Malzemenin Üniversite Arşivinde Saklanma Süresi",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri",
+    "Üniversite Arşivi İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "217 e6f79784fed1 Malzemenin Üniversite Arşivinde Saklanma Süresi\nMadde 27 — Arşiv malzemesinin Ün"
+  },
+  {
+   "id": "8.5.7385/madde-28",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "28",
+   "title": "Malzemenin Envanterlerinin Çıkarılması, Kataloglarının Hazırlanması",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri",
+    "Üniversite Arşivi İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "264 3e77d99f100d Malzemenin Envanterlerinin Çıkarılması, Kataloglarının Hazırlanması\nMadde 28 — Ü"
+  },
+  {
+   "id": "8.5.7385/madde-29",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "29",
+   "title": "Üniversite Arşivinden Yararlanma",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri",
+    "Üniversite Arşivi İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "135 e48d3ed64495 Üniversite Arşivinden Yararlanma\nMadde 29 — Üniversite arşivinden yararlanmada, "
+  },
+  {
+   "id": "8.5.7385/madde-30",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "30",
+   "title": "Devlet Arşivleri Genel Müdürlüğüne Devredilecek Malzemenin Ayrılması ve Teslimi",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri",
+    "Üniversite Arşivi İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "580 35d5f9bc7da4 Devlet Arşivleri Genel Müdürlüğüne Devredilecek Malzemenin Ayrılması ve Teslimi\n"
+  },
+  {
+   "id": "8.5.7385/madde-31",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "31",
+   "title": "Arşiv Malzemesi Devir-Teslim ve Envanter Formunun Düzenlenmesi",
+   "path": [
+    "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri",
+    "Üniversite Arşivi İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "1479 a00b28357671 Arşiv Malzemesi Devir-Teslim ve Envanter Formunun Düzenlenmesi\nMadde 31 — Aynı t"
+  },
+  {
+   "id": "8.5.7385/madde-32",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "32",
+   "title": "İmha Edilecek Malzemenin Tesbit Ölçüsü",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Muhafazasına Lüzum Kalmayan ve İmha Edilecek Malzeme Ayıklama ve İmha Komisyonları"
+   ],
+   "footnotes": [],
+   "text": "475 8fb7d06e78a0 İmha Edilecek Malzemenin Tesbit Ölçüsü\nMadde 32 — Cari işlemlerde fiilen rolü bu"
+  },
+  {
+   "id": "8.5.7385/madde-33",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "33",
+   "title": "İmha Edilecek Malzeme",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Muhafazasına Lüzum Kalmayan ve İmha Edilecek Malzeme Ayıklama ve İmha Komisyonları"
+   ],
+   "footnotes": [],
+   "text": "3845 649c26eeb839 İmha Edilecek Malzeme\nMadde 33 — İmha edilecek malzeme aşağıda gösterilmiştir.\na"
+  },
+  {
+   "id": "8.5.7385/madde-34",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "34",
+   "title": "Üniversite Arşivinde Yapılacak Ayıklama ve İmha",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Muhafazasına Lüzum Kalmayan ve İmha Edilecek Malzeme Ayıklama ve İmha Komisyonları"
+   ],
+   "footnotes": [],
+   "text": "596 e6140a486554 Üniversite Arşivinde Yapılacak Ayıklama ve İmha\nMadde 34 — Merkez teşkilatı biri"
+  },
+  {
+   "id": "8.5.7385/madde-35",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "35",
+   "title": "Ayıklama ve İmha Komisyonlarının Teşkili",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Muhafazasına Lüzum Kalmayan ve İmha Edilecek Malzeme Ayıklama ve İmha Komisyonları"
+   ],
+   "footnotes": [],
+   "text": "1380 2fecbbaa9e60 Ayıklama ve İmha Komisyonlarının Teşkili\nMadde 35 — Üniversite arşivinde yapılac"
+  },
+  {
+   "id": "8.5.7385/madde-36",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "36",
+   "title": "Ayıklama ve İmha Komisyonlarının Yetki ve Sorumlulukları",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Muhafazasına Lüzum Kalmayan ve İmha Edilecek Malzeme Ayıklama ve İmha Komisyonları"
+   ],
+   "footnotes": [],
+   "text": "260 8e7d300b0feb Ayıklama ve İmha Komisyonlarının Yetki ve Sorumlulukları\nMadde 36 — Kullanılması"
+  },
+  {
+   "id": "8.5.7385/madde-37",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "37",
+   "title": "Ayıklama ve İmha Komisyonlarının Çalışma Esasları",
+   "path": [
+    "DÖRDÜNCÜ KISIM: Muhafazasına Lüzum Kalmayan ve İmha Edilecek Malzeme Ayıklama ve İmha Komisyonları"
+   ],
+   "footnotes": [],
+   "text": "538 4973bff0b37e Ayıklama ve İmha Komisyonlarının Çalışma Esasları\nMadde 37 — Ayıklama ve imha ko"
+  },
+  {
+   "id": "8.5.7385/madde-38",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "38",
+   "title": "Ayıklama ve Tasnif",
+   "path": [
+    "BEŞİNCİ KISIM: İmha İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "280 1c019e645c09 Ayıklama ve Tasnif\nMadde 38 — Ayıklama ve imha komisyonlarınca ayıklanan ve imha"
+  },
+  {
+   "id": "8.5.7385/madde-39",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "39",
+   "title": "İmha Listelerinin Düzenlenmesi",
+   "path": [
+    "BEŞİNCİ KISIM: İmha İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "348 535d3d85a63a İmha Listelerinin Düzenlenmesi\nMadde 39 — İmha edilecek malzeme için bunların öz"
+  },
+  {
+   "id": "8.5.7385/madde-40",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "40",
+   "title": "İmha Listelerinin Kesinlik Kazanması",
+   "path": [
+    "BEŞİNCİ KISIM: İmha İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "404 39c3904f38d1 İmha Listelerinin Kesinlik Kazanması\nMadde 40 — Üniversite arşivinde hazırlanan "
+  },
+  {
+   "id": "8.5.7385/madde-41",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "41",
+   "title": "İmha Şekilleri",
+   "path": [
+    "BEŞİNCİ KISIM: İmha İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "198 7c3d31948c39 İmha Şekilleri\nMadde 41 — İmha edilecek malzeme, başkaları tarafından görülüp ok"
+  },
+  {
+   "id": "8.5.7385/madde-42",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "42",
+   "title": "İmha Edilecek Malzemenin Ayıklanması",
+   "path": [
+    "BEŞİNCİ KISIM: İmha İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "201 9362c30b2739 İmha Edilecek Malzemenin Ayıklanması\nMadde 42 — İmha edilecek malzeme iğne, rapt"
+  },
+  {
+   "id": "8.5.7385/madde-43",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "43",
+   "title": "İmha Tutanağı",
+   "path": [
+    "BEŞİNCİ KISIM: İmha İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "169 bea723984cc7 İmha Tutanağı\nMadde 43 — İmha işlemi düzenlenecek iki nüsha tutanakla tespit edi"
+  },
+  {
+   "id": "8.5.7385/madde-44",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "44",
+   "title": "İmha Listeleri ve Tutanaklarının Saklanması ve Denetleme",
+   "path": [
+    "BEŞİNCİ KISIM: İmha İşlemleri"
+   ],
+   "footnotes": [],
+   "text": "358 b653a1a5e833 İmha Listeleri ve Tutanaklarının Saklanması ve Denetleme\nMadde 44 — İkişer nüsha"
+  },
+  {
+   "id": "8.5.7385/madde-45",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "45",
+   "title": "Faaliyet Raporu",
+   "path": [
+    "ALTINCI KISIM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "370 9e5e29ae7988 Faaliyet Raporu\nMadde 45 — Rektörlük, yıl içindeki arşiv faaliyetleri ile ilgili"
+  },
+  {
+   "id": "8.5.7385/madde-46",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "46",
+   "title": "Eski Harfli Türkçe (Osmanlıca) Arşiv Malzemesi",
+   "path": [
+    "ALTINCI KISIM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "274 1ca274cf7851 Eski Harfli Türkçe (Osmanlıca) Arşiv Malzemesi\nMadde 46 — Yüzüncü Yıl Üniversite"
+  },
+  {
+   "id": "8.5.7385/madde-47",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "47",
+   "title": "Devlet Arşivleri Genel Müdürlüğü ile İşbirliği",
+   "path": [
+    "ALTINCI KISIM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "175 7897b0d00834 Devlet Arşivleri Genel Müdürlüğü ile İşbirliği\nMadde 47 — Ayıklama ve imha işlem"
+  },
+  {
+   "id": "8.5.7385/madde-48",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "48",
+   "title": "Yönetmelikte Hüküm Bulunmayan Haller",
+   "path": [
+    "ALTINCI KISIM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "156 8b8a9facfcbc Yönetmelikte Hüküm Bulunmayan Haller\nMadde 48 — Bu Yönetmelikte hüküm bulunmayan"
+  },
+  {
+   "id": "8.5.7385/madde-49",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "49",
+   "title": "Tedbirler",
+   "path": [
+    "ALTINCI KISIM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "156 7bc0f59c8894 Tedbirler\nMadde 49 — Bu Yönetmelik gereğince oluşturulacak Üniversite, Merkez ve"
+  },
+  {
+   "id": "8.5.7385/ek-madde-1",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "1",
+   "title": "Yürürlükten Kaldırılan Yönetmelikler",
+   "path": [
+    "ALTINCI KISIM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "221 d21db47cc14f Yürürlükten Kaldırılan Yönetmelikler\nEk Madde 1 —(Ek: RG 5/5/2004-25453) 27/6/19"
+  },
+  {
+   "id": "8.5.7385/madde-50",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "50",
+   "title": "Yürürlük",
+   "path": [
+    "ALTINCI KISIM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "67 07cb54b66d82 Yürürlük\nMadde 50 — Bu Yönetmelik yayımı tarihinde yürürlüğe girer."
+  },
+  {
+   "id": "8.5.7385/madde-51",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "51",
+   "title": "Yürütme",
+   "path": [
+    "ALTINCI KISIM: Çeşitli ve Son Hükümler"
+   ],
+   "footnotes": [],
+   "text": "86 1c061a7c22f2 Yürütme\nMadde 51 — Bu Yönetmelik hükümlerini Yüzüncü Yıl Üniversitesi Rektörü yü"
+  },
+  {
+   "id": "8.5.7385/annex",
+   "kind": "annex",
+   "article_kind": "",
+   "number": "",
+   "title": "Ek: 1 ARŞİV YER DAMGASI (Evrakın arka yüzüne)",
+   "path": [
+    "Ek: 1: ARŞİV YER DAMGASI (Evrakın arka yüzüne)"
+   ],
+   "footnotes": [],
+   "text": "707 e386ed66ea0f 1 | 2 | 3 | 4 | 5 | 6 | 7\n1,5 cm. 1,5 1,5 2 1,5 1,5 1\n1- Kurum kodunun yazılacağ"
+  },
+  {
+   "id": "8.5.7385/annex~2",
+   "kind": "annex",
+   "article_kind": "",
+   "number": "",
+   "title": "Ek: 2",
+   "path": [
+    "Ek: 2"
+   ],
+   "footnotes": [],
+   "text": "114 e49fd7950ae2 T.C.\nYÜZÜNCÜ YIL ÜNİVERSİTESİ\nSıra\nNo. | Tarih | Sayı | Konusu | Adedi | Açıklam"
+  },
+  {
+   "id": "8.5.7385/annex~3",
+   "kind": "annex",
+   "article_kind": "",
+   "number": "",
+   "title": "Ek: 3 ETİKET (Kutu veya klâsörün sırt kısmına)",
+   "path": [
+    "Ek: 3: ETİKET (Kutu veya klâsörün sırt kısmına)"
+   ],
+   "footnotes": [],
+   "text": "268 0d772fac958f 1 | 2 | 3 | 4\n5\n6\n7\n8\n9\n1- Kurum kodu\n2- Birim kodu\n3- Alt birim kodu\n4- Hizmet "
+  },
+  {
+   "id": "8.5.7385/annex~4",
+   "kind": "annex",
+   "article_kind": "",
+   "number": "",
+   "title": "Ek: 4",
+   "path": [
+    "Ek: 4"
+   ],
+   "footnotes": [],
+   "text": "375 cca24baba6f0 Yüzüncü Yıl Üniversitesi Arşivi’nde, arşiv malzemesini en iyi şartlarda korumak "
+  },
+  {
+   "id": "8.5.7385/annex~5",
+   "kind": "annex",
+   "article_kind": "",
+   "number": "",
+   "title": "Ek: 5",
+   "path": [
+    "Ek: 5"
+   ],
+   "footnotes": [],
+   "text": "247 f29afdffcca1 T.C.\nYÜZÜNCÜ YIL ÜNİVERSİTESİ\nARŞİV MALZEMESİ DEVİR-TESLİM VE ENVANTER FORMU\nBir"
+  }
+ ]
+}

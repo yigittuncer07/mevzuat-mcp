@@ -1,0 +1,1333 @@
+{
+ "id": "21.5.911779",
+ "header": "ATEŞLİ SİLAHLAR VE BIÇAKLAR İLE DİĞER ALETLER HAKKINDA YÖNETMELİK\nBakanlar Kurulu Kararının Tarihi : 21/3/1991 No: 91/1779\nDayandığı Kanunun Tarihi : 10/7/1953 No: 6136\nYayımlandığı Resmî Gazetenin Tarihi : 1/6/1991 No: 20888\nYayımlandığı Düsturun Tertibi/Cildi : 5/30 Sayfa: 1448",
+ "headings": [
+  "1 [4] label: BİRİNCİ BÖLÜM Amaç, Kapsam ve Tanımlar",
+  "3 [4] label: İKİNCİ BÖLÜM Ruhsatlarla İlgili Esaslar",
+  "10 [4] label: ÜÇÜNCÜ BÖLÜM Taşıma Ruhsatı Verilebilecek Emekli Kamu Görevlileri, Silah Ruhsatı İçin İstenecek Belgeler ve Ruhsat Verilmesini Engelleyen Haller",
+  "17 [4] label: DÖRDÜNCÜ BÖLÜM Taşıma ve Bulundurma Hakkının Kaybı, Vefat, Gümrüğe Terkedilen Silahlar ve Geçersiz Sayılacak Belgeler",
+  "21 [4] label: BEŞİNCİ BÖLÜM Ruhsatlı Silahların Devri ile Silah ve Mermi Satın Alınması",
+  "26 [4] label: ALTINCI BÖLÜM Silah ve Mermilerin İthali ve Satışı",
+  "42 [4] label: YEDİNCİ BÖLÜM Av ve Spor Silahlarının Geçici Olarak Yurda Sokulması, Yivli Spor Silahlarına Uygulanacak Esaslar",
+  "49 [4] label: SEKİZİNCİ BÖLÜM Bıçak ve Diğer Aletler ile Benzerlerinden Bir Sanat Veya Mesleğin İcrası İçin Kullanılması Zorunlu Bulunanların Yapım,",
+  "49 [51] subheading: Kullanım ve Nakli",
+  "55 [4] label: DOKUZUNCU BÖLÜM Armağan, Hatıra ve Antika Silahlar",
+  "60 [4] label: ONUNCU BÖLÜM Gerçek ve Tüzel Kişilerin Trap-Skeet Atış Alanı, Tabanca ve Tüfek Atış Poligonu ve Tamir Yeri Açması",
+  "72 [4] label: ONBİRİNCİ BÖLÜM Personel Zati Demirbaş Tabanca Satışı[38]",
+  "73 [4] label: ONİKİNCİ BÖLÜM Çeşitli Hükümler",
+  "90 [0] unmerged: 21/3/1991 TARİHLİ VE 91/1779 SAYILI YÖNETMELİĞE İŞLENEMEYEN HÜKÜMLER",
+  "92 [0] annex: (Ek-1) (Mülga: 17/7/2017 - 2017/10643 K.)",
+  "92 [0] annex: (Ek-4) (Değişik:RG-11/9/2021-31595-CK-4503/22 md.)",
+  "93 [0] annex: EK-9 (Değişik:RG-11/9/2021-31595-CK-4503/22 md.)",
+  "94 [0] annex: (Ek-10) Arka yüzü",
+  "95 [0] annex: EK-11 (Değişik:RG-11/9/2021-31595-CK-4503/22 md.)",
+  "96 [0] annex: EK-12 (Değişik:RG-11/9/2021-31595-CK-4503/22 md.)",
+  "97 [0] annex: EK-13 (Değişik:RG-11/9/2021-31595-CK-4503/22 md.)"
+ ],
+ "footnotes": [
+  "1 56613c7034b7",
+  "2 3f327211730a",
+  "3 883611e5e912",
+  "4 9b0613cb61d3",
+  "5 e3eb62193d7b",
+  "6 3631d015a52d",
+  "7 5dc312462b05",
+  "8 44ead569ae46",
+  "9 43d44b5e5e2b",
+  "10 d7da9f08ebfa",
+  "11 a17ccaa912e8",
+  "12 9913d41aad6b",
+  "13 4d25458538c4",
+  "14 664c153edf71",
+  "15 c261d43cc13a",
+  "16 c2f84249da21",
+  "17 73f05b3481ec",
+  "18 1c71b59c9061",
+  "19 e2d69dd05720",
+  "20 07b818efe267",
+  "21 bd8726331790",
+  "22 9f05d06a7fbe",
+  "23 8c1a5c3e7b48",
+  "24 406c4c376656",
+  "25 25b49ea3c560",
+  "26 3e2239a8b345",
+  "27 741289db825e",
+  "28 5073f4805369",
+  "29 15abe121d21e",
+  "30 1d127b739967",
+  "31 360f75a1b507",
+  "32 bd167a1a460e",
+  "33 eeda62c8b2d4",
+  "34 1b30608cbd83",
+  "35 b6dde65fe0b3",
+  "36 913dee486642",
+  "37 82228ae248ae",
+  "38 9836ab52ad2e",
+  "39 6a342dc8924b",
+  "40 6991275b8422",
+  "41 91799d68866a",
+  "42 588d6d9e0d16",
+  "43 307547cc85ef",
+  "44 da228387d6a0"
+ ],
+ "chunks": [
+  {
+   "id": "21.5.911779/preamble",
+   "kind": "preamble",
+   "article_kind": "",
+   "number": "",
+   "title": "",
+   "path": [],
+   "footnotes": [],
+   "text": "187 8cd0e7931e44 10/5/2019 tarihli ve 30770 sayılı Resmî Gazete’de yayımlanan 9/5/2019 tarihli ve"
+  },
+  {
+   "id": "21.5.911779/madde-1",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "1",
+   "title": "Amaç ve kapsam",
+   "path": [
+    "BİRİNCİ BÖLÜM: Amaç, Kapsam ve Tanımlar"
+   ],
+   "footnotes": [],
+   "text": "1224 bd435ea313ed Amaç ve kapsam\nMadde 1 – (Değişik: 2/12/1999 - 99/13749 K.)\nBu Yönetmeliğin amac"
+  },
+  {
+   "id": "21.5.911779/madde-2",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "2",
+   "title": "Tanımlar",
+   "path": [
+    "BİRİNCİ BÖLÜM: Amaç, Kapsam ve Tanımlar"
+   ],
+   "footnotes": [
+    "1",
+    "2",
+    "3"
+   ],
+   "text": "5988 5a239b2f8ea4 Tanımlar\nMadde 2 – Bu Yönetmelikte geçen;\na) Kanun: 10/7/1953 tarihli ve 6136 sa"
+  },
+  {
+   "id": "21.5.911779/madde-3",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "3",
+   "title": "Ruhsatlar",
+   "path": [
+    "İKİNCİ BÖLÜM: Ruhsatlarla İlgili Esaslar"
+   ],
+   "footnotes": [],
+   "text": "2792 6be59d129b83 Ruhsatlar\nMadde 3 – (Değişik fıkra: 17/7/2017 - 2017/10643 K.) Taşıma ve bulundu"
+  },
+  {
+   "id": "21.5.911779/madde-4",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "4",
+   "title": "Bulundurma ruhsatı verilmesi",
+   "path": [
+    "İKİNCİ BÖLÜM: Ruhsatlarla İlgili Esaslar"
+   ],
+   "footnotes": [],
+   "text": "1450 a94e6ba828c2 Bulundurma ruhsatı verilmesi\nMadde 4 – (Değişik: 2/12/1999 - 99/13749 K.)\n(Değiş"
+  },
+  {
+   "id": "21.5.911779/madde-5",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "5",
+   "title": "Taşıma ruhsatı",
+   "path": [
+    "İKİNCİ BÖLÜM: Ruhsatlarla İlgili Esaslar"
+   ],
+   "footnotes": [],
+   "text": "483 2812c4085545 Taşıma ruhsatı\nMadde 5 – Taşıma ruhsatları nereden verilmiş olursa olsun, Kanunu"
+  },
+  {
+   "id": "21.5.911779/madde-6",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "6",
+   "title": "Kamu görevlilerine verilecek taşıma ruhsatlarına ilişkin esaslar",
+   "path": [
+    "İKİNCİ BÖLÜM: Ruhsatlarla İlgili Esaslar"
+   ],
+   "footnotes": [],
+   "text": "820 9664f510fcfb Kamu görevlilerine verilecek taşıma ruhsatlarına ilişkin esaslar\nMadde 6 – (Deği"
+  },
+  {
+   "id": "21.5.911779/madde-7",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "7",
+   "title": "Can güvenliği nedeniyle silah taşıma ruhsatı verilmesi",
+   "path": [
+    "İKİNCİ BÖLÜM: Ruhsatlarla İlgili Esaslar"
+   ],
+   "footnotes": [
+    "4",
+    "5"
+   ],
+   "text": "1505 bf4f3b074d6c Can güvenliği nedeniyle silah taşıma ruhsatı verilmesi[4]\nMadde 7 – (Değişik: 1/"
+  },
+  {
+   "id": "21.5.911779/madde-8",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "8",
+   "title": "Silah taşımalarına izin verilen kamu görevlileri",
+   "path": [
+    "İKİNCİ BÖLÜM: Ruhsatlarla İlgili Esaslar"
+   ],
+   "footnotes": [
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "text": "11171 285d47e1de99 Silah taşımalarına izin verilen kamu görevlileri[6]\nMadde 8 – (Değişik birinci c"
+  },
+  {
+   "id": "21.5.911779/madde-9",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "9",
+   "title": "Taşıma ruhsatı verilebilecek diğer meslek mensupları",
+   "path": [
+    "İKİNCİ BÖLÜM: Ruhsatlarla İlgili Esaslar"
+   ],
+   "footnotes": [
+    "12"
+   ],
+   "text": "6381 d5e647e8f5eb Taşıma ruhsatı verilebilecek diğer meslek mensupları\nMadde 9 – (Değişik: 13/1/19"
+  },
+  {
+   "id": "21.5.911779/madde-10",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "10",
+   "title": "Emekli kamu görevlileri",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Taşıma Ruhsatı Verilebilecek Emekli Kamu Görevlileri, Silah Ruhsatı İçin İstenecek Belgeler ve Ruhsat Verilmesini Engelleyen Haller"
+   ],
+   "footnotes": [
+    "13",
+    "14",
+    "15",
+    "16"
+   ],
+   "text": "3690 fc65876d0e69 Emekli kamu görevlileri\nMadde 10 – Kanunun 7 nci maddesinin (4) numaralı bendini"
+  },
+  {
+   "id": "21.5.911779/madde-11",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "11",
+   "title": "Emekli ve müstafi Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı Personeli",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Taşıma Ruhsatı Verilebilecek Emekli Kamu Görevlileri, Silah Ruhsatı İçin İstenecek Belgeler ve Ruhsat Verilmesini Engelleyen Haller"
+   ],
+   "footnotes": [
+    "17",
+    "18",
+    "19",
+    "20"
+   ],
+   "text": "3396 b05bf11f11d0 Emekli ve müstafi Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil G"
+  },
+  {
+   "id": "21.5.911779/madde-12",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "12",
+   "title": "Emekli ve müstafi Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ile Sahil Güvenlik Komutanlığı personelinden istenecek belgeler",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Taşıma Ruhsatı Verilebilecek Emekli Kamu Görevlileri, Silah Ruhsatı İçin İstenecek Belgeler ve Ruhsat Verilmesini Engelleyen Haller"
+   ],
+   "footnotes": [
+    "21",
+    "22"
+   ],
+   "text": "1941 168c5cf8418b Emekli ve müstafi Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ile Sahil "
+  },
+  {
+   "id": "21.5.911779/madde-13",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "13",
+   "title": "Mermi sağlanması",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Taşıma Ruhsatı Verilebilecek Emekli Kamu Görevlileri, Silah Ruhsatı İçin İstenecek Belgeler ve Ruhsat Verilmesini Engelleyen Haller"
+   ],
+   "footnotes": [
+    "23",
+    "24"
+   ],
+   "text": "818 a926dea8ceee Mermi sağlanması\nMadde 13 – (Değişik: 25/10/2000 - 2000/1550 K.)\nSilah taşıma ve"
+  },
+  {
+   "id": "21.5.911779/madde-14",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "14",
+   "title": "Silahların kayıt ve tescili",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Taşıma Ruhsatı Verilebilecek Emekli Kamu Görevlileri, Silah Ruhsatı İçin İstenecek Belgeler ve Ruhsat Verilmesini Engelleyen Haller"
+   ],
+   "footnotes": [],
+   "text": "932 4e491881b643 Silahların kayıt ve tescili\nMadde 14 – (Değişik: 17/7/2017 - 2017/10643 K.)\nBu Y"
+  },
+  {
+   "id": "21.5.911779/madde-15",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "15",
+   "title": "Silah ruhsatı için istenecek belgeler",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Taşıma Ruhsatı Verilebilecek Emekli Kamu Görevlileri, Silah Ruhsatı İçin İstenecek Belgeler ve Ruhsat Verilmesini Engelleyen Haller"
+   ],
+   "footnotes": [
+    "25"
+   ],
+   "text": "343 203c6c7b9043 Silah ruhsatı için istenecek belgeler\nMadde 15 – (Değişik: 2/12/1999 - 99/13749 "
+  },
+  {
+   "id": "21.5.911779/madde-16",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "16",
+   "title": "Silah ruhsatı verilmesini engelleyen haller",
+   "path": [
+    "ÜÇÜNCÜ BÖLÜM: Taşıma Ruhsatı Verilebilecek Emekli Kamu Görevlileri, Silah Ruhsatı İçin İstenecek Belgeler ve Ruhsat Verilmesini Engelleyen Haller"
+   ],
+   "footnotes": [
+    "26"
+   ],
+   "text": "5954 69d7efb9970b Silah ruhsatı verilmesini engelleyen haller\nMadde 16 – (Değişik: 17/7/2017 - 201"
+  },
+  {
+   "id": "21.5.911779/madde-17",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "17",
+   "title": "Taşıma veya bulundurma hakkının kaybı",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Taşıma ve Bulundurma Hakkının Kaybı, Vefat, Gümrüğe Terkedilen Silahlar ve Geçersiz Sayılacak Belgeler"
+   ],
+   "footnotes": [],
+   "text": "785 0b6540e92bd5 Taşıma veya bulundurma hakkının kaybı\nMadde 17 – (Değişik: 2/12/1999 - 99/13749 "
+  },
+  {
+   "id": "21.5.911779/madde-18",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "18",
+   "title": "Vefat halinde yapılacak işlemler",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Taşıma ve Bulundurma Hakkının Kaybı, Vefat, Gümrüğe Terkedilen Silahlar ve Geçersiz Sayılacak Belgeler"
+   ],
+   "footnotes": [
+    "27"
+   ],
+   "text": "525 ef08f1d4cfa5 Vefat halinde yapılacak işlemler\nMadde 18 – (Değişik: 17/7/2017 - 2017/10643 K.)"
+  },
+  {
+   "id": "21.5.911779/madde-19",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "19",
+   "title": "Gümrüğe terk edilen silahlar",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Taşıma ve Bulundurma Hakkının Kaybı, Vefat, Gümrüğe Terkedilen Silahlar ve Geçersiz Sayılacak Belgeler"
+   ],
+   "footnotes": [],
+   "text": "250 9dcb350f58a2 Gümrüğe terk edilen silahlar\nMadde 19 – 19/7/1972 tarihli ve 1615 sayılı Gümrük "
+  },
+  {
+   "id": "21.5.911779/madde-20",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "20",
+   "title": "Geçersiz sayılacak belge ve kayıtlar",
+   "path": [
+    "DÖRDÜNCÜ BÖLÜM: Taşıma ve Bulundurma Hakkının Kaybı, Vefat, Gümrüğe Terkedilen Silahlar ve Geçersiz Sayılacak Belgeler"
+   ],
+   "footnotes": [],
+   "text": "1050 266a552baf8c Geçersiz sayılacak belge ve kayıtlar\nMadde 20 – Ruhsatın yenilenmesi, kayıt ve t"
+  },
+  {
+   "id": "21.5.911779/madde-21",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "21",
+   "title": "Ruhsatlı silahların devri",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Ruhsatlı Silahların Devri ile Silah ve Mermi Satın Alınması"
+   ],
+   "footnotes": [
+    "28"
+   ],
+   "text": "1295 50199fc34088 Ruhsatlı silahların devri\nMadde 21 – (Değişik fıkra: 17/7/2017 - 2017/10643 K.) "
+  },
+  {
+   "id": "21.5.911779/madde-22",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "22",
+   "title": "Silah satın alma, kayıt ve tescil",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Ruhsatlı Silahların Devri ile Silah ve Mermi Satın Alınması"
+   ],
+   "footnotes": [
+    "29",
+    "30"
+   ],
+   "text": "3823 0f7704951b5e Silah satın alma, kayıt ve tescil[29]\nMadde 22 – (Değişik: 2/12/1999 - 99/13749 "
+  },
+  {
+   "id": "21.5.911779/madde-23",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "23",
+   "title": "Devredilen silahların kayıt ve tescili",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Ruhsatlı Silahların Devri ile Silah ve Mermi Satın Alınması"
+   ],
+   "footnotes": [],
+   "text": "82 bf2504900d05 Devredilen silahların kayıt ve tescili\nMadde 23 – (Mülga: 2/12/1999 - 99/13749 K"
+  },
+  {
+   "id": "21.5.911779/madde-24",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "24",
+   "title": "Satın alınabilecek silah ve mermi miktarı",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Ruhsatlı Silahların Devri ile Silah ve Mermi Satın Alınması"
+   ],
+   "footnotes": [],
+   "text": "2355 2440163aba4f Satın alınabilecek silah ve mermi miktarı\nMadde 24 – (Değişik: 2/12/1999 - 99/13"
+  },
+  {
+   "id": "21.5.911779/madde-25",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "25",
+   "title": "Mermi sağlanması",
+   "path": [
+    "BEŞİNCİ BÖLÜM: Ruhsatlı Silahların Devri ile Silah ve Mermi Satın Alınması"
+   ],
+   "footnotes": [],
+   "text": "60 546d46b0bf42 Mermi sağlanması\nMadde 25 – (Mülga: 2/12/1999 - 99/13749 K.)"
+  },
+  {
+   "id": "21.5.911779/madde-26",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "26",
+   "title": "Tesbit işlemi",
+   "path": [
+    "ALTINCI BÖLÜM: Silah ve Mermilerin İthali ve Satışı"
+   ],
+   "footnotes": [],
+   "text": "492 9a6e71078e3b Tesbit işlemi\nMadde 26 – Kanunen yurda girmesinde sakınca bulunmayan silah ve me"
+  },
+  {
+   "id": "21.5.911779/madde-27",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "27",
+   "title": "İthal yetkisi",
+   "path": [
+    "ALTINCI BÖLÜM: Silah ve Mermilerin İthali ve Satışı"
+   ],
+   "footnotes": [],
+   "text": "493 aa677381e84d İthal yetkisi\nMadde 27 – Savunma Sanayii Müsteşarlığı, 26 ncı maddeye göre belir"
+  },
+  {
+   "id": "21.5.911779/madde-28",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "28",
+   "title": "İthal izni",
+   "path": [
+    "ALTINCI BÖLÜM: Silah ve Mermilerin İthali ve Satışı"
+   ],
+   "footnotes": [
+    "31"
+   ],
+   "text": "878 f3550f1fbc7c İthal izni\nMadde 28 – İthal izni talebi, ithalatın doğrudan Savunma Sanayii Müst"
+  },
+  {
+   "id": "21.5.911779/madde-29",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "29",
+   "title": "Kayıt",
+   "path": [
+    "ALTINCI BÖLÜM: Silah ve Mermilerin İthali ve Satışı"
+   ],
+   "footnotes": [],
+   "text": "131 a64260ccf155 Kayıt\nMadde 29 – İthal edilen silah ve mermiler, bunları satan kamu kuruluşunca "
+  },
+  {
+   "id": "21.5.911779/madde-30",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "30",
+   "title": "Satış bedelinin tesbiti",
+   "path": [
+    "ALTINCI BÖLÜM: Silah ve Mermilerin İthali ve Satışı"
+   ],
+   "footnotes": [],
+   "text": "560 1eb98d9a6ec2 Satış bedelinin tesbiti\nMadde 30 – İthal edilen silah ve mermilerin satış bedeli"
+  },
+  {
+   "id": "21.5.911779/madde-31",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "31",
+   "title": "Satış",
+   "path": [
+    "ALTINCI BÖLÜM: Silah ve Mermilerin İthali ve Satışı"
+   ],
+   "footnotes": [],
+   "text": "435 5c696bcbd29f Satış\nMadde 31 – İthal edilen silah ve mermiler, kanunen silah taşımaya ve bulun"
+  },
+  {
+   "id": "21.5.911779/madde-32",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "32",
+   "title": "İthal silah talep şekli",
+   "path": [
+    "ALTINCI BÖLÜM: Silah ve Mermilerin İthali ve Satışı"
+   ],
+   "footnotes": [],
+   "text": "67 688a4697dfdb İthal silah talep şekli\nMadde 32 – (Mülga: 2/12/1999 - 99/13749 K.)"
+  },
+  {
+   "id": "21.5.911779/madde-33",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "33",
+   "title": "Satıştan sağlanan gelirin dağıtımı",
+   "path": [
+    "ALTINCI BÖLÜM: Silah ve Mermilerin İthali ve Satışı"
+   ],
+   "footnotes": [],
+   "text": "481 00b6c73ba983 Satıştan sağlanan gelirin dağıtımı\nMadde 33 – (Değişik: 25/10/2000 - 2000/1550 K"
+  },
+  {
+   "id": "21.5.911779/madde-34",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "34",
+   "title": "Bildirim",
+   "path": [
+    "ALTINCI BÖLÜM: Silah ve Mermilerin İthali ve Satışı"
+   ],
+   "footnotes": [],
+   "text": "52 91bb99ccb109 Bildirim\nMadde 34 – (Mülga: 2/12/1999 - 99/13749 K.)"
+  },
+  {
+   "id": "21.5.911779/madde-35",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "35",
+   "title": "Gençlik ve Spor Genel Müdürlüğünce yapılacak ithalat",
+   "path": [
+    "ALTINCI BÖLÜM: Silah ve Mermilerin İthali ve Satışı"
+   ],
+   "footnotes": [],
+   "text": "223 29b0cb1b263f Gençlik ve Spor Genel Müdürlüğünce yapılacak ithalat\nMadde 35 – Gençlik ve Spor "
+  },
+  {
+   "id": "21.5.911779/madde-36",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "36",
+   "title": "Geçici ithal",
+   "path": [
+    "ALTINCI BÖLÜM: Silah ve Mermilerin İthali ve Satışı"
+   ],
+   "footnotes": [
+    "32"
+   ],
+   "text": "2229 83c13b38f841 Geçici ithal[32]\nMadde 36 – (Değişik: 2/12/1999 - 99/13749 K.)\nÜlkemizdeki diplo"
+  },
+  {
+   "id": "21.5.911779/madde-37",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "37",
+   "title": "Temsilciliklerin demirbaş silah ithali ve koruma görevlileri",
+   "path": [
+    "ALTINCI BÖLÜM: Silah ve Mermilerin İthali ve Satışı"
+   ],
+   "footnotes": [
+    "33"
+   ],
+   "text": "1064 315c3e290847 Temsilciliklerin demirbaş silah ithali ve koruma görevlileri[33]\nMadde 37 – (Değ"
+  },
+  {
+   "id": "21.5.911779/madde-38",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "38",
+   "title": "Elçilik ve konsolosluklarda görevli diğer kişiler",
+   "path": [
+    "ALTINCI BÖLÜM: Silah ve Mermilerin İthali ve Satışı"
+   ],
+   "footnotes": [],
+   "text": "93 5cfe68169519 Elçilik ve konsolosluklarda görevli diğer kişiler\nMadde 38 – (Mülga: 2/12/1999 -"
+  },
+  {
+   "id": "21.5.911779/madde-39",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "39",
+   "title": "Silah ve mermilere ait diğer hükümler",
+   "path": [
+    "ALTINCI BÖLÜM: Silah ve Mermilerin İthali ve Satışı"
+   ],
+   "footnotes": [],
+   "text": "81 d62ef4ec54fa Silah ve mermilere ait diğer hükümler\nMadde 39 – (Mülga: 2/12/1999 - 99/13749 K."
+  },
+  {
+   "id": "21.5.911779/madde-40",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "40",
+   "title": "Özel ferdi ithal",
+   "path": [
+    "ALTINCI BÖLÜM: Silah ve Mermilerin İthali ve Satışı"
+   ],
+   "footnotes": [
+    "34"
+   ],
+   "text": "2457 b5887992b13a Özel ferdi ithal[34]\nMadde 40 – (Değişik: 2/12/1999 - 99/13749 K.)\nMemuriyetleri"
+  },
+  {
+   "id": "21.5.911779/madde-41",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "41",
+   "title": "Yurt dışına kıta ile gönderilen subay ve astsubaylar",
+   "path": [
+    "ALTINCI BÖLÜM: Silah ve Mermilerin İthali ve Satışı"
+   ],
+   "footnotes": [],
+   "text": "223 31000c32cd30 Yurt dışına kıta ile gönderilen subay ve astsubaylar\nMadde 41 – Yurt dışına kıta"
+  },
+  {
+   "id": "21.5.911779/madde-42",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "42",
+   "title": "Avda kullanılan silahlar ve aksamı ile mermileri",
+   "path": [
+    "YEDİNCİ BÖLÜM: Av ve Spor Silahlarının Geçici Olarak Yurda Sokulması, Yivli Spor Silahlarına Uygulanacak Esaslar"
+   ],
+   "footnotes": [],
+   "text": "1506 d70e0769e63c Avda kullanılan silahlar ve aksamı ile mermileri\nMadde 42 – Kara Avcılığı Kanunu"
+  },
+  {
+   "id": "21.5.911779/madde-43",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "43",
+   "title": "Spor silahları ve aksamı ile mermileri",
+   "path": [
+    "YEDİNCİ BÖLÜM: Av ve Spor Silahlarının Geçici Olarak Yurda Sokulması, Yivli Spor Silahlarına Uygulanacak Esaslar"
+   ],
+   "footnotes": [],
+   "text": "470 fb0fcfd07317 Spor silahları ve aksamı ile mermileri\nMadde 43 – Gençlik ve Spor Genel Müdürlüğ"
+  },
+  {
+   "id": "21.5.911779/madde-44",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "44",
+   "title": "Ülkemizde görevli yabancıların av silahı ithali",
+   "path": [
+    "YEDİNCİ BÖLÜM: Av ve Spor Silahlarının Geçici Olarak Yurda Sokulması, Yivli Spor Silahlarına Uygulanacak Esaslar"
+   ],
+   "footnotes": [
+    "35"
+   ],
+   "text": "1482 55bff68f7167 Ülkemizde görevli yabancıların av silahı ithali[35]\nMadde 44 – (Değişik: 2/12/19"
+  },
+  {
+   "id": "21.5.911779/madde-45",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "45",
+   "title": "Silahların taşınması",
+   "path": [
+    "YEDİNCİ BÖLÜM: Av ve Spor Silahlarının Geçici Olarak Yurda Sokulması, Yivli Spor Silahlarına Uygulanacak Esaslar"
+   ],
+   "footnotes": [],
+   "text": "586 ab58fc3dd59e Silahların taşınması\nMadde 45 – Yabancılar, bu Yönetmelik hükümlerine göre yurda"
+  },
+  {
+   "id": "21.5.911779/madde-46",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "46",
+   "title": "Geçici olarak yurda sokulan mermilerin sarfedilmesi",
+   "path": [
+    "YEDİNCİ BÖLÜM: Av ve Spor Silahlarının Geçici Olarak Yurda Sokulması, Yivli Spor Silahlarına Uygulanacak Esaslar"
+   ],
+   "footnotes": [],
+   "text": "676 c2c06dc26796 Geçici olarak yurda sokulan mermilerin sarfedilmesi\nMadde 46 – Bu Yönetmeliğe gö"
+  },
+  {
+   "id": "21.5.911779/madde-47",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "47",
+   "title": "Yivli spor silahlarına uygulanacak esaslar",
+   "path": [
+    "YEDİNCİ BÖLÜM: Av ve Spor Silahlarının Geçici Olarak Yurda Sokulması, Yivli Spor Silahlarına Uygulanacak Esaslar"
+   ],
+   "footnotes": [],
+   "text": "1160 80de736a4186 Yivli spor silahlarına uygulanacak esaslar\nMadde 47 – (Değişik: 16/11/1992 - 92/"
+  },
+  {
+   "id": "21.5.911779/madde-48",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "48",
+   "title": "Spor silahlarının devri",
+   "path": [
+    "YEDİNCİ BÖLÜM: Av ve Spor Silahlarının Geçici Olarak Yurda Sokulması, Yivli Spor Silahlarına Uygulanacak Esaslar"
+   ],
+   "footnotes": [],
+   "text": "377 c65a85ab9909 Spor silahlarının devri\nMadde 48 – Spor silahı olarak belgeye bağlanan silahlar,"
+  },
+  {
+   "id": "21.5.911779/madde-49",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "49",
+   "title": "Yapım için başvuru",
+   "path": [
+    "SEKİZİNCİ BÖLÜM: Bıçak ve Diğer Aletler ile Benzerlerinden Bir Sanat Veya Mesleğin İcrası İçin Kullanılması Zorunlu Bulunanların Yapım,",
+    "Kullanım ve Nakli"
+   ],
+   "footnotes": [],
+   "text": "452 ace24530bf78 Yapım için başvuru\nMadde 49 – Kanunun 4 üncü maddesinde yer alan kama, hançer, s"
+  },
+  {
+   "id": "21.5.911779/madde-50",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "50",
+   "title": "Yapım izni için istenecek belgeler",
+   "path": [
+    "SEKİZİNCİ BÖLÜM: Bıçak ve Diğer Aletler ile Benzerlerinden Bir Sanat Veya Mesleğin İcrası İçin Kullanılması Zorunlu Bulunanların Yapım,",
+    "Kullanım ve Nakli"
+   ],
+   "footnotes": [],
+   "text": "1225 4c2455b5af37 Yapım izni için istenecek belgeler\nMadde 50 – Yapım izni alabilmek için, fabrika"
+  },
+  {
+   "id": "21.5.911779/madde-51",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "51",
+   "title": "Yapım izni",
+   "path": [
+    "SEKİZİNCİ BÖLÜM: Bıçak ve Diğer Aletler ile Benzerlerinden Bir Sanat Veya Mesleğin İcrası İçin Kullanılması Zorunlu Bulunanların Yapım,",
+    "Kullanım ve Nakli"
+   ],
+   "footnotes": [],
+   "text": "771 e0c32dd08bf7 Yapım izni\nMadde 51 – 50 nci maddede belirtilen belge ve yazıların Bakanlığa int"
+  },
+  {
+   "id": "21.5.911779/madde-52",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "52",
+   "title": "İmalatın denetimi",
+   "path": [
+    "SEKİZİNCİ BÖLÜM: Bıçak ve Diğer Aletler ile Benzerlerinden Bir Sanat Veya Mesleğin İcrası İçin Kullanılması Zorunlu Bulunanların Yapım,",
+    "Kullanım ve Nakli"
+   ],
+   "footnotes": [],
+   "text": "952 4509a85b7a75 İmalatın denetimi\nMadde 52 – Bu Yönetmelik hükümlerine göre yapımına izin verile"
+  },
+  {
+   "id": "21.5.911779/madde-53",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "53",
+   "title": "Bıçak, diğer alet ve benzerlerinin alım ve satımı",
+   "path": [
+    "SEKİZİNCİ BÖLÜM: Bıçak ve Diğer Aletler ile Benzerlerinden Bir Sanat Veya Mesleğin İcrası İçin Kullanılması Zorunlu Bulunanların Yapım,",
+    "Kullanım ve Nakli"
+   ],
+   "footnotes": [],
+   "text": "845 e5f636d78420 Bıçak, diğer alet ve benzerlerinin alım ve satımı\nMadde 53 – Bir sanat veya mesl"
+  },
+  {
+   "id": "21.5.911779/madde-54",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "54",
+   "title": "Nakil ve taşıma",
+   "path": [
+    "SEKİZİNCİ BÖLÜM: Bıçak ve Diğer Aletler ile Benzerlerinden Bir Sanat Veya Mesleğin İcrası İçin Kullanılması Zorunlu Bulunanların Yapım,",
+    "Kullanım ve Nakli"
+   ],
+   "footnotes": [],
+   "text": "575 8f9798211761 Nakil ve taşıma\nMadde 54 – Bıçak, diğer aletler ve benzerleri, her ne sebeple ol"
+  },
+  {
+   "id": "21.5.911779/madde-55",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "55",
+   "title": "Armağan silahlar",
+   "path": [
+    "DOKUZUNCU BÖLÜM: Armağan, Hatıra ve Antika Silahlar"
+   ],
+   "footnotes": [],
+   "text": "1975 01d7e405ebc0 Armağan silahlar\nMadde 55 – (Değişik: 2/12/1999 - 99/13749 K.)\nKanunun 2 ve 11 i"
+  },
+  {
+   "id": "21.5.911779/madde-56",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "56",
+   "title": "Hatıra silahlar",
+   "path": [
+    "DOKUZUNCU BÖLÜM: Armağan, Hatıra ve Antika Silahlar"
+   ],
+   "footnotes": [],
+   "text": "900 c2ddead0431e Hatıra silahlar\nMadde 56 – Hatıra silah;\na) Birinci Türkiye Büyük Millet Meclisi"
+  },
+  {
+   "id": "21.5.911779/madde-57",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "57",
+   "title": "Hatıra silahlara ruhsat verilmesi",
+   "path": [
+    "DOKUZUNCU BÖLÜM: Armağan, Hatıra ve Antika Silahlar"
+   ],
+   "footnotes": [],
+   "text": "1494 c100dc558289 Hatıra silahlara ruhsat verilmesi\nMadde 57 – 1923 yılından önce yapıldığı beyan "
+  },
+  {
+   "id": "21.5.911779/madde-58",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "58",
+   "title": "İstisna",
+   "path": [
+    "DOKUZUNCU BÖLÜM: Armağan, Hatıra ve Antika Silahlar"
+   ],
+   "footnotes": [],
+   "text": "269 7bf2706a4b30 İstisna\nMadde 58 – Harp okulları öğrencilerine veya görevleri nedeni ile muvazza"
+  },
+  {
+   "id": "21.5.911779/madde-59",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "59",
+   "title": "Antika silahlar",
+   "path": [
+    "DOKUZUNCU BÖLÜM: Armağan, Hatıra ve Antika Silahlar"
+   ],
+   "footnotes": [],
+   "text": "387 a91bc8ad6e51 Antika silahlar\nMadde 59 – Kriminal polis laboratuvarlarında antika silah olduğu"
+  },
+  {
+   "id": "21.5.911779/madde-60",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "60",
+   "title": "Ön izin",
+   "path": [
+    "ONUNCU BÖLÜM: Gerçek ve Tüzel Kişilerin Trap-Skeet Atış Alanı, Tabanca ve Tüfek Atış Poligonu ve Tamir Yeri Açması"
+   ],
+   "footnotes": [],
+   "text": "685 24159f6aad38 Ön izin\nMadde 60 – (Değişik: RG-11/9/2021-31595-CK-4503/11 md.)\nKapalı tabanca, "
+  },
+  {
+   "id": "21.5.911779/madde-61",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "61",
+   "title": "Kuruluş izni için istenecek belgeler",
+   "path": [
+    "ONUNCU BÖLÜM: Gerçek ve Tüzel Kişilerin Trap-Skeet Atış Alanı, Tabanca ve Tüfek Atış Poligonu ve Tamir Yeri Açması"
+   ],
+   "footnotes": [],
+   "text": "2960 1868b547582e Kuruluş izni için istenecek belgeler\nMadde 61 – (Değişik: RG-11/9/2021-31595-CK-"
+  },
+  {
+   "id": "21.5.911779/madde-62",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "62",
+   "title": "Kuruluş izin belgesinin verilmesi",
+   "path": [
+    "ONUNCU BÖLÜM: Gerçek ve Tüzel Kişilerin Trap-Skeet Atış Alanı, Tabanca ve Tüfek Atış Poligonu ve Tamir Yeri Açması"
+   ],
+   "footnotes": [
+    "36"
+   ],
+   "text": "579 dd360dd4ff29 Kuruluş izin belgesinin verilmesi\nMadde 62 – Verilen ön izne göre kurulan, trap-"
+  },
+  {
+   "id": "21.5.911779/madde-63",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "63",
+   "title": "İşletme izni",
+   "path": [
+    "ONUNCU BÖLÜM: Gerçek ve Tüzel Kişilerin Trap-Skeet Atış Alanı, Tabanca ve Tüfek Atış Poligonu ve Tamir Yeri Açması"
+   ],
+   "footnotes": [
+    "37"
+   ],
+   "text": "2057 d20ab4cc4de4 İşletme izni\nMadde 63 – Kuruluş izin belgesi alınan atış poligonuna işletme izni"
+  },
+  {
+   "id": "21.5.911779/madde-64",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "64",
+   "title": "Poligon güvenlik tedbirleri",
+   "path": [
+    "ONUNCU BÖLÜM: Gerçek ve Tüzel Kişilerin Trap-Skeet Atış Alanı, Tabanca ve Tüfek Atış Poligonu ve Tamir Yeri Açması"
+   ],
+   "footnotes": [],
+   "text": "1012 71bd24e61f78 Poligon güvenlik tedbirleri\nMadde 64 – Poligonda uyulması gereken güvenlik tedbi"
+  },
+  {
+   "id": "21.5.911779/madde-65",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "65",
+   "title": "Poligonlara silah ve mermi temini",
+   "path": [
+    "ONUNCU BÖLÜM: Gerçek ve Tüzel Kişilerin Trap-Skeet Atış Alanı, Tabanca ve Tüfek Atış Poligonu ve Tamir Yeri Açması"
+   ],
+   "footnotes": [],
+   "text": "937 f933b693628f Poligonlara silah ve mermi temini\nMadde 65 – Atış poligonlarında demirbaş olarak"
+  },
+  {
+   "id": "21.5.911779/madde-66",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "66",
+   "title": "Silah ve cephanenin muhafaza, kullanılması ve bildirilmesi",
+   "path": [
+    "ONUNCU BÖLÜM: Gerçek ve Tüzel Kişilerin Trap-Skeet Atış Alanı, Tabanca ve Tüfek Atış Poligonu ve Tamir Yeri Açması"
+   ],
+   "footnotes": [],
+   "text": "1696 9dcfda380aac Silah ve cephanenin muhafaza, kullanılması ve bildirilmesi\nMadde 66 – Bu Yönetme"
+  },
+  {
+   "id": "21.5.911779/madde-67",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "67",
+   "title": "Silah ve cephanenin kaydı ile devri",
+   "path": [
+    "ONUNCU BÖLÜM: Gerçek ve Tüzel Kişilerin Trap-Skeet Atış Alanı, Tabanca ve Tüfek Atış Poligonu ve Tamir Yeri Açması"
+   ],
+   "footnotes": [],
+   "text": "554 e0bf10e81f5a Silah ve cephanenin kaydı ile devri\nMadde 67 – Atış poligonlarında her ateşli si"
+  },
+  {
+   "id": "21.5.911779/madde-68",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "68",
+   "title": "Atış poligonlarında uyulması gerekli kurallar",
+   "path": [
+    "ONUNCU BÖLÜM: Gerçek ve Tüzel Kişilerin Trap-Skeet Atış Alanı, Tabanca ve Tüfek Atış Poligonu ve Tamir Yeri Açması"
+   ],
+   "footnotes": [],
+   "text": "1535 4f4c761436d8 Atış poligonlarında uyulması gerekli kurallar\nMadde 68 – Atış poligonunda görevl"
+  },
+  {
+   "id": "21.5.911779/madde-69",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "69",
+   "title": "İşletme izin belgelerinin iptali",
+   "path": [
+    "ONUNCU BÖLÜM: Gerçek ve Tüzel Kişilerin Trap-Skeet Atış Alanı, Tabanca ve Tüfek Atış Poligonu ve Tamir Yeri Açması"
+   ],
+   "footnotes": [],
+   "text": "495 675cd42f34c9 İşletme izin belgelerinin iptali\nMadde 69 – (Değişik:RG-11/9/2021-31595-CK-4503/"
+  },
+  {
+   "id": "21.5.911779/madde-70",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "70",
+   "title": "Silahlarda yapılacak tamir ve değişiklikler",
+   "path": [
+    "ONUNCU BÖLÜM: Gerçek ve Tüzel Kişilerin Trap-Skeet Atış Alanı, Tabanca ve Tüfek Atış Poligonu ve Tamir Yeri Açması"
+   ],
+   "footnotes": [],
+   "text": "1361 36dbe033d787 Silahlarda yapılacak tamir ve değişiklikler\nMadde 70 – (Değişik: 16/11/1992 - 92"
+  },
+  {
+   "id": "21.5.911779/madde-71",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "71",
+   "title": "Silah tamirhanesi açma izni",
+   "path": [
+    "ONUNCU BÖLÜM: Gerçek ve Tüzel Kişilerin Trap-Skeet Atış Alanı, Tabanca ve Tüfek Atış Poligonu ve Tamir Yeri Açması"
+   ],
+   "footnotes": [],
+   "text": "2923 c732b39738be Silah tamirhanesi açma izni\nMadde 71 – (Değişik: 2/12/1999 - 99/13749 K.)\n(Değiş"
+  },
+  {
+   "id": "21.5.911779/madde-72-84",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "72-84",
+   "title": "",
+   "path": [
+    "ONBİRİNCİ BÖLÜM: Personel Zati Demirbaş Tabanca Satışı[38]"
+   ],
+   "footnotes": [],
+   "text": "47 5961e74a4472 Madde 72 ila 84 – (Mülga: 2/12/1999 - 99/13749)"
+  },
+  {
+   "id": "21.5.911779/madde-85",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "85",
+   "title": "Ruhsat işlemleri, ruhsatların şekli",
+   "path": [
+    "ONİKİNCİ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [
+    "39",
+    "40"
+   ],
+   "text": "1113 04856e20d4d6 Ruhsat işlemleri, ruhsatların şekli[39]\nMadde 85 – (Değişik: 16/2/1999 - 99/1244"
+  },
+  {
+   "id": "21.5.911779/madde-86",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "86",
+   "title": "Af kapsamına giren silahlar",
+   "path": [
+    "ONİKİNCİ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "337 c1bf246c4be5 Af kapsamına giren silahlar\nMadde 86 – 3684 sayılı Kanunun geçici 1 inci maddesi"
+  },
+  {
+   "id": "21.5.911779/madde-87",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "87",
+   "title": "Yürürlükten kaldırılan hükümler",
+   "path": [
+    "ONİKİNCİ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "208 aa0f50fd5024 Yürürlükten kaldırılan hükümler\nMadde 87 – 15/1/1982 tarihli ve 8/4182 sayılı, 1"
+  },
+  {
+   "id": "21.5.911779/ek-madde-1",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "1",
+   "title": "",
+   "path": [
+    "ONİKİNCİ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [
+    "41"
+   ],
+   "text": "1722 312ab6df9c37 Ek Madde 1 – (Ek : 13/1/1992 - 92/2635 K.; Değişik: 2/12/1999 - 99/13749 K.)\nMak"
+  },
+  {
+   "id": "21.5.911779/ek-madde-2",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "2",
+   "title": "",
+   "path": [
+    "ONİKİNCİ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [
+    "42"
+   ],
+   "text": "468 aed92cb4e1a9 Ek Madde 2 – (Ek: 16/11/1992 - 92/3721 K.; Değişik: 2/12/1999 - 99/13749 K.)\nVal"
+  },
+  {
+   "id": "21.5.911779/ek-madde-3",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "3",
+   "title": "",
+   "path": [
+    "ONİKİNCİ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "1414 47bd7ac38dbe Ek Madde 3 – (Ek:16/11/1992-92/3721 K.; Değişik: 2/12/1999 - 99/13749 K.)\nYönetm"
+  },
+  {
+   "id": "21.5.911779/ek-madde-4",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "4",
+   "title": "",
+   "path": [
+    "ONİKİNCİ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [
+    "43"
+   ],
+   "text": "81 22ae02be7db8 Ek Madde 4 – (Ek: 16/2/1999 - 99/12448 K.)[43] (Mülga: 17/7/2017 - 2017/10643 K."
+  },
+  {
+   "id": "21.5.911779/ek-madde-5",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "5",
+   "title": "",
+   "path": [
+    "ONİKİNCİ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "321 f5f05d3d7a4a Ek Madde 5 – (Ek: 16/2/1999 - 99/12448 K.)43\nİllerde ve eğer yetki devredilmişse"
+  },
+  {
+   "id": "21.5.911779/ek-madde-6",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "6",
+   "title": "",
+   "path": [
+    "ONİKİNCİ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "193 c97b76c5cfd8 Ek Madde 6 – (Ek : 23/6/2008 - 2008/13846 K.)\nBu Yönetmelik hükümlerine göre ver"
+  },
+  {
+   "id": "21.5.911779/ek-madde-7",
+   "kind": "article",
+   "article_kind": "Ek Madde",
+   "number": "7",
+   "title": "",
+   "path": [
+    "ONİKİNCİ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "238 337abc21a792 Ek Madde 7 – (Ek:RG-11/9/2021-31595-CK-4503/20 md.)\nBu Yönetmelik kapsamında yer"
+  },
+  {
+   "id": "21.5.911779/gecici-madde-1",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "1",
+   "title": "",
+   "path": [
+    "ONİKİNCİ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "263 c1343cbd1be5 Geçici Madde 1 – (Ek: 16/2/1999 - 99/12448 K.; Değişik: 25/10/2000 - 2000/1550 K"
+  },
+  {
+   "id": "21.5.911779/gecici-madde-2",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "2",
+   "title": "",
+   "path": [
+    "ONİKİNCİ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "288 9653e73acf50 Geçici Madde 2 – (Ek: 25/10/2000 - 2000/1550 K.)\nSahil Güvenlik Komutanlığı pers"
+  },
+  {
+   "id": "21.5.911779/gecici-madde-3",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "3",
+   "title": "",
+   "path": [
+    "ONİKİNCİ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "418 d84699fd3336 Geçici Madde 3- (Ek: 17/7/2017 - 2017/10643 K.)\nBu maddenin yürürlüğe girdiği ta"
+  },
+  {
+   "id": "21.5.911779/gecici-madde-4",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "4",
+   "title": "",
+   "path": [
+    "ONİKİNCİ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "396 e3d1e8bbd1a9 Geçici Madde 4- (Ek:RG-10/5/2019-30770-C.K.-1055/5 md.)\nBu maddenin yayımı tarih"
+  },
+  {
+   "id": "21.5.911779/gecici-madde-5",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "5",
+   "title": "",
+   "path": [
+    "ONİKİNCİ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "222 a3554033b8ff Geçici Madde 5 – (Ek:RG-11/9/2021-31595-CK-4503/21 md.)\nBu maddenin yürürlüğe gi"
+  },
+  {
+   "id": "21.5.911779/madde-88",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "88",
+   "title": "Yürürlük",
+   "path": [
+    "ONİKİNCİ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [],
+   "text": "67 14f09af51c48 Yürürlük\nMadde 88 – Bu Yönetmelik yayımı tarihinde yürürlüğe girer."
+  },
+  {
+   "id": "21.5.911779/madde-89",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "89",
+   "title": "Yürütme",
+   "path": [
+    "ONİKİNCİ BÖLÜM: Çeşitli Hükümler"
+   ],
+   "footnotes": [
+    "44"
+   ],
+   "text": "71 aacc5bcd5dda Yürütme\nMadde 89 – Bu Yönetmelik hükümlerini Cumhurbaşkanı yürütür.[44]"
+  },
+  {
+   "id": "21.5.911779/gecici-madde-1~2",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "1",
+   "title": "2/4/1997 tarihli ve 97/9510 Yönetmeliğin Geçici Maddeleri:",
+   "path": [
+    "21/3/1991 TARİHLİ VE 91/1779 SAYILI YÖNETMELİĞE İŞLENEMEYEN HÜKÜMLER"
+   ],
+   "footnotes": [],
+   "text": "349 3a23d45d64df 2/4/1997 tarihli ve 97/9510 Yönetmeliğin Geçici Maddeleri:\nGeçici Madde 1 – Bu Y"
+  },
+  {
+   "id": "21.5.911779/gecici-madde-2~2",
+   "kind": "article",
+   "article_kind": "Geçici Madde",
+   "number": "2",
+   "title": "",
+   "path": [
+    "21/3/1991 TARİHLİ VE 91/1779 SAYILI YÖNETMELİĞE İŞLENEMEYEN HÜKÜMLER"
+   ],
+   "footnotes": [],
+   "text": "240 abc6af297dd9 Geçici Madde 2 – Ruhsatları, kanuni süresi sonunda altı ay içinde yeniletmemeler"
+  },
+  {
+   "id": "21.5.911779/annex",
+   "kind": "annex",
+   "article_kind": "",
+   "number": "",
+   "title": "(Ek-4) (Değişik:RG-11/9/2021-31595-CK-4503/22 md.)",
+   "path": [
+    "(Ek-4): (Değişik:RG-11/9/2021-31595-CK-4503/22 md.)"
+   ],
+   "footnotes": [],
+   "text": "871 f36823b4184f T.C.\n…………….VALİLİĞİ\nEmniyet Müdürlüğü/Jandarma Komutanlığı\nSayı : …/…/…...\nKonu "
+  },
+  {
+   "id": "21.5.911779/annex~2",
+   "kind": "annex",
+   "article_kind": "",
+   "number": "",
+   "title": "EK-9 (Değişik:RG-11/9/2021-31595-CK-4503/22 md.)",
+   "path": [
+    "EK-9: (Değişik:RG-11/9/2021-31595-CK-4503/22 md.)"
+   ],
+   "footnotes": [],
+   "text": "703 397efc0bc446 T.C.\nİÇİŞLERİ BAKANLIĞI\nEmniyet Genel Müdürlüğü/Jandarma Genel Komutanlığı\nSayı:"
+  },
+  {
+   "id": "21.5.911779/annex~3",
+   "kind": "annex",
+   "article_kind": "",
+   "number": "",
+   "title": "(Ek-10) Arka yüzü",
+   "path": [
+    "(Ek-10): Arka yüzü"
+   ],
+   "footnotes": [],
+   "text": "1503 666bbbd8ba45 ÖNEMLİ NOT :\nTürkiye'de avlanmak, Kara Avcılığı Kanununa göre yetkili makamdan i"
+  },
+  {
+   "id": "21.5.911779/annex~4",
+   "kind": "annex",
+   "article_kind": "",
+   "number": "",
+   "title": "EK-11 (Değişik:RG-11/9/2021-31595-CK-4503/22 md.)",
+   "path": [
+    "EK-11: (Değişik:RG-11/9/2021-31595-CK-4503/22 md.)"
+   ],
+   "footnotes": [],
+   "text": "631 536df9a79b5d T.C.\nİÇİŞLERİ BAKANLIĞI\nEmniyet Genel Müdürlüğü/Jandarma Genel Komutanlığı\nSayı:"
+  },
+  {
+   "id": "21.5.911779/annex~5",
+   "kind": "annex",
+   "article_kind": "",
+   "number": "",
+   "title": "EK-12 (Değişik:RG-11/9/2021-31595-CK-4503/22 md.)",
+   "path": [
+    "EK-12: (Değişik:RG-11/9/2021-31595-CK-4503/22 md.)"
+   ],
+   "footnotes": [],
+   "text": "597 fd8979f07c53 T.C.\nİÇİŞLERİ BAKANLIĞI\nSayı :\nKonu : İşletme İzni\nGerçek ve Tüzel Kişilerin Tab"
+  },
+  {
+   "id": "21.5.911779/annex~6",
+   "kind": "annex",
+   "article_kind": "",
+   "number": "",
+   "title": "EK-13 (Değişik:RG-11/9/2021-31595-CK-4503/22 md.)",
+   "path": [
+    "EK-13: (Değişik:RG-11/9/2021-31595-CK-4503/22 md.)"
+   ],
+   "footnotes": [],
+   "text": "671 256b2328ad1f T.C.\n…………… VALİLİĞİ\nSayı:\nKonu:\nTabanca, yivli ve yivsiz av tüfekleri ile sporda"
+  },
+  {
+   "id": "21.5.911779/note",
+   "kind": "note",
+   "article_kind": "",
+   "number": "",
+   "title": "21/3/1991 TARİHLİ VE 91/1779 SAYILI BAKANLAR KURULU KARARI İLE YÜRÜRLÜĞE KONULAN YÖNETMELİĞE EK VE DEĞİŞİKLİK GETİREN YÖNETMELİKLERİN YÜRÜRLÜĞE GİRİŞ TARİHLERİNİ GÖSTEREN ÇİZELGE",
+   "path": [],
+   "footnotes": [],
+   "text": "1509 8e0e6c74a194 21/3/1991 TARİHLİ VE 91/1779 SAYILI BAKANLAR KURULU KARARI İLE YÜRÜRLÜĞE KONULAN"
+  }
+ ]
+}

@@ -17,6 +17,7 @@ from mevzuat_parser.checks import structure_issues
 p = argparse.ArgumentParser()
 p.add_argument("doc_id")
 p.add_argument("--full", action="store_true")
+p.add_argument("--brief", action="store_true", help="one line per chunk")
 p.add_argument("--chunk")
 p.add_argument("--around", help="chunk name: print it with its neighbours")
 p.add_argument("--width", type=int, default=110)
@@ -54,6 +55,11 @@ for i, chunk in enumerate(record["chunks"] + [None]):
     if chunk is None:
         break
     name = chunk["id"].split("/")[-1]
+    if a.brief:
+        first = chunk["text"].split("\n")[0] if not chunk["title"] else chunk["text"].split("\n")[1:2] or [""]
+        first = first if isinstance(first, str) else first[0]
+        print(f"  {name:20} {chunk['title'][:45]!r:48} {len(chunk['text']):6}  {first[:a.width - 80]}")
+        continue
     print(f"  {name:20} {chunk['title'][:50]!r}")
     lines = chunk["text"].split("\n")
     for line in lines if a.full else lines[:3]:

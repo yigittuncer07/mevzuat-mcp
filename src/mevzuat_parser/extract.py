@@ -28,6 +28,9 @@ BOLD_TAGS = {"b", "strong", "h1", "h2", "h3", "h4", "h5", "h6"}
 # Characters with no visible width that Word sprinkles into text.
 INVISIBLE_CHARS = dict.fromkeys(map(ord, "­​‌‍‎‏⁠﻿"), None)
 
+# Control characters other than whitespace (e.g. U+0013 left over from Word fields).
+CONTROL_CHARS = re.compile(r"[\x00-\x08\x0b\x0e-\x1f\x7f-\x9f]")
+
 TABLE_CELL_SEPARATOR = " | "
 
 
@@ -48,7 +51,7 @@ class Block:
 def clean_text(text):
     """Collapse all whitespace to single spaces and drop invisible characters."""
     text = unicodedata.normalize("NFC", text).translate(INVISIBLE_CHARS)
-    return re.sub(r"\s+", " ", text).strip()
+    return re.sub(r"\s+", " ", CONTROL_CHARS.sub("", text)).strip()
 
 
 def tag_of(element):
@@ -170,7 +173,11 @@ def cell_text(element):
 
 
 def parse_html(raw_bytes):
-    return lxml.html.document_fromstring(raw_bytes.decode("utf-8"))
+    html = raw_bytes.decode("utf-8")
+    # Some pages had their markup case-converted the Turkish way: <DIV> became <dıv>.
+    # libxml2 drops everything after such a tag, so spell tag names in ASCII first.
+    html = re.sub(r"<(/?)([A-Za-zıİ]+)", lambda m: "<" + m.group(1) + m.group(2).replace("ı", "i").replace("İ", "I"), html)
+    return lxml.html.document_fromstring(html)
 
 
 def extract_blocks(raw_bytes):
@@ -178,11 +185,3 @@ def extract_blocks(raw_bytes):
     walker.walk(parse_html(raw_bytes))
     walker.flush()
     return walker.blocks
-
-
-def visible_text(raw_bytes):
-    """All visible text of the page, gathered without any of the block logic above.
-
-    The lossless check compares the parser's output against this.
-    """
-    return cell_text(parse_html(raw_bytes))

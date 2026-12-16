@@ -34,7 +34,7 @@ from .text import fold, letters_only, without_footnote_refs
 
 ARTICLE_START = re.compile(r"""
     (?P<prefix>(?:EK\s*GECICI|GECICI|EK|MUKERRER|MUVAKKAT)\s*)?
-    MADDE\s*[-:.]?\s*
+    MAD+E\s*[-:.]?\s*                                        # (MADE, MADDDE: typos)
     (?P<number>(?:\d[\dL]*|L[\dL]*)                        # 5  (l, 4l7: the letter l typed for 1)
                (?:\s*/\s*[A-Z]{1,2}|[A-Z])?(?![A-Z]))?     # 5/A  792/AA  25a
     (?:(?:\s*(?:-|–|ILA|ILE|VE|,)\s*                         # range: 17-18, 11 ila 16, 60, 61, 62
@@ -200,11 +200,16 @@ def heading_label(block):
 
 
 def looks_like_title(block):
-    """Short line without sentence or list punctuation at its end."""
+    """A short phrase: not a list item, not one or more sentences.
+
+    Bold lines may end with punctuation ("Kanunun şümulü:"); a line ending in a
+    period is a title only if it is a few words ("Birim Arşivi İşlemleri.")."""
     text = without_footnote_refs(block.text)
-    if block.kind != "p" or not text or len(text) > 200:
+    if block.kind != "p" or not text or len(text) > 200 or LIST_ITEM.match(text) or text[0] in "“\"‘'":
         return False
-    if LIST_ITEM.match(text):
+    if re.search(r"[.!?]\s+[A-ZÇĞİÖŞÜ]", text):                 # two sentences
+        return False
+    if text.endswith(".") and len(text.split()) > 6:
         return False
     return block.bold or not text.endswith((".", ";", ","))
 
@@ -233,8 +238,13 @@ def is_strong_line(block):
 # ---------------------------------------------------------------------------
 
 def parse_structure(blocks, listing_title=""):
-    footnotes = [b for b in blocks if b.footnote]
-    body = [b for b in blocks if not b.footnote]
+    # Word puts the footnotes at the end of the page. A few pages put only a
+    # footnote's number in the footnote container, with its text after it as an
+    # ordinary paragraph: such stray footnote blocks stay where they are.
+    end = len(blocks)
+    while end and blocks[end - 1].footnote:
+        end -= 1
+    body, footnotes = blocks[:end], blocks[end:]
 
     starts = [article_start(b) for b in body]
     labels = [heading_label(b) for b in body]
@@ -315,7 +325,7 @@ def _mark_end_matter(body, roles):
         elif short_line and UNMERGED_PROVISIONS.match(folded) and (block.bold or block.center or block.text.isupper()):
             roles[i] = "unmerged"
             in_unmerged, inside = True, False
-            if i + 1 < n and fold(body[i + 1].text).startswith("HUKUMLER"):
+            if i + 1 < n and re.match(r"(HUKUM|GECICI|MADDE)", fold(body[i + 1].text)):
                 roles[i + 1] = "name"           # heading broken over two lines
             previous = body[i - 1]
             if roles[i - 1] == "body" and previous.text.isupper() and (previous.bold or previous.center) \

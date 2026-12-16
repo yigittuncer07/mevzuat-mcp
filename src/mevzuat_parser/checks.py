@@ -6,10 +6,11 @@ the source, in order. The other checks look for signs of a wrong structure
 something to look at, not always a bug.
 """
 
+import html
 import re
 import unicodedata
 
-from .extract import INVISIBLE_CHARS, Block, visible_text
+from .extract import CONTROL_CHARS, INVISIBLE_CHARS, Block
 from .structure import ARTICLE_START, article_start
 from .text import fold
 
@@ -20,7 +21,17 @@ _NOISE = re.compile(r"[\s|]+")
 
 def normalize(text):
     text = unicodedata.normalize("NFC", text).translate(INVISIBLE_CHARS)
-    return _NOISE.sub("", text)
+    return _NOISE.sub("", CONTROL_CHARS.sub("", text))
+
+
+def source_text(raw_bytes):
+    """All text of the page, by plain tag stripping: deliberately not using lxml, so a
+    parsing problem (text lxml drops) shows up as a difference instead of hiding."""
+    text = raw_bytes.decode("utf-8")
+    text = re.sub(r"(?s)<!--.*?-->", " ", text)
+    text = re.sub(r"(?is)<(script|style|head|title|xml)\b.*?</\1\s*>", " ", text)
+    text = re.sub(r"(?s)<[^>]*>", " ", text)
+    return html.unescape(text)
 
 
 def reconstruct(record):
@@ -37,7 +48,7 @@ def reconstruct(record):
 
 def lossless(record, raw_bytes):
     """None if the output text equals the source text, else a description of the first difference."""
-    source = normalize(visible_text(raw_bytes))
+    source = normalize(source_text(raw_bytes))
     output = normalize(reconstruct(record))
     if source == output:
         return None

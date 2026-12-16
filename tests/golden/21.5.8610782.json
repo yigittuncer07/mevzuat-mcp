@@ -4,6 +4,7 @@
  "headings": [
   "1 [4] label: I. BÖLÜM AMAÇ,KAPSAM VE TANIMLAR",
   "4 [4] label: II. BÖLÜM İL VE İLÇELERİN SINIFLANDIRILMASI VE COĞRAFİ BÖLGELER",
+  "8 [51] subheading: III. BÖLGE",
   "8 [51] subheading: MESLEK MENSUPLARININ DEĞERLENDİRİLMESİ",
   "11 [4] label: IV. BÖLÜM EŞDEĞER GÖREVLER-ATAMA VE YERDEĞİŞTİRME",
   "23 [4] label: V. BÖLÜM ÇEŞİTLİ HÜKÜMLER",
@@ -220,7 +221,7 @@
     "II. BÖLÜM: İL VE İLÇELERİN SINIFLANDIRILMASI VE COĞRAFİ BÖLGELER"
    ],
    "footnotes": [],
-   "text": "301 00f1188aaaac Coğrafi Bölge Hizmeti\nMadde 7 – Meslek mensupları imkanlar nispetinde ve gerekti"
+   "text": "290 3cac703141d4 Coğrafi Bölge Hizmeti\nMadde 7 – Meslek mensupları imkanlar nispetinde ve gerekti"
   },
   {
    "id": "21.5.8610782/madde-8",
@@ -666,9 +667,9 @@
    "text": "338 32f50f29717d Geçici Madde 7-(Ek:RG-1/5/2026-33240-C.K-11276/3 md.)\n6 ncı sınıf ilçe hizmetini"
   },
   {
-   "id": "21.5.8610782/gecici-madde-34",
+   "id": "21.5.8610782/madde-34",
    "kind": "article",
-   "article_kind": "Geçici Madde",
+   "article_kind": "Madde",
    "number": "34",
    "title": "Kaldırılan Hükümler",
    "path": [
@@ -679,9 +680,9 @@
    "text": "210 1756ca063fe5 Kaldırılan Hükümler\nMadde 34 – 5/11/1981 gün ve 17505 Sayılı Resmi Gazetede yayı"
   },
   {
-   "id": "21.5.8610782/gecici-madde-35",
+   "id": "21.5.8610782/madde-35",
    "kind": "article",
-   "article_kind": "Geçici Madde",
+   "article_kind": "Madde",
    "number": "35",
    "title": "Yürürlük",
    "path": [
@@ -692,9 +693,9 @@
    "text": "67 efad652bfac1 Yürürlük\nMadde 35 – Bu yönetmelik yayımı tarihinde yürürlüğe girer."
   },
   {
-   "id": "21.5.8610782/gecici-madde-36",
+   "id": "21.5.8610782/madde-36",
    "kind": "article",
-   "article_kind": "Geçici Madde",
+   "article_kind": "Madde",
    "number": "36",
    "title": "Yürütme",
    "path": [

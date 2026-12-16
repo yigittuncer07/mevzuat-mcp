@@ -211,9 +211,9 @@ def looks_like_title(block):
     text = without_footnote_refs(block.text)
     if block.kind != "p" or not text or len(text) > 200 or LIST_ITEM.match(text) or text[0] in "“\"‘'":
         return False
-    if re.search(r"[.!?]\s+[A-ZÇĞİÖŞÜ]", text):                 # two sentences
+    if re.search(r"[a-zçğıöşü][.!?]\s+[A-ZÇĞİÖŞÜ]", text):      # two sentences (not "3. Görev", "T.C. Emekli")
         return False
-    if text.endswith(".") and len(text.split()) > 6:
+    if re.search(r"\.\d{0,3}$", text) and len(text.split()) > 6:  # a sentence ("... yapılır.8": unbracketed note mark)
         return False
     return block.bold or not text.endswith((".", ";", ","))
 
@@ -448,6 +448,7 @@ def _build_parts(body, roles, starts, labels, header_end):
     path = []                       # open Headings, largest unit first
     current = None                  # the Segment being filled
     pending = []                    # title / sub-heading blocks waiting for their article
+    last_regular = 0                # highest regular article number so far
 
     def open_segment(kind, **fields):
         nonlocal current
@@ -489,9 +490,12 @@ def _build_parts(body, roles, starts, labels, header_end):
             pending.append(block)
         elif role == "start":
             article_kind, number = starts[i]
-            if article_kind == "Madde" and any(KIND_HEADING.match(fold(h.text)) and "GECICI" in fold(h.text)
-                                               or "MUVAKKAT" in fold(h.text) for h in path if h.kind == "subheading"):
+            under_temporary = any(KIND_HEADING.match(fold(h.text)) and "GECICI" in fold(h.text)
+                                  or "MUVAKKAT" in fold(h.text) for h in path if h.kind == "subheading")
+            if article_kind == "Madde" and under_temporary and _as_int(number) <= last_regular:
                 article_kind = "Geçici Madde"   # "MADDE 1" under a "GEÇİCİ MADDELER" line
+            elif article_kind == "Madde":       # (not "MADDE 34" continuing the regular articles)
+                last_regular = max(last_regular, _last_int(number))
             title = " ".join(without_footnote_refs(b.text) for b in pending)
             _close_outline_headings(path, title)
             open_segment("article", blocks=pending + [block], article_kind=article_kind,

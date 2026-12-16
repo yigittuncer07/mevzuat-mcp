@@ -84,3 +84,35 @@ def test_small_document_structure():
     first = document.segments[0]
     assert first.title == "Amaç"
     assert [h.text for h in first.path] == ["BİRİNCİ BÖLÜM Amaç ve Kapsam"]
+
+
+def test_outline_marked_line_is_an_article_title():
+    # The Constitution titles its articles "3. Görev ve yetkileri".
+    blocks = [Block("ANAYASA", bold=True, center=True),
+              Block("Madde 147 – Üyeler oniki yıl için seçilirler."),
+              Block("3. Görev ve yetkileri"),
+              Block("Madde 148 – Anayasa Mahkemesi, kanunları denetler.")]
+    titles = [s.title for s in parse_structure(blocks, "Anayasa").segments]
+    assert titles == ["", "3. Görev ve yetkileri"]
+
+
+def test_sentence_before_an_article_is_not_its_title():
+    blocks = [Block("ÖRNEK KANUN", bold=True, center=True),
+              Block("Madde 22 – 1. Bağlı ortaklıklar kurulur."),
+              Block("2. Mevcut müesseselerin bağlı ortaklık haline getirilmesi Cumhurbaşkanınca yapılır.8"),
+              Block("Madde 23 – Metin.")]
+    document = parse_structure(blocks, "Örnek Kanun")
+    assert [s.title for s in document.segments] == ["", ""]
+    assert not document.segments[1].path
+
+
+def test_plain_articles_under_a_temporary_heading():
+    blocks = [Block("ÖRNEK YÖNETMELİK", bold=True, center=True),
+              Block("MADDE 1 – Metin."),
+              Block("MADDE 2 – Metin."),
+              Block("GEÇİCİ MADDELER", bold=True, center=True),
+              Block("MADDE 1 – Geçiş hükmü."),           # numbering restarts: a temporary article
+              Block("Yürürlük"),
+              Block("MADDE 3 – Bu Yönetmelik yayımı tarihinde yürürlüğe girer.")]   # continues: regular
+    kinds = [(s.article_kind, s.number) for s in parse_structure(blocks, "Örnek Yönetmelik").segments]
+    assert kinds == [("Madde", "1"), ("Madde", "2"), ("Geçici Madde", "1"), ("Madde", "3")]

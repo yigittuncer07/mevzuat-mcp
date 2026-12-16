@@ -3,27 +3,57 @@
  "header": "TÜRKİYE CUMHURİYETİ ANAYASASI [1] [2] [3] [4]\nKanun Numarası : 2709\nKabul Tarihi : 18/10/1982\nYayımlandığı Resmî Gazete : Tarih : 9/11/1982 Sayı : 17863 (Mükerrer)\nYayımlandığı Düstur : Tertip : 5 Cilt : 22 Sayfa : 3",
  "headings": [
   "1 [2] label: BİRİNCİ KISIM GENEL ESASLAR",
-  "13 [2] label: İKİNCİ KISIM TEMEL HAKLAR VE ÖDEVLER",
-  "13 [4] label: BİRİNCİ BÖLÜM Genel Hükümler",
-  "19 [4] label: İKİNCİ BÖLÜM Kişinin Hakları ve Ödevleri",
-  "44 [4] label: ÜÇÜNCÜ BÖLÜM Sosyal ve Ekonomik Haklar ve Ödevler",
-  "70 [4] label: DÖRDÜNCÜ BÖLÜM Siyasi Haklar ve Ödevler",
-  "80 [2] label: ÜÇÜNCÜ KISIM CUMHURİYETİN TEMEL ORGANLARI",
-  "80 [4] label: BİRİNCİ BÖLÜM Yasama",
-  "107 [4] label: İKİNCİ BÖLÜM Yürütme",
-  "145 [4] label: ÜÇÜNCÜ BÖLÜM Yargı",
-  "169 [2] label: DÖRDÜNCÜ KISIM MALİ VE EKONOMİK HÜKÜMLER",
-  "169 [4] label: BİRİNCİ BÖLÜM Mali Hükümler",
-  "175 [4] label: İKİNCİ BÖLÜM Ekonomik Hükümler",
-  "184 [2] label: BEŞİNCİ KISIM ÇEŞİTLİ HÜKÜMLER",
-  "186 [2] label: ALTINCI KISIM GEÇİCİ HÜKÜMLER",
-  "207 [2] label: YEDİNCİ KISIM SON HÜKÜMLER",
-  "211 [0] unmerged: 18/10/1982 TARİHLİ VE 2709 SAYILI KANUNA İŞLENEMEYEN HÜKÜMLER [121]",
-  "211 [1] source: 1- 23/7/1995 tarihli ve 4121 sayılı Kanunun hükmüdür.",
-  "212 [1] source: 2– 13/8/1999 tarihli ve 4446 sayılı Kanunun hükmüdür.",
-  "213 [1] source: 3– 3/10/2001 tarihli ve 4709 sayılı Kanunun hükümleridir.",
-  "215 [1] source: 4– 27/12/2002 tarihli ve 4777 sayılı Kanunun hükmüdür.",
-  "217 [1] source: 5– 21/1/2017 tarihli ve 6771 sayılı Kanunun hükmüdür."
+  "12 [2] label: İKİNCİ KISIM TEMEL HAKLAR VE ÖDEVLER",
+  "12 [4] label: BİRİNCİ BÖLÜM Genel Hükümler",
+  "17 [4] label: İKİNCİ BÖLÜM Kişinin Hakları ve Ödevleri",
+  "20 [51] subheading: IV. Özel hayatın gizliliği ve korunması",
+  "28 [51] subheading: X. Basın ve yayımla ilgili hükümler",
+  "33 [51] subheading: XI. Toplantı hak ve hürriyetleri",
+  "36 [51] subheading: XIII. Hakların korunması ile ilgili hükümler",
+  "41 [4] label: ÜÇÜNCÜ BÖLÜM Sosyal ve Ekonomik Haklar ve Ödevler",
+  "43 [51] subheading: III. Kamu yararı",
+  "49 [51] subheading: V. Çalışma ile ilgili hükümler",
+  "53 [51] subheading: VI. Toplu iş sözleşmesi, grev hakkı ve lokavt",
+  "56 [51] subheading: VIII. Sağlık, çevre ve konut",
+  "58 [51] subheading: IX. Gençlik ve spor",
+  "60 [51] subheading: X. Sosyal güvenlik hakları",
+  "66 [4] label: DÖRDÜNCÜ BÖLÜM Siyasi Haklar ve Ödevler",
+  "68 [51] subheading: III. Siyasi partilerle ilgili hükümler",
+  "70 [51] subheading: IV. Kamu hizmetlerine girme hakkı",
+  "75 [2] label: ÜÇÜNCÜ KISIM CUMHURİYETİN TEMEL ORGANLARI",
+  "75 [4] label: BİRİNCİ BÖLÜM Yasama",
+  "75 [51] subheading: I. Türkiye Büyük Millet Meclisi",
+  "80 [52] subheading: F. Üyelikle ilgili hükümler",
+  "87 [51] subheading: II. Türkiye Büyük Millet Meclisinin görev ve yetkileri",
+  "93 [51] subheading: III. Türkiye Büyük Millet Meclisinin faaliyetleri ile ilgili hükümler",
+  "98 [51] subheading: IV. Türkiye Büyük Millet Meclisinin bilgi edinme ve denetim yolları",
+  "101 [4] label: İKİNCİ BÖLÜM Yürütme",
+  "101 [53] subheading: 1. Cumhurbaşkanı",
+  "109 [51] subheading: II. Bakanlar Kurulu",
+  "123 [51] subheading: IV. İdare",
+  "123 [52] subheading: A. İdarenin esasları",
+  "126 [52] subheading: C. İdarenin kuruluşu",
+  "128 [52] subheading: D. Kamu hizmeti görevlileriyle ilgili hükümler",
+  "130 [52] subheading: E. Yükseköğretim kurumları ve üst kuruluşları",
+  "138 [4] label: ÜÇÜNCÜ BÖLÜM Yargı",
+  "138 [51] subheading: I. Genel hükümler",
+  "146 [51] subheading: II. Yüksek mahkemeler",
+  "146 [52] subheading: A. Anayasa Mahkemesi",
+  "161 [2] label: DÖRDÜNCÜ KISIM MALİ VE EKONOMİK HÜKÜMLER",
+  "161 [4] label: BİRİNCİ BÖLÜM Mali Hükümler",
+  "161 [51] subheading: I. Bütçe",
+  "166 [4] label: İKİNCİ BÖLÜM Ekonomik Hükümler",
+  "169 [51] subheading: IV. Ormanlar ve orman köylüsü",
+  "172 [51] subheading: VI. Tüketiciler ile esnaf ve sanatkarların korunması",
+  "174 [2] label: BEŞİNCİ KISIM ÇEŞİTLİ HÜKÜMLER",
+  "175 [2] label: ALTINCI KISIM GEÇİCİ HÜKÜMLER",
+  "196 [2] label: YEDİNCİ KISIM SON HÜKÜMLER",
+  "199 [0] unmerged: 18/10/1982 TARİHLİ VE 2709 SAYILI KANUNA İŞLENEMEYEN HÜKÜMLER [121]",
+  "199 [1] source: 1- 23/7/1995 tarihli ve 4121 sayılı Kanunun hükmüdür.",
+  "200 [1] source: 2– 13/8/1999 tarihli ve 4446 sayılı Kanunun hükmüdür.",
+  "201 [1] source: 3– 3/10/2001 tarihli ve 4709 sayılı Kanunun hükümleridir.",
+  "203 [1] source: 4– 27/12/2002 tarihli ve 4777 sayılı Kanunun hükmüdür.",
+  "205 [1] source: 5– 21/1/2017 tarihli ve 6771 sayılı Kanunun hükmüdür."
  ],
  "footnotes": [
   "1 d2df232cf78e",
@@ -163,213 +193,188 @@
    "text": "2281 18dc4daa7c38 BAŞLANGIÇ [5]\nTürk Vatanı ve Milletinin ebedi varlığını ve Yüce Türk Devletinin "
   },
   {
-   "id": "1.5.2709/preamble~2",
-   "kind": "preamble",
-   "article_kind": "",
-   "number": "",
-   "title": "",
-   "path": [
-    "BİRİNCİ KISIM: GENEL ESASLAR"
-   ],
-   "footnotes": [],
-   "text": "17 38f2329b9590 I. Devletin şekli"
-  },
-  {
    "id": "1.5.2709/madde-1",
    "kind": "article",
    "article_kind": "Madde",
    "number": "1",
-   "title": "",
+   "title": "I. Devletin şekli",
    "path": [
     "BİRİNCİ KISIM: GENEL ESASLAR"
    ],
    "footnotes": [],
-   "text": "73 cdae7181cb82 Madde 1 – Türkiye Devleti bir Cumhuriyettir.\nII. Cumhuriyetin nitelikleri"
+   "text": "62 c92850bf7aa6 I. Devletin şekli\nMadde 1 – Türkiye Devleti bir Cumhuriyettir."
   },
   {
    "id": "1.5.2709/madde-2",
    "kind": "article",
    "article_kind": "Madde",
    "number": "2",
-   "title": "",
+   "title": "II. Cumhuriyetin nitelikleri",
    "path": [
     "BİRİNCİ KISIM: GENEL ESASLAR"
    ],
    "footnotes": [],
-   "text": "313 3bea632df91b Madde 2 – Türkiye Cumhuriyeti, toplumun huzuru, milli dayanışma ve adalet anlayı"
+   "text": "272 b99677c8b756 II. Cumhuriyetin nitelikleri\nMadde 2 – Türkiye Cumhuriyeti, toplumun huzuru, mil"
   },
   {
    "id": "1.5.2709/madde-3",
    "kind": "article",
    "article_kind": "Madde",
    "number": "3",
-   "title": "",
+   "title": "III. Devletin bütünlüğü, Resmî dili, bayrağı, milli marşı ve başkenti",
    "path": [
     "BİRİNCİ KISIM: GENEL ESASLAR"
    ],
    "footnotes": [],
-   "text": "241 2cc83727208b Madde 3 – Türkiye Devleti, ülkesi ve milletiyle bölünmez bir bütündür. Dili Türk"
+   "text": "279 10b6a4123d19 III. Devletin bütünlüğü, Resmî dili, bayrağı, milli marşı ve başkenti\nMadde 3 – "
   },
   {
    "id": "1.5.2709/madde-4",
    "kind": "article",
    "article_kind": "Madde",
    "number": "4",
-   "title": "",
+   "title": "IV. Değiştirilemeyecek hükümler",
    "path": [
     "BİRİNCİ KISIM: GENEL ESASLAR"
    ],
    "footnotes": [],
-   "text": "256 8f99db1b0e60 Madde 4 – Anayasanın 1 inci maddesindeki Devletin şeklinin Cumhuriyet olduğu hak"
+   "text": "252 bec4ebc7a6c9 IV. Değiştirilemeyecek hükümler\nMadde 4 – Anayasanın 1 inci maddesindeki Devleti"
   },
   {
    "id": "1.5.2709/madde-5",
    "kind": "article",
    "article_kind": "Madde",
    "number": "5",
-   "title": "",
+   "title": "V. Devletin temel amaç ve görevleri",
    "path": [
     "BİRİNCİ KISIM: GENEL ESASLAR"
    ],
    "footnotes": [],
-   "text": "479 7063cfdb9eec Madde 5 – Devletin temel amaç ve görevleri, Türk milletinin bağımsızlığını ve bü"
+   "text": "501 68a04768da65 V. Devletin temel amaç ve görevleri\nMadde 5 – Devletin temel amaç ve görevleri, "
   },
   {
    "id": "1.5.2709/madde-6",
    "kind": "article",
    "article_kind": "Madde",
    "number": "6",
-   "title": "",
+   "title": "VI. Egemenlik",
    "path": [
     "BİRİNCİ KISIM: GENEL ESASLAR"
    ],
    "footnotes": [],
-   "text": "340 43ed97714d01 Madde 6 – Egemenlik, kayıtsız şartsız Milletindir.\nTürk Milleti, egemenliğini, A"
+   "text": "334 8ff0b894e456 VI. Egemenlik\nMadde 6 – Egemenlik, kayıtsız şartsız Milletindir.\nTürk Milleti, e"
   },
   {
    "id": "1.5.2709/madde-7",
    "kind": "article",
    "article_kind": "Madde",
    "number": "7",
-   "title": "",
+   "title": "VII. Yasama yetkisi",
    "path": [
     "BİRİNCİ KISIM: GENEL ESASLAR"
    ],
    "footnotes": [],
-   "text": "134 ac2614a7e842 Madde 7 – Yasama yetkisi Türk Milleti adına Türkiye Büyük Millet Meclisinindir. "
+   "text": "122 1e5bf79a9722 VII. Yasama yetkisi\nMadde 7 – Yasama yetkisi Türk Milleti adına Türkiye Büyük Mi"
   },
   {
    "id": "1.5.2709/madde-8",
    "kind": "article",
    "article_kind": "Madde",
    "number": "8",
-   "title": "",
+   "title": "VIII. Yürütme yetkisi ve görevi",
    "path": [
     "BİRİNCİ KISIM: GENEL ESASLAR"
    ],
    "footnotes": [
     "7"
    ],
-   "text": "155 5cc1c4616f04 Madde 8 – Yürütme yetkisi ve görevi, Cumhurbaşkanı (…)[7] tarafından, Anayasaya "
+   "text": "169 0c204a9aab65 VIII. Yürütme yetkisi ve görevi\nMadde 8 – Yürütme yetkisi ve görevi, Cumhurbaşka"
   },
   {
    "id": "1.5.2709/madde-9",
    "kind": "article",
    "article_kind": "Madde",
    "number": "9",
-   "title": "",
+   "title": "IX. Yargı yetkisi",
    "path": [
     "BİRİNCİ KISIM: GENEL ESASLAR"
    ],
    "footnotes": [
     "8"
    ],
-   "text": "117 4cdbaf67648a Madde 9 – Yargı yetkisi, Türk Milleti adına bağımsız ve tarafsız mahkemelerce ku"
+   "text": "111 698162a15a67 IX. Yargı yetkisi\nMadde 9 – Yargı yetkisi, Türk Milleti adına bağımsız ve tarafs"
   },
   {
    "id": "1.5.2709/madde-10",
    "kind": "article",
    "article_kind": "Madde",
    "number": "10",
-   "title": "",
+   "title": "X. Kanun önünde eşitlik",
    "path": [
     "BİRİNCİ KISIM: GENEL ESASLAR"
    ],
    "footnotes": [
     "9"
    ],
-   "text": "824 b3b4208b105d Madde 10 – Herkes, dil, ırk, renk, cinsiyet, siyasi düşünce, felsefi inanç, din,"
+   "text": "806 66828c931074 X. Kanun önünde eşitlik\nMadde 10 – Herkes, dil, ırk, renk, cinsiyet, siyasi düşü"
   },
   {
    "id": "1.5.2709/madde-11",
    "kind": "article",
    "article_kind": "Madde",
    "number": "11",
-   "title": "",
+   "title": "XI. Anayasanın bağlayıcılığı ve üstünlüğü",
    "path": [
     "BİRİNCİ KISIM: GENEL ESASLAR"
    ],
    "footnotes": [],
-   "text": "183 bb2fe20cefeb Madde 11 – Anayasa hükümleri, yasama, yürütme ve yargı organlarını, idare makaml"
-  },
-  {
-   "id": "1.5.2709/text",
-   "kind": "text",
-   "article_kind": "",
-   "number": "",
-   "title": "",
-   "path": [
-    "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "BİRİNCİ BÖLÜM: Genel Hükümler"
-   ],
-   "footnotes": [],
-   "text": "38 7176dccf87a1 I. Temel hak ve hürriyetlerin niteliği"
+   "text": "225 ca70700a3f62 XI. Anayasanın bağlayıcılığı ve üstünlüğü\nMadde 11 – Anayasa hükümleri, yasama, "
   },
   {
    "id": "1.5.2709/madde-12",
    "kind": "article",
    "article_kind": "Madde",
    "number": "12",
-   "title": "",
+   "title": "I. Temel hak ve hürriyetlerin niteliği",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "BİRİNCİ BÖLÜM: Genel Hükümler"
    ],
    "footnotes": [],
-   "text": "270 5b6a13fa083f Madde 12 – Herkes, kişiliğine bağlı, dokunulmaz, devredilmez, vazgeçilmez temel "
+   "text": "265 23f720f6084f I. Temel hak ve hürriyetlerin niteliği\nMadde 12 – Herkes, kişiliğine bağlı, doku"
   },
   {
    "id": "1.5.2709/madde-13",
    "kind": "article",
    "article_kind": "Madde",
    "number": "13",
-   "title": "",
+   "title": "II. Temel hak ve hürriyetlerin sınırlanması",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "BİRİNCİ BÖLÜM: Genel Hükümler"
    ],
    "footnotes": [],
-   "text": "399 ef18848d666c Madde 13 – (Değişik: 3/10/2001-4709/2 md.)\nTemel hak ve hürriyetler, özlerine do"
+   "text": "388 b999969dfaae II. Temel hak ve hürriyetlerin sınırlanması\nMadde 13 – (Değişik: 3/10/2001-4709/"
   },
   {
    "id": "1.5.2709/madde-14",
    "kind": "article",
    "article_kind": "Madde",
    "number": "14",
-   "title": "",
+   "title": "III. Temel hak ve hürriyetlerin kötüye kullanılamaması",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "BİRİNCİ BÖLÜM: Genel Hükümler"
    ],
    "footnotes": [],
-   "text": "685 93f50e37aeb4 Madde 14 – (Değişik: 3/10/2001-4709/3 md.)\nAnayasada yer alan hak ve hürriyetler"
+   "text": "680 cf3467a988a4 III. Temel hak ve hürriyetlerin kötüye kullanılamaması\nMadde 14 – (Değişik: 3/10"
   },
   {
    "id": "1.5.2709/madde-15",
    "kind": "article",
    "article_kind": "Madde",
    "number": "15",
-   "title": "",
+   "title": "IV. Temel hak ve hürriyetlerin kullanılmasının durdurulması",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "BİRİNCİ BÖLÜM: Genel Hükümler"
@@ -378,40 +383,27 @@
     "10",
     "11"
    ],
-   "text": "734 a8513ea0cc19 Madde 15 – Savaş, seferberlik (…)[10] veya olağanüstü hallerde, milletlerarası h"
+   "text": "771 b30b13a57e77 IV. Temel hak ve hürriyetlerin kullanılmasının durdurulması\nMadde 15 – Savaş, se"
   },
   {
    "id": "1.5.2709/madde-16",
    "kind": "article",
    "article_kind": "Madde",
    "number": "16",
-   "title": "",
+   "title": "V. Yabancıların durumu",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "BİRİNCİ BÖLÜM: Genel Hükümler"
    ],
    "footnotes": [],
-   "text": "112 c14ac2f4a700 Madde 16 – Temel hak ve hürriyetler, yabancılar için, milletlerarası hukuka uygu"
-  },
-  {
-   "id": "1.5.2709/text~2",
-   "kind": "text",
-   "article_kind": "",
-   "number": "",
-   "title": "",
-   "path": [
-    "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri"
-   ],
-   "footnotes": [],
-   "text": "50 76e007102a89 I. Kişinin dokunulmazlığı, maddi ve manevi varlığı"
+   "text": "135 5f97e7bdda0a V. Yabancıların durumu\nMadde 16 – Temel hak ve hürriyetler, yabancılar için, mil"
   },
   {
    "id": "1.5.2709/madde-17",
    "kind": "article",
    "article_kind": "Madde",
    "number": "17",
-   "title": "",
+   "title": "I. Kişinin dokunulmazlığı, maddi ve manevi varlığı",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri"
@@ -420,27 +412,27 @@
     "12",
     "13"
    ],
-   "text": "775 cc25d3350733 Madde 17 – Herkes, yaşama, maddi ve manevi varlığını koruma ve geliştirme hakkın"
+   "text": "798 02c040bd9809 I. Kişinin dokunulmazlığı, maddi ve manevi varlığı\nMadde 17 – Herkes, yaşama, ma"
   },
   {
    "id": "1.5.2709/madde-18",
    "kind": "article",
    "article_kind": "Madde",
    "number": "18",
-   "title": "",
+   "title": "II. Zorla çalıştırma yasağı",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri"
    ],
    "footnotes": [],
-   "text": "396 220821d68dd8 Madde 18 – Hiç kimse zorla çalıştırılamaz. Angarya yasaktır.\nŞekil ve şartları k"
+   "text": "391 6e176be695fc II. Zorla çalıştırma yasağı\nMadde 18 – Hiç kimse zorla çalıştırılamaz. Angarya y"
   },
   {
    "id": "1.5.2709/madde-19",
    "kind": "article",
    "article_kind": "Madde",
    "number": "19",
-   "title": "",
+   "title": "III. Kişi hürriyeti ve güvenliği",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri"
@@ -448,92 +440,95 @@
    "footnotes": [
     "14"
    ],
-   "text": "2826 c6403eea61bb Madde 19 – Herkes, kişi hürriyeti ve güvenliğine sahiptir.\nŞekil ve şartları kan"
+   "text": "2793 635297f396ad III. Kişi hürriyeti ve güvenliği\nMadde 19 – Herkes, kişi hürriyeti ve güvenliğin"
   },
   {
    "id": "1.5.2709/madde-20",
    "kind": "article",
    "article_kind": "Madde",
    "number": "20",
-   "title": "",
+   "title": "A. Özel hayatın gizliliği",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri"
+    "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri",
+    "IV. Özel hayatın gizliliği ve korunması"
    ],
    "footnotes": [],
-   "text": "1393 17979e921021 Madde 20 – Herkes, özel hayatına ve aile hayatına saygı gösterilmesini isteme ha"
+   "text": "1395 0818f3121cb9 A. Özel hayatın gizliliği\nMadde 20 – Herkes, özel hayatına ve aile hayatına sayg"
   },
   {
    "id": "1.5.2709/madde-21",
    "kind": "article",
    "article_kind": "Madde",
    "number": "21",
-   "title": "",
+   "title": "B. Konut dokunulmazlığı",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri"
+    "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri",
+    "IV. Özel hayatın gizliliği ve korunması"
    ],
    "footnotes": [],
-   "text": "736 36c05c977d42 Madde 21 – (Değişik: 3/10/2001-4709/6 md.)\nKimsenin konutuna dokunulamaz. Millî "
+   "text": "736 c587e8549947 B. Konut dokunulmazlığı\nMadde 21 – (Değişik: 3/10/2001-4709/6 md.)\nKimsenin konu"
   },
   {
    "id": "1.5.2709/madde-22",
    "kind": "article",
    "article_kind": "Madde",
    "number": "22",
-   "title": "",
+   "title": "C. Haberleşme hürriyeti",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri"
+    "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri",
+    "IV. Özel hayatın gizliliği ve korunması"
    ],
    "footnotes": [],
-   "text": "810 e58a4f46cc49 Madde 22 – (Değişik: 3/10/2001-4709/7 md.)\nHerkes, haberleşme hürriyetine sahipt"
+   "text": "801 4848c6a71e82 C. Haberleşme hürriyeti\nMadde 22 – (Değişik: 3/10/2001-4709/7 md.)\nHerkes, haber"
   },
   {
    "id": "1.5.2709/madde-23",
    "kind": "article",
    "article_kind": "Madde",
    "number": "23",
-   "title": "",
+   "title": "V. Yerleşme ve seyahat hürriyeti",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri"
    ],
    "footnotes": [],
-   "text": "617 8b758b47e4dd Madde 23 – Herkes, yerleşme ve seyahat hürriyetine sahiptir.\nYerleşme hürriyeti,"
+   "text": "622 32747db925fa V. Yerleşme ve seyahat hürriyeti\nMadde 23 – Herkes, yerleşme ve seyahat hürriyet"
   },
   {
    "id": "1.5.2709/madde-24",
    "kind": "article",
    "article_kind": "Madde",
    "number": "24",
-   "title": "",
+   "title": "VI. Din ve vicdan hürriyeti",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri"
    ],
    "footnotes": [],
-   "text": "963 16e3115fbd5b Madde 24 – Herkes, vicdan, dini inanç ve kanaat hürriyetine sahiptir.\n14 üncü ma"
+   "text": "958 d66657076f5a VI. Din ve vicdan hürriyeti\nMadde 24 – Herkes, vicdan, dini inanç ve kanaat hürr"
   },
   {
    "id": "1.5.2709/madde-25",
    "kind": "article",
    "article_kind": "Madde",
    "number": "25",
-   "title": "",
+   "title": "VII. Düşünce ve kanaat hürriyeti",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri"
    ],
    "footnotes": [],
-   "text": "246 eda7bc7e1cc8 Madde 25 – Herkes, düşünce ve kanaat hürriyetine sahiptir.\nHer ne sebep ve amaçl"
+   "text": "235 6d176df88dfd VII. Düşünce ve kanaat hürriyeti\nMadde 25 – Herkes, düşünce ve kanaat hürriyetin"
   },
   {
    "id": "1.5.2709/madde-26",
    "kind": "article",
    "article_kind": "Madde",
    "number": "26",
-   "title": "",
+   "title": "VIII. Düşünceyi açıklama ve yayma hürriyeti",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri"
@@ -541,520 +536,547 @@
    "footnotes": [
     "15"
    ],
-   "text": "1286 a62c156063bb Madde 26 – Herkes, düşünce ve kanaatlerini söz, yazı, resim veya başka yollarla "
+   "text": "1301 44808239dc83 VIII. Düşünceyi açıklama ve yayma hürriyeti\nMadde 26 – Herkes, düşünce ve kanaat"
   },
   {
    "id": "1.5.2709/madde-27",
    "kind": "article",
    "article_kind": "Madde",
    "number": "27",
-   "title": "",
+   "title": "IX. Bilim ve sanat hürriyeti",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri"
    ],
    "footnotes": [],
-   "text": "412 63b9ac583ddc Madde 27 – Herkes, bilim ve sanatı serbestçe öğrenme ve öğretme, açıklama, yayma"
+   "text": "386 2cf09940e0c0 IX. Bilim ve sanat hürriyeti\nMadde 27 – Herkes, bilim ve sanatı serbestçe öğrenm"
   },
   {
    "id": "1.5.2709/madde-28",
    "kind": "article",
    "article_kind": "Madde",
    "number": "28",
-   "title": "",
+   "title": "A. Basın hürriyeti",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri"
+    "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri",
+    "X. Basın ve yayımla ilgili hükümler"
    ],
    "footnotes": [],
-   "text": "2320 3a0cb28a4a01 Madde 28 – Basın hürdür, sansür edilemez. Basımevi kurmak izin alma ve mali temi"
+   "text": "2306 0130c105e36f A. Basın hürriyeti\nMadde 28 – Basın hürdür, sansür edilemez. Basımevi kurmak izi"
   },
   {
    "id": "1.5.2709/madde-29",
    "kind": "article",
    "article_kind": "Madde",
    "number": "29",
-   "title": "",
+   "title": "B. Süreli ve süresiz yayın hakkı",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri"
+    "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri",
+    "X. Basın ve yayımla ilgili hükümler"
    ],
    "footnotes": [],
-   "text": "787 2fb3546d6c40 Madde 29 – Süreli veya süresiz yayın önceden izin alma ve mali teminat yatırma ş"
+   "text": "789 48dfcd43b0b5 B. Süreli ve süresiz yayın hakkı\nMadde 29 – Süreli veya süresiz yayın önceden iz"
   },
   {
    "id": "1.5.2709/madde-30",
    "kind": "article",
    "article_kind": "Madde",
    "number": "30",
-   "title": "",
+   "title": "C. Basın araçlarının korunması",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri"
+    "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri",
+    "X. Basın ve yayımla ilgili hükümler"
    ],
    "footnotes": [],
-   "text": "318 d16aaa8c3da5 Madde 30- (Değişik: 7/5/2004-5170/4 md.)\nKanuna uygun şekilde basın işletmesi ol"
+   "text": "256 e22cead6d033 C. Basın araçlarının korunması\nMadde 30- (Değişik: 7/5/2004-5170/4 md.)\nKanuna u"
   },
   {
    "id": "1.5.2709/madde-31",
    "kind": "article",
    "article_kind": "Madde",
    "number": "31",
-   "title": "",
+   "title": "D. Kamu tüzel kişilerinin elindeki basın dışı kitle haberleşme araçlarından yararlanma hakkı",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri"
+    "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri",
+    "X. Basın ve yayımla ilgili hükümler"
    ],
    "footnotes": [],
-   "text": "496 431386a2f530 Madde 31 – Kişiler ve siyasi partiler, kamu tüzel kişilerinin elindeki basın dış"
+   "text": "562 e58f200888f0 D. Kamu tüzel kişilerinin elindeki basın dışı kitle haberleşme araçlarından yara"
   },
   {
    "id": "1.5.2709/madde-32",
    "kind": "article",
    "article_kind": "Madde",
    "number": "32",
-   "title": "",
+   "title": "E. Düzeltme ve cevap hakkı",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri"
+    "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri",
+    "X. Basın ve yayımla ilgili hükümler"
    ],
    "footnotes": [],
-   "text": "416 511248a6455b Madde 32 – Düzeltme ve cevap hakkı, ancak kişilerin haysiyet ve şereflerine doku"
+   "text": "384 0ff59f429d91 E. Düzeltme ve cevap hakkı\nMadde 32 – Düzeltme ve cevap hakkı, ancak kişilerin h"
   },
   {
    "id": "1.5.2709/madde-33",
    "kind": "article",
    "article_kind": "Madde",
    "number": "33",
-   "title": "",
+   "title": "A. Dernek kurma hürriyeti",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri"
+    "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri",
+    "XI. Toplantı hak ve hürriyetleri"
    ],
    "footnotes": [],
-   "text": "1304 4495bd5384ac Madde 33 – (Değişik: 3/10/2001-4709/12 md.)\nHerkes, önceden izin almaksızın dern"
+   "text": "1282 49ecf53a5acd A. Dernek kurma hürriyeti\nMadde 33 – (Değişik: 3/10/2001-4709/12 md.)\nHerkes, ön"
   },
   {
    "id": "1.5.2709/madde-34",
    "kind": "article",
    "article_kind": "Madde",
    "number": "34",
-   "title": "",
+   "title": "B. Toplantı ve gösteri yürüyüşü düzenleme hakkı",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri"
+    "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri",
+    "XI. Toplantı hak ve hürriyetleri"
    ],
    "footnotes": [],
-   "text": "510 9b8d31ba50a5 Madde 34 – (Değişik: 3/10/2001-4709/13 md.)\nHerkes, önceden izin almadan, silahs"
+   "text": "538 60cc0fd6be55 B. Toplantı ve gösteri yürüyüşü düzenleme hakkı\nMadde 34 – (Değişik: 3/10/2001-4"
   },
   {
    "id": "1.5.2709/madde-35",
    "kind": "article",
    "article_kind": "Madde",
    "number": "35",
-   "title": "",
+   "title": "XII. Mülkiyet hakkı",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri"
    ],
    "footnotes": [],
-   "text": "249 ddbff7a43201 Madde 35 – Herkes, mülkiyet ve miras haklarına sahiptir.\nBu haklar, ancak kamu y"
+   "text": "201 2c79053bdb36 XII. Mülkiyet hakkı\nMadde 35 – Herkes, mülkiyet ve miras haklarına sahiptir.\nBu "
   },
   {
    "id": "1.5.2709/madde-36",
    "kind": "article",
    "article_kind": "Madde",
    "number": "36",
-   "title": "",
+   "title": "A. Hak arama hürriyeti",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri"
+    "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri",
+    "XIII. Hakların korunması ile ilgili hükümler"
    ],
    "footnotes": [
     "16"
    ],
-   "text": "270 be51f3ce5595 Madde 36 – Herkes, meşru vasıta ve yollardan faydalanmak suretiyle yargı mercile"
+   "text": "267 7ad35cab19a6 A. Hak arama hürriyeti\nMadde 36 – Herkes, meşru vasıta ve yollardan faydalanmak "
   },
   {
    "id": "1.5.2709/madde-37",
    "kind": "article",
    "article_kind": "Madde",
    "number": "37",
-   "title": "",
+   "title": "B. Kanuni hakim güvencesi",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri"
+    "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri",
+    "XIII. Hakların korunması ile ilgili hükümler"
    ],
    "footnotes": [],
-   "text": "264 67b024b3fd16 Madde 37 – Hiç kimse kanunen tabi olduğu mahkemeden başka bir merci önüne çıkarı"
+   "text": "255 1ee84acd8e8b B. Kanuni hakim güvencesi\nMadde 37 – Hiç kimse kanunen tabi olduğu mahkemeden ba"
   },
   {
    "id": "1.5.2709/madde-38",
    "kind": "article",
    "article_kind": "Madde",
    "number": "38",
-   "title": "",
+   "title": "C. Suç ve cezalara ilişkin esaslar",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri"
+    "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri",
+    "XIII. Hakların korunması ile ilgili hükümler"
    ],
    "footnotes": [],
-   "text": "1370 5ca1b50107cb Madde 38 – Kimse, işlendiği zaman yürürlükte bulunan kanunun suç saymadığı bir f"
+   "text": "1388 7ccf39f1fc46 C. Suç ve cezalara ilişkin esaslar\nMadde 38 – Kimse, işlendiği zaman yürürlükte "
   },
   {
    "id": "1.5.2709/madde-39",
    "kind": "article",
    "article_kind": "Madde",
    "number": "39",
-   "title": "",
+   "title": "XIV. İspat hakkı",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri"
    ],
    "footnotes": [],
-   "text": "444 827eba260503 Madde 39 – Kamu görev ve hizmetinde bulunanlara karşı, bu görev ve hizmetin yeri"
+   "text": "420 040736f96670 XIV. İspat hakkı\nMadde 39 – Kamu görev ve hizmetinde bulunanlara karşı, bu görev"
   },
   {
    "id": "1.5.2709/madde-40",
    "kind": "article",
    "article_kind": "Madde",
    "number": "40",
-   "title": "",
+   "title": "XV. Temel hak ve hürriyetlerin korunması",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri"
    ],
    "footnotes": [],
-   "text": "497 276b95bd06e8 Madde 40 – Anayasa ile tanınmış hak ve hürriyetleri ihlal edilen herkes, yetkili"
-  },
-  {
-   "id": "1.5.2709/text~3",
-   "kind": "text",
-   "article_kind": "",
-   "number": "",
-   "title": "",
-   "path": [
-    "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler"
-   ],
-   "footnotes": [
-    "17"
-   ],
-   "text": "41 55f662f51246 I. Ailenin korunması ve çocuk hakları[17]"
+   "text": "538 2cbf5eb5db1f XV. Temel hak ve hürriyetlerin korunması\nMadde 40 – Anayasa ile tanınmış hak ve "
   },
   {
    "id": "1.5.2709/madde-41",
    "kind": "article",
    "article_kind": "Madde",
    "number": "41",
-   "title": "",
+   "title": "I. Ailenin korunması ve çocuk hakları",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler"
    ],
    "footnotes": [
+    "17",
     "18"
    ],
-   "text": "611 d80a8562ac57 Madde 41 – Aile, Türk toplumunun temelidir ve eşler arasında eşitliğe dayanır. ["
+   "text": "616 1c25f7d9304d I. Ailenin korunması ve çocuk hakları[17]\nMadde 41 – Aile, Türk toplumunun temel"
   },
   {
    "id": "1.5.2709/madde-42",
    "kind": "article",
    "article_kind": "Madde",
    "number": "42",
-   "title": "",
+   "title": "II. Eğitim ve öğrenim hakkı ve ödevi",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler"
    ],
    "footnotes": [],
-   "text": "1544 3048188f2870 Madde 42 – Kimse, eğitim ve öğrenim hakkından yoksun bırakılamaz.\nÖğrenim hakkın"
+   "text": "1539 7fd3f15c58f1 II. Eğitim ve öğrenim hakkı ve ödevi\nMadde 42 – Kimse, eğitim ve öğrenim hakkınd"
   },
   {
    "id": "1.5.2709/madde-43",
    "kind": "article",
    "article_kind": "Madde",
    "number": "43",
-   "title": "",
+   "title": "A. Kıyılardan yararlanma",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler"
+    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler",
+    "III. Kamu yararı"
    ],
    "footnotes": [],
-   "text": "361 e87b93cfed37 Madde 43 – Kıyılar, Devletin hüküm ve tasarrufu altındadır.\nDeniz, göl ve akarsu"
+   "text": "366 12c9e7f422de A. Kıyılardan yararlanma\nMadde 43 – Kıyılar, Devletin hüküm ve tasarrufu altında"
   },
   {
    "id": "1.5.2709/madde-44",
    "kind": "article",
    "article_kind": "Madde",
    "number": "44",
-   "title": "",
+   "title": "B. Toprak mülkiyeti",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler"
+    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler",
+    "III. Kamu yararı"
    ],
    "footnotes": [],
-   "text": "861 f3f56143a7a4 Madde 44 – Devlet, toprağın verimli olarak işletilmesini korumak ve geliştirmek,"
+   "text": "812 7d67949b9c4f B. Toprak mülkiyeti\nMadde 44 – Devlet, toprağın verimli olarak işletilmesini kor"
   },
   {
    "id": "1.5.2709/madde-45",
    "kind": "article",
    "article_kind": "Madde",
    "number": "45",
-   "title": "",
+   "title": "C. Tarım, hayvancılık ve bu üretim dallarında çalışanların korunması",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler"
+    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler",
+    "III. Kamu yararı"
    ],
    "footnotes": [],
-   "text": "474 337891c2187b Madde 45 – Devlet, tarım arazileri ile çayır ve mer'aların amaç dışı kullanılmas"
+   "text": "527 a027a2921905 C. Tarım, hayvancılık ve bu üretim dallarında çalışanların korunması\nMadde 45 – "
   },
   {
    "id": "1.5.2709/madde-46",
    "kind": "article",
    "article_kind": "Madde",
    "number": "46",
-   "title": "",
+   "title": "D. Kamulaştırma",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler"
+    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler",
+    "III. Kamu yararı"
    ],
-   "footnotes": [
-    "19"
-   ],
-   "text": "1145 87ce9ff424fa Madde 46 – (Değişik: 3/10/2001-4709/18 md.)\nDevlet ve kamu tüzel kişileri; kamu "
+   "footnotes": [],
+   "text": "1123 2a65c23b2f6b D. Kamulaştırma\nMadde 46 – (Değişik: 3/10/2001-4709/18 md.)\nDevlet ve kamu tüzel"
   },
   {
    "id": "1.5.2709/madde-47",
    "kind": "article",
    "article_kind": "Madde",
    "number": "47",
-   "title": "",
+   "title": "E. Devletleştirme ve Özelleştirme",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler"
+    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler",
+    "III. Kamu yararı"
    ],
-   "footnotes": [],
-   "text": "752 013575e9f861 Madde 47 – Kamu hizmeti niteliği taşıyan özel teşebbüsler, kamu yararının zorunl"
+   "footnotes": [
+    "19"
+   ],
+   "text": "756 fe60dbe0622d E. Devletleştirme ve Özelleştirme[19]\nMadde 47 – Kamu hizmeti niteliği taşıyan ö"
   },
   {
    "id": "1.5.2709/madde-48",
    "kind": "article",
    "article_kind": "Madde",
    "number": "48",
-   "title": "",
+   "title": "IV. Çalışma ve sözleşme hürriyeti",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler"
    ],
    "footnotes": [],
-   "text": "335 07cc9c0bba50 Madde 48 – Herkes, dilediği alanda çalışma ve sözleşme hürriyetlerine sahiptir. "
+   "text": "312 9db9d3563cbd IV. Çalışma ve sözleşme hürriyeti\nMadde 48 – Herkes, dilediği alanda çalışma ve "
   },
   {
    "id": "1.5.2709/madde-49",
    "kind": "article",
    "article_kind": "Madde",
    "number": "49",
-   "title": "",
+   "title": "A. Çalışma hakkı ve ödevi",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler"
+    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler",
+    "V. Çalışma ile ilgili hükümler"
    ],
    "footnotes": [],
-   "text": "418 20430c8c4ab1 Madde 49 – Çalışma, herkesin hakkı ve ödevidir.\n(Değişik fıkra: 3/10/2001-4709/1"
+   "text": "406 92f2639f8600 A. Çalışma hakkı ve ödevi\nMadde 49 – Çalışma, herkesin hakkı ve ödevidir.\n(Değiş"
   },
   {
    "id": "1.5.2709/madde-50",
    "kind": "article",
    "article_kind": "Madde",
    "number": "50",
-   "title": "",
+   "title": "B. Çalışma şartları ve dinlenme hakkı",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler"
+    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler",
+    "V. Çalışma ile ilgili hükümler"
    ],
    "footnotes": [],
-   "text": "344 5d28810da60e Madde 50 – Kimse, yaşına, cinsiyetine ve gücüne uymayan işlerde çalıştırılamaz.\n"
+   "text": "359 611fb26041ab B. Çalışma şartları ve dinlenme hakkı\nMadde 50 – Kimse, yaşına, cinsiyetine ve g"
   },
   {
    "id": "1.5.2709/madde-51",
    "kind": "article",
    "article_kind": "Madde",
    "number": "51",
-   "title": "",
+   "title": "C. Sendika kurma hakkı",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler"
+    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler",
+    "V. Çalışma ile ilgili hükümler"
    ],
    "footnotes": [],
-   "text": "1040 7478305dbd4b Madde 51 – (Değişik: 3/10/2001-4709/20 md.)\nÇalışanlar ve işverenler, üyelerinin"
+   "text": "1042 069ef9e338b5 C. Sendika kurma hakkı\nMadde 51 – (Değişik: 3/10/2001-4709/20 md.)\nÇalışanlar ve"
   },
   {
    "id": "1.5.2709/madde-52",
    "kind": "article",
    "article_kind": "Madde",
    "number": "52",
-   "title": "",
+   "title": "D. Sendikal faaliyet",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler"
+    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler",
+    "V. Çalışma ile ilgili hükümler"
    ],
-   "footnotes": [
-    "20"
-   ],
-   "text": "138 8ba98ab4748b Madde 52 – (Mülga: 23/7/1995-4121/3 md.)\nVI. Toplu iş sözleşmesi, grev hakkı ve "
+   "footnotes": [],
+   "text": "61 00636706948e D. Sendikal faaliyet\nMadde 52 – (Mülga: 23/7/1995-4121/3 md.)"
   },
   {
    "id": "1.5.2709/madde-53",
    "kind": "article",
    "article_kind": "Madde",
    "number": "53",
-   "title": "",
+   "title": "A. Toplu iş sözleşmesi ve toplu sözleşme hakkı",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler"
+    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler",
+    "VI. Toplu iş sözleşmesi, grev hakkı ve lokavt"
    ],
-   "footnotes": [],
-   "text": "1037 0560c692fd2f Madde 53 – İşçiler ve işverenler, karşılıklı olarak ekonomik ve sosyal durumları"
+   "footnotes": [
+    "20"
+   ],
+   "text": "1065 75750a6add4c A. Toplu iş sözleşmesi ve toplu sözleşme hakkı [20]\nMadde 53 – İşçiler ve işvere"
   },
   {
    "id": "1.5.2709/madde-54",
    "kind": "article",
    "article_kind": "Madde",
    "number": "54",
-   "title": "",
+   "title": "B. Grev hakkı ve lokavt",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler"
+    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler",
+    "VI. Toplu iş sözleşmesi, grev hakkı ve lokavt"
    ],
    "footnotes": [],
-   "text": "1040 f5d4e1a77826 Madde 54 – Toplu iş sözleşmesinin yapılması sırasında, uyuşmazlık çıkması halind"
+   "text": "1033 af33754590ad B. Grev hakkı ve lokavt\nMadde 54 – Toplu iş sözleşmesinin yapılması sırasında, u"
   },
   {
    "id": "1.5.2709/madde-55",
    "kind": "article",
    "article_kind": "Madde",
    "number": "55",
-   "title": "",
+   "title": "VII. Ücrette adalet sağlanması",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler"
    ],
    "footnotes": [],
-   "text": "406 df21417348a0 Madde 55 – Ücret emeğin karşılığıdır.\nDevlet, çalışanların yaptıkları işe uygun "
+   "text": "365 3752abbc16e9 VII. Ücrette adalet sağlanması\nMadde 55 – Ücret emeğin karşılığıdır.\nDevlet, çal"
   },
   {
    "id": "1.5.2709/madde-56",
    "kind": "article",
    "article_kind": "Madde",
    "number": "56",
-   "title": "",
+   "title": "A. Sağlık hizmetleri ve çevrenin korunması",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler"
+    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler",
+    "VIII. Sağlık, çevre ve konut"
    ],
    "footnotes": [],
-   "text": "672 76bfd589be3e Madde 56 – Herkes, sağlıklı ve dengeli bir çevrede yaşama hakkına sahiptir.\nÇevr"
+   "text": "700 25f8d2509af0 A. Sağlık hizmetleri ve çevrenin korunması\nMadde 56 – Herkes, sağlıklı ve dengel"
   },
   {
    "id": "1.5.2709/madde-57",
    "kind": "article",
    "article_kind": "Madde",
    "number": "57",
-   "title": "",
+   "title": "B. Konut hakkı",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler"
+    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler",
+    "VIII. Sağlık, çevre ve konut"
    ],
    "footnotes": [],
-   "text": "233 765717b0cd5b Madde 57 – Devlet, şehirlerin özelliklerini ve çevre şartlarını gözeten bir plan"
+   "text": "205 d26d43aa6ef9 B. Konut hakkı\nMadde 57 – Devlet, şehirlerin özelliklerini ve çevre şartlarını g"
   },
   {
    "id": "1.5.2709/madde-58",
    "kind": "article",
    "article_kind": "Madde",
    "number": "58",
-   "title": "",
+   "title": "A. Gençliğin korunması",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler"
+    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler",
+    "IX. Gençlik ve spor"
    ],
-   "footnotes": [
-    "21"
-   ],
-   "text": "495 220faeff96af Madde 58 – Devlet, istiklal ve Cumhuriyetimizin emanet edildiği gençlerin müsbet"
+   "footnotes": [],
+   "text": "478 3f62bdb84144 A. Gençliğin korunması\nMadde 58 – Devlet, istiklal ve Cumhuriyetimizin emanet ed"
   },
   {
    "id": "1.5.2709/madde-59",
    "kind": "article",
    "article_kind": "Madde",
    "number": "59",
-   "title": "",
+   "title": "B. Sporun geliştirilmesi ve tahkim",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler"
+    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler",
+    "IX. Gençlik ve spor"
    ],
-   "footnotes": [],
-   "text": "493 7f5fca534e0c Madde 59 – Devlet, her yaştaki Türk vatandaşlarının beden ve ruh sağlığını geliş"
+   "footnotes": [
+    "21"
+   ],
+   "text": "481 434b388fb45e B. Sporun geliştirilmesi ve tahkim [21]\nMadde 59 – Devlet, her yaştaki Türk vata"
   },
   {
    "id": "1.5.2709/madde-60",
    "kind": "article",
    "article_kind": "Madde",
    "number": "60",
-   "title": "",
+   "title": "A. Sosyal güvenlik hakkı",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler"
+    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler",
+    "X. Sosyal güvenlik hakları"
    ],
    "footnotes": [],
-   "text": "192 dc6dc9c822ae Madde 60 – Herkes, sosyal güvenlik hakkına sahiptir.\nDevlet, bu güvenliği sağlay"
+   "text": "153 31af3d2974ab A. Sosyal güvenlik hakkı\nMadde 60 – Herkes, sosyal güvenlik hakkına sahiptir.\nDe"
   },
   {
    "id": "1.5.2709/madde-61",
    "kind": "article",
    "article_kind": "Madde",
    "number": "61",
-   "title": "",
+   "title": "B. Sosyal güvenlik bakımından özel olarak korunması gerekenler:",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler"
+    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler",
+    "X. Sosyal güvenlik hakları"
    ],
    "footnotes": [],
-   "text": "556 080edf6f491b Madde 61 – Devlet harp ve vazife şehitlerinin dul ve yetimleriyle, malül ve gazi"
+   "text": "573 9eb7923dc050 B. Sosyal güvenlik bakımından özel olarak korunması gerekenler:\nMadde 61 – Devle"
   },
   {
    "id": "1.5.2709/madde-62",
    "kind": "article",
    "article_kind": "Madde",
    "number": "62",
-   "title": "",
+   "title": "C. Yabancı ülkelerde çalışan Türk vatandaşları",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler"
+    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler",
+    "X. Sosyal güvenlik hakları"
    ],
    "footnotes": [],
-   "text": "323 235bd0db8392 Madde 62 – Devlet, yabancı ülkelerde çalışan Türk vatandaşlarının aile birliğini"
+   "text": "318 82b1491270dc C. Yabancı ülkelerde çalışan Türk vatandaşları\nMadde 62 – Devlet, yabancı ülkele"
   },
   {
    "id": "1.5.2709/madde-63",
    "kind": "article",
    "article_kind": "Madde",
    "number": "63",
-   "title": "",
+   "title": "XI. Tarih, kültür ve tabiat varlıklarının korunması",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler"
    ],
    "footnotes": [],
-   "text": "363 99bcf17c2eb1 Madde 63 – Devlet, tarih, kültür ve tabiat varlıklarının ve değerlerinin korunma"
+   "text": "378 bb8172ab5c75 XI. Tarih, kültür ve tabiat varlıklarının korunması\nMadde 63 – Devlet, tarih, kü"
   },
   {
    "id": "1.5.2709/madde-64",
    "kind": "article",
    "article_kind": "Madde",
    "number": "64",
-   "title": "",
+   "title": "XII. Sanatın ve sanatçının korunması",
+   "path": [
+    "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
+    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler"
+   ],
+   "footnotes": [],
+   "text": "232 23cf07c3e634 XII. Sanatın ve sanatçının korunması\nMadde 64 – Devlet, sanat faaliyetlerini ve "
+  },
+  {
+   "id": "1.5.2709/madde-65",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "65",
+   "title": "XIII. Devletin iktisadi ve sosyal ödevlerinin sınırları",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler"
@@ -1062,498 +1084,495 @@
    "footnotes": [
     "22"
    ],
-   "text": "256 3b3ac0467ae8 Madde 64 – Devlet, sanat faaliyetlerini ve sanatçıyı korur. Sanat eserlerinin ve"
-  },
-  {
-   "id": "1.5.2709/madde-65",
-   "kind": "article",
-   "article_kind": "Madde",
-   "number": "65",
-   "title": "",
-   "path": [
-    "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler"
-   ],
-   "footnotes": [],
-   "text": "226 ef71d66325b8 Madde 65 – (Değişik: 3/10/2001-4709/22 md.)\nDevlet, sosyal ve ekonomik alanlarda"
-  },
-  {
-   "id": "1.5.2709/text~4",
-   "kind": "text",
-   "article_kind": "",
-   "number": "",
-   "title": "",
-   "path": [
-    "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "DÖRDÜNCÜ BÖLÜM: Siyasi Haklar ve Ödevler"
-   ],
-   "footnotes": [],
-   "text": "20 91ed67aefe41 I. Türk vatandaşlığı"
+   "text": "287 aa9691af9aeb XIII. Devletin iktisadi ve sosyal ödevlerinin sınırları [22]\nMadde 65 – (Değişik"
   },
   {
    "id": "1.5.2709/madde-66",
    "kind": "article",
    "article_kind": "Madde",
    "number": "66",
-   "title": "",
+   "title": "I. Türk vatandaşlığı",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "DÖRDÜNCÜ BÖLÜM: Siyasi Haklar ve Ödevler"
    ],
    "footnotes": [],
-   "text": "499 cb8b277341ea Madde 66 – Türk Devletine vatandaşlık bağı ile bağlı olan herkes Türktür.\nTürk b"
+   "text": "464 4eb0ae67a95d I. Türk vatandaşlığı\nMadde 66 – Türk Devletine vatandaşlık bağı ile bağlı olan h"
   },
   {
    "id": "1.5.2709/madde-67",
    "kind": "article",
    "article_kind": "Madde",
    "number": "67",
-   "title": "",
+   "title": "II. Seçme, seçilme ve siyasi faaliyette bulunma hakları",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "DÖRDÜNCÜ BÖLÜM: Siyasi Haklar ve Ödevler"
    ],
    "footnotes": [
-    "23",
-    "24"
+    "23"
    ],
-   "text": "1535 b725a85c33b9 Madde 67 – Vatandaşlar, kanunda gösterilen şartlara uygun olarak seçme, seçilme "
+   "text": "1492 33cf575d9837 II. Seçme, seçilme ve siyasi faaliyette bulunma hakları\nMadde 67 – Vatandaşlar, "
   },
   {
    "id": "1.5.2709/madde-68",
    "kind": "article",
    "article_kind": "Madde",
    "number": "68",
-   "title": "",
+   "title": "A. Parti kurma, partilere girme ve partilerden ayrılma",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "DÖRDÜNCÜ BÖLÜM: Siyasi Haklar ve Ödevler"
+    "DÖRDÜNCÜ BÖLÜM: Siyasi Haklar ve Ödevler",
+    "III. Siyasi partilerle ilgili hükümler"
    ],
-   "footnotes": [],
-   "text": "1719 494d5cb5d7be Madde 68 – (Değişik: 23/7/1995-4121/6 md.)\nVatandaşlar, siyasi parti kurma ve us"
+   "footnotes": [
+    "24"
+   ],
+   "text": "1739 7a0432aa5fdd A. Parti kurma, partilere girme ve partilerden ayrılma [24]\nMadde 68 – (Değişik:"
   },
   {
    "id": "1.5.2709/madde-69",
    "kind": "article",
    "article_kind": "Madde",
    "number": "69",
-   "title": "",
+   "title": "B. Siyasi partilerin uyacakları esaslar",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "DÖRDÜNCÜ BÖLÜM: Siyasi Haklar ve Ödevler"
+    "DÖRDÜNCÜ BÖLÜM: Siyasi Haklar ve Ödevler",
+    "III. Siyasi partilerle ilgili hükümler"
    ],
    "footnotes": [],
-   "text": "2862 03034a9e6287 Madde 69 – (Değişik: 23/7/1995-4121/7 md.)\nSiyasi partilerin faaliyetleri, parti"
+   "text": "2851 6fc7749ddafc B. Siyasi partilerin uyacakları esaslar\nMadde 69 – (Değişik: 23/7/1995-4121/7 md"
   },
   {
    "id": "1.5.2709/madde-70",
    "kind": "article",
    "article_kind": "Madde",
    "number": "70",
-   "title": "",
+   "title": "A. Hizmete girme",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "DÖRDÜNCÜ BÖLÜM: Siyasi Haklar ve Ödevler"
+    "DÖRDÜNCÜ BÖLÜM: Siyasi Haklar ve Ödevler",
+    "IV. Kamu hizmetlerine girme hakkı"
    ],
    "footnotes": [],
-   "text": "165 a9bafe375532 Madde 70 – Her Türk, kamu hizmetlerine girme hakkına sahiptir.\nHizmete alınmada,"
+   "text": "165 0931d8915fa8 A. Hizmete girme\nMadde 70 – Her Türk, kamu hizmetlerine girme hakkına sahiptir.\n"
   },
   {
    "id": "1.5.2709/madde-71",
    "kind": "article",
    "article_kind": "Madde",
    "number": "71",
-   "title": "",
+   "title": "B. Mal bildirimi",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
-    "DÖRDÜNCÜ BÖLÜM: Siyasi Haklar ve Ödevler"
+    "DÖRDÜNCÜ BÖLÜM: Siyasi Haklar ve Ödevler",
+    "IV. Kamu hizmetlerine girme hakkı"
    ],
    "footnotes": [],
-   "text": "213 8ee3ac8e64e9 Madde 71– Kamu hizmetine girenlerin mal bildiriminde bulunmaları ve bu bildiriml"
+   "text": "213 85c76948b9c7 B. Mal bildirimi\nMadde 71– Kamu hizmetine girenlerin mal bildiriminde bulunmalar"
   },
   {
    "id": "1.5.2709/madde-72",
    "kind": "article",
    "article_kind": "Madde",
    "number": "72",
-   "title": "",
+   "title": "V. Vatan hizmeti",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "DÖRDÜNCÜ BÖLÜM: Siyasi Haklar ve Ödevler"
    ],
    "footnotes": [],
-   "text": "201 cac1149287bb Madde 72 – Vatan hizmeti, her Türkün hakkı ve ödevidir. Bu hizmetin Silahlı Kuvv"
+   "text": "202 bf38489f2882 V. Vatan hizmeti\nMadde 72 – Vatan hizmeti, her Türkün hakkı ve ödevidir. Bu hizm"
   },
   {
    "id": "1.5.2709/madde-73",
    "kind": "article",
    "article_kind": "Madde",
    "number": "73",
-   "title": "",
+   "title": "VI. Vergi ödevi",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "DÖRDÜNCÜ BÖLÜM: Siyasi Haklar ve Ödevler"
    ],
    "footnotes": [
-    "25",
-    "26"
+    "25"
    ],
-   "text": "574 94af3e639548 Madde 73 – Herkes, kamu giderlerini karşılamak üzere, mali gücüne göre, vergi öd"
+   "text": "523 b7392033eda6 VI. Vergi ödevi\nMadde 73 – Herkes, kamu giderlerini karşılamak üzere, mali gücün"
   },
   {
    "id": "1.5.2709/madde-74",
    "kind": "article",
    "article_kind": "Madde",
    "number": "74",
-   "title": "",
+   "title": "VII. Dilekçe, bilgi edinme ve kamu denetçisine başvurma hakkı",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "DÖRDÜNCÜ BÖLÜM: Siyasi Haklar ve Ödevler"
    ],
    "footnotes": [
+    "26",
     "27",
     "28"
    ],
-   "text": "1364 7dcdde452f0e Madde 74 – Vatandaşlar ve karşılıklılık esası gözetilmek kaydıyla Türkiye’de ika"
-  },
-  {
-   "id": "1.5.2709/text~5",
-   "kind": "text",
-   "article_kind": "",
-   "number": "",
-   "title": "",
-   "path": [
-    "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "BİRİNCİ BÖLÜM: Yasama"
-   ],
-   "footnotes": [],
-   "text": "44 b9934823db5e I. Türkiye Büyük Millet Meclisi\nA. Kuruluşu:"
+   "text": "1431 c882a0a69ef9 VII. Dilekçe, bilgi edinme ve kamu denetçisine başvurma hakkı [26]\nMadde 74 – Va"
   },
   {
    "id": "1.5.2709/madde-75",
    "kind": "article",
    "article_kind": "Madde",
    "number": "75",
-   "title": "",
+   "title": "A. Kuruluşu:",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "BİRİNCİ BÖLÜM: Yasama"
+    "BİRİNCİ BÖLÜM: Yasama",
+    "I. Türkiye Büyük Millet Meclisi"
    ],
    "footnotes": [
     "29"
    ],
-   "text": "163 23e4a4d0df80 Madde 75 – (Değişik: 23/7/1995-4121/8 md.)\nTürkiye Büyük Millet Meclisi genel oy"
+   "text": "140 c6092bb40b11 A. Kuruluşu:\nMadde 75 – (Değişik: 23/7/1995-4121/8 md.)\nTürkiye Büyük Millet Mec"
   },
   {
    "id": "1.5.2709/madde-76",
    "kind": "article",
    "article_kind": "Madde",
    "number": "76",
-   "title": "",
+   "title": "B. Milletvekili seçilme yeterliliği",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "BİRİNCİ BÖLÜM: Yasama"
+    "BİRİNCİ BÖLÜM: Yasama",
+    "I. Türkiye Büyük Millet Meclisi"
    ],
    "footnotes": [
     "30",
     "31",
-    "32",
-    "33"
+    "32"
    ],
-   "text": "1132 0bb1454353db Madde 76 – Onsekiz yaşını dolduran her Türk milletvekili seçilebilir. [30]\nEn az"
+   "text": "1098 8156cc022804 B. Milletvekili seçilme yeterliliği\nMadde 76 – Onsekiz yaşını dolduran her Türk "
   },
   {
    "id": "1.5.2709/madde-77",
    "kind": "article",
    "article_kind": "Madde",
    "number": "77",
-   "title": "",
+   "title": "C. Türkiye Büyük Millet Meclisi ve Cumhurbaşkanının seçim dönemi",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "BİRİNCİ BÖLÜM: Yasama"
+    "BİRİNCİ BÖLÜM: Yasama",
+    "I. Türkiye Büyük Millet Meclisi"
    ],
    "footnotes": [
-    "34"
+    "33"
    ],
-   "text": "374 860a38837497 Madde 77 – (Değişik: 21/1/2017-6771/4 md.)\nTürkiye Büyük Millet Meclisi ve Cumhu"
+   "text": "390 f1c5f8512a68 C. Türkiye Büyük Millet Meclisi ve Cumhurbaşkanının seçim dönemi [33]\nMadde 77 –"
   },
   {
    "id": "1.5.2709/madde-78",
    "kind": "article",
    "article_kind": "Madde",
    "number": "78",
-   "title": "",
+   "title": "D. Seçimlerin geriye bırakılması ve ara seçimler",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "BİRİNCİ BÖLÜM: Yasama"
+    "BİRİNCİ BÖLÜM: Yasama",
+    "I. Türkiye Büyük Millet Meclisi"
    ],
-   "footnotes": [],
-   "text": "1026 0797d0b0fab6 Madde 78 – Savaş sebebiyle yeni seçimlerin yapılmasına imkan görülmezse, Türkiye"
+   "footnotes": [
+    "34"
+   ],
+   "text": "1040 b4babcfca9c5 D. Seçimlerin geriye bırakılması ve ara seçimler [34]\nMadde 78 – Savaş sebebiyle"
   },
   {
    "id": "1.5.2709/madde-79",
    "kind": "article",
    "article_kind": "Madde",
    "number": "79",
-   "title": "",
+   "title": "E. Seçimlerin genel yönetim ve denetimi",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "BİRİNCİ BÖLÜM: Yasama"
+    "BİRİNCİ BÖLÜM: Yasama",
+    "I. Türkiye Büyük Millet Meclisi"
    ],
    "footnotes": [
     "35",
     "36"
    ],
-   "text": "1395 37946315f74f Madde 79 – Seçimler, yargı organlarının genel yönetim ve denetimi altında yapılı"
+   "text": "1387 5dd27676ef5f E. Seçimlerin genel yönetim ve denetimi\nMadde 79 – Seçimler, yargı organlarının "
   },
   {
    "id": "1.5.2709/madde-80",
    "kind": "article",
    "article_kind": "Madde",
    "number": "80",
-   "title": "",
+   "title": "1. Milletin temsili",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "BİRİNCİ BÖLÜM: Yasama"
+    "BİRİNCİ BÖLÜM: Yasama",
+    "I. Türkiye Büyük Millet Meclisi",
+    "F. Üyelikle ilgili hükümler"
    ],
    "footnotes": [],
-   "text": "144 657d46e6981a Madde 80 – Türkiye Büyük Millet Meclisi üyeleri, seçildikleri bölgeyi veya kendi"
+   "text": "153 f8e67bcce6dc 1. Milletin temsili\nMadde 80 – Türkiye Büyük Millet Meclisi üyeleri, seçildikler"
   },
   {
    "id": "1.5.2709/madde-81",
    "kind": "article",
    "article_kind": "Madde",
    "number": "81",
-   "title": "",
+   "title": "2. Andiçme",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "BİRİNCİ BÖLÜM: Yasama"
+    "BİRİNCİ BÖLÜM: Yasama",
+    "I. Türkiye Büyük Millet Meclisi",
+    "F. Üyelikle ilgili hükümler"
    ],
    "footnotes": [],
-   "text": "611 4263858f9a5d Madde 81 – Türkiye Büyük Millet Meclisi üyeleri, göreve başlarken aşağıdaki şeki"
+   "text": "592 53460e4f5721 2. Andiçme\nMadde 81 – Türkiye Büyük Millet Meclisi üyeleri, göreve başlarken aşa"
   },
   {
    "id": "1.5.2709/madde-82",
    "kind": "article",
    "article_kind": "Madde",
    "number": "82",
-   "title": "",
+   "title": "3. Üyelikle bağdaşmayan işler",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "BİRİNCİ BÖLÜM: Yasama"
+    "BİRİNCİ BÖLÜM: Yasama",
+    "I. Türkiye Büyük Millet Meclisi",
+    "F. Üyelikle ilgili hükümler"
    ],
    "footnotes": [],
-   "text": "1019 e557fc9192ad Madde 82 – Türkiye Büyük Millet Meclisi üyeleri, Devlet ve diğer kamu tüzel kişi"
+   "text": "1024 b70e3d4ff854 3. Üyelikle bağdaşmayan işler\nMadde 82 – Türkiye Büyük Millet Meclisi üyeleri, D"
   },
   {
    "id": "1.5.2709/madde-83",
    "kind": "article",
    "article_kind": "Madde",
    "number": "83",
-   "title": "",
+   "title": "4. Yasama dokunulmazlığı",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "BİRİNCİ BÖLÜM: Yasama"
+    "BİRİNCİ BÖLÜM: Yasama",
+    "I. Türkiye Büyük Millet Meclisi",
+    "F. Üyelikle ilgili hükümler"
    ],
-   "footnotes": [
-    "37"
-   ],
-   "text": "1211 456d5972d094 Madde 83 – Türkiye Büyük Millet Meclisi üyeleri, Meclis çalışmalarındaki oy ve s"
+   "footnotes": [],
+   "text": "1201 07b925fa2924 4. Yasama dokunulmazlığı\nMadde 83 – Türkiye Büyük Millet Meclisi üyeleri, Meclis"
   },
   {
    "id": "1.5.2709/madde-84",
    "kind": "article",
    "article_kind": "Madde",
    "number": "84",
-   "title": "",
+   "title": "5. Milletvekilliğinin düşmesi",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "BİRİNCİ BÖLÜM: Yasama"
+    "BİRİNCİ BÖLÜM: Yasama",
+    "I. Türkiye Büyük Millet Meclisi",
+    "F. Üyelikle ilgili hükümler"
    ],
-   "footnotes": [],
-   "text": "975 37a858dceafc Madde 84 – (Değişik: 23/7/1995-4121/9 md.)\nİstifa eden milletvekilinin milletvek"
+   "footnotes": [
+    "37"
+   ],
+   "text": "994 0e0e35c07762 5. Milletvekilliğinin düşmesi [37]\nMadde 84 – (Değişik: 23/7/1995-4121/9 md.)\nİs"
   },
   {
    "id": "1.5.2709/madde-85",
    "kind": "article",
    "article_kind": "Madde",
    "number": "85",
-   "title": "",
+   "title": "6. İptal istemi",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "BİRİNCİ BÖLÜM: Yasama"
+    "BİRİNCİ BÖLÜM: Yasama",
+    "I. Türkiye Büyük Millet Meclisi",
+    "F. Üyelikle ilgili hükümler"
    ],
    "footnotes": [],
-   "text": "551 31265519de12 Madde 85 – (Değişik: 23/7/1995-4121/10 md.)\nYasama dokunulmazlığının kaldırılmas"
+   "text": "544 501b4c56239d 6. İptal istemi\nMadde 85 – (Değişik: 23/7/1995-4121/10 md.)\nYasama dokunulmazlığ"
   },
   {
    "id": "1.5.2709/madde-86",
    "kind": "article",
    "article_kind": "Madde",
    "number": "86",
-   "title": "",
+   "title": "7. Ödenek ve yolluklar",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "BİRİNCİ BÖLÜM: Yasama"
+    "BİRİNCİ BÖLÜM: Yasama",
+    "I. Türkiye Büyük Millet Meclisi",
+    "F. Üyelikle ilgili hükümler"
    ],
    "footnotes": [
     "38",
     "39"
    ],
-   "text": "762 f59704e2c9bd Madde 86 – (Değişik birinci cümle: 21/11/2001-4720/1 md.) Türkiye Büyük Millet M"
+   "text": "714 d279520dad8e 7. Ödenek ve yolluklar\nMadde 86 – (Değişik birinci cümle: 21/11/2001-4720/1 md.)"
   },
   {
    "id": "1.5.2709/madde-87",
    "kind": "article",
    "article_kind": "Madde",
    "number": "87",
-   "title": "",
+   "title": "A. Genel olarak",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "BİRİNCİ BÖLÜM: Yasama"
+    "BİRİNCİ BÖLÜM: Yasama",
+    "II. Türkiye Büyük Millet Meclisinin görev ve yetkileri"
    ],
    "footnotes": [],
-   "text": "561 9e9ca03e1fb9 Madde 87 – (Değişik: 21/1/2017-6771/5 md.)\nTürkiye Büyük Millet Meclisinin görev"
+   "text": "532 98cc2e5cac09 A. Genel olarak\nMadde 87 – (Değişik: 21/1/2017-6771/5 md.)\nTürkiye Büyük Millet "
   },
   {
    "id": "1.5.2709/madde-88",
    "kind": "article",
    "article_kind": "Madde",
    "number": "88",
-   "title": "",
+   "title": "B. Kanunların teklif edilmesi ve görüşülmesi",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "BİRİNCİ BÖLÜM: Yasama"
+    "BİRİNCİ BÖLÜM: Yasama",
+    "II. Türkiye Büyük Millet Meclisinin görev ve yetkileri"
    ],
    "footnotes": [
     "40",
     "41"
    ],
-   "text": "219 f45a5b4717d4 Madde 88 – Kanun teklif etmeye (…)[40] milletvekilleri yetkilidir.\nKanun (…)[41]"
+   "text": "220 9d56b507de89 B. Kanunların teklif edilmesi ve görüşülmesi\nMadde 88 – Kanun teklif etmeye (…)["
   },
   {
    "id": "1.5.2709/madde-89",
    "kind": "article",
    "article_kind": "Madde",
    "number": "89",
-   "title": "",
+   "title": "C. Kanunların Cumhurbaşkanınca yayımlanması",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "BİRİNCİ BÖLÜM: Yasama"
+    "BİRİNCİ BÖLÜM: Yasama",
+    "II. Türkiye Büyük Millet Meclisinin görev ve yetkileri"
    ],
    "footnotes": [
     "42",
     "43"
    ],
-   "text": "881 f0caf0d0c373 Madde 89 – Cumhurbaşkanı, Türkiye Büyük Millet Meclisince kabul edilen kanunları"
+   "text": "882 ccf31dafac92 C. Kanunların Cumhurbaşkanınca yayımlanması\nMadde 89 – Cumhurbaşkanı, Türkiye Bü"
   },
   {
    "id": "1.5.2709/madde-90",
    "kind": "article",
    "article_kind": "Madde",
    "number": "90",
-   "title": "",
+   "title": "D. Milletlerarası andlaşmaları uygun bulma",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "BİRİNCİ BÖLÜM: Yasama"
+    "BİRİNCİ BÖLÜM: Yasama",
+    "II. Türkiye Büyük Millet Meclisinin görev ve yetkileri"
    ],
    "footnotes": [],
-   "text": "1531 7b604cefb788 Madde 90 – Türkiye Cumhuriyeti adına yabancı devletlerle ve milletlerarası kurul"
+   "text": "1524 25bc5f859514 D. Milletlerarası andlaşmaları uygun bulma\nMadde 90 – Türkiye Cumhuriyeti adına "
   },
   {
    "id": "1.5.2709/madde-91",
    "kind": "article",
    "article_kind": "Madde",
    "number": "91",
-   "title": "",
+   "title": "E. Kanun hükmünde kararname çıkarma yetkisi verme",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "BİRİNCİ BÖLÜM: Yasama"
+    "BİRİNCİ BÖLÜM: Yasama",
+    "II. Türkiye Büyük Millet Meclisinin görev ve yetkileri"
    ],
    "footnotes": [],
-   "text": "105 40885cb2fff3 Madde 91 – (Mülga: 21/1/2017-6771/16 md.)\nF. Savaş hali ilanı ve silahlı kuvvet "
+   "text": "91 0921425622ce E. Kanun hükmünde kararname çıkarma yetkisi verme\nMadde 91 – (Mülga: 21/1/2017-6"
   },
   {
    "id": "1.5.2709/madde-92",
    "kind": "article",
    "article_kind": "Madde",
    "number": "92",
-   "title": "",
+   "title": "F. Savaş hali ilanı ve silahlı kuvvet kullanılmasına izin verme",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "BİRİNCİ BÖLÜM: Yasama"
+    "BİRİNCİ BÖLÜM: Yasama",
+    "II. Türkiye Büyük Millet Meclisinin görev ve yetkileri"
    ],
    "footnotes": [],
-   "text": "738 0e3c35a976cb Madde 92 – Milletlerarası hukukun meşru saydığı hallerde savaş hali ilanına ve T"
+   "text": "711 22bc661798db F. Savaş hali ilanı ve silahlı kuvvet kullanılmasına izin verme\nMadde 92 – Mille"
   },
   {
    "id": "1.5.2709/madde-93",
    "kind": "article",
    "article_kind": "Madde",
    "number": "93",
-   "title": "",
+   "title": "A. Toplanma ve tatil",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "BİRİNCİ BÖLÜM: Yasama"
+    "BİRİNCİ BÖLÜM: Yasama",
+    "III. Türkiye Büyük Millet Meclisinin faaliyetleri ile ilgili hükümler"
    ],
    "footnotes": [
     "44"
    ],
-   "text": "572 9106741240eb Madde 93 – (Değişik birinci fıkra: 23/7/1995-4121/11 md.) Türkiye Büyük Millet M"
+   "text": "573 e054d9608379 A. Toplanma ve tatil\nMadde 93 – (Değişik birinci fıkra: 23/7/1995-4121/11 md.) T"
   },
   {
    "id": "1.5.2709/madde-94",
    "kind": "article",
    "article_kind": "Madde",
    "number": "94",
-   "title": "",
+   "title": "B. Başkanlık Divanı",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "BİRİNCİ BÖLÜM: Yasama"
+    "BİRİNCİ BÖLÜM: Yasama",
+    "III. Türkiye Büyük Millet Meclisinin faaliyetleri ile ilgili hükümler"
    ],
    "footnotes": [
     "45"
    ],
-   "text": "1677 f367e58ef373 Madde 94 – Türkiye Büyük Millet Meclisinin Başkanlık Divanı, Meclis üyeleri aras"
+   "text": "1647 2d952793593e B. Başkanlık Divanı\nMadde 94 – Türkiye Büyük Millet Meclisinin Başkanlık Divanı,"
   },
   {
    "id": "1.5.2709/madde-95",
    "kind": "article",
    "article_kind": "Madde",
    "number": "95",
-   "title": "",
+   "title": "C. İçtüzük siyasi parti grupları ve kolluk işleri",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "BİRİNCİ BÖLÜM: Yasama"
+    "BİRİNCİ BÖLÜM: Yasama",
+    "III. Türkiye Büyük Millet Meclisinin faaliyetleri ile ilgili hükümler"
    ],
    "footnotes": [],
-   "text": "597 d8eeecc4eb97 Madde 95 – Türkiye Büyük Millet Meclisi, çalışmalarını, kendi yaptığı içtüzük hü"
+   "text": "613 b699b3c3e669 C. İçtüzük siyasi parti grupları ve kolluk işleri\nMadde 95 – Türkiye Büyük Mille"
   },
   {
    "id": "1.5.2709/madde-96",
    "kind": "article",
    "article_kind": "Madde",
    "number": "96",
-   "title": "",
+   "title": "D. Toplantı ve karar yeter sayısı",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "BİRİNCİ BÖLÜM: Yasama"
+    "BİRİNCİ BÖLÜM: Yasama",
+    "III. Türkiye Büyük Millet Meclisinin faaliyetleri ile ilgili hükümler"
    ],
    "footnotes": [],
-   "text": "477 7d4a758866c2 Madde 96 – (Değişik birinci fıkra: 31/5/2007-5678/3 md.) Türkiye Büyük Millet Me"
+   "text": "470 f9d99d585c24 D. Toplantı ve karar yeter sayısı\nMadde 96 – (Değişik birinci fıkra: 31/5/2007-5"
   },
   {
    "id": "1.5.2709/madde-97",
    "kind": "article",
    "article_kind": "Madde",
    "number": "97",
-   "title": "",
+   "title": "E. Görüşmelerin açıklığı ve yayımlanması",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "BİRİNCİ BÖLÜM: Yasama"
+    "BİRİNCİ BÖLÜM: Yasama",
+    "III. Türkiye Büyük Millet Meclisinin faaliyetleri ile ilgili hükümler"
    ],
    "footnotes": [],
-   "text": "515 1f9a8a925b5e Madde 97 – Türkiye Büyük Millet Meclisi Genel Kurulundaki görüşmeler açıktır ve "
+   "text": "488 504074c4bc63 E. Görüşmelerin açıklığı ve yayımlanması\nMadde 97 – Türkiye Büyük Millet Meclisi"
   },
   {
    "id": "1.5.2709/madde-98",
@@ -1563,45 +1582,48 @@
    "title": "(…)",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "BİRİNCİ BÖLÜM: Yasama"
+    "BİRİNCİ BÖLÜM: Yasama",
+    "IV. Türkiye Büyük Millet Meclisinin bilgi edinme ve denetim yolları"
    ],
    "footnotes": [
     "46"
    ],
-   "text": "936 23565f7b5a36 (…)[46]\nMadde 98 – (Değişik: 21/1/2017-6771/6 md.)\nTürkiye Büyük Millet Meclisi;"
+   "text": "925 18185b1b8dd7 (…)[46]\nMadde 98 – (Değişik: 21/1/2017-6771/6 md.)\nTürkiye Büyük Millet Meclisi;"
   },
   {
    "id": "1.5.2709/madde-99",
    "kind": "article",
    "article_kind": "Madde",
    "number": "99",
-   "title": "",
+   "title": "B. Gensoru",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "BİRİNCİ BÖLÜM: Yasama"
+    "BİRİNCİ BÖLÜM: Yasama",
+    "IV. Türkiye Büyük Millet Meclisinin bilgi edinme ve denetim yolları"
    ],
    "footnotes": [],
-   "text": "64 156fc25feb42 Madde 99 – (Mülga: 21/1/2017-6771/16 md.)\nC. Meclis soruşturması"
+   "text": "52 c249251fd674 B. Gensoru\nMadde 99 – (Mülga: 21/1/2017-6771/16 md.)"
   },
   {
    "id": "1.5.2709/madde-100",
    "kind": "article",
    "article_kind": "Madde",
    "number": "100",
-   "title": "",
+   "title": "C. Meclis soruşturması",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "BİRİNCİ BÖLÜM: Yasama"
+    "BİRİNCİ BÖLÜM: Yasama",
+    "IV. Türkiye Büyük Millet Meclisinin bilgi edinme ve denetim yolları"
    ],
    "footnotes": [],
-   "text": "42 6a11dc639739 Madde 100 – (Mülga: 21/1/2017-6771/16 md.)"
+   "text": "65 cd19fa15774b C. Meclis soruşturması\nMadde 100 – (Mülga: 21/1/2017-6771/16 md.)"
   },
   {
-   "id": "1.5.2709/text~6",
-   "kind": "text",
-   "article_kind": "",
-   "number": "",
-   "title": "",
+   "id": "1.5.2709/madde-101",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "101",
+   "title": "A. Adaylık ve seçimi",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme"
@@ -1609,53 +1631,53 @@
    "footnotes": [
     "47"
    ],
-   "text": "42 77cb4d29c336 1. Cumhurbaşkanı\nA. Adaylık ve seçimi [47]"
-  },
-  {
-   "id": "1.5.2709/madde-101",
-   "kind": "article",
-   "article_kind": "Madde",
-   "number": "101",
-   "title": "",
-   "path": [
-    "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "İKİNCİ BÖLÜM: Yürütme"
-   ],
-   "footnotes": [],
-   "text": "1592 2addc4fecc72 Madde 101 – (Değişik: 21/1/2017-6771/7 md.)\nCumhurbaşkanı, kırk yaşını doldurmuş"
+   "text": "1608 3789541239fd A. Adaylık ve seçimi [47]\nMadde 101 – (Değişik: 21/1/2017-6771/7 md.)\nCumhurbaşk"
   },
   {
    "id": "1.5.2709/madde-102",
    "kind": "article",
    "article_kind": "Madde",
    "number": "102",
-   "title": "",
+   "title": "B. Seçimi",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme"
    ],
    "footnotes": [],
-   "text": "55 21650aade60a Madde 102 – (Mülga: 21/1/2017-6771/16 md.)\nC. Andiçmesi"
+   "text": "52 1519f391d1fc B. Seçimi\nMadde 102 – (Mülga: 21/1/2017-6771/16 md.)"
   },
   {
    "id": "1.5.2709/madde-103",
    "kind": "article",
    "article_kind": "Madde",
    "number": "103",
-   "title": "",
+   "title": "C. Andiçmesi",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme"
    ],
    "footnotes": [],
-   "text": "797 3906443418b9 Madde 103 – Cumhurbaşkanı, görevine başlarken Türkiye Büyük Millet Meclisi önünd"
+   "text": "788 6ec8d1b697d0 C. Andiçmesi\nMadde 103 – Cumhurbaşkanı, görevine başlarken Türkiye Büyük Millet "
   },
   {
    "id": "1.5.2709/madde-104",
    "kind": "article",
    "article_kind": "Madde",
    "number": "104",
-   "title": "",
+   "title": "D. Görev ve yetkileri",
+   "path": [
+    "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
+    "İKİNCİ BÖLÜM: Yürütme"
+   ],
+   "footnotes": [],
+   "text": "2687 aea10890ad19 D. Görev ve yetkileri\nMadde 104 – (Değişik: 21/1/2017-6771/8 md.)\nCumhurbaşkanı "
+  },
+  {
+   "id": "1.5.2709/madde-105",
+   "kind": "article",
+   "article_kind": "Madde",
+   "number": "105",
+   "title": "E. Cumhurbaşkanının cezai sorumluluğu",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme"
@@ -1663,14 +1685,14 @@
    "footnotes": [
     "48"
    ],
-   "text": "2708 6185e8ecf99d Madde 104 – (Değişik: 21/1/2017-6771/8 md.)\nCumhurbaşkanı Devletin başıdır. Yürü"
+   "text": "1586 f1a60c4930c4 E. Cumhurbaşkanının cezai sorumluluğu [48]\nMadde 105 – (Değişik: 21/1/2017-6771/"
   },
   {
-   "id": "1.5.2709/madde-105",
+   "id": "1.5.2709/madde-106",
    "kind": "article",
    "article_kind": "Madde",
-   "number": "105",
-   "title": "",
+   "number": "106",
+   "title": "F. Cumhurbaşkanı yardımcıları, Cumhurbaşkanına vekâlet ve bakanlar",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme"
@@ -1678,40 +1700,27 @@
    "footnotes": [
     "49"
    ],
-   "text": "1615 1849f0da1cb1 Madde 105 – (Değişik: 21/1/2017-6771/9 md.)\nCumhurbaşkanı hakkında, bir suç işle"
-  },
-  {
-   "id": "1.5.2709/madde-106",
-   "kind": "article",
-   "article_kind": "Madde",
-   "number": "106",
-   "title": "",
-   "path": [
-    "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "İKİNCİ BÖLÜM: Yürütme"
-   ],
-   "footnotes": [],
-   "text": "3358 6d3cdc3361ae Madde 106 – (Değişik: 21/1/2017-6771/10 md.)\nCumhurbaşkanı, seçildikten sonra bi"
+   "text": "3394 65a19b85fc34 F. Cumhurbaşkanı yardımcıları, Cumhurbaşkanına vekâlet ve bakanlar [49]\nMadde 10"
   },
   {
    "id": "1.5.2709/madde-107",
    "kind": "article",
    "article_kind": "Madde",
    "number": "107",
-   "title": "",
+   "title": "G. Cumhurbaşkanı Genel Sekreterliği",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme"
    ],
    "footnotes": [],
-   "text": "69 bd8d0685ba2c Madde 107 – (Mülga: 21/1/2017-6771/16 md.)\nH. Devlet Denetleme Kurulu"
+   "text": "78 f2603835ae5d G. Cumhurbaşkanı Genel Sekreterliği\nMadde 107 – (Mülga: 21/1/2017-6771/16 md.)"
   },
   {
    "id": "1.5.2709/madde-108",
    "kind": "article",
    "article_kind": "Madde",
    "number": "108",
-   "title": "",
+   "title": "H. Devlet Denetleme Kurulu",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme"
@@ -1722,139 +1731,149 @@
     "52",
     "53"
    ],
-   "text": "887 1a2dba5ed3f8 Madde 108 – İdarenin hukuka uygunluğunun, düzenli ve verimli şekilde yürütülmesi"
+   "text": "883 e1e51aef8e6b H. Devlet Denetleme Kurulu\nMadde 108 – İdarenin hukuka uygunluğunun, düzenli ve "
   },
   {
    "id": "1.5.2709/madde-109",
    "kind": "article",
    "article_kind": "Madde",
    "number": "109",
-   "title": "",
+   "title": "A. Kuruluş",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "İKİNCİ BÖLÜM: Yürütme"
+    "İKİNCİ BÖLÜM: Yürütme",
+    "II. Bakanlar Kurulu"
    ],
    "footnotes": [],
-   "text": "72 eedcc187c158 Madde 109 – (Mülga: 21/1/2017-6771/16 md.)\nB. Göreve başlama ve güvenoyu"
+   "text": "53 9ab7fca42ed0 A. Kuruluş\nMadde 109 – (Mülga: 21/1/2017-6771/16 md.)"
   },
   {
    "id": "1.5.2709/madde-110",
    "kind": "article",
    "article_kind": "Madde",
    "number": "110",
-   "title": "",
+   "title": "B. Göreve başlama ve güvenoyu",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "İKİNCİ BÖLÜM: Yürütme"
+    "İKİNCİ BÖLÜM: Yürütme",
+    "II. Bakanlar Kurulu"
    ],
    "footnotes": [],
-   "text": "70 99aaef8f69fd Madde 110 – (Mülga: 21/1/2017-6771/16 md.)\nC. Görev sırasında güvenoyu"
+   "text": "72 4b5ee2cb3bff B. Göreve başlama ve güvenoyu\nMadde 110 – (Mülga: 21/1/2017-6771/16 md.)"
   },
   {
    "id": "1.5.2709/madde-111",
    "kind": "article",
    "article_kind": "Madde",
    "number": "111",
-   "title": "",
+   "title": "C. Görev sırasında güvenoyu",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "İKİNCİ BÖLÜM: Yürütme"
+    "İKİNCİ BÖLÜM: Yürütme",
+    "II. Bakanlar Kurulu"
    ],
    "footnotes": [],
-   "text": "72 7d742dac5a31 Madde 111 – (Mülga: 21/1/2017-6771/16 md.)\nD. Görev ve siyasi sorumluluk"
+   "text": "70 0b1271dbbe84 C. Görev sırasında güvenoyu\nMadde 111 – (Mülga: 21/1/2017-6771/16 md.)"
   },
   {
    "id": "1.5.2709/madde-112",
    "kind": "article",
    "article_kind": "Madde",
    "number": "112",
-   "title": "",
+   "title": "D. Görev ve siyasi sorumluluk",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "İKİNCİ BÖLÜM: Yürütme"
+    "İKİNCİ BÖLÜM: Yürütme",
+    "II. Bakanlar Kurulu"
    ],
    "footnotes": [],
-   "text": "81 bfc255ca2ce1 Madde 112 – (Mülga: 21/1/2017-6771/16 md.)\nE. Bakanlıkların kurulması ve bakanla"
+   "text": "72 b1519e4773b8 D. Görev ve siyasi sorumluluk\nMadde 112 – (Mülga: 21/1/2017-6771/16 md.)"
   },
   {
    "id": "1.5.2709/madde-113",
    "kind": "article",
    "article_kind": "Madde",
    "number": "113",
-   "title": "",
+   "title": "E. Bakanlıkların kurulması ve bakanlar",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "İKİNCİ BÖLÜM: Yürütme"
+    "İKİNCİ BÖLÜM: Yürütme",
+    "II. Bakanlar Kurulu"
    ],
    "footnotes": [],
-   "text": "79 511389f4740c Madde 113 – (Mülga: 21/1/2017-6771/16 md.)\nF. Seçimlerde geçici Bakanlar Kurulu"
+   "text": "81 4f0edb0fff50 E. Bakanlıkların kurulması ve bakanlar\nMadde 113 – (Mülga: 21/1/2017-6771/16 md."
   },
   {
    "id": "1.5.2709/madde-114",
    "kind": "article",
    "article_kind": "Madde",
    "number": "114",
-   "title": "",
+   "title": "F. Seçimlerde geçici Bakanlar Kurulu",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "İKİNCİ BÖLÜM: Yürütme"
+    "İKİNCİ BÖLÜM: Yürütme",
+    "II. Bakanlar Kurulu"
    ],
    "footnotes": [],
-   "text": "54 4960ececbf7e Madde 114 – (Mülga: 21/1/2017-6771/16 md.)\nG. Tüzükler"
+   "text": "79 c714cd1b53c1 F. Seçimlerde geçici Bakanlar Kurulu\nMadde 114 – (Mülga: 21/1/2017-6771/16 md.)"
   },
   {
    "id": "1.5.2709/madde-115",
    "kind": "article",
    "article_kind": "Madde",
    "number": "115",
-   "title": "",
+   "title": "G. Tüzükler",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "İKİNCİ BÖLÜM: Yürütme"
+    "İKİNCİ BÖLÜM: Yürütme",
+    "II. Bakanlar Kurulu"
    ],
-   "footnotes": [
-    "54"
-   ],
-   "text": "121 e0c15063b23b Madde 115 – (Mülga: 21/1/2017-6771/16 md.)\nH. Türkiye Büyük Millet Meclisi ve Cu"
+   "footnotes": [],
+   "text": "54 9ef8527b5fde G. Tüzükler\nMadde 115 – (Mülga: 21/1/2017-6771/16 md.)"
   },
   {
    "id": "1.5.2709/madde-116",
    "kind": "article",
    "article_kind": "Madde",
    "number": "116",
-   "title": "",
+   "title": "H. Türkiye Büyük Millet Meclisi ve Cumhurbaşkanı seçimlerinin yenilenmesi",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "İKİNCİ BÖLÜM: Yürütme"
+    "İKİNCİ BÖLÜM: Yürütme",
+    "II. Bakanlar Kurulu"
    ],
-   "footnotes": [],
-   "text": "856 445d985ac4b2 Madde 116 – (Değişik: 21/1/2017-6771/11 md.)\nTürkiye Büyük Millet Meclisi, üye t"
+   "footnotes": [
+    "54"
+   ],
+   "text": "892 f2e471cf61fb H. Türkiye Büyük Millet Meclisi ve Cumhurbaşkanı seçimlerinin yenilenmesi [54]\nM"
   },
   {
    "id": "1.5.2709/madde-117",
    "kind": "article",
    "article_kind": "Madde",
    "number": "117",
-   "title": "",
+   "title": "1. Başkomutanlık ve Genelkurmay Başkanlığı",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "İKİNCİ BÖLÜM: Yürütme"
+    "İKİNCİ BÖLÜM: Yürütme",
+    "II. Bakanlar Kurulu"
    ],
    "footnotes": [
     "55",
     "56"
    ],
-   "text": "564 542cfde4ad76 Madde 117 – Başkomutanlık, Türkiye Büyük Millet Meclisinin manevi varlığından ay"
+   "text": "582 f05523b6e23c 1. Başkomutanlık ve Genelkurmay Başkanlığı\nMadde 117 – Başkomutanlık, Türkiye Bü"
   },
   {
    "id": "1.5.2709/madde-118",
    "kind": "article",
    "article_kind": "Madde",
    "number": "118",
-   "title": "",
+   "title": "2. Milli Güvenlik Kurulu",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "İKİNCİ BÖLÜM: Yürütme"
+    "İKİNCİ BÖLÜM: Yürütme",
+    "II. Bakanlar Kurulu"
    ],
    "footnotes": [
     "57",
@@ -1866,7 +1885,7 @@
     "63",
     "64"
    ],
-   "text": "1284 fde3b952874a Madde 118 – (Değişik birinci fıkra: 3/10/2001-4709/32 md.) Millî Güvenlik Kurulu"
+   "text": "1309 a73230e985cc 2. Milli Güvenlik Kurulu\nMadde 118 – (Değişik birinci fıkra: 3/10/2001-4709/32 m"
   },
   {
    "id": "1.5.2709/madde-119",
@@ -1876,431 +1895,460 @@
    "title": "(…)",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "İKİNCİ BÖLÜM: Yürütme"
+    "İKİNCİ BÖLÜM: Yürütme",
+    "II. Bakanlar Kurulu"
    ],
    "footnotes": [
     "65"
    ],
-   "text": "2234 d6a01826e249 (…) [65]\nMadde 119 – (Değişik: 21/1/2017-6771/12 md.)\nCumhurbaşkanı; savaş, sava"
+   "text": "2122 d2eafc06f889 (…) [65]\nMadde 119 – (Değişik: 21/1/2017-6771/12 md.)\nCumhurbaşkanı; savaş, sava"
   },
   {
    "id": "1.5.2709/madde-120",
    "kind": "article",
    "article_kind": "Madde",
    "number": "120",
-   "title": "",
+   "title": "2. Şiddet olaylarının yaygınlaşması ve kamu düzeninin ciddi şekilde bozulması sebepleriyle olağanüstü hal ilanı",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "İKİNCİ BÖLÜM: Yürütme"
+    "İKİNCİ BÖLÜM: Yürütme",
+    "II. Bakanlar Kurulu"
    ],
    "footnotes": [],
-   "text": "82 bb398288af40 Madde 120 – (Mülga: 21/1/2017-6771/16 md.)\n3. Olağanüstü hallerle ilgili düzenle"
+   "text": "154 ffa8e96e1fe5 2. Şiddet olaylarının yaygınlaşması ve kamu düzeninin ciddi şekilde bozulması se"
   },
   {
    "id": "1.5.2709/madde-121",
    "kind": "article",
    "article_kind": "Madde",
    "number": "121",
-   "title": "",
+   "title": "3. Olağanüstü hallerle ilgili düzenleme",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "İKİNCİ BÖLÜM: Yürütme"
+    "İKİNCİ BÖLÜM: Yürütme",
+    "II. Bakanlar Kurulu"
    ],
    "footnotes": [],
-   "text": "84 491447e56dbe Madde 121 – (Mülga: 21/1/2017-6771/16 md.)\nB. Sıkıyönetim, seferberlik ve savaş "
+   "text": "82 a21714f4fdeb 3. Olağanüstü hallerle ilgili düzenleme\nMadde 121 – (Mülga: 21/1/2017-6771/16 md"
   },
   {
    "id": "1.5.2709/madde-122",
    "kind": "article",
    "article_kind": "Madde",
    "number": "122",
-   "title": "",
+   "title": "B. Sıkıyönetim, seferberlik ve savaş hali",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "İKİNCİ BÖLÜM: Yürütme"
+    "İKİNCİ BÖLÜM: Yürütme",
+    "II. Bakanlar Kurulu"
    ],
    "footnotes": [],
-   "text": "117 b4222140b4fb Madde 122 – (Mülga: 21/1/2017-6771/16 md.)\nIV. İdare\nA. İdarenin esasları\n1. İda"
+   "text": "84 cec6bbc7b80f B. Sıkıyönetim, seferberlik ve savaş hali\nMadde 122 – (Mülga: 21/1/2017-6771/16 "
   },
   {
    "id": "1.5.2709/madde-123",
    "kind": "article",
    "article_kind": "Madde",
    "number": "123",
-   "title": "",
+   "title": "1. İdarenin bütünlüğü ve kamu tüzelkişiliği",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "İKİNCİ BÖLÜM: Yürütme"
+    "İKİNCİ BÖLÜM: Yürütme",
+    "IV. İdare",
+    "A. İdarenin esasları"
    ],
    "footnotes": [
     "66"
    ],
-   "text": "263 235accca9f19 Madde 123 – İdare, kuruluş ve görevleriyle bir bütündür ve kanunla düzenlenir.\nİ"
+   "text": "290 6ef7bafef5d9 1. İdarenin bütünlüğü ve kamu tüzelkişiliği\nMadde 123 – İdare, kuruluş ve görevl"
   },
   {
    "id": "1.5.2709/madde-124",
    "kind": "article",
    "article_kind": "Madde",
    "number": "124",
-   "title": "",
+   "title": "2. Yönetmelikler",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "İKİNCİ BÖLÜM: Yürütme"
+    "İKİNCİ BÖLÜM: Yürütme",
+    "IV. İdare",
+    "A. İdarenin esasları"
    ],
    "footnotes": [
     "67"
    ],
-   "text": "330 f03cf1f2b4b9 Madde 124 – Cumhurbaşkanı, bakanlıklar ve kamu tüzelkişileri, kendi görev alanla"
+   "text": "333 aeef3033366c 2. Yönetmelikler\nMadde 124 – Cumhurbaşkanı, bakanlıklar ve kamu tüzelkişileri, k"
   },
   {
    "id": "1.5.2709/madde-125",
    "kind": "article",
    "article_kind": "Madde",
    "number": "125",
-   "title": "",
+   "title": "B. Yargı yolu",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "İKİNCİ BÖLÜM: Yürütme"
+    "İKİNCİ BÖLÜM: Yürütme",
+    "IV. İdare"
    ],
    "footnotes": [
     "68",
     "69"
    ],
-   "text": "1560 8ff039971da0 Madde 125 – İdarenin her türlü eylem ve işlemlerine karşı yargı yolu açıktır. (E"
+   "text": "1536 6b25d2358db1 B. Yargı yolu\nMadde 125 – İdarenin her türlü eylem ve işlemlerine karşı yargı yo"
   },
   {
    "id": "1.5.2709/madde-126",
    "kind": "article",
    "article_kind": "Madde",
    "number": "126",
-   "title": "",
+   "title": "1. Merkezi idare",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "İKİNCİ BÖLÜM: Yürütme"
+    "İKİNCİ BÖLÜM: Yürütme",
+    "IV. İdare",
+    "C. İdarenin kuruluşu"
    ],
    "footnotes": [],
-   "text": "434 dfb27d28554f Madde 126 – Türkiye, merkezi idare kuruluşu bakımından, coğrafya durumuna, ekono"
+   "text": "431 1b507c70ebc9 1. Merkezi idare\nMadde 126 – Türkiye, merkezi idare kuruluşu bakımından, coğrafy"
   },
   {
    "id": "1.5.2709/madde-127",
    "kind": "article",
    "article_kind": "Madde",
    "number": "127",
-   "title": "",
+   "title": "2. Mahalli idareler",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "İKİNCİ BÖLÜM: Yürütme"
+    "İKİNCİ BÖLÜM: Yürütme",
+    "IV. İdare",
+    "C. İdarenin kuruluşu"
    ],
    "footnotes": [
     "70"
    ],
-   "text": "1689 b25cb72fe5aa Madde 127 – Mahalli idareler; il, belediye veya köy halkının mahalli müşterek ih"
+   "text": "1645 3ed8d13cd1c1 2. Mahalli idareler\nMadde 127 – Mahalli idareler; il, belediye veya köy halkının"
   },
   {
    "id": "1.5.2709/madde-128",
    "kind": "article",
    "article_kind": "Madde",
    "number": "128",
-   "title": "",
+   "title": "1. Genel ilkeler",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "İKİNCİ BÖLÜM: Yürütme"
+    "İKİNCİ BÖLÜM: Yürütme",
+    "IV. İdare",
+    "D. Kamu hizmeti görevlileriyle ilgili hükümler"
    ],
    "footnotes": [],
-   "text": "678 4fc089661140 Madde 128 – Devletin, kamu iktisadi teşebbüsleri ve diğer kamu tüzelkişilerinin "
+   "text": "632 a5ac42382743 1. Genel ilkeler\nMadde 128 – Devletin, kamu iktisadi teşebbüsleri ve diğer kamu "
   },
   {
    "id": "1.5.2709/madde-129",
    "kind": "article",
    "article_kind": "Madde",
    "number": "129",
-   "title": "",
+   "title": "2. Görev ve sorumlulukları, disiplin kovuşturulmasında güvence",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "İKİNCİ BÖLÜM: Yürütme"
+    "İKİNCİ BÖLÜM: Yürütme",
+    "IV. İdare",
+    "D. Kamu hizmeti görevlileriyle ilgili hükümler"
    ],
    "footnotes": [],
-   "text": "988 f85c7afe9651 Madde 129 – Memurlar ve diğer kamu görevlileri Anayasa ve kanunlara sadık kalara"
+   "text": "978 3a2e550736f5 2. Görev ve sorumlulukları, disiplin kovuşturulmasında güvence\nMadde 129 – Memur"
   },
   {
    "id": "1.5.2709/madde-130",
    "kind": "article",
    "article_kind": "Madde",
    "number": "130",
-   "title": "",
+   "title": "1. Yükseköğretim kurumları",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "İKİNCİ BÖLÜM: Yürütme"
+    "İKİNCİ BÖLÜM: Yürütme",
+    "IV. İdare",
+    "E. Yükseköğretim kurumları ve üst kuruluşları"
    ],
    "footnotes": [
     "71"
    ],
-   "text": "2851 4b2f9b13534d Madde 130 – Çağdaş eğitim-öğretim esaslarına dayanan bir düzen içinde milletin v"
+   "text": "2845 d22257316a78 1. Yükseköğretim kurumları\nMadde 130 – Çağdaş eğitim-öğretim esaslarına dayanan "
   },
   {
    "id": "1.5.2709/madde-131",
    "kind": "article",
    "article_kind": "Madde",
    "number": "131",
-   "title": "",
+   "title": "2. Yükseköğretim üst kuruluşları",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "İKİNCİ BÖLÜM: Yürütme"
+    "İKİNCİ BÖLÜM: Yürütme",
+    "IV. İdare",
+    "E. Yükseköğretim kurumları ve üst kuruluşları"
    ],
    "footnotes": [
     "72"
    ],
-   "text": "990 401e97984fe2 Madde 131 – Yükseköğretim kurumlarının öğretimini planlamak, düzenlemek, yönetme"
+   "text": "964 085e15ff287c 2. Yükseköğretim üst kuruluşları\nMadde 131 – Yükseköğretim kurumlarının öğretimi"
   },
   {
    "id": "1.5.2709/madde-132",
    "kind": "article",
    "article_kind": "Madde",
    "number": "132",
-   "title": "",
+   "title": "3. Yükseköğretim kurumlarından özel hükümlere tabi olanlar",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "İKİNCİ BÖLÜM: Yürütme"
+    "İKİNCİ BÖLÜM: Yürütme",
+    "IV. İdare",
+    "E. Yükseköğretim kurumları ve üst kuruluşları"
    ],
-   "footnotes": [
-    "73"
-   ],
-   "text": "235 dd2a8fddd0b8 Madde 132 - Türk Silahlı Kuvvetleri ve emniyet teşkilatına bağlı yükseköğretim k"
+   "footnotes": [],
+   "text": "186 d92b55cb346a 3. Yükseköğretim kurumlarından özel hükümlere tabi olanlar\nMadde 132 - Türk Sila"
   },
   {
    "id": "1.5.2709/madde-133",
    "kind": "article",
    "article_kind": "Madde",
    "number": "133",
-   "title": "",
+   "title": "F. Radyo ve Televizyon Üst Kurulu, radyo ve televizyon kuruluşları ve kamuyla ilişkili haber ajansları",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "İKİNCİ BÖLÜM: Yürütme"
+    "İKİNCİ BÖLÜM: Yürütme",
+    "IV. İdare"
    ],
-   "footnotes": [],
-   "text": "930 929a57aaf7ea Madde 133 - (Değişik: 8/7/1993-3913/1 md.)\nRadyo ve televizyon istasyonları kurm"
+   "footnotes": [
+    "73"
+   ],
+   "text": "992 2d6bd4f5f578 F. Radyo ve Televizyon Üst Kurulu, radyo ve televizyon kuruluşları ve kamuyla il"
   },
   {
    "id": "1.5.2709/madde-134",
    "kind": "article",
    "article_kind": "Madde",
    "number": "134",
-   "title": "",
+   "title": "G. Atatürk Kültür, Dil ve Tarih Yüksek Kurumu",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "İKİNCİ BÖLÜM: Yürütme"
+    "İKİNCİ BÖLÜM: Yürütme",
+    "IV. İdare"
    ],
    "footnotes": [
     "74"
    ],
-   "text": "848 10db986fa3ad Madde 134 – Atatürkçü düşünceyi, Atatürk ilke ve inkılaplarını, Türk kültürünü, "
+   "text": "846 6b91fa98305c G. Atatürk Kültür, Dil ve Tarih Yüksek Kurumu\nMadde 134 – Atatürkçü düşünceyi, A"
   },
   {
    "id": "1.5.2709/madde-135",
    "kind": "article",
    "article_kind": "Madde",
    "number": "135",
-   "title": "",
+   "title": "H. Kamu kurumu niteliğindeki meslek kuruluşları",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "İKİNCİ BÖLÜM: Yürütme"
+    "İKİNCİ BÖLÜM: Yürütme",
+    "IV. İdare"
    ],
    "footnotes": [],
-   "text": "1873 623fb7b55ece Madde 135 – Kamu kurumu niteliğindeki meslek kuruluşları ve üst kuruluşları; bel"
+   "text": "1892 f8f6e28a1dbc H. Kamu kurumu niteliğindeki meslek kuruluşları\nMadde 135 – Kamu kurumu niteliği"
   },
   {
    "id": "1.5.2709/madde-136",
    "kind": "article",
    "article_kind": "Madde",
    "number": "136",
-   "title": "",
+   "title": "İ. Diyanet İşleri Başkanlığı",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "İKİNCİ BÖLÜM: Yürütme"
+    "İKİNCİ BÖLÜM: Yürütme",
+    "IV. İdare"
    ],
    "footnotes": [],
-   "text": "269 2c0ead9f127c Madde 136 – Genel idare içinde yer alan Diyanet İşleri Başkanlığı, laiklik ilkes"
+   "text": "281 b237ba1cd81b İ. Diyanet İşleri Başkanlığı\nMadde 136 – Genel idare içinde yer alan Diyanet İşl"
   },
   {
    "id": "1.5.2709/madde-137",
    "kind": "article",
    "article_kind": "Madde",
    "number": "137",
-   "title": "",
+   "title": "J. Kanunsuz emir",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "İKİNCİ BÖLÜM: Yürütme"
+    "İKİNCİ BÖLÜM: Yürütme",
+    "IV. İdare"
    ],
    "footnotes": [
     "75"
    ],
-   "text": "633 b8e119fb797a Madde 137 – Kamu hizmetlerinde herhangi bir sıfat ve suretle çalışmakta olan kim"
-  },
-  {
-   "id": "1.5.2709/text~7",
-   "kind": "text",
-   "article_kind": "",
-   "number": "",
-   "title": "",
-   "path": [
-    "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "ÜÇÜNCÜ BÖLÜM: Yargı"
-   ],
-   "footnotes": [],
-   "text": "46 fe59606725e5 I. Genel hükümler\nA. Mahkemelerin bağımsızlığı"
+   "text": "650 230a0568d081 J. Kanunsuz emir\nMadde 137 – Kamu hizmetlerinde herhangi bir sıfat ve suretle ça"
   },
   {
    "id": "1.5.2709/madde-138",
    "kind": "article",
    "article_kind": "Madde",
    "number": "138",
-   "title": "",
+   "title": "A. Mahkemelerin bağımsızlığı",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "ÜÇÜNCÜ BÖLÜM: Yargı"
+    "ÜÇÜNCÜ BÖLÜM: Yargı",
+    "I. Genel hükümler"
    ],
    "footnotes": [],
-   "text": "698 f419dbfbc4d0 Madde 138 – Hakimler, görevlerinde bağımsızdırlar; Anayasaya, kanuna ve hukuka u"
+   "text": "694 ca085c80dd9b A. Mahkemelerin bağımsızlığı\nMadde 138 – Hakimler, görevlerinde bağımsızdırlar; "
   },
   {
    "id": "1.5.2709/madde-139",
    "kind": "article",
    "article_kind": "Madde",
    "number": "139",
-   "title": "",
+   "title": "B. Hakimlik ve savcılık teminatı",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "ÜÇÜNCÜ BÖLÜM: Yargı"
+    "ÜÇÜNCÜ BÖLÜM: Yargı",
+    "I. Genel hükümler"
    ],
    "footnotes": [],
-   "text": "521 53a982f6564d Madde 139 – Hakimler ve savcılar azlolunamaz, kendileri istemedikçe Anayasada gö"
+   "text": "522 39032f4126ca B. Hakimlik ve savcılık teminatı\nMadde 139 – Hakimler ve savcılar azlolunamaz, k"
   },
   {
    "id": "1.5.2709/madde-140",
    "kind": "article",
    "article_kind": "Madde",
    "number": "140",
-   "title": "",
+   "title": "C. Hakimlik ve savcılık mesleği",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "ÜÇÜNCÜ BÖLÜM: Yargı"
+    "ÜÇÜNCÜ BÖLÜM: Yargı",
+    "I. Genel hükümler"
    ],
    "footnotes": [],
-   "text": "1487 ca1794c74b0f Madde 140 – Hakimler ve savcılar adli ve idari yargı hakim ve savcıları olarak g"
+   "text": "1467 dfb90b5a6e6d C. Hakimlik ve savcılık mesleği\nMadde 140 – Hakimler ve savcılar adli ve idari y"
   },
   {
    "id": "1.5.2709/madde-141",
    "kind": "article",
    "article_kind": "Madde",
    "number": "141",
-   "title": "",
+   "title": "D. Duruşmaların açık ve kararların gerekçeli olması",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "ÜÇÜNCÜ BÖLÜM: Yargı"
+    "ÜÇÜNCÜ BÖLÜM: Yargı",
+    "I. Genel hükümler"
    ],
    "footnotes": [],
-   "text": "452 e7485267c8ae Madde 141 – Mahkemelerde duruşmalar herkese açıktır. Duruşmaların bir kısmının v"
+   "text": "479 0202f95cd53b D. Duruşmaların açık ve kararların gerekçeli olması\nMadde 141 – Mahkemelerde dur"
   },
   {
    "id": "1.5.2709/madde-142",
    "kind": "article",
    "article_kind": "Madde",
    "number": "142",
-   "title": "",
+   "title": "E. Mahkemelerin kuruluşu",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "ÜÇÜNCÜ BÖLÜM: Yargı"
+    "ÜÇÜNCÜ BÖLÜM: Yargı",
+    "I. Genel hükümler"
    ],
    "footnotes": [],
-   "text": "373 d28e8a33c47b Madde 142 – Mahkemelerin kuruluşu, görev ve yetkileri, işleyişi ve yargılama usu"
+   "text": "367 555a7a569c6e E. Mahkemelerin kuruluşu\nMadde 142 – Mahkemelerin kuruluşu, görev ve yetkileri, "
   },
   {
    "id": "1.5.2709/madde-143",
    "kind": "article",
    "article_kind": "Madde",
    "number": "143",
-   "title": "",
+   "title": "F. Devlet Güvenlik Mahkemeleri",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "ÜÇÜNCÜ BÖLÜM: Yargı"
+    "ÜÇÜNCÜ BÖLÜM: Yargı",
+    "I. Genel hükümler"
    ],
-   "footnotes": [
-    "76"
-   ],
-   "text": "78 1edbace9108a Madde 143 – (Mülga: 7/5/2004-5170/9 md.)\nG. Adalet hizmetlerinin denetimi [76]"
+   "footnotes": [],
+   "text": "71 6ef4ef2f4d0f F. Devlet Güvenlik Mahkemeleri\nMadde 143 – (Mülga: 7/5/2004-5170/9 md.)"
   },
   {
    "id": "1.5.2709/madde-144",
    "kind": "article",
    "article_kind": "Madde",
    "number": "144",
-   "title": "",
+   "title": "G. Adalet hizmetlerinin denetimi",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "ÜÇÜNCÜ BÖLÜM: Yargı"
+    "ÜÇÜNCÜ BÖLÜM: Yargı",
+    "I. Genel hükümler"
    ],
-   "footnotes": [],
-   "text": "351 4c5604308eeb Madde 144 – (Değişik: 7/5/2010-5982/14 md.)\nAdalet hizmetleri ile savcıların ida"
+   "footnotes": [
+    "76"
+   ],
+   "text": "373 b6a42d0cd0f0 G. Adalet hizmetlerinin denetimi [76]\nMadde 144 – (Değişik: 7/5/2010-5982/14 md."
   },
   {
    "id": "1.5.2709/madde-145",
    "kind": "article",
    "article_kind": "Madde",
    "number": "145",
-   "title": "",
+   "title": "H. Askeri yargı",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "ÜÇÜNCÜ BÖLÜM: Yargı"
+    "ÜÇÜNCÜ BÖLÜM: Yargı",
+    "I. Genel hükümler"
    ],
    "footnotes": [],
-   "text": "97 db9a4db84e5f Madde 145 – (Mülga: 21/1/2017-6771/16 md.)\nII. Yüksek mahkemeler\nA. Anayasa Mahk"
+   "text": "58 1de45747b241 H. Askeri yargı\nMadde 145 – (Mülga: 21/1/2017-6771/16 md.)"
   },
   {
    "id": "1.5.2709/madde-146",
    "kind": "article",
    "article_kind": "Madde",
    "number": "146",
-   "title": "",
+   "title": "1. Kuruluşu",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "ÜÇÜNCÜ BÖLÜM: Yargı"
+    "ÜÇÜNCÜ BÖLÜM: Yargı",
+    "II. Yüksek mahkemeler",
+    "A. Anayasa Mahkemesi"
    ],
    "footnotes": [
     "77",
     "78",
     "79",
     "80",
-    "81",
-    "82"
+    "81"
    ],
-   "text": "2387 38c6541ac790 Madde 146 – (Değişik: 7/5/2010-5982/16 md.)\nAnayasa Mahkemesi onbeş üyeden kurul"
+   "text": "2345 dfe043c64fc6 1. Kuruluşu\nMadde 146 – (Değişik: 7/5/2010-5982/16 md.)\nAnayasa Mahkemesi onbeş "
   },
   {
    "id": "1.5.2709/madde-147",
    "kind": "article",
    "article_kind": "Madde",
    "number": "147",
-   "title": "",
+   "title": "2. Üyelerin görev süresi ve üyeliğin sona ermesi",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "ÜÇÜNCÜ BÖLÜM: Yargı"
+    "ÜÇÜNCÜ BÖLÜM: Yargı",
+    "II. Yüksek mahkemeler",
+    "A. Anayasa Mahkemesi"
    ],
    "footnotes": [
-    "83"
+    "82"
    ],
-   "text": "693 02a3c93e7564 Madde 147 – (Değişik birinci fıkra: 7/5/2010-5982/17 md.) Anayasa Mahkemesi üyel"
+   "text": "720 eb60932ee7b9 2. Üyelerin görev süresi ve üyeliğin sona ermesi [82]\nMadde 147 – (Değişik birin"
   },
   {
    "id": "1.5.2709/madde-148",
    "kind": "article",
    "article_kind": "Madde",
    "number": "148",
-   "title": "",
+   "title": "3. Görev ve yetkileri",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "ÜÇÜNCÜ BÖLÜM: Yargı"
+    "ÜÇÜNCÜ BÖLÜM: Yargı",
+    "II. Yüksek mahkemeler",
+    "A. Anayasa Mahkemesi"
    ],
    "footnotes": [
+    "83",
     "84",
     "85",
     "86",
@@ -2308,183 +2356,198 @@
     "88",
     "89"
    ],
-   "text": "2465 6af40f8e966f Madde 148 – Anayasa Mahkemesi, kanunların, Cumhurbaşkanlığı kararnamelerinin ve "
+   "text": "2462 dc7d0a68e4aa 3. Görev ve yetkileri [83]\nMadde 148 – Anayasa Mahkemesi, kanunların, Cumhurbaşk"
   },
   {
    "id": "1.5.2709/madde-149",
    "kind": "article",
    "article_kind": "Madde",
    "number": "149",
-   "title": "",
+   "title": "4. Çalışma ve yargılama usulü",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "ÜÇÜNCÜ BÖLÜM: Yargı"
+    "ÜÇÜNCÜ BÖLÜM: Yargı",
+    "II. Yüksek mahkemeler",
+    "A. Anayasa Mahkemesi"
    ],
    "footnotes": [
     "90"
    ],
-   "text": "1696 efd7c1b113b5 Madde 149 – (Değişik: 7/5/2010-5982/19 md.)\nAnayasa Mahkemesi, iki bölüm ve Gene"
+   "text": "1710 8633a3608a5f 4. Çalışma ve yargılama usulü\nMadde 149 – (Değişik: 7/5/2010-5982/19 md.)\nAnayas"
   },
   {
    "id": "1.5.2709/madde-150",
    "kind": "article",
    "article_kind": "Madde",
    "number": "150",
-   "title": "",
+   "title": "5. İptal davası",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "ÜÇÜNCÜ BÖLÜM: Yargı"
+    "ÜÇÜNCÜ BÖLÜM: Yargı",
+    "II. Yüksek mahkemeler",
+    "A. Anayasa Mahkemesi"
    ],
    "footnotes": [
     "91"
    ],
-   "text": "493 b4187472776c Madde 150 – Kanunların, Cumhurbaşkanlığı kararnamelerinin, Türkiye Büyük Millet "
+   "text": "489 e3fde9305c90 5. İptal davası\nMadde 150 – Kanunların, Cumhurbaşkanlığı kararnamelerinin, Türki"
   },
   {
    "id": "1.5.2709/madde-151",
    "kind": "article",
    "article_kind": "Madde",
    "number": "151",
-   "title": "",
+   "title": "6. Dava açma süresi",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "ÜÇÜNCÜ BÖLÜM: Yargı"
+    "ÜÇÜNCÜ BÖLÜM: Yargı",
+    "II. Yüksek mahkemeler",
+    "A. Anayasa Mahkemesi"
    ],
    "footnotes": [
     "92"
    ],
-   "text": "272 dc0b9147c43c Madde 151 – Anayasa Mahkemesinde doğrudan doğruya iptal davası açma hakkı, iptal"
+   "text": "232 44170fca487d 6. Dava açma süresi\nMadde 151 – Anayasa Mahkemesinde doğrudan doğruya iptal dava"
   },
   {
    "id": "1.5.2709/madde-152",
    "kind": "article",
    "article_kind": "Madde",
    "number": "152",
-   "title": "",
+   "title": "7. Anayasaya aykırılığın diğer mahkemelerde ileri sürülmesi",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "ÜÇÜNCÜ BÖLÜM: Yargı"
+    "ÜÇÜNCÜ BÖLÜM: Yargı",
+    "II. Yüksek mahkemeler",
+    "A. Anayasa Mahkemesi"
    ],
    "footnotes": [
     "93"
    ],
-   "text": "985 64ab90fe1ff4 Madde 152 – Bir davaya bakmakta olan mahkeme, uygulanacak bir kanun veya Cumhurb"
+   "text": "1011 9e3e642c2637 7. Anayasaya aykırılığın diğer mahkemelerde ileri sürülmesi\nMadde 152 – Bir dava"
   },
   {
    "id": "1.5.2709/madde-153",
    "kind": "article",
    "article_kind": "Madde",
    "number": "153",
-   "title": "",
+   "title": "8. Anayasa Mahkemesinin kararları",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "ÜÇÜNCÜ BÖLÜM: Yargı"
+    "ÜÇÜNCÜ BÖLÜM: Yargı",
+    "II. Yüksek mahkemeler",
+    "A. Anayasa Mahkemesi"
    ],
    "footnotes": [
     "94",
     "95",
     "96"
    ],
-   "text": "1072 d620fa992ea3 Madde 153 – Anayasa Mahkemesinin kararları kesindir. İptal kararları gerekçesi y"
+   "text": "1094 f3d93ee3fce3 8. Anayasa Mahkemesinin kararları\nMadde 153 – Anayasa Mahkemesinin kararları kes"
   },
   {
    "id": "1.5.2709/madde-154",
    "kind": "article",
    "article_kind": "Madde",
    "number": "154",
-   "title": "",
+   "title": "B. Yargıtay",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "ÜÇÜNCÜ BÖLÜM: Yargı"
+    "ÜÇÜNCÜ BÖLÜM: Yargı",
+    "II. Yüksek mahkemeler"
    ],
    "footnotes": [
     "97"
    ],
-   "text": "1192 d821ed7cfe5d Madde 154 – Yargıtay, adliye mahkemelerince verilen ve kanunun başka bir adli ya"
+   "text": "1192 13ea1f4dea73 B. Yargıtay\nMadde 154 – Yargıtay, adliye mahkemelerince verilen ve kanunun başka"
   },
   {
    "id": "1.5.2709/madde-155",
    "kind": "article",
    "article_kind": "Madde",
    "number": "155",
-   "title": "",
+   "title": "C. Danıştay",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "ÜÇÜNCÜ BÖLÜM: Yargı"
+    "ÜÇÜNCÜ BÖLÜM: Yargı",
+    "II. Yüksek mahkemeler"
    ],
    "footnotes": [
     "98",
     "99",
     "100"
    ],
-   "text": "1240 3739af0b26c0 Madde 155 – Danıştay, idari mahkemelerce verilen ve kanunun başka bir idari yarg"
+   "text": "1233 d9ff71bd0509 C. Danıştay\nMadde 155 – Danıştay, idari mahkemelerce verilen ve kanunun başka bi"
   },
   {
    "id": "1.5.2709/madde-156",
    "kind": "article",
    "article_kind": "Madde",
    "number": "156",
-   "title": "",
+   "title": "D. Askeri Yargıtay",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "ÜÇÜNCÜ BÖLÜM: Yargı"
+    "ÜÇÜNCÜ BÖLÜM: Yargı",
+    "II. Yüksek mahkemeler"
    ],
    "footnotes": [],
-   "text": "75 d53d56397e73 Madde 156 – (Mülga: 21/1/2017-6771/16 md.)\nE. Askeri Yüksek İdare Mahkemesi"
+   "text": "61 049b49e33b34 D. Askeri Yargıtay\nMadde 156 – (Mülga: 21/1/2017-6771/16 md.)"
   },
   {
    "id": "1.5.2709/madde-157",
    "kind": "article",
    "article_kind": "Madde",
    "number": "157",
-   "title": "",
+   "title": "E. Askeri Yüksek İdare Mahkemesi",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "ÜÇÜNCÜ BÖLÜM: Yargı"
+    "ÜÇÜNCÜ BÖLÜM: Yargı",
+    "II. Yüksek mahkemeler"
    ],
    "footnotes": [],
-   "text": "66 b23b063e7860 Madde 157 – (Mülga: 21/1/2017-6771/16 md.)\nF. Uyuşmazlık Mahkemesi"
+   "text": "75 1cd850da6720 E. Askeri Yüksek İdare Mahkemesi\nMadde 157 – (Mülga: 21/1/2017-6771/16 md.)"
   },
   {
    "id": "1.5.2709/madde-158",
    "kind": "article",
    "article_kind": "Madde",
    "number": "158",
-   "title": "",
+   "title": "F. Uyuşmazlık Mahkemesi",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
-    "ÜÇÜNCÜ BÖLÜM: Yargı"
+    "ÜÇÜNCÜ BÖLÜM: Yargı",
+    "II. Yüksek mahkemeler"
    ],
    "footnotes": [
-    "101",
-    "102"
+    "101"
    ],
-   "text": "508 40ffa65a4dc3 Madde 158 – Uyuşmazlık Mahkemesi adli ve idari yargı mercileri arasındaki görev "
+   "text": "490 397f1ba5b6b9 F. Uyuşmazlık Mahkemesi\nMadde 158 – Uyuşmazlık Mahkemesi adli ve idari yargı mer"
   },
   {
    "id": "1.5.2709/madde-159",
    "kind": "article",
    "article_kind": "Madde",
    "number": "159",
-   "title": "",
+   "title": "III. Hakimler ve Savcılar (…) Kurulu",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "ÜÇÜNCÜ BÖLÜM: Yargı"
    ],
    "footnotes": [
+    "102",
     "103",
     "104",
     "105",
     "106"
    ],
-   "text": "5068 3a4c6d0467ff Madde 159 – (Değişik: 7/5/2010-5982/22 md.)\nHâkimler ve Savcılar (…)[103] Kurulu"
+   "text": "5097 f7f9eff9697f III. Hakimler ve Savcılar (…)[102] Kurulu\nMadde 159 – (Değişik: 7/5/2010-5982/22"
   },
   {
    "id": "1.5.2709/madde-160",
    "kind": "article",
    "article_kind": "Madde",
    "number": "160",
-   "title": "",
+   "title": "IV. Sayıştay",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "ÜÇÜNCÜ BÖLÜM: Yargı"
@@ -2492,124 +2555,102 @@
    "footnotes": [
     "107"
    ],
-   "text": "1112 a02e02d822a5 Madde 160 – Sayıştay, merkezî yönetim bütçesi kapsamındaki kamu idareleri ile so"
-  },
-  {
-   "id": "1.5.2709/text~8",
-   "kind": "text",
-   "article_kind": "",
-   "number": "",
-   "title": "",
-   "path": [
-    "DÖRDÜNCÜ KISIM: MALİ VE EKONOMİK HÜKÜMLER",
-    "BİRİNCİ BÖLÜM: Mali Hükümler"
-   ],
-   "footnotes": [
-    "108"
-   ],
-   "text": "37 f604a5399ecf I. Bütçe\nA. Bütçe ve kesinhesap [108]"
+   "text": "1125 7a1ab014ab23 IV. Sayıştay\nMadde 160 – Sayıştay, merkezî yönetim bütçesi kapsamındaki kamu ida"
   },
   {
    "id": "1.5.2709/madde-161",
    "kind": "article",
    "article_kind": "Madde",
    "number": "161",
-   "title": "",
+   "title": "A. Bütçe ve kesinhesap",
    "path": [
     "DÖRDÜNCÜ KISIM: MALİ VE EKONOMİK HÜKÜMLER",
-    "BİRİNCİ BÖLÜM: Mali Hükümler"
+    "BİRİNCİ BÖLÜM: Mali Hükümler",
+    "I. Bütçe"
    ],
-   "footnotes": [],
-   "text": "2387 27763874d746 Madde 161 – (Değişik: 21/1/2017-6771/15 md.)\nKamu idarelerinin ve kamu iktisadî "
+   "footnotes": [
+    "108"
+   ],
+   "text": "2392 8130bf05e332 A. Bütçe ve kesinhesap [108]\nMadde 161 – (Değişik: 21/1/2017-6771/15 md.)\nKamu i"
   },
   {
    "id": "1.5.2709/madde-162",
    "kind": "article",
    "article_kind": "Madde",
    "number": "162",
-   "title": "",
+   "title": "B. Bütçenin görüşülmesi",
    "path": [
     "DÖRDÜNCÜ KISIM: MALİ VE EKONOMİK HÜKÜMLER",
-    "BİRİNCİ BÖLÜM: Mali Hükümler"
+    "BİRİNCİ BÖLÜM: Mali Hükümler",
+    "I. Bütçe"
    ],
    "footnotes": [],
-   "text": "88 1339e6887ddd Madde 162 – (Mülga: 21/1/2017-6771/16 md.)\nC. Bütçelerde değişiklik yapılabilme "
+   "text": "66 28fa98803e0d B. Bütçenin görüşülmesi\nMadde 162 – (Mülga: 21/1/2017-6771/16 md.)"
   },
   {
    "id": "1.5.2709/madde-163",
    "kind": "article",
    "article_kind": "Madde",
    "number": "163",
-   "title": "",
+   "title": "C. Bütçelerde değişiklik yapılabilme esasları",
    "path": [
     "DÖRDÜNCÜ KISIM: MALİ VE EKONOMİK HÜKÜMLER",
-    "BİRİNCİ BÖLÜM: Mali Hükümler"
+    "BİRİNCİ BÖLÜM: Mali Hükümler",
+    "I. Bütçe"
    ],
    "footnotes": [],
-   "text": "56 08490312e230 Madde 163 – (Mülga: 21/1/2017-6771/16 md.)\nD. Kesinhesap"
+   "text": "88 fb54ea58f8ad C. Bütçelerde değişiklik yapılabilme esasları\nMadde 163 – (Mülga: 21/1/2017-6771"
   },
   {
    "id": "1.5.2709/madde-164",
    "kind": "article",
    "article_kind": "Madde",
    "number": "164",
-   "title": "",
+   "title": "D. Kesinhesap",
    "path": [
     "DÖRDÜNCÜ KISIM: MALİ VE EKONOMİK HÜKÜMLER",
-    "BİRİNCİ BÖLÜM: Mali Hükümler"
+    "BİRİNCİ BÖLÜM: Mali Hükümler",
+    "I. Bütçe"
    ],
    "footnotes": [],
-   "text": "84 ea2a8ed2688c Madde 164 – (Mülga: 21/1/2017-6771/16 md.)\nE. Kamu iktisadi teşebbüslerinin dene"
+   "text": "56 c4a8cbf22b88 D. Kesinhesap\nMadde 164 – (Mülga: 21/1/2017-6771/16 md.)"
   },
   {
    "id": "1.5.2709/madde-165",
    "kind": "article",
    "article_kind": "Madde",
    "number": "165",
-   "title": "",
+   "title": "E. Kamu iktisadi teşebbüslerinin denetimi",
    "path": [
     "DÖRDÜNCÜ KISIM: MALİ VE EKONOMİK HÜKÜMLER",
-    "BİRİNCİ BÖLÜM: Mali Hükümler"
+    "BİRİNCİ BÖLÜM: Mali Hükümler",
+    "I. Bütçe"
    ],
    "footnotes": [],
-   "text": "203 1c1cf2d7a11e Madde 165 – Sermayesinin yarısından fazlası doğrudan doğruya veya dolaylı olarak"
-  },
-  {
-   "id": "1.5.2709/text~9",
-   "kind": "text",
-   "article_kind": "",
-   "number": "",
-   "title": "",
-   "path": [
-    "DÖRDÜNCÜ KISIM: MALİ VE EKONOMİK HÜKÜMLER",
-    "İKİNCİ BÖLÜM: Ekonomik Hükümler"
-   ],
-   "footnotes": [
-    "109"
-   ],
-   "text": "44 8eb24e50f74d I. Planlama; Ekonomik ve Sosyal Konsey [109]"
+   "text": "245 8ce382bc6f2b E. Kamu iktisadi teşebbüslerinin denetimi\nMadde 165 – Sermayesinin yarısından fa"
   },
   {
    "id": "1.5.2709/madde-166",
    "kind": "article",
    "article_kind": "Madde",
    "number": "166",
-   "title": "",
+   "title": "I. Planlama; Ekonomik ve Sosyal Konsey",
    "path": [
     "DÖRDÜNCÜ KISIM: MALİ VE EKONOMİK HÜKÜMLER",
     "İKİNCİ BÖLÜM: Ekonomik Hükümler"
    ],
    "footnotes": [
+    "109",
     "110"
    ],
-   "text": "1131 4f03651091e3 Madde 166 – Ekonomik, sosyal ve kültürel kalkınmayı, özellikle sanayiin ve tarım"
+   "text": "1121 962276fe8bcb I. Planlama; Ekonomik ve Sosyal Konsey [109]\nMadde 166 – Ekonomik, sosyal ve kül"
   },
   {
    "id": "1.5.2709/madde-167",
    "kind": "article",
    "article_kind": "Madde",
    "number": "167",
-   "title": "",
+   "title": "II. Piyasaların denetimi ve dış ticaretin düzenlenmesi",
    "path": [
     "DÖRDÜNCÜ KISIM: MALİ VE EKONOMİK HÜKÜMLER",
     "İKİNCİ BÖLÜM: Ekonomik Hükümler"
@@ -2617,109 +2658,101 @@
    "footnotes": [
     "111"
    ],
-   "text": "558 f3fe5e015fda Madde 167 – Devlet, para, kredi, sermaye, mal ve hizmet piyasalarının sağlıklı v"
+   "text": "551 1481d530579b II. Piyasaların denetimi ve dış ticaretin düzenlenmesi\nMadde 167 – Devlet, para,"
   },
   {
    "id": "1.5.2709/madde-168",
    "kind": "article",
    "article_kind": "Madde",
    "number": "168",
-   "title": "",
+   "title": "III. Tabii servetlerin ve kaynakların aranması ve işletilmesi",
    "path": [
     "DÖRDÜNCÜ KISIM: MALİ VE EKONOMİK HÜKÜMLER",
     "İKİNCİ BÖLÜM: Ekonomik Hükümler"
    ],
    "footnotes": [],
-   "text": "620 5e34135cc962 Madde 168 – Tabii servetler ve kaynaklar Devletin hüküm ve tasarrufu altındadır."
+   "text": "610 9488150eb7bd III. Tabii servetlerin ve kaynakların aranması ve işletilmesi\nMadde 168 – Tabii "
   },
   {
    "id": "1.5.2709/madde-169",
    "kind": "article",
    "article_kind": "Madde",
    "number": "169",
-   "title": "",
+   "title": "A. Ormanların korunması ve geliştirilmesi",
    "path": [
     "DÖRDÜNCÜ KISIM: MALİ VE EKONOMİK HÜKÜMLER",
-    "İKİNCİ BÖLÜM: Ekonomik Hükümler"
+    "İKİNCİ BÖLÜM: Ekonomik Hükümler",
+    "IV. Ormanlar ve orman köylüsü"
    ],
    "footnotes": [],
-   "text": "1311 722ea33917b8 Madde 169 – Devlet, ormanların korunması ve sahalarının genişletilmesi için gere"
+   "text": "1323 a066c049ebb1 A. Ormanların korunması ve geliştirilmesi\nMadde 169 – Devlet, ormanların korunma"
   },
   {
    "id": "1.5.2709/madde-170",
    "kind": "article",
    "article_kind": "Madde",
    "number": "170",
-   "title": "",
+   "title": "B. Orman köylüsünün korunması",
    "path": [
     "DÖRDÜNCÜ KISIM: MALİ VE EKONOMİK HÜKÜMLER",
-    "İKİNCİ BÖLÜM: Ekonomik Hükümler"
+    "İKİNCİ BÖLÜM: Ekonomik Hükümler",
+    "IV. Ormanlar ve orman köylüsü"
    ],
    "footnotes": [],
-   "text": "886 efb9ec64dc61 Madde 170- Ormanlar içinde veya bitişiğindeki köyler halkının kalkındırılması, o"
+   "text": "880 9bfdfa819e43 B. Orman köylüsünün korunması\nMadde 170- Ormanlar içinde veya bitişiğindeki köyl"
   },
   {
    "id": "1.5.2709/madde-171",
    "kind": "article",
    "article_kind": "Madde",
    "number": "171",
-   "title": "",
+   "title": "V. Kooperatifçiliğin geliştirilmesi",
    "path": [
     "DÖRDÜNCÜ KISIM: MALİ VE EKONOMİK HÜKÜMLER",
     "İKİNCİ BÖLÜM: Ekonomik Hükümler"
    ],
    "footnotes": [],
-   "text": "314 d9e400e986b3 Madde 171 – Devlet, milli ekonominin yararlarını dikkate alarak, öncelikle üreti"
+   "text": "270 73d0b9eb4949 V. Kooperatifçiliğin geliştirilmesi\nMadde 171 – Devlet, milli ekonominin yararla"
   },
   {
    "id": "1.5.2709/madde-172",
    "kind": "article",
    "article_kind": "Madde",
    "number": "172",
-   "title": "",
+   "title": "A. Tüketicilerin korunması",
    "path": [
     "DÖRDÜNCÜ KISIM: MALİ VE EKONOMİK HÜKÜMLER",
-    "İKİNCİ BÖLÜM: Ekonomik Hükümler"
+    "İKİNCİ BÖLÜM: Ekonomik Hükümler",
+    "VI. Tüketiciler ile esnaf ve sanatkarların korunması"
    ],
    "footnotes": [],
-   "text": "170 652519142b0f Madde 172 – Devlet, tüketicileri koruyucu ve aydınlatıcı tedbirler alır, tüketic"
+   "text": "161 ab21767a6e85 A. Tüketicilerin korunması\nMadde 172 – Devlet, tüketicileri koruyucu ve aydınlat"
   },
   {
    "id": "1.5.2709/madde-173",
    "kind": "article",
    "article_kind": "Madde",
    "number": "173",
-   "title": "",
+   "title": "B. Esnaf ve sanatkarların korunması",
    "path": [
     "DÖRDÜNCÜ KISIM: MALİ VE EKONOMİK HÜKÜMLER",
-    "İKİNCİ BÖLÜM: Ekonomik Hükümler"
+    "İKİNCİ BÖLÜM: Ekonomik Hükümler",
+    "VI. Tüketiciler ile esnaf ve sanatkarların korunması"
    ],
    "footnotes": [],
-   "text": "80 4b8cd97a8b12 Madde 173 – Devlet, esnaf ve sanatkarı koruyucu ve destekleyici tedbirleri alır."
-  },
-  {
-   "id": "1.5.2709/text~10",
-   "kind": "text",
-   "article_kind": "",
-   "number": "",
-   "title": "",
-   "path": [
-    "BEŞİNCİ KISIM: ÇEŞİTLİ HÜKÜMLER"
-   ],
-   "footnotes": [],
-   "text": "33 a5b7ef5f9aa4 I. İnkılap kanunlarının korunması"
+   "text": "116 f511f170fcaa B. Esnaf ve sanatkarların korunması\nMadde 173 – Devlet, esnaf ve sanatkarı koruy"
   },
   {
    "id": "1.5.2709/madde-174",
    "kind": "article",
    "article_kind": "Madde",
    "number": "174",
-   "title": "",
+   "title": "I. İnkılap kanunlarının korunması",
    "path": [
     "BEŞİNCİ KISIM: ÇEŞİTLİ HÜKÜMLER"
    ],
    "footnotes": [],
-   "text": "1217 69771c38f018 Madde 174 – Anayasanın hiçbir hükmü, Türk toplumunu çağdaş uygarlık seviyesinin "
+   "text": "1251 ee184da5ec1c I. İnkılap kanunlarının korunması\nMadde 174 – Anayasanın hiçbir hükmü, Türk topl"
   },
   {
    "id": "1.5.2709/gecici-madde-1",
@@ -2985,54 +3018,42 @@
    "text": "5009 29989d378f6b Geçici Madde 21 – (Ek: 21/1/2017-6771/17 md.)\nA) Türkiye Büyük Millet Meclisinin"
   },
   {
-   "id": "1.5.2709/text~11",
-   "kind": "text",
-   "article_kind": "",
-   "number": "",
-   "title": "",
-   "path": [
-    "YEDİNCİ KISIM: SON HÜKÜMLER"
-   ],
-   "footnotes": [],
-   "text": "66 4ccb33c69921 I. Anayasanın değiştirilmesi, seçimlere ve halkoylamasına katılma:"
-  },
-  {
    "id": "1.5.2709/madde-175",
    "kind": "article",
    "article_kind": "Madde",
    "number": "175",
-   "title": "",
+   "title": "I. Anayasanın değiştirilmesi, seçimlere ve halkoylamasına katılma:",
    "path": [
     "YEDİNCİ KISIM: SON HÜKÜMLER"
    ],
    "footnotes": [
     "120"
    ],
-   "text": "1972 cefc9efaabdf Madde 175 – (Değişik: 17/5/1987-3361/3 md.)[120]\nAnayasanın değiştirilmesi Türki"
+   "text": "2006 92586e2b03cb I. Anayasanın değiştirilmesi, seçimlere ve halkoylamasına katılma:\nMadde 175 – ("
   },
   {
    "id": "1.5.2709/madde-176",
    "kind": "article",
    "article_kind": "Madde",
    "number": "176",
-   "title": "",
+   "title": "II. Başlangıç ve kenar başlıklar",
    "path": [
     "YEDİNCİ KISIM: SON HÜKÜMLER"
    ],
    "footnotes": [],
-   "text": "308 ed5ca495599a Madde 176 – Anayasanın dayandığı temel görüş ve ilkeleri belirten başlangıç kısm"
+   "text": "307 7ed41f9687bb II. Başlangıç ve kenar başlıklar\nMadde 176 – Anayasanın dayandığı temel görüş ve"
   },
   {
    "id": "1.5.2709/madde-177",
    "kind": "article",
    "article_kind": "Madde",
    "number": "177",
-   "title": "",
+   "title": "III. Anayasanın yürürlüğe girmesi",
    "path": [
     "YEDİNCİ KISIM: SON HÜKÜMLER"
    ],
    "footnotes": [],
-   "text": "2719 0b84a5cadb6d Madde 177 – Bu Anayasa, halkoylaması sonucu kabul edilip Resmî Gazetede yayımlan"
+   "text": "2753 be02ca63cc91 III. Anayasanın yürürlüğe girmesi\nMadde 177 – Bu Anayasa, halkoylaması sonucu ka"
   },
   {
    "id": "1.5.2709/madde-16~2",

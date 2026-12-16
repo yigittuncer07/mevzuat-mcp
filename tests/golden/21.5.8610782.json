@@ -121,6 +121,7 @@
    "article_kind": "",
    "number": "",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "166 540bf7573383 9/3/2021 tarihli ve 31418 sayılı Resmî Gazete’de yayımlanan 3593 sayılı Cumhurba"
@@ -131,6 +132,7 @@
    "article_kind": "Madde",
    "number": "1",
    "title": "Amaç",
+   "status": null,
    "path": [
     "I. BÖLÜM: AMAÇ,KAPSAM VE TANIMLAR"
    ],
@@ -146,6 +148,7 @@
    "article_kind": "Madde",
    "number": "2",
    "title": "Kapsam",
+   "status": null,
    "path": [
     "I. BÖLÜM: AMAÇ,KAPSAM VE TANIMLAR"
    ],
@@ -161,6 +164,7 @@
    "article_kind": "Madde",
    "number": "3",
    "title": "Tanımlar",
+   "status": null,
    "path": [
     "I. BÖLÜM: AMAÇ,KAPSAM VE TANIMLAR"
    ],
@@ -176,6 +180,7 @@
    "article_kind": "Madde",
    "number": "4",
    "title": "İl ve İlçelerin Sınıflandırılması",
+   "status": null,
    "path": [
     "II. BÖLÜM: İL VE İLÇELERİN SINIFLANDIRILMASI VE COĞRAFİ BÖLGELER"
    ],
@@ -190,6 +195,7 @@
    "article_kind": "Madde",
    "number": "5",
    "title": "İl ve İlçelerin Sınıflarının Değiştirilmesi",
+   "status": null,
    "path": [
     "II. BÖLÜM: İL VE İLÇELERİN SINIFLANDIRILMASI VE COĞRAFİ BÖLGELER"
    ],
@@ -205,6 +211,7 @@
    "article_kind": "Madde",
    "number": "6",
    "title": "Coğrafi Bölgeler",
+   "status": null,
    "path": [
     "II. BÖLÜM: İL VE İLÇELERİN SINIFLANDIRILMASI VE COĞRAFİ BÖLGELER"
    ],
@@ -217,6 +224,7 @@
    "article_kind": "Madde",
    "number": "7",
    "title": "Coğrafi Bölge Hizmeti",
+   "status": null,
    "path": [
     "II. BÖLÜM: İL VE İLÇELERİN SINIFLANDIRILMASI VE COĞRAFİ BÖLGELER"
    ],
@@ -229,6 +237,7 @@
    "article_kind": "Madde",
    "number": "8",
    "title": "Değerlendirme",
+   "status": null,
    "path": [
     "II. BÖLÜM: İL VE İLÇELERİN SINIFLANDIRILMASI VE COĞRAFİ BÖLGELER",
     "MESLEK MENSUPLARININ DEĞERLENDİRİLMESİ"
@@ -244,6 +253,7 @@
    "article_kind": "Madde",
    "number": "9",
    "title": "Değerlendirmeye Esas Olacak Unsurlar",
+   "status": null,
    "path": [
     "II. BÖLÜM: İL VE İLÇELERİN SINIFLANDIRILMASI VE COĞRAFİ BÖLGELER",
     "MESLEK MENSUPLARININ DEĞERLENDİRİLMESİ"
@@ -257,6 +267,7 @@
    "article_kind": "Madde",
    "number": "10",
    "title": "Değerlendirme Sonuçları",
+   "status": null,
    "path": [
     "II. BÖLÜM: İL VE İLÇELERİN SINIFLANDIRILMASI VE COĞRAFİ BÖLGELER",
     "MESLEK MENSUPLARININ DEĞERLENDİRİLMESİ"
@@ -270,6 +281,7 @@
    "article_kind": "Madde",
    "number": "11",
    "title": "Eşdeğer Görevler",
+   "status": null,
    "path": [
     "IV. BÖLÜM: EŞDEĞER GÖREVLER-ATAMA VE YERDEĞİŞTİRME"
    ],
@@ -282,6 +294,7 @@
    "article_kind": "Madde",
    "number": "12",
    "title": "İlk Defa Kaymakamlığa Atanma",
+   "status": null,
    "path": [
     "IV. BÖLÜM: EŞDEĞER GÖREVLER-ATAMA VE YERDEĞİŞTİRME"
    ],
@@ -296,6 +309,7 @@
    "article_kind": "Madde",
    "number": "13",
    "title": "6 ncı Sınıf İlçelere Atanma",
+   "status": null,
    "path": [
     "IV. BÖLÜM: EŞDEĞER GÖREVLER-ATAMA VE YERDEĞİŞTİRME"
    ],
@@ -310,6 +324,7 @@
    "article_kind": "Madde",
    "number": "14",
    "title": "Üst Grup Hizmete Atanma",
+   "status": null,
    "path": [
     "IV. BÖLÜM: EŞDEĞER GÖREVLER-ATAMA VE YERDEĞİŞTİRME"
    ],
@@ -326,6 +341,7 @@
    "article_kind": "Madde",
    "number": "15",
    "title": "Yerdeğiştirme Zamanı",
+   "status": null,
    "path": [
     "IV. BÖLÜM: EŞDEĞER GÖREVLER-ATAMA VE YERDEĞİŞTİRME"
    ],
@@ -340,6 +356,7 @@
    "article_kind": "Madde",
    "number": "16",
    "title": "Üst Grup Hizmete Geçiş Sırası",
+   "status": null,
    "path": [
     "IV. BÖLÜM: EŞDEĞER GÖREVLER-ATAMA VE YERDEĞİŞTİRME"
    ],
@@ -352,6 +369,7 @@
    "article_kind": "Madde",
    "number": "17",
    "title": "Üst Grup Hizmete Atanmada Yeterlilik",
+   "status": null,
    "path": [
     "IV. BÖLÜM: EŞDEĞER GÖREVLER-ATAMA VE YERDEĞİŞTİRME"
    ],
@@ -366,6 +384,7 @@
    "article_kind": "Madde",
    "number": "18",
    "title": "Bulunulan Grup Hizmetinde En Az Hizmet Süresi Tamamlanmadan Üst Grup Hizmete Atanma",
+   "status": null,
    "path": [
     "IV. BÖLÜM: EŞDEĞER GÖREVLER-ATAMA VE YERDEĞİŞTİRME"
    ],
@@ -378,6 +397,7 @@
    "article_kind": "Madde",
    "number": "19",
    "title": "Vali Yardımcılığı ve Hudut Mülki İdare Amirliğine Atanma",
+   "status": null,
    "path": [
     "IV. BÖLÜM: EŞDEĞER GÖREVLER-ATAMA VE YERDEĞİŞTİRME"
    ],
@@ -392,6 +412,7 @@
    "article_kind": "Madde",
    "number": "20",
    "title": "Hukuk İşleri Müdürlüğüne Atanma",
+   "status": null,
    "path": [
     "IV. BÖLÜM: EŞDEĞER GÖREVLER-ATAMA VE YERDEĞİŞTİRME"
    ],
@@ -407,6 +428,7 @@
    "article_kind": "Madde",
    "number": "21",
    "title": "Merkez Teşkilatındaki Görevlere Atanma",
+   "status": null,
    "path": [
     "IV. BÖLÜM: EŞDEĞER GÖREVLER-ATAMA VE YERDEĞİŞTİRME"
    ],
@@ -421,6 +443,7 @@
    "article_kind": "Madde",
    "number": "22",
    "title": "Aynı Grup İçinde Yerdeğiştirmeler",
+   "status": null,
    "path": [
     "IV. BÖLÜM: EŞDEĞER GÖREVLER-ATAMA VE YERDEĞİŞTİRME"
    ],
@@ -435,6 +458,7 @@
    "article_kind": "Madde",
    "number": "23",
    "title": "Engel Haller",
+   "status": null,
    "path": [
     "V. BÖLÜM: ÇEŞİTLİ HÜKÜMLER"
    ],
@@ -449,6 +473,7 @@
    "article_kind": "Madde",
    "number": "24",
    "title": "Grup Hizmetinde Fazla Geçirilen Süreler",
+   "status": null,
    "path": [
     "V. BÖLÜM: ÇEŞİTLİ HÜKÜMLER"
    ],
@@ -461,6 +486,7 @@
    "article_kind": "Madde",
    "number": "25",
    "title": "Eksik Yaptırılabilecek Hizmet",
+   "status": null,
    "path": [
     "V. BÖLÜM: ÇEŞİTLİ HÜKÜMLER"
    ],
@@ -473,6 +499,7 @@
    "article_kind": "Madde",
    "number": "26",
    "title": "Coğrafi Bölge ve Grup Hizmetlerinden Sayılacak Hizmet Süreleri",
+   "status": null,
    "path": [
     "V. BÖLÜM: ÇEŞİTLİ HÜKÜMLER"
    ],
@@ -485,6 +512,7 @@
    "article_kind": "Madde",
    "number": "27",
    "title": "Başka bir Göreve Atanan Meslek Mensuplarının Bu Yönetmeliğe Tabi Görevlere Tekrar Atanmaları",
+   "status": null,
    "path": [
     "V. BÖLÜM: ÇEŞİTLİ HÜKÜMLER"
    ],
@@ -500,6 +528,7 @@
    "article_kind": "Madde",
    "number": "28",
    "title": "Çekilenlerin, Naklen Bakanlık Teşkilatından Ayrılanların ve Emekli Olanların Tekrar Göreve Alınmaları",
+   "status": null,
    "path": [
     "V. BÖLÜM: ÇEŞİTLİ HÜKÜMLER"
    ],
@@ -514,6 +543,7 @@
    "article_kind": "Madde",
    "number": "29",
    "title": "İstek Üzerine Alt grup Hizmetlere Atanma",
+   "status": null,
    "path": [
     "V. BÖLÜM: ÇEŞİTLİ HÜKÜMLER"
    ],
@@ -526,6 +556,7 @@
    "article_kind": "Madde",
    "number": "30",
    "title": "Askerlik Görevinden Sonra Atanma",
+   "status": null,
    "path": [
     "V. BÖLÜM: ÇEŞİTLİ HÜKÜMLER"
    ],
@@ -538,6 +569,7 @@
    "article_kind": "Madde",
    "number": "31",
    "title": "Yerdeğiştirmelerde Gözönünde Tutulacak Özürler",
+   "status": null,
    "path": [
     "V. BÖLÜM: ÇEŞİTLİ HÜKÜMLER"
    ],
@@ -552,6 +584,7 @@
    "article_kind": "Madde",
    "number": "32",
    "title": "Atama ve Yerdeğiştirmelerde Müracaat Usulü",
+   "status": null,
    "path": [
     "V. BÖLÜM: ÇEŞİTLİ HÜKÜMLER"
    ],
@@ -567,6 +600,7 @@
    "article_kind": "Madde",
    "number": "33",
    "title": "Yönetmelik Eki Cetvellerde Değişiklik Yapma Yetkisi",
+   "status": null,
    "path": [
     "V. BÖLÜM: ÇEŞİTLİ HÜKÜMLER"
    ],
@@ -579,6 +613,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [
     "V. BÖLÜM: ÇEŞİTLİ HÜKÜMLER",
     "Geçici Hükümler"
@@ -592,6 +627,7 @@
    "article_kind": "Geçici Madde",
    "number": "2",
    "title": "",
+   "status": null,
    "path": [
     "V. BÖLÜM: ÇEŞİTLİ HÜKÜMLER",
     "Geçici Hükümler"
@@ -605,6 +641,7 @@
    "article_kind": "Geçici Madde",
    "number": "3",
    "title": "",
+   "status": null,
    "path": [
     "V. BÖLÜM: ÇEŞİTLİ HÜKÜMLER",
     "Geçici Hükümler"
@@ -618,6 +655,7 @@
    "article_kind": "Geçici Madde",
    "number": "4",
    "title": "",
+   "status": null,
    "path": [
     "V. BÖLÜM: ÇEŞİTLİ HÜKÜMLER",
     "Geçici Hükümler"
@@ -631,6 +669,7 @@
    "article_kind": "Geçici Madde",
    "number": "5",
    "title": "",
+   "status": null,
    "path": [
     "V. BÖLÜM: ÇEŞİTLİ HÜKÜMLER",
     "Geçici Hükümler"
@@ -644,6 +683,7 @@
    "article_kind": "Geçici Madde",
    "number": "6",
    "title": "",
+   "status": null,
    "path": [
     "V. BÖLÜM: ÇEŞİTLİ HÜKÜMLER",
     "Geçici Hükümler"
@@ -659,6 +699,7 @@
    "article_kind": "Geçici Madde",
    "number": "7",
    "title": "",
+   "status": null,
    "path": [
     "V. BÖLÜM: ÇEŞİTLİ HÜKÜMLER",
     "Geçici Hükümler"
@@ -672,6 +713,7 @@
    "article_kind": "Madde",
    "number": "34",
    "title": "Kaldırılan Hükümler",
+   "status": null,
    "path": [
     "V. BÖLÜM: ÇEŞİTLİ HÜKÜMLER",
     "Geçici Hükümler"
@@ -685,6 +727,7 @@
    "article_kind": "Madde",
    "number": "35",
    "title": "Yürürlük",
+   "status": null,
    "path": [
     "V. BÖLÜM: ÇEŞİTLİ HÜKÜMLER",
     "Geçici Hükümler"
@@ -698,6 +741,7 @@
    "article_kind": "Madde",
    "number": "36",
    "title": "Yürütme",
+   "status": null,
    "path": [
     "V. BÖLÜM: ÇEŞİTLİ HÜKÜMLER",
     "Geçici Hükümler"
@@ -711,6 +755,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [
     "24/6/1986 TARİH VE 86/10782 SAYILI YÖNETMELİĞE İŞLENEMEYEN HÜKÜMLER",
     "1-5/7/2004 tarihli ve 2004/7580 sayılı Bakanlar Kurulu Kararının Eki Yönetmeliğin Geçici Maddesi:"
@@ -724,6 +769,7 @@
    "article_kind": "",
    "number": "",
    "title": "Ek: VII İLLERİN SINIF LİSTESİ",
+   "status": null,
    "path": [
     "Ek: VII: İLLERİN SINIF LİSTESİ"
    ],
@@ -736,6 +782,7 @@
    "article_kind": "",
    "number": "",
    "title": "Ek: I İLLERİN SINIF LİSTESİ",
+   "status": null,
    "path": [
     "Ek: I: İLLERİN SINIF LİSTESİ"
    ],
@@ -748,6 +795,7 @@
    "article_kind": "",
    "number": "",
    "title": "Ek: II 1 İNCİ SINIF İLÇELER",
+   "status": null,
    "path": [
     "Ek: II: 1 İNCİ SINIF İLÇELER"
    ],
@@ -819,6 +867,7 @@
    "article_kind": "",
    "number": "",
    "title": "Ek: III Coğrafi Bölgeler Cetveli[89][90][91]",
+   "status": null,
    "path": [
     "Ek: III: Coğrafi Bölgeler Cetveli[89][90][91]"
    ],
@@ -831,6 +880,7 @@
    "article_kind": "",
    "number": "",
    "title": "Ek : IV EŞDEĞER GÖREV CETVELİ",
+   "status": null,
    "path": [
     "Ek : IV: EŞDEĞER GÖREV CETVELİ"
    ],
@@ -846,6 +896,7 @@
    "article_kind": "",
    "number": "",
    "title": "EK-VII VALİ YARDIMCILARI SAYISI CETVELİ",
+   "status": null,
    "path": [
     "EK-VII: VALİ YARDIMCILARI SAYISI CETVELİ"
    ],
@@ -858,6 +909,7 @@
    "article_kind": "",
    "number": "",
    "title": "24/6/1986 TARİHLİ VE 86/10782 SAYILI BAKANLAR KURULU KARARI İLE YÜRÜRLÜĞE KONULAN YÖNETMELİĞE EK VE DEĞİŞİKLİK GETİREN YÖNETMELİKLERİN ve TEBLİĞLERİN YÜRÜRLÜĞE GİRİŞ TARİHLERİNİ GÖSTEREN ÇİZELGE",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "3760 5322ba5d0e86 24/6/1986 TARİHLİ VE 86/10782 SAYILI BAKANLAR KURULU KARARI İLE YÜRÜRLÜĞE KONULA"

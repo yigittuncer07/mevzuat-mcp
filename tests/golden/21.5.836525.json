@@ -46,6 +46,7 @@
    "article_kind": "",
    "number": "",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "188 93550f497faa 23/4/2021 tarihli ve 31463 sayılı Resmî Gazete’de yayımlanan 22/4/2021 tarihli v"
@@ -56,6 +57,7 @@
    "article_kind": "Madde",
    "number": "1",
    "title": "Amaç:",
+   "status": null,
    "path": [
     "BÖLÜM: I: GENEL HÜKÜMLER"
    ],
@@ -68,6 +70,7 @@
    "article_kind": "Madde",
    "number": "2",
    "title": "Kapsam:",
+   "status": null,
    "path": [
     "BÖLÜM: I: GENEL HÜKÜMLER"
    ],
@@ -82,6 +85,7 @@
    "article_kind": "Madde",
    "number": "3",
    "title": "Tanımlar",
+   "status": null,
    "path": [
     "BÖLÜM: I: GENEL HÜKÜMLER"
    ],
@@ -94,6 +98,7 @@
    "article_kind": "Madde",
    "number": "4",
    "title": "Temel ilkeler",
+   "status": null,
    "path": [
     "BÖLÜM: I: GENEL HÜKÜMLER"
    ],
@@ -106,6 +111,7 @@
    "article_kind": "Madde",
    "number": "5",
    "title": "Hizmet Bölgeleri ve Bölgelerdeki Zorunlu Çalışma Süreleri",
+   "status": null,
    "path": [
     "BÖLÜM: II: YER DEĞİŞTİRME SURETİYLE ATANMAYA İLİŞKİN GENEL ESASLAR"
    ],
@@ -121,6 +127,7 @@
    "article_kind": "Madde",
    "number": "6",
    "title": "Bölgelerdeki zorunlu Çalışma Süreleri",
+   "status": "repealed",
    "path": [
     "BÖLÜM: II: YER DEĞİŞTİRME SURETİYLE ATANMAYA İLİŞKİN GENEL ESASLAR"
    ],
@@ -133,6 +140,7 @@
    "article_kind": "Madde",
    "number": "7",
    "title": "Yer Değiştirme Suretiyle Atanmaya Tabi Memurlar",
+   "status": "repealed",
    "path": [
     "BÖLÜM: II: YER DEĞİŞTİRME SURETİYLE ATANMAYA İLİŞKİN GENEL ESASLAR"
    ],
@@ -145,6 +153,7 @@
    "article_kind": "Madde",
    "number": "8",
    "title": "Yer Değiştirme Suretiyle Atanma Dönemleri",
+   "status": null,
    "path": [
     "BÖLÜM: II: YER DEĞİŞTİRME SURETİYLE ATANMAYA İLİŞKİN GENEL ESASLAR"
    ],
@@ -157,6 +166,7 @@
    "article_kind": "Madde",
    "number": "9",
    "title": "Yer Değiştirme Suretiyle Atanmalarda Gözönünde Bulundurulacak Hususlar",
+   "status": null,
    "path": [
     "BÖLÜM: II: YER DEĞİŞTİRME SURETİYLE ATANMAYA İLİŞKİN GENEL ESASLAR"
    ],
@@ -171,6 +181,7 @@
    "article_kind": "Madde",
    "number": "10",
    "title": "Zorunlu Hizmet Süresi Tamamlanmadan Yapılabilecek Yer Değiştirmeler",
+   "status": null,
    "path": [
     "BÖLÜM: II: YER DEĞİŞTİRME SURETİYLE ATANMAYA İLİŞKİN GENEL ESASLAR"
    ],
@@ -185,6 +196,7 @@
    "article_kind": "Madde",
    "number": "11",
    "title": "Hizmetin Gereği Olarak Yapılabilecek Yer Değiştirmeler",
+   "status": null,
    "path": [
     "BÖLÜM: II: YER DEĞİŞTİRME SURETİYLE ATANMAYA İLİŞKİN GENEL ESASLAR"
    ],
@@ -203,6 +215,7 @@
    "article_kind": "Madde",
    "number": "12",
    "title": "Memurun İsteği Üzerine Yapılabilecek Yer Değiştirmeler",
+   "status": null,
    "path": [
     "BÖLÜM: II: YER DEĞİŞTİRME SURETİYLE ATANMAYA İLİŞKİN GENEL ESASLAR"
    ],
@@ -215,6 +228,7 @@
    "article_kind": "Madde",
    "number": "13",
    "title": "Sağlık Mazeretine Bağlı Yer Değişikliği",
+   "status": null,
    "path": [
     "BÖLÜM: II: YER DEĞİŞTİRME SURETİYLE ATANMAYA İLİŞKİN GENEL ESASLAR"
    ],
@@ -232,6 +246,7 @@
    "article_kind": "Madde",
    "number": "14",
    "title": "Aile Birliği Mazeretine Bağlı Yer Değişikliği",
+   "status": null,
    "path": [
     "BÖLÜM: II: YER DEĞİŞTİRME SURETİYLE ATANMAYA İLİŞKİN GENEL ESASLAR"
    ],
@@ -249,6 +264,7 @@
    "article_kind": "Madde",
    "number": "14/A",
    "title": "Can Güvenliği Mazeretine Bağlı Yer Değişikliği",
+   "status": null,
    "path": [
     "BÖLÜM: II: YER DEĞİŞTİRME SURETİYLE ATANMAYA İLİŞKİN GENEL ESASLAR"
    ],
@@ -261,6 +277,7 @@
    "article_kind": "Madde",
    "number": "15",
    "title": "Memurun Yer Değiştirme Suretiyle Atanamıyacağı Hizmet Yerleri",
+   "status": "repealed",
    "path": [
     "BÖLÜM: II: YER DEĞİŞTİRME SURETİYLE ATANMAYA İLİŞKİN GENEL ESASLAR"
    ],
@@ -273,6 +290,7 @@
    "article_kind": "Madde",
    "number": "16",
    "title": "Zorunlu Çalışma Süresinin Doldurulması",
+   "status": null,
    "path": [
     "BÖLÜM: II: YER DEĞİŞTİRME SURETİYLE ATANMAYA İLİŞKİN GENEL ESASLAR"
    ],
@@ -285,6 +303,7 @@
    "article_kind": "Madde",
    "number": "17",
    "title": "Atamalarda Hizmet Bölgesi",
+   "status": null,
    "path": [
     "BÖLÜM: II: YER DEĞİŞTİRME SURETİYLE ATANMAYA İLİŞKİN GENEL ESASLAR"
    ],
@@ -297,6 +316,7 @@
    "article_kind": "Madde",
    "number": "18",
    "title": "Yurt Dışı Dönüşü Atanma",
+   "status": null,
    "path": [
     "BÖLÜM: II: YER DEĞİŞTİRME SURETİYLE ATANMAYA İLİŞKİN GENEL ESASLAR"
    ],
@@ -309,6 +329,7 @@
    "article_kind": "Madde",
    "number": "19",
    "title": "İstek Üzerine Daha Alt Hizmet Bölgesine Atanma",
+   "status": null,
    "path": [
     "BÖLÜM: II: YER DEĞİŞTİRME SURETİYLE ATANMAYA İLİŞKİN GENEL ESASLAR"
    ],
@@ -321,6 +342,7 @@
    "article_kind": "Madde",
    "number": "20",
    "title": "Bütün Bölge Hizmetlerinin Tamamlanması",
+   "status": null,
    "path": [
     "BÖLÜM: II: YER DEĞİŞTİRME SURETİYLE ATANMAYA İLİŞKİN GENEL ESASLAR"
    ],
@@ -335,6 +357,7 @@
    "article_kind": "Madde",
    "number": "21",
    "title": "Olağanüstü Hallerde Yer Değiştirmeler",
+   "status": null,
    "path": [
     "BÖLÜM: II: YER DEĞİŞTİRME SURETİYLE ATANMAYA İLİŞKİN GENEL ESASLAR"
    ],
@@ -347,6 +370,7 @@
    "article_kind": "Madde",
    "number": "22",
    "title": "Bölge Hizmetinden Sayılacak Süreler",
+   "status": null,
    "path": [
     "BÖLÜM: II: YER DEĞİŞTİRME SURETİYLE ATANMAYA İLİŞKİN GENEL ESASLAR"
    ],
@@ -359,6 +383,7 @@
    "article_kind": "Madde",
    "number": "23",
    "title": "Bölge Hizmetinden Sayılmayacak Süreler",
+   "status": null,
    "path": [
     "BÖLÜM: II: YER DEĞİŞTİRME SURETİYLE ATANMAYA İLİŞKİN GENEL ESASLAR"
    ],
@@ -371,6 +396,7 @@
    "article_kind": "Madde",
    "number": "24",
    "title": "Yer Değiştirme Kurulları",
+   "status": null,
    "path": [
     "BÖLÜM: III: YER DEĞİŞTİRME SURETİ İLE ATANMAYA İLİŞKİN İŞLEMLER"
    ],
@@ -383,6 +409,7 @@
    "article_kind": "Madde",
    "number": "25",
    "title": "Yer Değiştirme Kurullarının Görevleri",
+   "status": "repealed",
    "path": [
     "BÖLÜM: III: YER DEĞİŞTİRME SURETİ İLE ATANMAYA İLİŞKİN İŞLEMLER"
    ],
@@ -395,6 +422,7 @@
    "article_kind": "Madde",
    "number": "26",
    "title": "Başvurma Şekilleri",
+   "status": null,
    "path": [
     "BÖLÜM: III: YER DEĞİŞTİRME SURETİ İLE ATANMAYA İLİŞKİN İŞLEMLER"
    ],
@@ -409,6 +437,7 @@
    "article_kind": "Madde",
    "number": "27",
    "title": "Gerçek Dışı Beyan",
+   "status": null,
    "path": [
     "BÖLÜM: III: YER DEĞİŞTİRME SURETİ İLE ATANMAYA İLİŞKİN İŞLEMLER"
    ],
@@ -423,6 +452,7 @@
    "article_kind": "Madde",
    "number": "28",
    "title": "Özel Yönetmelikler",
+   "status": null,
    "path": [
     "BÖLÜM: IV: ÇEŞİTLİ HÜKÜMLER"
    ],
@@ -435,6 +465,7 @@
    "article_kind": "Madde",
    "number": "29",
    "title": "Yürürlükten Kaldırılan Yönetmelikler ve İlgili Mevzuattaki Hükümler",
+   "status": null,
    "path": [
     "BÖLÜM: IV: ÇEŞİTLİ HÜKÜMLER"
    ],
@@ -447,6 +478,7 @@
    "article_kind": "Ek Madde",
    "number": "1",
    "title": "",
+   "status": "repealed",
    "path": [
     "BÖLÜM: IV: ÇEŞİTLİ HÜKÜMLER"
    ],
@@ -459,6 +491,7 @@
    "article_kind": "Ek Madde",
    "number": "2",
    "title": "",
+   "status": null,
    "path": [
     "BÖLÜM: IV: ÇEŞİTLİ HÜKÜMLER"
    ],
@@ -471,6 +504,7 @@
    "article_kind": "Ek Madde",
    "number": "3",
    "title": "Engellilik Durumuna Bağlı Yer Değişikliği",
+   "status": null,
    "path": [
     "BÖLÜM: IV: ÇEŞİTLİ HÜKÜMLER"
    ],
@@ -486,6 +520,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "(Ek beşinci fıkra: RG-23/4/2021-31463-CK-3901/2 md.) (Mülga: RG-16/3/2023-32134-CK-6968/3 md.)",
+   "status": null,
    "path": [
     "BÖLÜM: IV: ÇEŞİTLİ HÜKÜMLER"
    ],
@@ -498,6 +533,7 @@
    "article_kind": "Geçici Madde",
    "number": "2",
    "title": "",
+   "status": null,
    "path": [
     "BÖLÜM: IV: ÇEŞİTLİ HÜKÜMLER"
    ],
@@ -510,6 +546,7 @@
    "article_kind": "Geçici Madde",
    "number": "3",
    "title": "",
+   "status": null,
    "path": [
     "BÖLÜM: IV: ÇEŞİTLİ HÜKÜMLER"
    ],
@@ -522,6 +559,7 @@
    "article_kind": "Geçici Madde",
    "number": "4",
    "title": "",
+   "status": null,
    "path": [
     "BÖLÜM: IV: ÇEŞİTLİ HÜKÜMLER"
    ],
@@ -534,6 +572,7 @@
    "article_kind": "Geçici Madde",
    "number": "5",
    "title": "",
+   "status": null,
    "path": [
     "BÖLÜM: IV: ÇEŞİTLİ HÜKÜMLER"
    ],
@@ -546,6 +585,7 @@
    "article_kind": "Madde",
    "number": "30",
    "title": "Yürürlük",
+   "status": null,
    "path": [
     "BÖLÜM: IV: ÇEŞİTLİ HÜKÜMLER"
    ],
@@ -558,6 +598,7 @@
    "article_kind": "Madde",
    "number": "31",
    "title": "Yürütme",
+   "status": null,
    "path": [
     "BÖLÜM: IV: ÇEŞİTLİ HÜKÜMLER"
    ],
@@ -572,6 +613,7 @@
    "article_kind": "",
    "number": "",
    "title": "1 SAYILI CETVEL (Yeniden Düzenleme: 3/8/2005 – 2005/9246)",
+   "status": null,
    "path": [
     "1 SAYILI CETVEL (Yeniden Düzenleme: 3/8/2005 – 2005/9246)"
    ],
@@ -584,6 +626,7 @@
    "article_kind": "",
    "number": "",
    "title": "2 SAYILI CETVEL YER DEĞİŞTİRME SURETİYLE ATANMA İSTEK FORMU[25]",
+   "status": null,
    "path": [
     "2 SAYILI CETVEL: YER DEĞİŞTİRME SURETİYLE ATANMA İSTEK FORMU[25]"
    ],
@@ -596,6 +639,7 @@
    "article_kind": "Geçici Madde",
    "number": "",
    "title": "",
+   "status": null,
    "path": [
     "19/4/1983 TARİHLİ VE 83/6525 SAYILI BAKANLAR KURULU KARARI İLE YÜRÜRLÜĞE KONULAN YÖNETMELİĞE İŞLENEMEYEN HÜKÜMLER;",
     "1 - 6/5/1992 tarihli ve 92/3009 sayılı Yönetmeliğin geçici maddesi:"
@@ -609,6 +653,7 @@
    "article_kind": "",
    "number": "",
    "title": "YÜRÜRLÜĞE KONULAN YÖNETMELİĞE EK VE DEĞİŞİKLİK GETİREN",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "1514 4e258d99540c YÜRÜRLÜĞE KONULAN YÖNETMELİĞE EK VE DEĞİŞİKLİK GETİREN\nYÖNETMELİKLERİN YÜRÜRLÜĞE"

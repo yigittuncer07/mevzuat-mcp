@@ -2,8 +2,9 @@
 
 import pytest
 
+from mevzuat_parser.chunk import article_status
 from mevzuat_parser.extract import Block
-from mevzuat_parser.structure import article_start, heading_label, parse_structure
+from mevzuat_parser.structure import Segment, article_start, heading_label, parse_structure
 from mevzuat_parser.text import fold
 
 
@@ -116,3 +117,20 @@ def test_plain_articles_under_a_temporary_heading():
               Block("MADDE 3 – Bu Yönetmelik yayımı tarihinde yürürlüğe girer.")]   # continues: regular
     kinds = [(s.article_kind, s.number) for s in parse_structure(blocks, "Örnek Yönetmelik").segments]
     assert kinds == [("Madde", "1"), ("Madde", "2"), ("Geçici Madde", "1"), ("Madde", "3")]
+
+
+@pytest.mark.parametrize("lines, status", [
+    (["Madde 9 – (Mülga: 11/10/2011-KHK-663/58 md.)"], "repealed"),
+    (["Amaç", "MADDE 1- (Mülga: 2/7/2018-KHK-703/31 md.)[4]"], "repealed"),
+    (["Madde 43 – (Değişik: 5/1/1988 - KHK - 308/4 md.; İptal: Anayasa Mahkemesinin 22/12/1988 "
+      "tarih ve E. 1988/5, K. 1988/55 sayılı Kararı ile.)"], "annulled"),
+    (["MADDE 9 ilâ 15 – (16/5/2006 tarihli ve 5502 sayılı Kanun ile ilgili olup yerine işlenmiştir.)"], "merged"),
+    (["Madde 56-62 – (Mülga: 1/1/2000-4000/1 md.)"], "repealed"),
+    # The text is there: no status.
+    (["Madde 5 – (Değişik: 1/1/2000-4000/1 md.)", "Bu Kanunun amacı ..."], None),
+    (["Madde 12 – (1) (Mülga ikinci fıkra: 1/1/2000) Birinci fıkra metni."], None),
+    (["Madde 3 – (Ek: 1/1/2000-4000/1 md.)"], None),
+])
+def test_article_status(lines, status):
+    blocks = [Block(line) for line in lines]
+    assert article_status(Segment("article", blocks=blocks)) == status

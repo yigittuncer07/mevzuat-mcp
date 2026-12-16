@@ -86,6 +86,7 @@
    "article_kind": "",
    "number": "",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "188 3429f517e8a0 19/4/2019 tarihli ve 30750 sayılı Resmî Gazete’de yayımlanan 18/4/2019 tarihli v"
@@ -96,6 +97,7 @@
    "article_kind": "Madde",
    "number": "1",
    "title": "Amaç",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: Genel Hükümler",
     "BİRİNCİ BÖLÜM: Amaç, Kapsam, Dayanak ve Tanımlar"
@@ -109,6 +111,7 @@
    "article_kind": "Madde",
    "number": "2",
    "title": "Kapsam",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: Genel Hükümler",
     "BİRİNCİ BÖLÜM: Amaç, Kapsam, Dayanak ve Tanımlar"
@@ -122,6 +125,7 @@
    "article_kind": "Madde",
    "number": "3",
    "title": "Dayanak",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: Genel Hükümler",
     "BİRİNCİ BÖLÜM: Amaç, Kapsam, Dayanak ve Tanımlar"
@@ -139,6 +143,7 @@
    "article_kind": "Madde",
    "number": "4",
    "title": "Tanımlar",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: Genel Hükümler",
     "BİRİNCİ BÖLÜM: Amaç, Kapsam, Dayanak ve Tanımlar"
@@ -152,6 +157,7 @@
    "article_kind": "Madde",
    "number": "5",
    "title": "İşyerlerinde aranacak genel şartlar",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: Genel Hükümler",
     "İKİNCİ BÖLÜM: Ortak hükümler"
@@ -169,6 +175,7 @@
    "article_kind": "Madde",
    "number": "6",
    "title": "İşyeri açılması",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: Genel Hükümler",
     "İKİNCİ BÖLÜM: Ortak hükümler"
@@ -182,6 +189,7 @@
    "article_kind": "Madde",
    "number": "7",
    "title": "Bildirim",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: Genel Hükümler",
     "İKİNCİ BÖLÜM: Ortak hükümler"
@@ -197,6 +205,7 @@
    "article_kind": "Madde",
    "number": "8",
    "title": "İşletmecinin değişmesi ve işyerinin nakli",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: Genel Hükümler",
     "İKİNCİ BÖLÜM: Ortak hükümler"
@@ -210,6 +219,7 @@
    "article_kind": "Madde",
    "number": "9",
    "title": "Yönetmelikte yer almayan işyerleri",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: Genel Hükümler",
     "İKİNCİ BÖLÜM: Ortak hükümler"
@@ -225,6 +235,7 @@
    "article_kind": "Madde",
    "number": "10",
    "title": "Birden fazla faaliyet konusu bulunan işyerleri",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: Genel Hükümler",
     "İKİNCİ BÖLÜM: Ortak hükümler"
@@ -238,6 +249,7 @@
    "article_kind": "Madde",
    "number": "11",
    "title": "Ruhsatın işyerinde bulundurulması",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: Genel Hükümler",
     "İKİNCİ BÖLÜM: Ortak hükümler"
@@ -251,6 +263,7 @@
    "article_kind": "Madde",
    "number": "12",
    "title": "Ruhsatın düzenlenmesi",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Sıhhî İşyerleri",
     "BİRİNCİ BÖLÜM: Ruhsatların Düzenlenmesi ve Kesinleşmesi"
@@ -264,6 +277,7 @@
    "article_kind": "Madde",
    "number": "13",
    "title": "İşyeri açma ve çalışma ruhsatının kesinleşmesi",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Sıhhî İşyerleri",
     "BİRİNCİ BÖLÜM: Ruhsatların Düzenlenmesi ve Kesinleşmesi"
@@ -277,6 +291,7 @@
    "article_kind": "Madde",
    "number": "14",
    "title": "Aranacak şartlar",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Sıhhî İşyerleri",
     "İKİNCİ BÖLÜM: Aranacak Şartlar"
@@ -290,6 +305,7 @@
    "article_kind": "Madde",
    "number": "15",
    "title": "İnceleme kurulları",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Gayrisıhhî Müesseseler",
     "BİRİNCİ BÖLÜM: Kurullar"
@@ -305,6 +321,7 @@
    "article_kind": "Madde",
    "number": "16",
    "title": "Sağlık koruma bandı",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Gayrisıhhî Müesseseler",
     "İKİNCİ BÖLÜM: Başvuru ve Açılma Ruhsatı"
@@ -318,6 +335,7 @@
    "article_kind": "Madde",
    "number": "17",
    "title": "Başvuru",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Gayrisıhhî Müesseseler",
     "İKİNCİ BÖLÜM: Başvuru ve Açılma Ruhsatı"
@@ -331,6 +349,7 @@
    "article_kind": "Madde",
    "number": "18",
    "title": "Yer seçimi ve tesis kurma izni",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Gayrisıhhî Müesseseler",
     "İKİNCİ BÖLÜM: Başvuru ve Açılma Ruhsatı"
@@ -344,6 +363,7 @@
    "article_kind": "Madde",
    "number": "19",
    "title": "Yer seçimi ve tesis kurma izni muafiyeti",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Gayrisıhhî Müesseseler",
     "İKİNCİ BÖLÜM: Başvuru ve Açılma Ruhsatı"
@@ -357,6 +377,7 @@
    "article_kind": "Madde",
    "number": "20",
    "title": "Deneme izni",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Gayrisıhhî Müesseseler",
     "İKİNCİ BÖLÜM: Başvuru ve Açılma Ruhsatı"
@@ -370,6 +391,7 @@
    "article_kind": "Madde",
    "number": "21",
    "title": "Açılma ruhsatı",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Gayrisıhhî Müesseseler",
     "İKİNCİ BÖLÜM: Başvuru ve Açılma Ruhsatı"
@@ -386,6 +408,7 @@
    "article_kind": "Madde",
    "number": "22",
    "title": "Yer seçimi ve tesis kurma izni ile ruhsat için gerekli belgeler",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Gayrisıhhî Müesseseler",
     "İKİNCİ BÖLÜM: Başvuru ve Açılma Ruhsatı"
@@ -403,6 +426,7 @@
    "article_kind": "Madde",
    "number": "23",
    "title": "İkinci ve üçüncü sınıf gayrisıhhî müesseseler",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Gayrisıhhî Müesseseler",
     "İKİNCİ BÖLÜM: Başvuru ve Açılma Ruhsatı"
@@ -419,6 +443,7 @@
    "article_kind": "Madde",
    "number": "24",
    "title": "Denetim",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Gayrisıhhî Müesseseler",
     "ÜÇÜNCÜ BÖLÜM: Denetim ve Diğer Hükümler"
@@ -432,6 +457,7 @@
    "article_kind": "Madde",
    "number": "25",
    "title": "Sorumlu müdür tayini",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Gayrisıhhî Müesseseler",
     "ÜÇÜNCÜ BÖLÜM: Denetim ve Diğer Hükümler"
@@ -445,6 +471,7 @@
    "article_kind": "Madde",
    "number": "26",
    "title": "Gayrisıhhî müesseselerin sanayi bölgelerinde kurulması",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Gayrisıhhî Müesseseler",
     "ÜÇÜNCÜ BÖLÜM: Denetim ve Diğer Hükümler"
@@ -458,6 +485,7 @@
    "article_kind": "Madde",
    "number": "27",
    "title": "Tesislerde yapılacak değişiklik ve ilave",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Gayrisıhhî Müesseseler",
     "ÜÇÜNCÜ BÖLÜM: Denetim ve Diğer Hükümler"
@@ -471,6 +499,7 @@
    "article_kind": "Madde",
    "number": "28",
    "title": "Ruhsat değişikliği gerektiren haller",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Gayrisıhhî Müesseseler",
     "ÜÇÜNCÜ BÖLÜM: Denetim ve Diğer Hükümler"
@@ -484,6 +513,7 @@
    "article_kind": "Madde",
    "number": "29",
    "title": "İçkili yer bölgesinin tespiti",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Umuma Açık İstirahat ve Eğlence Yerleri",
     "BİRİNCİ BÖLÜM: İçkili Yer Bölgesi"
@@ -497,6 +527,7 @@
    "article_kind": "Madde",
    "number": "30",
    "title": "İçkili yer bölgesi olarak tespit edilemeyecek yerler",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Umuma Açık İstirahat ve Eğlence Yerleri",
     "BİRİNCİ BÖLÜM: İçkili Yer Bölgesi"
@@ -510,6 +541,7 @@
    "article_kind": "Madde",
    "number": "31",
    "title": "Karar ve krokinin hazırlanması",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Umuma Açık İstirahat ve Eğlence Yerleri",
     "BİRİNCİ BÖLÜM: İçkili Yer Bölgesi"
@@ -523,6 +555,7 @@
    "article_kind": "Madde",
    "number": "32",
    "title": "Umuma açık istirahat ve eğlence yerlerinin açılması",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Umuma Açık İstirahat ve Eğlence Yerleri",
     "İKİNCİ BÖLÜM: Umuma Açık İstirahat ve Eğlence Yerinin Açılması"
@@ -536,6 +569,7 @@
    "article_kind": "Madde",
    "number": "33",
    "title": "Açılış ve kapanış saatleri",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Umuma Açık İstirahat ve Eğlence Yerleri",
     "İKİNCİ BÖLÜM: Umuma Açık İstirahat ve Eğlence Yerinin Açılması"
@@ -549,6 +583,7 @@
    "article_kind": "Madde",
    "number": "34",
    "title": "Mesafe ölçümü",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Umuma Açık İstirahat ve Eğlence Yerleri",
     "İKİNCİ BÖLÜM: Umuma Açık İstirahat ve Eğlence Yerinin Açılması"
@@ -564,6 +599,7 @@
    "article_kind": "Madde",
    "number": "35",
    "title": "Mes’ul müdür",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Umuma Açık İstirahat ve Eğlence Yerleri",
     "İKİNCİ BÖLÜM: Umuma Açık İstirahat ve Eğlence Yerinin Açılması"
@@ -577,6 +613,7 @@
    "article_kind": "Madde",
    "number": "36",
    "title": "Çalıştırılacak kişilerde aranacak şartlar",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Umuma Açık İstirahat ve Eğlence Yerleri",
     "ÜÇÜNCÜ BÖLÜM: Umuma Açık İstirahat ve Eğlence Yerlerinde Çalıştırılacak Kişiler"
@@ -590,6 +627,7 @@
    "article_kind": "Madde",
    "number": "37",
    "title": "Kolluk denetimi",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Umuma Açık İstirahat ve Eğlence Yerleri",
     "DÖRDÜNCÜ BÖLÜM: Çeşitli Hükümler"
@@ -603,6 +641,7 @@
    "article_kind": "Madde",
    "number": "38",
    "title": "Müzik yayını",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Umuma Açık İstirahat ve Eğlence Yerleri",
     "DÖRDÜNCÜ BÖLÜM: Çeşitli Hükümler"
@@ -616,6 +655,7 @@
    "article_kind": "Madde",
    "number": "39",
    "title": "Geçici süreyle faaliyetten men ve idarî para cezası",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Umuma Açık İstirahat ve Eğlence Yerleri",
     "DÖRDÜNCÜ BÖLÜM: Çeşitli Hükümler"
@@ -629,6 +669,7 @@
    "article_kind": "Madde",
    "number": "40",
    "title": "Faaliyetten men kararının uygulanması",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Umuma Açık İstirahat ve Eğlence Yerleri",
     "DÖRDÜNCÜ BÖLÜM: Çeşitli Hükümler"
@@ -642,6 +683,7 @@
    "article_kind": "Madde",
    "number": "41",
    "title": "Süresinden önce açılma",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Umuma Açık İstirahat ve Eğlence Yerleri",
     "DÖRDÜNCÜ BÖLÜM: Çeşitli Hükümler"
@@ -655,6 +697,7 @@
    "article_kind": "Madde",
    "number": "42",
    "title": "İşletme izninin iptali",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Umuma Açık İstirahat ve Eğlence Yerleri",
     "DÖRDÜNCÜ BÖLÜM: Çeşitli Hükümler"
@@ -668,6 +711,7 @@
    "article_kind": "Madde",
    "number": "43",
    "title": "Kimlik bildirme",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Umuma Açık İstirahat ve Eğlence Yerleri",
     "DÖRDÜNCÜ BÖLÜM: Çeşitli Hükümler"
@@ -683,6 +727,7 @@
    "article_kind": "Madde",
    "number": "44",
    "title": "Korunması gerekenler ve yasaklar",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Umuma Açık İstirahat ve Eğlence Yerleri",
     "DÖRDÜNCÜ BÖLÜM: Çeşitli Hükümler"
@@ -698,6 +743,7 @@
    "article_kind": "Madde",
    "number": "45",
    "title": "Uygulamaya ilişkin esaslar",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Geçici ve Son Hükümler"
    ],
@@ -712,6 +758,7 @@
    "article_kind": "Madde",
    "number": "45/A",
    "title": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca ruhsat düzenlenmesi",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Geçici ve Son Hükümler"
    ],
@@ -724,6 +771,7 @@
    "article_kind": "Madde",
    "number": "46",
    "title": "Yürürlükten kaldırılan yönetmelik",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Geçici ve Son Hükümler"
    ],
@@ -736,6 +784,7 @@
    "article_kind": "Ek Madde",
    "number": "1",
    "title": "İşyeri açma ve çalışma ruhsatlarının verilmesi sırasında istenecek belgelere ilişkin usûl ve esaslar",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Geçici ve Son Hükümler"
    ],
@@ -748,6 +797,7 @@
    "article_kind": "Ek Madde",
    "number": "2",
    "title": "Mesleki eğitim ve yeterlilik",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Geçici ve Son Hükümler"
    ],
@@ -763,6 +813,7 @@
    "article_kind": "Ek Madde",
    "number": "3",
    "title": "Faaliyetten geçici süreyle men ve idarî para cezası",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Geçici ve Son Hükümler"
    ],
@@ -777,6 +828,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Geçici ve Son Hükümler"
    ],
@@ -789,6 +841,7 @@
    "article_kind": "Geçici Madde",
    "number": "2",
    "title": "",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Geçici ve Son Hükümler"
    ],
@@ -803,6 +856,7 @@
    "article_kind": "Geçici Madde",
    "number": "3",
    "title": "",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Geçici ve Son Hükümler"
    ],
@@ -815,6 +869,7 @@
    "article_kind": "Geçici Madde",
    "number": "4",
    "title": "",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Geçici ve Son Hükümler"
    ],
@@ -827,6 +882,7 @@
    "article_kind": "Geçici Madde",
    "number": "5",
    "title": "",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Geçici ve Son Hükümler"
    ],
@@ -841,6 +897,7 @@
    "article_kind": "Geçici Madde",
    "number": "6",
    "title": "",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Geçici ve Son Hükümler"
    ],
@@ -858,6 +915,7 @@
    "article_kind": "Geçici Madde",
    "number": "7",
    "title": "",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Geçici ve Son Hükümler"
    ],
@@ -870,6 +928,7 @@
    "article_kind": "Geçici Madde",
    "number": "8",
    "title": "",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Geçici ve Son Hükümler"
    ],
@@ -882,6 +941,7 @@
    "article_kind": "Geçici Madde",
    "number": "9",
    "title": "(Mülga fıkra: RG-11/12/2025-33104-CK-10681/6 md.)",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Geçici ve Son Hükümler"
    ],
@@ -894,6 +954,7 @@
    "article_kind": "Madde",
    "number": "47",
    "title": "Yürürlük",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Geçici ve Son Hükümler"
    ],
@@ -906,6 +967,7 @@
    "article_kind": "Madde",
    "number": "48",
    "title": "Yürütme",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Geçici ve Son Hükümler"
    ],
@@ -920,6 +982,7 @@
    "article_kind": "",
    "number": "",
    "title": "",
+   "status": null,
    "path": [
     "14/7/2005 TARİHLİ VE 2005/9207 SAYILI BAKANLAR KURULU KARARI İLE YÜRÜRLÜĞE KONULAN YÖNETMELİĞE İŞLENMEYEN HÜKÜMLER"
    ],
@@ -932,6 +995,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [
     "14/7/2005 TARİHLİ VE 2005/9207 SAYILI BAKANLAR KURULU KARARI İLE YÜRÜRLÜĞE KONULAN YÖNETMELİĞE İŞLENMEYEN HÜKÜMLER"
    ],
@@ -951,6 +1015,7 @@
    "article_kind": "",
    "number": "",
    "title": "",
+   "status": null,
    "path": [
     "14/7/2005 TARİHLİ VE 2005/9207 SAYILI BAKANLAR KURULU KARARI İLE YÜRÜRLÜĞE KONULAN YÖNETMELİĞE İŞLENMEYEN HÜKÜMLER",
     "14/7/2005 tarihli ve 2005/9207 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelik kapsamında düzenlenmiştir."
@@ -968,6 +1033,7 @@
    "article_kind": "",
    "number": "",
    "title": "",
+   "status": null,
    "path": [
     "14/7/2005 TARİHLİ VE 2005/9207 SAYILI BAKANLAR KURULU KARARI İLE YÜRÜRLÜĞE KONULAN YÖNETMELİĞE İŞLENMEYEN HÜKÜMLER",
     "14/7/2005 tarihli ve 2005/9207 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelik kapsamında düzenlenmiştir."
@@ -981,6 +1047,7 @@
    "article_kind": "",
    "number": "",
    "title": "EK-1 SIHHÎ MÜESSESELER İÇİN SINIFLARINA VE ÖZELLİKLERİNE GÖRE ARANACAK NİTELİKLER",
+   "status": null,
    "path": [
     "EK-1: SIHHÎ MÜESSESELER İÇİN SINIFLARINA VE ÖZELLİKLERİNE GÖRE ARANACAK NİTELİKLER"
    ],
@@ -1005,6 +1072,7 @@
    "article_kind": "",
    "number": "",
    "title": "EK-2 GAYRİSIHHÎ MÜESSESELER LİSTESİ",
+   "status": null,
    "path": [
     "EK-2: GAYRİSIHHÎ MÜESSESELER LİSTESİ"
    ],
@@ -1020,6 +1088,7 @@
    "article_kind": "",
    "number": "",
    "title": "EK-3 (Değişik: RG-11/12/2025-33104-CK-10681/31 md.)",
+   "status": null,
    "path": [
     "EK-3: (Değişik: RG-11/12/2025-33104-CK-10681/31 md.)"
    ],
@@ -1032,6 +1101,7 @@
    "article_kind": "",
    "number": "",
    "title": "14 /7/2005 TARİHLİ VE 2005//9207 SAYILI BAKANLAR KURULU KARARI İLE YÜRÜRLÜĞE KONULAN YÖNETMELİĞE EK VE DEĞİŞİKLİK GETİREN YÖNETMELİKLERİN YÜRÜRLÜĞE GİRİŞ TARİHLERİNİ GÖSTEREN ÇİZELGE",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "2179 3509828f3ae2 14 /7/2005 TARİHLİ VE 2005//9207 SAYILI BAKANLAR KURULU KARARI İLE YÜRÜRLÜĞE KON"

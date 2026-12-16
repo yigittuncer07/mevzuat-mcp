@@ -29,6 +29,7 @@
    "article_kind": "Madde",
    "number": "1",
    "title": "Amaç",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Amaç, Kapsam ve Tanımlar"
    ],
@@ -41,6 +42,7 @@
    "article_kind": "Madde",
    "number": "2",
    "title": "Kapsam",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Amaç, Kapsam ve Tanımlar"
    ],
@@ -53,6 +55,7 @@
    "article_kind": "Madde",
    "number": "3",
    "title": "Dayanak",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Amaç, Kapsam ve Tanımlar"
    ],
@@ -65,6 +68,7 @@
    "article_kind": "Madde",
    "number": "4",
    "title": "Tanımlar",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Amaç, Kapsam ve Tanımlar"
    ],
@@ -77,6 +81,7 @@
    "article_kind": "Madde",
    "number": "5",
    "title": "Rütbeler, meslek dereceleri ve görev unvanları",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Rütbeler, Meslek Dereceleri ve Görev Unvanları"
    ],
@@ -91,6 +96,7 @@
    "article_kind": "Madde",
    "number": "6",
    "title": "Rütbe ve meslek derecesi",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Rütbeler, Meslek Dereceleri ve Görev Unvanları"
    ],
@@ -103,6 +109,7 @@
    "article_kind": "Madde",
    "number": "7",
    "title": "Komiser yardımcısı rütbesini kazanma",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Terfi Usul ve Esasları"
    ],
@@ -115,6 +122,7 @@
    "article_kind": "Madde",
    "number": "8",
    "title": "Polis amirlerinin rütbe terfii",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Terfi Usul ve Esasları"
    ],
@@ -127,6 +135,7 @@
    "article_kind": "Madde",
    "number": "9",
    "title": "Bekleme süreleri",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Terfi Usul ve Esasları"
    ],
@@ -141,6 +150,7 @@
    "article_kind": "Madde",
    "number": "10",
    "title": "Rütbe terfiinde değerlendirilecek süreler",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Terfi Usul ve Esasları"
    ],
@@ -153,6 +163,7 @@
    "article_kind": "Madde",
    "number": "11",
    "title": "Rütbe terfiinde değerlendirilmeyecek süreler",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Terfi Usul ve Esasları"
    ],
@@ -165,6 +176,7 @@
    "article_kind": "Madde",
    "number": "12",
    "title": "Kurul gündemine alınma şartları",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Terfi Usul ve Esasları"
    ],
@@ -177,6 +189,7 @@
    "article_kind": "Madde",
    "number": "13",
    "title": "Kıdem sırasının tespiti",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Terfi Usul ve Esasları"
    ],
@@ -189,6 +202,7 @@
    "article_kind": "Madde",
    "number": "14",
    "title": "Kıdem sırasının duyurulması",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Terfi Usul ve Esasları"
    ],
@@ -203,6 +217,7 @@
    "article_kind": "Madde",
    "number": "15",
    "title": "Rütbe terfi zamanı",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Terfi Usul ve Esasları"
    ],
@@ -215,6 +230,7 @@
    "article_kind": "Madde",
    "number": "16",
    "title": "Merkez Değerlendirme Kurulunun oluşumu",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Değerlendirme Kurullarının Oluşumu, Çalışma Usul ve Esasları"
    ],
@@ -227,6 +243,7 @@
    "article_kind": "Madde",
    "number": "17",
    "title": "Merkez Değerlendirme Kurulunun görevleri",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Değerlendirme Kurullarının Oluşumu, Çalışma Usul ve Esasları"
    ],
@@ -239,6 +256,7 @@
    "article_kind": "Madde",
    "number": "18",
    "title": "Yüksek Değerlendirme Kurulunun oluşumu",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Değerlendirme Kurullarının Oluşumu, Çalışma Usul ve Esasları"
    ],
@@ -253,6 +271,7 @@
    "article_kind": "Madde",
    "number": "19",
    "title": "Yüksek Değerlendirme Kurulunun görevleri",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Değerlendirme Kurullarının Oluşumu, Çalışma Usul ve Esasları"
    ],
@@ -265,6 +284,7 @@
    "article_kind": "Madde",
    "number": "20",
    "title": "Merkez ve Yüksek Değerlendirme Kurullarının değerlendirme ve karar usulü",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Değerlendirme Kurullarının Oluşumu, Çalışma Usul ve Esasları"
    ],
@@ -277,6 +297,7 @@
    "article_kind": "Madde",
    "number": "21",
    "title": "Kurullara hazırlık ve toplanma zamanı",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Değerlendirme Kurullarının Oluşumu, Çalışma Usul ve Esasları"
    ],
@@ -291,6 +312,7 @@
    "article_kind": "Madde",
    "number": "22",
    "title": "Rütbe terfi işlemlerinin durdurulması halleri",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Değerlendirme Kurullarının Oluşumu, Çalışma Usul ve Esasları"
    ],
@@ -303,6 +325,7 @@
    "article_kind": "Madde",
    "number": "23",
    "title": "Sınavlara katılacakların belirlenmesi ve tebliği",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Terfi Sınavlarına İlişkin Genel Esaslar[6]"
    ],
@@ -315,6 +338,7 @@
    "article_kind": "Madde",
    "number": "24",
    "title": "Rütbe terfi sınavları tarihi ve yeri",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Terfi Sınavlarına İlişkin Genel Esaslar[6]"
    ],
@@ -327,6 +351,7 @@
    "article_kind": "Madde",
    "number": "25",
    "title": "Sınavların yürütülmesi",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Terfi Sınavlarına İlişkin Genel Esaslar[6]"
    ],
@@ -339,6 +364,7 @@
    "article_kind": "Madde",
    "number": "26",
    "title": "Sınav komisyonlarının teşkili",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Terfi Sınavlarına İlişkin Genel Esaslar[6]"
    ],
@@ -353,6 +379,7 @@
    "article_kind": "Madde",
    "number": "27",
    "title": "Yazılı sınav",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Terfi Sınavlarına İlişkin Genel Esaslar[6]"
    ],
@@ -365,6 +392,7 @@
    "article_kind": "Madde",
    "number": "28",
    "title": "Sözlü sınav",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Terfi Sınavlarına İlişkin Genel Esaslar[6]"
    ],
@@ -377,6 +405,7 @@
    "article_kind": "Madde",
    "number": "29",
    "title": "Sınav listelerinin düzenlenmesi",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Terfi Sınavlarına İlişkin Genel Esaslar[6]"
    ],
@@ -389,6 +418,7 @@
    "article_kind": "Madde",
    "number": "30",
    "title": "Sınavı geçersiz sayılacaklar",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Terfi Sınavlarına İlişkin Genel Esaslar[6]"
    ],
@@ -401,6 +431,7 @@
    "article_kind": "Madde",
    "number": "31",
    "title": "Sınav sonuçlarına itiraz",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Terfi Sınavlarına İlişkin Genel Esaslar[6]"
    ],
@@ -413,6 +444,7 @@
    "article_kind": "Madde",
    "number": "32",
    "title": "Belgelerin saklanması",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Terfi Sınavlarına İlişkin Genel Esaslar[6]"
    ],
@@ -425,6 +457,7 @@
    "article_kind": "Madde",
    "number": "33",
    "title": "Mazereti sebebiyle sınava katılamama",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Terfi Sınavlarına İlişkin Genel Esaslar[6]"
    ],
@@ -437,6 +470,7 @@
    "article_kind": "Madde",
    "number": "34",
    "title": "Yöneticilikle ilgili hizmetiçi eğitime katılacaklar",
+   "status": null,
    "path": [
     "ALTINCI BÖLÜM: Yöneticilikle İlgili Hizmetiçi Eğitim"
    ],
@@ -449,6 +483,7 @@
    "article_kind": "Madde",
    "number": "35",
    "title": "Yöneticilikle ilgili hizmetiçi eğitimin yeri, zamanı ve süresi",
+   "status": null,
    "path": [
     "ALTINCI BÖLÜM: Yöneticilikle İlgili Hizmetiçi Eğitim"
    ],
@@ -461,6 +496,7 @@
    "article_kind": "Madde",
    "number": "36",
    "title": "Yöneticilikle ilgili hizmetiçi eğitim programı",
+   "status": null,
    "path": [
     "ALTINCI BÖLÜM: Yöneticilikle İlgili Hizmetiçi Eğitim"
    ],
@@ -473,6 +509,7 @@
    "article_kind": "Madde",
    "number": "37",
    "title": "Yöneticilikle ilgili hizmetiçi eğitimin sonucu",
+   "status": null,
    "path": [
     "ALTINCI BÖLÜM: Yöneticilikle İlgili Hizmetiçi Eğitim"
    ],
@@ -485,6 +522,7 @@
    "article_kind": "Madde",
    "number": "38",
    "title": "Rütbe terfi sınavı sonuçlarının geçerliliği",
+   "status": null,
    "path": [
     "ALTINCI BÖLÜM: Yöneticilikle İlgili Hizmetiçi Eğitim"
    ],
@@ -497,6 +535,7 @@
    "article_kind": "Madde",
    "number": "39",
    "title": "Beş yıl içinde terfi edemeyenlerin emeklilik işlemleri",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: Kadrosuzluk Nedeniyle Emeklilik İşlemleri"
    ],
@@ -509,6 +548,7 @@
    "article_kind": "Madde",
    "number": "40",
    "title": "Birinci Sınıf Emniyet Müdürlerinin emeklilik işlemleri",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: Kadrosuzluk Nedeniyle Emeklilik İşlemleri"
    ],
@@ -523,6 +563,7 @@
    "article_kind": "Madde",
    "number": "41",
    "title": "Yürürlükten kaldırılan mevzuat",
+   "status": null,
    "path": [
     "SEKİZİNCİ BÖLÜM: Çeşitli Hükümler"
    ],
@@ -535,6 +576,7 @@
    "article_kind": "Ek Madde",
    "number": "1",
    "title": "Birim Değerlendirme Komisyonlarının oluşumu ve görevleri",
+   "status": null,
    "path": [
     "SEKİZİNCİ BÖLÜM: Çeşitli Hükümler"
    ],
@@ -547,6 +589,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "(A) ve (B) grubu bekleme süreleri ile (B) grubundan (A) grubuna geçiş işlemleri",
+   "status": null,
    "path": [
     "SEKİZİNCİ BÖLÜM: Çeşitli Hükümler"
    ],
@@ -559,6 +602,7 @@
    "article_kind": "Geçici Madde",
    "number": "2",
    "title": "2015 yılı terfi sınavları ve eğitimleri",
+   "status": "repealed",
    "path": [
     "SEKİZİNCİ BÖLÜM: Çeşitli Hükümler"
    ],
@@ -571,6 +615,7 @@
    "article_kind": "Madde",
    "number": "42",
    "title": "Yürürlük",
+   "status": null,
    "path": [
     "SEKİZİNCİ BÖLÜM: Çeşitli Hükümler"
    ],
@@ -583,6 +628,7 @@
    "article_kind": "Madde",
    "number": "43",
    "title": "Yürütme",
+   "status": null,
    "path": [
     "SEKİZİNCİ BÖLÜM: Çeşitli Hükümler"
    ],
@@ -595,6 +641,7 @@
    "article_kind": "",
    "number": "",
    "title": "EK-1 (Ek:RG-28/5/2020-31138-C.K-2581/22 md.) BİRİM DEĞERLENDİRME KOMİSYONU GÖRÜŞ FORMU",
+   "status": null,
    "path": [
     "EK-1 (Ek:RG-28/5/2020-31138-C.K-2581/22 md.): BİRİM DEĞERLENDİRME KOMİSYONU GÖRÜŞ FORMU"
    ],
@@ -607,6 +654,7 @@
    "article_kind": "",
    "number": "",
    "title": "YÜRÜRLÜĞE KONULAN YÖNETMELİĞE EK VE DEĞİŞİKLİK GETİREN",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "593 d0e3a51307a0 YÜRÜRLÜĞE KONULAN YÖNETMELİĞE EK VE DEĞİŞİKLİK GETİREN\nYÖNETMELİKLERİN YÜRÜRLÜĞE"

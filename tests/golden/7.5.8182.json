@@ -70,6 +70,7 @@
    "article_kind": "Madde",
    "number": "1",
    "title": "Amaç",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: Genel Esaslar",
     "BİRİNCİ BÖLÜM: Amaç ve Kapsam"
@@ -83,6 +84,7 @@
    "article_kind": "Madde",
    "number": "2",
    "title": "Kapsam ve Dayanak",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: Genel Esaslar",
     "BİRİNCİ BÖLÜM: Amaç ve Kapsam"
@@ -96,6 +98,7 @@
    "article_kind": "Madde",
    "number": "3",
    "title": "Tanımlar",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: Genel Esaslar",
     "İKİNCİ BÖLÜM: Tanımlar"
@@ -109,6 +112,7 @@
    "article_kind": "Madde",
    "number": "4",
    "title": "Karayolu Güvenliği Yüksek Kurulu Ve Karayolu Trafik Güvenliği Kurulu",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Kurullar, Kuruluşlar, Komisyonlar, Görev ve Yetkileri",
     "BİRİNCİ BÖLÜM: Görevli Kurullar ve Kuruluşlar"
@@ -122,6 +126,7 @@
    "article_kind": "Madde",
    "number": "5",
    "title": "Askeri Mahallerde Trafiğin Düzenlenmesi",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Kurullar, Kuruluşlar, Komisyonlar, Görev ve Yetkileri",
     "BİRİNCİ BÖLÜM: Görevli Kurullar ve Kuruluşlar"
@@ -135,6 +140,7 @@
    "article_kind": "Madde",
    "number": "6",
    "title": "Trafik Zabıtası Kuruluşları, Görev ve Yetkileri",
+   "status": "repealed",
    "path": [
     "İKİNCİ KISIM: Kurullar, Kuruluşlar, Komisyonlar, Görev ve Yetkileri",
     "İKİNCİ BÖLÜM: Emniyet Genel Müdürlüğü"
@@ -148,6 +154,7 @@
    "article_kind": "Madde",
    "number": "7",
    "title": "Trafik Zabıtası Dışındaki Polis Hizmet Birimlerinin Görev ve Yetkileri",
+   "status": "repealed",
    "path": [
     "İKİNCİ KISIM: Kurullar, Kuruluşlar, Komisyonlar, Görev ve Yetkileri",
     "İKİNCİ BÖLÜM: Emniyet Genel Müdürlüğü"
@@ -161,6 +168,7 @@
    "article_kind": "Madde",
    "number": "8",
    "title": "Jandarma Teşkilatı Trafik Birimleri",
+   "status": "repealed",
    "path": [
     "İKİNCİ KISIM: Kurullar, Kuruluşlar, Komisyonlar, Görev ve Yetkileri",
     "ÜÇÜNCÜ BÖLÜM: Jandarma Genel Komutanlığı"
@@ -174,6 +182,7 @@
    "article_kind": "Madde",
    "number": "9",
    "title": "Trafik Hizmetlerinde Jandarma Teşkilatının Görev ve Yetkileri",
+   "status": "repealed",
    "path": [
     "İKİNCİ KISIM: Kurullar, Kuruluşlar, Komisyonlar, Görev ve Yetkileri",
     "ÜÇÜNCÜ BÖLÜM: Jandarma Genel Komutanlığı"
@@ -187,6 +196,7 @@
    "article_kind": "Madde",
    "number": "10",
    "title": "Milli Eğitim Bakanlığının Görev ve Yetkileri",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Kurullar, Kuruluşlar, Komisyonlar, Görev ve Yetkileri",
     "DÖRDÜNCÜ BÖLÜM: Bakanlıklar"
@@ -200,6 +210,7 @@
    "article_kind": "Madde",
    "number": "11",
    "title": "(Değişik başlık:RG-1/9/2010-27689) Karayolları Genel Müdürlüğünün görev ve yetkileri",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Kurullar, Kuruluşlar, Komisyonlar, Görev ve Yetkileri",
     "DÖRDÜNCÜ BÖLÜM: Bakanlıklar"
@@ -213,6 +224,7 @@
    "article_kind": "Madde",
    "number": "12",
    "title": "Sağlık Bakanlığının Görev ve Yetkileri8",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Kurullar, Kuruluşlar, Komisyonlar, Görev ve Yetkileri",
     "DÖRDÜNCÜ BÖLÜM: Bakanlıklar"
@@ -226,6 +238,7 @@
    "article_kind": "Madde",
    "number": "13",
    "title": "Ulaştırma Bakanlığının Görev ve Yetkileri",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Kurullar, Kuruluşlar, Komisyonlar, Görev ve Yetkileri",
     "DÖRDÜNCÜ BÖLÜM: Bakanlıklar"
@@ -239,6 +252,7 @@
    "article_kind": "Madde",
    "number": "14",
    "title": "Tarım ve Köyişleri ve Orman Bakanlıklarının Görev ve Yetkileri",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Kurullar, Kuruluşlar, Komisyonlar, Görev ve Yetkileri",
     "DÖRDÜNCÜ BÖLÜM: Bakanlıklar"
@@ -252,6 +266,7 @@
    "article_kind": "Madde",
    "number": "15",
    "title": "Belediyelerin Trafik Birimleri",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Kurullar, Kuruluşlar, Komisyonlar, Görev ve Yetkileri",
     "BEŞİNCİ BÖLÜM: Belediyeler"
@@ -265,6 +280,7 @@
    "article_kind": "Madde",
    "number": "16",
    "title": "Belediyelerin Görev ve Yetkileri",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Kurullar, Kuruluşlar, Komisyonlar, Görev ve Yetkileri",
     "BEŞİNCİ BÖLÜM: Belediyeler"
@@ -278,6 +294,7 @@
    "article_kind": "Madde",
    "number": "17",
    "title": "İl ve İlçe Trafik Komisyonları",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Kurullar, Kuruluşlar, Komisyonlar, Görev ve Yetkileri",
     "ALTINCI BÖLÜM: Komisyonlar İl ve İlçe Trafik Komisyonlarının Kuruluşu İle Görev ve Yetkileri"
@@ -291,6 +308,7 @@
    "article_kind": "Madde",
    "number": "18",
    "title": "İl ve İlçe Trafik Komisyonunun Görev ve Yetkileri",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Kurullar, Kuruluşlar, Komisyonlar, Görev ve Yetkileri",
     "ALTINCI BÖLÜM: Komisyonlar İl ve İlçe Trafik Komisyonlarının Kuruluşu İle Görev ve Yetkileri"
@@ -304,6 +322,7 @@
    "article_kind": "Madde",
    "number": "19",
    "title": "Yükümlülük",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Karayolu Trafik Güvenliği, Trafik İşaretleri, Yapı ve Tesisler",
     "BİRİNCİ BÖLÜM: Karayolu Trafik Güvenliği"
@@ -317,6 +336,7 @@
    "article_kind": "Madde",
    "number": "20",
    "title": "Karayolu Yapısında Yapılacak Çalışmalar",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Karayolu Trafik Güvenliği, Trafik İşaretleri, Yapı ve Tesisler",
     "BİRİNCİ BÖLÜM: Karayolu Trafik Güvenliği"
@@ -330,6 +350,7 @@
    "article_kind": "Madde",
    "number": "21",
    "title": "Karayolu Yapısının ve Trafik İşaretlerinin Korunması",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Karayolu Trafik Güvenliği, Trafik İşaretleri, Yapı ve Tesisler",
     "BİRİNCİ BÖLÜM: Karayolu Trafik Güvenliği"
@@ -343,6 +364,7 @@
    "article_kind": "Madde",
    "number": "22",
    "title": "Karayolu Sınırı İçinde veya Dışındaki Levhalar, Işıklar, İşaretleme ve Benzerleri",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Karayolu Trafik Güvenliği, Trafik İşaretleri, Yapı ve Tesisler",
     "BİRİNCİ BÖLÜM: Karayolu Trafik Güvenliği"
@@ -356,6 +378,7 @@
    "article_kind": "Madde",
    "number": "23",
    "title": "Trafik İşaretlerinin Nitelikleri",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Karayolu Trafik Güvenliği, Trafik İşaretleri, Yapı ve Tesisler",
     "İKİNCİ BÖLÜM: Trafik İşaretleri"
@@ -369,6 +392,7 @@
    "article_kind": "Madde",
    "number": "24",
    "title": "Trafik İşareti Koymaya Yetkililer",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Karayolu Trafik Güvenliği, Trafik İşaretleri, Yapı ve Tesisler",
     "İKİNCİ BÖLÜM: Trafik İşaretleri"
@@ -382,6 +406,7 @@
    "article_kind": "Madde",
    "number": "25",
    "title": "Görevli Kişilerin Trafiği Yönetme Hareketleri",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Karayolu Trafik Güvenliği, Trafik İşaretleri, Yapı ve Tesisler",
     "İKİNCİ BÖLÜM: Trafik İşaretleri"
@@ -395,6 +420,7 @@
    "article_kind": "Madde",
    "number": "26",
    "title": "Belediye Sınırları Dışında Karayolu Kenarındaki Yapı ve Tesisler",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Karayolu Trafik Güvenliği, Trafik İşaretleri, Yapı ve Tesisler",
     "ÜÇÜNCÜ BÖLÜM: Yapı ve Tesisler"
@@ -408,6 +434,7 @@
    "article_kind": "Madde",
    "number": "27",
    "title": "Belediye Sınırları İçinde Bulunan Karayolu Kenarındaki Yapı ve Tesisler",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Karayolu Trafik Güvenliği, Trafik İşaretleri, Yapı ve Tesisler",
     "ÜÇÜNCÜ BÖLÜM: Yapı ve Tesisler"
@@ -421,6 +448,7 @@
    "article_kind": "Madde",
    "number": "28",
    "title": "Araçların Tescil Mecburiyeti",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "BİRİNCİ BÖLÜM: Araçların Tescil İşlemleri"
@@ -434,6 +462,7 @@
    "article_kind": "Madde",
    "number": "29",
    "title": "Tescile Yetkili Kuruluşlar, Tescil İçin Müracaat Etme ve Bildirme Mecburiyeti ile Süreleri",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "BİRİNCİ BÖLÜM: Araçların Tescil İşlemleri"
@@ -447,6 +476,7 @@
    "article_kind": "Madde",
    "number": "30",
    "title": "Araç ve sürücülere ilişkin verilerin paylaşımı",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "BİRİNCİ BÖLÜM: Araçların Tescil İşlemleri"
@@ -460,6 +490,7 @@
    "article_kind": "Madde",
    "number": "31",
    "title": "Yeni Kayıt",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "BİRİNCİ BÖLÜM: Araçların Tescil İşlemleri"
@@ -473,6 +504,7 @@
    "article_kind": "Madde",
    "number": "32",
    "title": "Tescil Belgesi ve Geçerliliği",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "BİRİNCİ BÖLÜM: Araçların Tescil İşlemleri"
@@ -486,6 +518,7 @@
    "article_kind": "Madde",
    "number": "33",
    "title": "Motorlu araç trafik belgesi ve geçerliliği",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "BİRİNCİ BÖLÜM: Araçların Tescil İşlemleri"
@@ -499,6 +532,7 @@
    "article_kind": "Madde",
    "number": "34",
    "title": "İş Makinelerinin Tescil ve Trafik Belgeleri İle Tescil Plakaları",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "BİRİNCİ BÖLÜM: Araçların Tescil İşlemleri"
@@ -512,6 +546,7 @@
    "article_kind": "Madde",
    "number": "35",
    "title": "Motorsuz Taşıtların Tescili",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "BİRİNCİ BÖLÜM: Araçların Tescil İşlemleri"
@@ -525,6 +560,7 @@
    "article_kind": "Madde",
    "number": "36",
    "title": "Satış ve Devirler",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "İKİNCİ BÖLÜM: Tescile Dair Diğer İşlemler"
@@ -538,6 +574,7 @@
    "article_kind": "Madde",
    "number": "37",
    "title": "Satış veya devir işlemi yapılan araçların tescil işlemleri",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "İKİNCİ BÖLÜM: Tescile Dair Diğer İşlemler"
@@ -551,6 +588,7 @@
    "article_kind": "Madde",
    "number": "38",
    "title": "Araçların Tescilinin Başka İl’e Nakli",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "İKİNCİ BÖLÜM: Tescile Dair Diğer İşlemler"
@@ -564,6 +602,7 @@
    "article_kind": "Madde",
    "number": "39",
    "title": "Araçların Hurdaya Çıkarılması",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "İKİNCİ BÖLÜM: Tescile Dair Diğer İşlemler"
@@ -577,6 +616,7 @@
    "article_kind": "Madde",
    "number": "40",
    "title": "Hurdaya çıkarılan, satılan veya devredilen resmi taşıtlar",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "İKİNCİ BÖLÜM: Tescile Dair Diğer İşlemler"
@@ -590,6 +630,7 @@
    "article_kind": "Madde",
    "number": "41",
    "title": "Araçların Trafikten Çekilmesi ve Trafikten Çekilen Araçların Yeniden Trafiğe Çıkarılmaları",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "İKİNCİ BÖLÜM: Tescile Dair Diğer İşlemler"
@@ -603,6 +644,7 @@
    "article_kind": "Madde",
    "number": "42",
    "title": "Çekici ve Römorkların Tescili",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "İKİNCİ BÖLÜM: Tescile Dair Diğer İşlemler"
@@ -616,6 +658,7 @@
    "article_kind": "Madde",
    "number": "43",
    "title": "Çalınan araçlar hakkında yapılacak işlemler",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "İKİNCİ BÖLÜM: Tescile Dair Diğer İşlemler"
@@ -629,6 +672,7 @@
    "article_kind": "Madde",
    "number": "44",
    "title": "Çalınan, kaybedilen, kullanılamaz hale gelen, bilgileri değişen belge ve plakalar",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "İKİNCİ BÖLÜM: Tescile Dair Diğer İşlemler"
@@ -642,6 +686,7 @@
    "article_kind": "Madde",
    "number": "45",
    "title": "Geçici Trafik Belgelerinin Verilme Esasları",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "ÜÇÜNCÜ BÖLÜM: Geçici Trafik Belgeleri"
@@ -655,6 +700,7 @@
    "article_kind": "Madde",
    "number": "46",
    "title": "",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "ÜÇÜNCÜ BÖLÜM: Geçici Trafik Belgeleri"
@@ -668,6 +714,7 @@
    "article_kind": "Madde",
    "number": "47",
    "title": "",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "ÜÇÜNCÜ BÖLÜM: Geçici Trafik Belgeleri"
@@ -681,6 +728,7 @@
    "article_kind": "Madde",
    "number": "48",
    "title": "",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "ÜÇÜNCÜ BÖLÜM: Geçici Trafik Belgeleri"
@@ -694,6 +742,7 @@
    "article_kind": "Madde",
    "number": "49",
    "title": "",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "ÜÇÜNCÜ BÖLÜM: Geçici Trafik Belgeleri"
@@ -707,6 +756,7 @@
    "article_kind": "Madde",
    "number": "50",
    "title": "",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "ÜÇÜNCÜ BÖLÜM: Geçici Trafik Belgeleri"
@@ -720,6 +770,7 @@
    "article_kind": "Madde",
    "number": "51",
    "title": "",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "ÜÇÜNCÜ BÖLÜM: Geçici Trafik Belgeleri"
@@ -733,6 +784,7 @@
    "article_kind": "Madde",
    "number": "51/A",
    "title": "Ülkelerindeki olağanüstü haller nedeniyle ülkemize giriş yapan yabancılara ait araçlara geçici trafik belgesi ve tescil plakası verilmesi",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "ÜÇÜNCÜ BÖLÜM: Geçici Trafik Belgeleri"
@@ -746,6 +798,7 @@
    "article_kind": "Madde",
    "number": "52",
    "title": "Günlü ve Saatli Olarak Trafiğe Geçici Çıkış İzni Verilmesi",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "ÜÇÜNCÜ BÖLÜM: Geçici Trafik Belgeleri"
@@ -759,6 +812,7 @@
    "article_kind": "Madde",
    "number": "53",
    "title": "Nitelik ve Ölçüleri",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "DÖRDÜNCÜ BÖLÜM: Tescil Plakaları"
@@ -772,6 +826,7 @@
    "article_kind": "Madde",
    "number": "54",
    "title": "Tescil plakalarının takılma yerleri ve sayıları",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "DÖRDÜNCÜ BÖLÜM: Tescil Plakaları"
@@ -785,6 +840,7 @@
    "article_kind": "Madde",
    "number": "55",
    "title": "Harf ve Rakam Grupları",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "DÖRDÜNCÜ BÖLÜM: Tescil Plakaları"
@@ -798,6 +854,7 @@
    "article_kind": "Madde",
    "number": "56",
    "title": "Plaka Zeminleri İle Harf Ve Rakam Gruplarının Renkleri",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "DÖRDÜNCÜ BÖLÜM: Tescil Plakaları"
@@ -811,6 +868,7 @@
    "article_kind": "Madde",
    "number": "57",
    "title": "Tescil Plaka Sıra Numarası Verilmesi ve Bu Numarayı Taşıyan Tescil Plakalarının Kullanılması",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "DÖRDÜNCÜ BÖLÜM: Tescil Plakaları"
@@ -824,6 +882,7 @@
    "article_kind": "Madde",
    "number": "58",
    "title": "Özel Tahsisli Plaka Verilecekler",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "DÖRDÜNCÜ BÖLÜM: Tescil Plakaları"
@@ -837,6 +896,7 @@
    "article_kind": "Madde",
    "number": "59",
    "title": "Ad, Soyad veya Ticari Ünvana Göre Verilecek Plakalar",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "DÖRDÜNCÜ BÖLÜM: Tescil Plakaları"
@@ -850,6 +910,7 @@
    "article_kind": "Madde",
    "number": "60",
    "title": "Ayırım İşaretleri",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "BEŞİNCİ BÖLÜM: Araçlara Ait Ayırım ve Tanınma İşaretleri ile Diğer İşaretler ve Şartlar"
@@ -863,6 +924,7 @@
    "article_kind": "Madde",
    "number": "61",
    "title": "Araç tanıtım numaraları",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "BEŞİNCİ BÖLÜM: Araçlara Ait Ayırım ve Tanınma İşaretleri ile Diğer İşaretler ve Şartlar"
@@ -876,6 +938,7 @@
    "article_kind": "Madde",
    "number": "62",
    "title": "Devlet Malı Araçların Ayırım İşaretleri ve Tescil Plakaları",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "BEŞİNCİ BÖLÜM: Araçlara Ait Ayırım ve Tanınma İşaretleri ile Diğer İşaretler ve Şartlar"
@@ -889,6 +952,7 @@
    "article_kind": "Madde",
    "number": "63",
    "title": "Araçlara Ait Teknik Şartlar ve Araçların Karayoluna Uygunluğu",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "BEŞİNCİ BÖLÜM: Araçlara Ait Ayırım ve Tanınma İşaretleri ile Diğer İşaretler ve Şartlar"
@@ -902,6 +966,7 @@
    "article_kind": "Madde",
    "number": "64",
    "title": "Araçlarda Bulundurulması Mecburi Gereçler",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "BEŞİNCİ BÖLÜM: Araçlara Ait Ayırım ve Tanınma İşaretleri ile Diğer İşaretler ve Şartlar"
@@ -915,6 +980,7 @@
    "article_kind": "Madde",
    "number": "65",
    "title": "Araçların Üzerinde Yapılan Değişiklikleri ve Adres Değişikliklerini Bildirme",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "BEŞİNCİ BÖLÜM: Araçlara Ait Ayırım ve Tanınma İşaretleri ile Diğer İşaretler ve Şartlar"
@@ -928,6 +994,7 @@
    "article_kind": "Madde",
    "number": "66",
    "title": "Taşınması Özel İzne Bağlı Yükler",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "BEŞİNCİ BÖLÜM: Araçlara Ait Ayırım ve Tanınma İşaretleri ile Diğer İşaretler ve Şartlar"
@@ -941,6 +1008,7 @@
    "article_kind": "Madde",
    "number": "67",
    "title": "Araçların Teknik Şartlara Uygunluğu ve Muayeneleri",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "ALTINCI BÖLÜM: Araçların Teknik Şartlara Uygunluğu ve Muayenesi İle Muayeneye Yetkili Kuruluşlar"
@@ -954,6 +1022,7 @@
    "article_kind": "Madde",
    "number": "68",
    "title": "Muayeneye Yetkili Kuruluşlar",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "ALTINCI BÖLÜM: Araçların Teknik Şartlara Uygunluğu ve Muayenesi İle Muayeneye Yetkili Kuruluşlar"
@@ -967,6 +1036,7 @@
    "article_kind": "Madde",
    "number": "69",
    "title": "Mülkiyeti Muhafaza Kaydıyla Araçların Satış ve Tescilleri",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "YEDİNCİ BÖLÜM: Araçların Tesciline Dair Diğer Esaslar"
@@ -980,6 +1050,7 @@
    "article_kind": "Madde",
    "number": "70",
    "title": "Milli Emlak Müdürlüğü ve Memurluklarınca Satışı Yapılan Araçlar Hakkında Yapılacak İşlemler",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "YEDİNCİ BÖLÜM: Araçların Tesciline Dair Diğer Esaslar"
@@ -993,6 +1064,7 @@
    "article_kind": "Madde",
    "number": "71",
    "title": "Toplu İthal Edilen Araçların Satıldıktan Sonraki Tescilleri",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "YEDİNCİ BÖLÜM: Araçların Tesciline Dair Diğer Esaslar"
@@ -1006,6 +1078,7 @@
    "article_kind": "Madde",
    "number": "72",
    "title": "Tanıtıcı İşaretlerle İlgili Olarak Adli Makamlara İntikal Ettirilen Kişilerin Araçları Hakkında Yapılacak İşlemler",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "YEDİNCİ BÖLÜM: Araçların Tesciline Dair Diğer Esaslar"
@@ -1019,6 +1092,7 @@
    "article_kind": "Madde",
    "number": "73",
    "title": "Zapt, müsadere veya tasfiye kararı alınan araçlar hakkında yapılacak işlemler",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "YEDİNCİ BÖLÜM: Araçların Tesciline Dair Diğer Esaslar"
@@ -1032,6 +1106,7 @@
    "article_kind": "Madde",
    "number": "74",
    "title": "Reşit Olmayan Küçükler Adına Araç Tescili",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Araçların Tescil İşlemleri, Motorlu Araçlara Ait Şartlar İle Muayeneleri",
     "YEDİNCİ BÖLÜM: Araçların Tesciline Dair Diğer Esaslar"
@@ -1045,6 +1120,7 @@
    "article_kind": "Madde",
    "number": "75",
    "title": "Sürücü Belgelerinin Sınıfları",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
     "BİRİNCİ BÖLÜM: Sürücü Belgeleri, Müracaat Esasları ve Verilme Şartları"
@@ -1058,6 +1134,7 @@
    "article_kind": "Madde",
    "number": "76",
    "title": "Sürücü Adaylarında Aranacak Şartlar",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
     "BİRİNCİ BÖLÜM: Sürücü Belgeleri, Müracaat Esasları ve Verilme Şartları"
@@ -1071,6 +1148,7 @@
    "article_kind": "Madde",
    "number": "77",
    "title": "Sağlık Muayenesine Ait Esaslar",
+   "status": "repealed",
    "path": [
     "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
     "İKİNCİ BÖLÜM: Sürücü Belgesi Alacakların Sağlık Muayenelerine Ait Esaslar"
@@ -1084,6 +1162,7 @@
    "article_kind": "Madde",
    "number": "78",
    "title": "Sağlık Kurulunca Düzenlenecek Sürücü Olur Raporları",
+   "status": "repealed",
    "path": [
     "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
     "İKİNCİ BÖLÜM: Sürücü Belgesi Alacakların Sağlık Muayenelerine Ait Esaslar"
@@ -1097,6 +1176,7 @@
    "article_kind": "Madde",
    "number": "79",
    "title": "Psiko-teknik Değerlendirme ve Psikiyatri Uzmanı Muayenesi",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
     "İKİNCİ BÖLÜM: Sürücü Belgesi Alacakların Sağlık Muayenelerine Ait Esaslar"
@@ -1110,6 +1190,7 @@
    "article_kind": "Madde",
    "number": "80",
    "title": "Uluslararası Sürücü Belgesi",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
     "İKİNCİ BÖLÜM: Sürücü Belgesi Alacakların Sağlık Muayenelerine Ait Esaslar"
@@ -1123,6 +1204,7 @@
    "article_kind": "Madde",
    "number": "80",
    "title": "",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
     "İKİNCİ BÖLÜM: Sürücü Belgesi Alacakların Sağlık Muayenelerine Ait Esaslar"
@@ -1136,6 +1218,7 @@
    "article_kind": "Madde",
    "number": "81",
    "title": "Sürücü belgelerinin düzenlenmesi, kişiselleştirilmesi ve teslimiyle ilgili usul ve esaslar",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
     "ÜÇÜNCÜ BÖLÜM: Sürücü Belgelerinin Düzenlenmesi ve Verilmesi Esasları"
@@ -1149,6 +1232,7 @@
    "article_kind": "Madde",
    "number": "82",
    "title": "",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
     "ÜÇÜNCÜ BÖLÜM: Sürücü Belgelerinin Düzenlenmesi ve Verilmesi Esasları"
@@ -1162,6 +1246,7 @@
    "article_kind": "Madde",
    "number": "83",
    "title": "Zayi Edilen Veya Yıpranan Sürücü Belgelerinin Değiştirilmesi",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
     "ÜÇÜNCÜ BÖLÜM: Sürücü Belgelerinin Düzenlenmesi ve Verilmesi Esasları"
@@ -1175,6 +1260,7 @@
    "article_kind": "Madde",
    "number": "84",
    "title": "Askeri Araç Sürücülerinin Sınavları ve Belgelerinin Verilmesi",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
     "ÜÇÜNCÜ BÖLÜM: Sürücü Belgelerinin Düzenlenmesi ve Verilmesi Esasları"
@@ -1188,6 +1274,7 @@
    "article_kind": "Madde",
    "number": "85",
    "title": "Araçların Sürülmesinde Yetki Durumu",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
     "DÖRDÜNCÜ BÖLÜM: Sürücü Belgelerine Dair Esaslar"
@@ -1201,6 +1288,7 @@
    "article_kind": "Madde",
    "number": "86",
    "title": "Römork Takarak Araç Kullanma",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
     "DÖRDÜNCÜ BÖLÜM: Sürücü Belgelerine Dair Esaslar"
@@ -1214,6 +1302,7 @@
    "article_kind": "Madde",
    "number": "87",
    "title": "Sürücü belgelerinin geçerlilik süresi ve yenilenmesi",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
     "DÖRDÜNCÜ BÖLÜM: Sürücü Belgelerine Dair Esaslar"
@@ -1227,6 +1316,7 @@
    "article_kind": "Madde",
    "number": "88",
    "title": "Dış ülkelerden alınan sürücü belgeleri ile ülkemizde araç kullanılması ve bu belgelerin ülkemiz sürücü belgesiyle değiştirilmesi",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
     "DÖRDÜNCÜ BÖLÜM: Sürücü Belgelerine Dair Esaslar"
@@ -1240,6 +1330,7 @@
    "article_kind": "Madde",
    "number": "89",
    "title": "Adres Değişikliklerini Bildirme ve Sürücü Belgelerini Bulundurma Zorunluluğu",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
     "DÖRDÜNCÜ BÖLÜM: Sürücü Belgelerine Dair Esaslar"
@@ -1253,6 +1344,7 @@
    "article_kind": "Madde",
    "number": "90",
    "title": "Sürücü belgelerinin trafik görevlilerince geri alınması halleri ile şartları",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
     "DÖRDÜNCÜ BÖLÜM: Sürücü Belgelerine Dair Esaslar"
@@ -1266,6 +1358,7 @@
    "article_kind": "Madde",
    "number": "91",
    "title": "Sürücü Belgelerinin Yetkililerce İncelenmek Üzere Geçici Olarak Alınması Halleri ve Şartları",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
     "DÖRDÜNCÜ BÖLÜM: Sürücü Belgelerine Dair Esaslar"
@@ -1279,6 +1372,7 @@
    "article_kind": "Madde",
    "number": "92",
    "title": "Yabancı Kişilerin Türkiye’de Tescilli Araçları Kullanma Yetkisi",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
     "BEŞİNCİ BÖLÜM: Sürücü Belgelerine Ait Diğer Hükümler"
@@ -1292,6 +1386,7 @@
    "article_kind": "Madde",
    "number": "93",
    "title": "Sürücü belgelerinin şekil ve içeriği",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Sürücü Belgeleri, Müracaat Esasları ve Sürücülere Dair Diğer Esaslar",
     "BEŞİNCİ BÖLÜM: Sürücü Belgelerine Ait Diğer Hükümler"
@@ -1305,6 +1400,7 @@
    "article_kind": "Madde",
    "number": "94",
    "title": "Karayollarında Trafiğin Akışı ve Karayolunun Kullanılması",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "BİRİNCİ BÖLÜM: Genel Kurallar"
@@ -1318,6 +1414,7 @@
    "article_kind": "Madde",
    "number": "95",
    "title": "Trafik İşaretlerine Uyma",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "BİRİNCİ BÖLÜM: Genel Kurallar"
@@ -1331,6 +1428,7 @@
    "article_kind": "Madde",
    "number": "96",
    "title": "Trafiğin Yönetimi",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "BİRİNCİ BÖLÜM: Genel Kurallar"
@@ -1344,6 +1442,7 @@
    "article_kind": "Madde",
    "number": "97",
    "title": "Alkol, uyuşturucu veya uyarıcı maddeler etkisi altında araç sürme yasağı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "İKİNCİ BÖLÜM: Uyuşturucu ve Keyif Verici Maddeler İle Alkollü İçkilerin Etkisiyle Araç Sürme Yasağı"
@@ -1357,6 +1456,7 @@
    "article_kind": "Madde",
    "number": "98",
    "title": "Araç Kullanma ve Dinlenme Sürelerine Uyma Mecburiyeti ve Denetleme Esasları",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "ÜÇÜNCÜ BÖLÜM: Araç Kullanma Sürelerine Uyma Mecburiyeti ve Denetleme Esasları"
@@ -1370,6 +1470,7 @@
    "article_kind": "Madde",
    "number": "99",
    "title": "Takoğraf Cihazı ile Sürücü Çalışma Belgesi Bulundurma ve Kullanma Zorunluluğu",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "ÜÇÜNCÜ BÖLÜM: Araç Kullanma Sürelerine Uyma Mecburiyeti ve Denetleme Esasları"
@@ -1383,6 +1484,7 @@
    "article_kind": "Madde",
    "number": "100",
    "title": "Hız sınırları",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "DÖRDÜNCÜ BÖLÜM: Hız Kuralları"
@@ -1396,6 +1498,7 @@
    "article_kind": "Madde",
    "number": "101",
    "title": "Hız Sınırlarına Uyma ve Hızın Gerekli Şartlara Uygunluğunu Sağlama",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "DÖRDÜNCÜ BÖLÜM: Hız Kuralları"
@@ -1409,6 +1512,7 @@
    "article_kind": "Madde",
    "number": "102",
    "title": "Dönüşler (Doğrultu Değiştirme)",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "BEŞİNCİ BÖLÜM: Sürücülerin Uyacağı Diğer Kurallar"
@@ -1422,6 +1526,7 @@
    "article_kind": "Madde",
    "number": "103",
    "title": "Geçme Kuralları",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "BEŞİNCİ BÖLÜM: Sürücülerin Uyacağı Diğer Kurallar"
@@ -1435,6 +1540,7 @@
    "article_kind": "Madde",
    "number": "104",
    "title": "Geçmenin Yasak Olduğu Yerler",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "BEŞİNCİ BÖLÜM: Sürücülerin Uyacağı Diğer Kurallar"
@@ -1448,6 +1554,7 @@
    "article_kind": "Madde",
    "number": "105",
    "title": "Geçilen Araç Sürücüsünün Uyacağı Kurallar",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "BEŞİNCİ BÖLÜM: Sürücülerin Uyacağı Diğer Kurallar"
@@ -1461,6 +1568,7 @@
    "article_kind": "Madde",
    "number": "106",
    "title": "Gelen Trafikle Karşılaşmada Geçiş Kolaylığı Sağlama",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "BEŞİNCİ BÖLÜM: Sürücülerin Uyacağı Diğer Kurallar"
@@ -1474,6 +1582,7 @@
    "article_kind": "Madde",
    "number": "107",
    "title": "Araçlar Arasındaki Mesafe",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "BEŞİNCİ BÖLÜM: Sürücülerin Uyacağı Diğer Kurallar"
@@ -1487,6 +1596,7 @@
    "article_kind": "Madde",
    "number": "108",
    "title": "Yavaş Sürme ve Yavaşlama",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "BEŞİNCİ BÖLÜM: Sürücülerin Uyacağı Diğer Kurallar"
@@ -1500,6 +1610,7 @@
    "article_kind": "Madde",
    "number": "109",
    "title": "Kavşaklarda Geçiş Hakkı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "BEŞİNCİ BÖLÜM: Sürücülerin Uyacağı Diğer Kurallar"
@@ -1513,6 +1624,7 @@
    "article_kind": "Madde",
    "number": "110",
    "title": "İndirme, Bindirme ve Kapıların Açılması Kuralları",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "BEŞİNCİ BÖLÜM: Sürücülerin Uyacağı Diğer Kurallar"
@@ -1526,6 +1638,7 @@
    "article_kind": "Madde",
    "number": "111",
    "title": "Durma",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "ALTINCI BÖLÜM: Durma, Duraklama ve Parketme Kuralları"
@@ -1539,6 +1652,7 @@
    "article_kind": "Madde",
    "number": "112",
    "title": "Duraklama",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "ALTINCI BÖLÜM: Durma, Duraklama ve Parketme Kuralları"
@@ -1552,6 +1666,7 @@
    "article_kind": "Madde",
    "number": "113",
    "title": "Duraklamanın Yasak Olduğu Yerler",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "ALTINCI BÖLÜM: Durma, Duraklama ve Parketme Kuralları"
@@ -1565,6 +1680,7 @@
    "article_kind": "Madde",
    "number": "114",
    "title": "Parketme",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "ALTINCI BÖLÜM: Durma, Duraklama ve Parketme Kuralları"
@@ -1578,6 +1694,7 @@
    "article_kind": "Madde",
    "number": "115",
    "title": "Parketmenin Yasak Olduğu Yer ve Haller",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "ALTINCI BÖLÜM: Durma, Duraklama ve Parketme Kuralları"
@@ -1591,6 +1708,7 @@
    "article_kind": "Madde",
    "number": "116",
    "title": "Yerleşim Birimleri Dışında, Arızi Hallerde Durma ve Parketmede Alınacak Tedbirler",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "ALTINCI BÖLÜM: Durma, Duraklama ve Parketme Kuralları"
@@ -1604,6 +1722,7 @@
    "article_kind": "Madde",
    "number": "117",
    "title": "Duraklamada Alınacak Önlemler",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "ALTINCI BÖLÜM: Durma, Duraklama ve Parketme Kuralları"
@@ -1617,6 +1736,7 @@
    "article_kind": "Madde",
    "number": "118",
    "title": "Parketmede Alınacak Tedbirler",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "ALTINCI BÖLÜM: Durma, Duraklama ve Parketme Kuralları"
@@ -1630,6 +1750,7 @@
    "article_kind": "Madde",
    "number": "119",
    "title": "Parketme Yasaklarına Uymayan Araçlardan Hangilerinin Kaldırılacağı ve Kaldırmaya Yetkililer",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "ALTINCI BÖLÜM: Durma, Duraklama ve Parketme Kuralları"
@@ -1643,6 +1764,7 @@
    "article_kind": "Madde",
    "number": "120",
    "title": "Araçların Kaldırılması Esas ve Usulleri",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "ALTINCI BÖLÜM: Durma, Duraklama ve Parketme Kuralları"
@@ -1656,6 +1778,7 @@
    "article_kind": "Madde",
    "number": "121",
    "title": "Araçları Kaldıran ve Çekenler ile Araç Sahiplerinin Sorumluluğu",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "ALTINCI BÖLÜM: Durma, Duraklama ve Parketme Kuralları"
@@ -1669,6 +1792,7 @@
    "article_kind": "Madde",
    "number": "122",
    "title": "Araçların çekilmesi, kurtarılması ve götürülmesi ile çekilen, trafikten men edilen ve muhafaza altına alınan araçların bırakılacağı otoparkların belirlenmesi ve bu işlemlere dair masrafların tespiti",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "ALTINCI BÖLÜM: Durma, Duraklama ve Parketme Kuralları"
@@ -1682,6 +1806,7 @@
    "article_kind": "Madde",
    "number": "123",
    "title": "Yasak Yerlerde ve Hallerde Parkedilmiş Araçların Tescil Plakalarının Sökülemeyeceği",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "ALTINCI BÖLÜM: Durma, Duraklama ve Parketme Kuralları"
@@ -1695,6 +1820,7 @@
    "article_kind": "Madde",
    "number": "124",
    "title": "Yerleşim Birimleri İçindeki Karayollarında Parkedemiyecek Araçlar",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "ALTINCI BÖLÜM: Durma, Duraklama ve Parketme Kuralları"
@@ -1708,6 +1834,7 @@
    "article_kind": "Madde",
    "number": "125",
    "title": "Araçların trafikten men edilmesi veya muhafaza altına alınması ile sürücülerin araç sürmekten men edilmesi",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "ALTINCI BÖLÜM: Durma, Duraklama ve Parketme Kuralları"
@@ -1721,6 +1848,7 @@
    "article_kind": "Madde",
    "number": "126",
    "title": "Araçların Işıklandırılması",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "YEDİNCİ BÖLÜM: Araçların Işıklandırılması ve Kullanılması Esasları"
@@ -1734,6 +1862,7 @@
    "article_kind": "Madde",
    "number": "127",
    "title": "Araç Işıklarının Kullanılması",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "YEDİNCİ BÖLÜM: Araçların Işıklandırılması ve Kullanılması Esasları"
@@ -1747,6 +1876,7 @@
    "article_kind": "Madde",
    "number": "128",
    "title": "Araçların Boyutları ve Ağırlıkları",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "SEKİZİNCİ BÖLÜM: Araçların Boyutları, Ölçü ve Ağırlıkları İle Yüklenmesi Esasları"
@@ -1760,6 +1890,7 @@
    "article_kind": "Madde",
    "number": "129",
    "title": "Karayollarında Trafiğe Çıkarılacak Yüklü ve Yüksüz Araçlarda Uyulacak Ölçü ve Boyutlar",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "SEKİZİNCİ BÖLÜM: Araçların Boyutları, Ölçü ve Ağırlıkları İle Yüklenmesi Esasları"
@@ -1773,6 +1904,7 @@
    "article_kind": "Madde",
    "number": "130",
    "title": "Kamyon, Kamyonet ve Römorklarla Yolcu Taşınabilmesi Esasları",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "SEKİZİNCİ BÖLÜM: Araçların Boyutları, Ölçü ve Ağırlıkları İle Yüklenmesi Esasları"
@@ -1786,6 +1918,7 @@
    "article_kind": "Madde",
    "number": "131",
    "title": "Lastik Tekerlekli Tarım Traktörlerinin Karayolunu Kullanmaları ve Yük ve İnsan Taşıması Esasları",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "SEKİZİNCİ BÖLÜM: Araçların Boyutları, Ölçü ve Ağırlıkları İle Yüklenmesi Esasları"
@@ -1799,6 +1932,7 @@
    "article_kind": "Madde",
    "number": "132",
    "title": "Tehlikeli Maddelerin Taşınması",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "SEKİZİNCİ BÖLÜM: Araçların Boyutları, Ölçü ve Ağırlıkları İle Yüklenmesi Esasları"
@@ -1812,6 +1946,7 @@
    "article_kind": "Madde",
    "number": "133",
    "title": "Çeken ve Çekilen Araçlar",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "SEKİZİNCİ BÖLÜM: Araçların Boyutları, Ölçü ve Ağırlıkları İle Yüklenmesi Esasları"
@@ -1825,6 +1960,7 @@
    "article_kind": "Madde",
    "number": "134",
    "title": "Araçların Yüklenmesi Kuralları",
+   "status": "repealed",
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "SEKİZİNCİ BÖLÜM: Araçların Boyutları, Ölçü ve Ağırlıkları İle Yüklenmesi Esasları"
@@ -1838,6 +1974,7 @@
    "article_kind": "Madde",
    "number": "135",
    "title": "Karayolunda Bozulup Kalan Araçlar",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "SEKİZİNCİ BÖLÜM: Araçların Boyutları, Ölçü ve Ağırlıkları İle Yüklenmesi Esasları"
@@ -1851,6 +1988,7 @@
    "article_kind": "Madde",
    "number": "136",
    "title": "Bisiklet, Motorlu bisiklet, Motosiklet ve Sürücüleri ile İlgili Kurallar",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "SEKİZİNCİ BÖLÜM: Araçların Boyutları, Ölçü ve Ağırlıkları İle Yüklenmesi Esasları"
@@ -1864,6 +2002,7 @@
    "article_kind": "Madde",
    "number": "137",
    "title": "Araçların Manevralarına Dair Kurallar",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "SEKİZİNCİ BÖLÜM: Araçların Boyutları, Ölçü ve Ağırlıkları İle Yüklenmesi Esasları"
@@ -1877,6 +2016,7 @@
    "article_kind": "Madde",
    "number": "138",
    "title": "Yayalar",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "DOKUZUNCU BÖLÜM: Yayalar-Hayvanla Çekilen veya Elle Sürülen Araçlar-Hayvan Sürücüleri ve Yarışlar Hakkında Kurallar"
@@ -1890,6 +2030,7 @@
    "article_kind": "Madde",
    "number": "139",
    "title": "Hayvanla Çekilen ve Elle Sürülen Araçları Sürenler ile Hayvan Sürücüleri",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "DOKUZUNCU BÖLÜM: Yayalar-Hayvanla Çekilen veya Elle Sürülen Araçlar-Hayvan Sürücüleri ve Yarışlar Hakkında Kurallar"
@@ -1903,6 +2044,7 @@
    "article_kind": "Madde",
    "number": "140",
    "title": "Yarış ve Koşular",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "DOKUZUNCU BÖLÜM: Yayalar-Hayvanla Çekilen veya Elle Sürülen Araçlar-Hayvan Sürücüleri ve Yarışlar Hakkında Kurallar"
@@ -1916,6 +2058,7 @@
    "article_kind": "Madde",
    "number": "141",
    "title": "Geçiş Üstünlüğüne Sahip Araçlar",
+   "status": "repealed",
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "ONUNCU BÖLÜM: Çeşitli Kurallar"
@@ -1929,6 +2072,7 @@
    "article_kind": "Madde",
    "number": "142",
    "title": "Geçiş Üstünlüğü Bulunan Araçların İşaretini Alan Araç Sürücülerinin Uyacağı Kurallar",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "ONUNCU BÖLÜM: Çeşitli Kurallar"
@@ -1942,6 +2086,7 @@
    "article_kind": "Madde",
    "number": "143",
    "title": "Gördükleri Hizmet Bakımından Özel Hükümler Uygulanacak Araçlar",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "ONUNCU BÖLÜM: Çeşitli Kurallar"
@@ -1955,6 +2100,7 @@
    "article_kind": "Madde",
    "number": "144",
    "title": "Ses, Müzik, Görüntü ve Haberleşme Cihazları",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "ONUNCU BÖLÜM: Çeşitli Kurallar"
@@ -1968,6 +2114,7 @@
    "article_kind": "Madde",
    "number": "145",
    "title": "Tedbirsiz ve Saygısız Araç Sürme",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "ONUNCU BÖLÜM: Çeşitli Kurallar"
@@ -1981,6 +2128,7 @@
    "article_kind": "Madde",
    "number": "146",
    "title": "Yaya ve Okul Geçitleri",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "ONUNCU BÖLÜM: Çeşitli Kurallar"
@@ -1994,6 +2142,7 @@
    "article_kind": "Madde",
    "number": "147",
    "title": "Okul Taşıtları",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "ONUNCU BÖLÜM: Çeşitli Kurallar"
@@ -2007,6 +2156,7 @@
    "article_kind": "Madde",
    "number": "148",
    "title": "Demiryolu Geçitleri",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "ONUNCU BÖLÜM: Çeşitli Kurallar"
@@ -2020,6 +2170,7 @@
    "article_kind": "Madde",
    "number": "149",
    "title": "Çocuk, (Değişik ibare:RG-17/4/2015-29329) Hasta ve Engelli Taşıtları, Gözleri Görmeyen Yayalar, Yürüyüş Kolları",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "ONUNCU BÖLÜM: Çeşitli Kurallar"
@@ -2033,6 +2184,7 @@
    "article_kind": "Madde",
    "number": "150",
    "title": "Sürücülerin ve Yolcuların Koruyucu Tertibat Kullanma Mecburiyeti",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "ONUNCU BÖLÜM: Çeşitli Kurallar"
@@ -2046,6 +2198,7 @@
    "article_kind": "Madde",
    "number": "151",
    "title": "Karayolu Üzeri Park Yerlerinden Ücret Almaya Yetkililer",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Trafik Kuralları",
     "ONUNCU BÖLÜM: Çeşitli Kurallar"
@@ -2059,6 +2212,7 @@
    "article_kind": "Madde",
    "number": "152",
    "title": "Trafik Kazalarına karışanlar",
+   "status": null,
    "path": [
     "YEDİNCİ KISIM: Trafik Kazaları"
    ],
@@ -2071,6 +2225,7 @@
    "article_kind": "Madde",
    "number": "153",
    "title": "Trafik Kazalarında Yükümlülük",
+   "status": null,
    "path": [
     "YEDİNCİ KISIM: Trafik Kazaları"
    ],
@@ -2083,6 +2238,7 @@
    "article_kind": "Madde",
    "number": "154",
    "title": "Trafik Kazalarına El Konulması",
+   "status": null,
    "path": [
     "YEDİNCİ KISIM: Trafik Kazaları"
    ],
@@ -2095,6 +2251,7 @@
    "article_kind": "Madde",
    "number": "155",
    "title": "Trafik Kazalarına El Koyanların Görev ve Yetkileri",
+   "status": null,
    "path": [
     "YEDİNCİ KISIM: Trafik Kazaları"
    ],
@@ -2107,6 +2264,7 @@
    "article_kind": "Madde",
    "number": "156",
    "title": "Trafik Kazalarına İlişkin İşlemler",
+   "status": null,
    "path": [
     "YEDİNCİ KISIM: Trafik Kazaları"
    ],
@@ -2119,6 +2277,7 @@
    "article_kind": "Madde",
    "number": "157",
    "title": "Trafik Kazalarında Asli Kusur Sayılan Haller ve Sürücü Kusurlarının Tespiti",
+   "status": null,
    "path": [
     "YEDİNCİ KISIM: Trafik Kazaları"
    ],
@@ -2131,6 +2290,7 @@
    "article_kind": "Madde",
    "number": "158",
    "title": "Kaza İnceleme (Tahkik) Görevlileri ve Bilirkişiler",
+   "status": null,
    "path": [
     "YEDİNCİ KISIM: Trafik Kazaları"
    ],
@@ -2143,6 +2303,7 @@
    "article_kind": "Madde",
    "number": "159",
    "title": "İşleten ve Araç İşleticisinin Bağlı Olduğu Teşebbüs Sahibinin Hukuki Sorumluluğu ve Sigorta",
+   "status": null,
    "path": [
     "SEKİZİNCİ KISIM: Hukuki Sorumluluk ve Sigorta"
    ],
@@ -2155,6 +2316,7 @@
    "article_kind": "Madde",
    "number": "160",
    "title": "Trafik kural ihlallerine istinaden verilen idari yaptırımlara itiraz ve bu davalara bakacak mahkemeler",
+   "status": null,
    "path": [
     "DOKUZUNCU KISIM: Adli Kovuşturma ve Cezaların Uygulanması",
     "BİRİNCİ BÖLÜM: Adli Kovuşturma"
@@ -2168,6 +2330,7 @@
    "article_kind": "Madde",
    "number": "161",
    "title": "Trafik idari para cezası karar tutanağı ve mülki amire sevk tutanağı düzenlenmesi",
+   "status": null,
    "path": [
     "DOKUZUNCU KISIM: Adli Kovuşturma ve Cezaların Uygulanması",
     "İKİNCİ BÖLÜM: Cezaların Uygulanması"
@@ -2181,6 +2344,7 @@
    "article_kind": "Madde",
    "number": "162",
    "title": "Tutanak Düzenleyenlerin Yükümlülüğü",
+   "status": null,
    "path": [
     "DOKUZUNCU KISIM: Adli Kovuşturma ve Cezaların Uygulanması",
     "İKİNCİ BÖLÜM: Cezaların Uygulanması"
@@ -2194,6 +2358,7 @@
    "article_kind": "Madde",
    "number": "163",
    "title": "Diplomatik Muafiyeti Olanlar Hakkında Suç veya Ceza Tutanağı Düzenlemesi",
+   "status": null,
    "path": [
     "DOKUZUNCU KISIM: Adli Kovuşturma ve Cezaların Uygulanması",
     "İKİNCİ BÖLÜM: Cezaların Uygulanması"
@@ -2207,6 +2372,7 @@
    "article_kind": "Madde",
    "number": "164",
    "title": "Para Cezalarının Ödeme Şekli",
+   "status": null,
    "path": [
     "DOKUZUNCU KISIM: Adli Kovuşturma ve Cezaların Uygulanması",
     "İKİNCİ BÖLÜM: Cezaların Uygulanması"
@@ -2220,6 +2386,7 @@
    "article_kind": "Madde",
    "number": "165",
    "title": "Para Cezalarının Ödeme Süresi",
+   "status": null,
    "path": [
     "DOKUZUNCU KISIM: Adli Kovuşturma ve Cezaların Uygulanması",
     "İKİNCİ BÖLÜM: Cezaların Uygulanması"
@@ -2233,6 +2400,7 @@
    "article_kind": "Madde",
    "number": "166",
    "title": "Tescil Plakalarına Göre Tutanak Düzenlenmesi",
+   "status": null,
    "path": [
     "DOKUZUNCU KISIM: Adli Kovuşturma ve Cezaların Uygulanması",
     "İKİNCİ BÖLÜM: Cezaların Uygulanması"
@@ -2246,6 +2414,7 @@
    "article_kind": "Madde",
    "number": "167",
    "title": "Ceza Puanı Uygulaması ve Sürücü Belgelerinin Geçici Olarak Geri Alınması (Değişik başlık: RG-02/11/2000-24218)",
+   "status": null,
    "path": [
     "DOKUZUNCU KISIM: Adli Kovuşturma ve Cezaların Uygulanması",
     "İKİNCİ BÖLÜM: Cezaların Uygulanması"
@@ -2259,6 +2428,7 @@
    "article_kind": "Madde",
    "number": "168",
    "title": "Sürücü Belgesi Alındıktan Sonra Çeşitli Suçlardan Mahkum Olanların Sürücü Belgelerinin Geri Alınması Esasları",
+   "status": null,
    "path": [
     "DOKUZUNCU KISIM: Adli Kovuşturma ve Cezaların Uygulanması",
     "İKİNCİ BÖLÜM: Cezaların Uygulanması"
@@ -2272,6 +2442,7 @@
    "article_kind": "Madde",
    "number": "169",
    "title": "Trafik Eğitimi ve Denetiminde Genel Esaslar",
+   "status": null,
    "path": [
     "ONUNCU KISIM: Trafik Eğitimi-Sürücü Kursları-Çocuk Trafik Eğitim Parkları",
     "BİRİNCİ BÖLÜM: Trafik Eğitimi ve Denetimi"
@@ -2285,6 +2456,7 @@
    "article_kind": "Madde",
    "number": "170",
    "title": "Karayolu Trafik Günü ve Haftası",
+   "status": null,
    "path": [
     "ONUNCU KISIM: Trafik Eğitimi-Sürücü Kursları-Çocuk Trafik Eğitim Parkları",
     "BİRİNCİ BÖLÜM: Trafik Eğitimi ve Denetimi"
@@ -2298,6 +2470,7 @@
    "article_kind": "Madde",
    "number": "171",
    "title": "Sürücü Kursları",
+   "status": null,
    "path": [
     "ONUNCU KISIM: Trafik Eğitimi-Sürücü Kursları-Çocuk Trafik Eğitim Parkları",
     "İKİNCİ BÖLÜM: Sürücü Kursları ve Çocuk Trafik Eğitim Parkları"
@@ -2311,6 +2484,7 @@
    "article_kind": "Madde",
    "number": "172",
    "title": "Çocuk Trafik Eğitim Parkları",
+   "status": null,
    "path": [
     "ONUNCU KISIM: Trafik Eğitimi-Sürücü Kursları-Çocuk Trafik Eğitim Parkları",
     "İKİNCİ BÖLÜM: Sürücü Kursları ve Çocuk Trafik Eğitim Parkları"
@@ -2324,6 +2498,7 @@
    "article_kind": "Madde",
    "number": "173",
    "title": "Olağanüstü Hallerde ve Savaşta Karayolu Trafiğinin Düzenlenmesi ve Denetimi",
+   "status": null,
    "path": [
     "ONBİRİNCİ KISIM: Çeşitli Hükümler"
    ],
@@ -2336,6 +2511,7 @@
    "article_kind": "Madde",
    "number": "174",
    "title": "Terkedilen, Hasara Uğrayan veya Uzun Süre Parkedilen Araçlar",
+   "status": null,
    "path": [
     "ONBİRİNCİ KISIM: Çeşitli Hükümler"
    ],
@@ -2348,6 +2524,7 @@
    "article_kind": "Madde",
    "number": "175",
    "title": "Trafik Hizmetleri Geliştirme Fonu",
+   "status": "repealed",
    "path": [
     "ONBİRİNCİ KISIM: Çeşitli Hükümler"
    ],
@@ -2360,6 +2537,7 @@
    "article_kind": "Madde",
    "number": "176",
    "title": "Basılı Kağıt ve Tescil Plakalarının Basım ve Dağıtımı",
+   "status": null,
    "path": [
     "ONBİRİNCİ KISIM: Çeşitli Hükümler"
    ],
@@ -2372,6 +2550,7 @@
    "article_kind": "Madde",
    "number": "177",
    "title": "Araçların Trafiğe Çıkarılmalarında Kısıtlama ve Yasaklamalar",
+   "status": null,
    "path": [
     "ONBİRİNCİ KISIM: Çeşitli Hükümler"
    ],
@@ -2384,6 +2563,7 @@
    "article_kind": "Madde",
    "number": "178",
    "title": "Okul Geçidi Görevlisi",
+   "status": null,
    "path": [
     "ONBİRİNCİ KISIM: Çeşitli Hükümler"
    ],
@@ -2396,6 +2576,7 @@
    "article_kind": "Madde",
    "number": "179",
    "title": "",
+   "status": null,
    "path": [
     "Ekler"
    ],
@@ -2408,6 +2589,7 @@
    "article_kind": "Madde",
    "number": "180",
    "title": "Kaldırılan Hükümler",
+   "status": null,
    "path": [
     "Ekler"
    ],
@@ -2420,6 +2602,7 @@
    "article_kind": "Ek Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [
     "Ekler"
    ],
@@ -2432,6 +2615,7 @@
    "article_kind": "Ek Madde",
    "number": "2",
    "title": "Belediyelerce kurulan elektronik sistemlerin Emniyet Genel Müdürlüğünce kullanılması",
+   "status": null,
    "path": [
     "Ekler"
    ],
@@ -2444,6 +2628,7 @@
    "article_kind": "Ek Madde",
    "number": "3",
    "title": "Aday sürücülük",
+   "status": null,
    "path": [
     "Ekler"
    ],
@@ -2456,6 +2641,7 @@
    "article_kind": "Ek Madde",
    "number": "4",
    "title": "",
+   "status": null,
    "path": [
     "Ekler"
    ],
@@ -2468,6 +2654,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "",
+   "status": "repealed",
    "path": [
     "Ekler",
     "Geçici Maddeler"
@@ -2481,6 +2668,7 @@
    "article_kind": "Geçici Madde",
    "number": "2",
    "title": "",
+   "status": "repealed",
    "path": [
     "Ekler",
     "Geçici Maddeler"
@@ -2494,6 +2682,7 @@
    "article_kind": "Geçici Madde",
    "number": "3",
    "title": "",
+   "status": null,
    "path": [
     "Ekler",
     "Geçici Maddeler"
@@ -2507,6 +2696,7 @@
    "article_kind": "Geçici Madde",
    "number": "4",
    "title": "",
+   "status": null,
    "path": [
     "Ekler",
     "Geçici Maddeler"
@@ -2520,6 +2710,7 @@
    "article_kind": "Geçici Madde",
    "number": "5",
    "title": "",
+   "status": null,
    "path": [
     "Ekler",
     "Geçici Maddeler"
@@ -2533,6 +2724,7 @@
    "article_kind": "Geçici Madde",
    "number": "6",
    "title": "(Değişik ibare:RG-17/4/2015-29329) Engelli işaretinin plakalar üzerinden kaldırılması",
+   "status": null,
    "path": [
     "Ekler",
     "Geçici Maddeler"
@@ -2546,6 +2738,7 @@
    "article_kind": "Geçici Madde",
    "number": "7",
    "title": "Geçiş hükümleri",
+   "status": null,
    "path": [
     "Ekler",
     "Geçici Maddeler"
@@ -2559,6 +2752,7 @@
    "article_kind": "Geçici Madde",
    "number": "8",
    "title": "",
+   "status": null,
    "path": [
     "Ekler",
     "Geçici Maddeler"
@@ -2572,6 +2766,7 @@
    "article_kind": "Geçici Madde",
    "number": "9",
    "title": "",
+   "status": null,
    "path": [
     "Ekler",
     "Geçici Maddeler"
@@ -2585,6 +2780,7 @@
    "article_kind": "Geçici Madde",
    "number": "10",
    "title": "",
+   "status": null,
    "path": [
     "Ekler",
     "Geçici Maddeler"
@@ -2598,6 +2794,7 @@
    "article_kind": "Geçici Madde",
    "number": "11",
    "title": "",
+   "status": null,
    "path": [
     "Ekler",
     "Geçici Maddeler"
@@ -2611,6 +2808,7 @@
    "article_kind": "Geçici Madde",
    "number": "12",
    "title": "",
+   "status": null,
    "path": [
     "Ekler",
     "Geçici Maddeler"
@@ -2624,6 +2822,7 @@
    "article_kind": "Geçici Madde",
    "number": "13",
    "title": "",
+   "status": null,
    "path": [
     "Ekler",
     "Geçici Maddeler"
@@ -2637,6 +2836,7 @@
    "article_kind": "Madde",
    "number": "181",
    "title": "Yürürlük",
+   "status": null,
    "path": [
     "Ekler",
     "Geçici Maddeler"
@@ -2650,6 +2850,7 @@
    "article_kind": "Madde",
    "number": "182",
    "title": "Yürütme",
+   "status": null,
    "path": [
     "Ekler",
     "Geçici Maddeler"
@@ -2663,6 +2864,7 @@
    "article_kind": "",
    "number": "",
    "title": "Yönetmeliğin Yayımlandığı Resmî Gazete’nin",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "491 62902e834186 Yönetmeliğin Yayımlandığı Resmî Gazete’nin\nTarihi | Sayısı\n18/7/1997 | 23053\nYön"
@@ -2673,6 +2875,7 @@
    "article_kind": "",
    "number": "",
    "title": "1 SAYILI CETVEL (Değişik:RG-21/3/2012-28240)",
+   "status": null,
    "path": [
     "1 SAYILI CETVEL: (Değişik:RG-21/3/2012-28240)"
    ],
@@ -2685,6 +2888,7 @@
    "article_kind": "",
    "number": "",
    "title": "2 SAYILI CETVEL (Değişik:RG-21/3/2012-28240)",
+   "status": null,
    "path": [
     "2 SAYILI CETVEL: (Değişik:RG-21/3/2012-28240)"
    ],
@@ -2697,6 +2901,7 @@
    "article_kind": "",
    "number": "",
    "title": "3 SAYILI CETVEL (Mülga:RG-18/05/2007-26526)",
+   "status": null,
    "path": [
     "3 SAYILI CETVEL: (Mülga:RG-18/05/2007-26526)"
    ],
@@ -2709,6 +2914,7 @@
    "article_kind": "Madde",
    "number": "1",
    "title": "Amaç",
+   "status": null,
    "path": [
     "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
    ],
@@ -2721,6 +2927,7 @@
    "article_kind": "Madde",
    "number": "2",
    "title": "Kapsam",
+   "status": null,
    "path": [
     "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
    ],
@@ -2733,6 +2940,7 @@
    "article_kind": "Madde",
    "number": "3",
    "title": "Tanımlar",
+   "status": null,
    "path": [
     "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
    ],
@@ -2745,6 +2953,7 @@
    "article_kind": "Madde",
    "number": "4",
    "title": "Merkez açmaya ve uygulama yapmaya yetkili kişiler",
+   "status": null,
    "path": [
     "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
    ],
@@ -2757,6 +2966,7 @@
    "article_kind": "Madde",
    "number": "5",
    "title": "Merkezin bina standartları",
+   "status": null,
    "path": [
     "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
    ],
@@ -2769,6 +2979,7 @@
    "article_kind": "Madde",
    "number": "6",
    "title": "Merkez ismi",
+   "status": null,
    "path": [
     "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
    ],
@@ -2781,6 +2992,7 @@
    "article_kind": "Madde",
    "number": "7",
    "title": "Personel durumu",
+   "status": null,
    "path": [
     "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
    ],
@@ -2793,6 +3005,7 @@
    "article_kind": "Madde",
    "number": "8",
    "title": "Merkezlerin ruhsatlandırılması",
+   "status": null,
    "path": [
     "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
    ],
@@ -2805,6 +3018,7 @@
    "article_kind": "Madde",
    "number": "9",
    "title": "Başvurunun değerlendirilmesi",
+   "status": null,
    "path": [
     "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
    ],
@@ -2817,6 +3031,7 @@
    "article_kind": "Madde",
    "number": "10",
    "title": "Psiko-teknik değerlendirme uygulama eğitiminin özellikleri, komisyon oluşturulması ve komisyonun görevleri",
+   "status": null,
    "path": [
     "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
    ],
@@ -2829,6 +3044,7 @@
    "article_kind": "Madde",
    "number": "11",
    "title": "Psiko-teknik değerlendirme merkezlerinde tutulması gereken kayıtlar",
+   "status": null,
    "path": [
     "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
    ],
@@ -2841,6 +3057,7 @@
    "article_kind": "Madde",
    "number": "12",
    "title": "Psiko-teknik değerlendirmede incelenecek sürücü özellikleri",
+   "status": null,
    "path": [
     "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
    ],
@@ -2853,6 +3070,7 @@
    "article_kind": "Madde",
    "number": "13",
    "title": "Test sonuçlarının değerlendirilmesi",
+   "status": null,
    "path": [
     "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
    ],
@@ -2865,6 +3083,7 @@
    "article_kind": "Madde",
    "number": "14",
    "title": "Psiko-teknik değerlendirmede kullanılacak testlerin genel özellikleri",
+   "status": null,
    "path": [
     "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
    ],
@@ -2877,6 +3096,7 @@
    "article_kind": "Madde",
    "number": "15",
    "title": "Bilgisayar destekli test sistemlerinin özellikleri",
+   "status": null,
    "path": [
     "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
    ],
@@ -2889,6 +3109,7 @@
    "article_kind": "Madde",
    "number": "16",
    "title": "Psiko-teknik değerlendirme test sonuçları",
+   "status": null,
    "path": [
     "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
    ],
@@ -2901,6 +3122,7 @@
    "article_kind": "Madde",
    "number": "17",
    "title": "Psiko-teknik değerlendirme raporu",
+   "status": null,
    "path": [
     "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
    ],
@@ -2913,6 +3135,7 @@
    "article_kind": "Madde",
    "number": "18",
    "title": "Psiko-teknik değerlendirme süresi",
+   "status": null,
    "path": [
     "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
    ],
@@ -2925,6 +3148,7 @@
    "article_kind": "Madde",
    "number": "19",
    "title": "Psiko-teknik değerlendirme ücreti",
+   "status": null,
    "path": [
     "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
    ],
@@ -2937,6 +3161,7 @@
    "article_kind": "Madde",
    "number": "20",
    "title": "Psiko-teknik değerlendirme merkezlerinin denetimi",
+   "status": null,
    "path": [
     "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
    ],
@@ -2949,6 +3174,7 @@
    "article_kind": "Madde",
    "number": "21",
    "title": "Ruhsatlandırılmış merkezin devri veya başka bir yere nakli",
+   "status": null,
    "path": [
     "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
    ],
@@ -2961,6 +3187,7 @@
    "article_kind": "Madde",
    "number": "22",
    "title": "Ruhsatın askıya alınması ve ruhsat iptali",
+   "status": null,
    "path": [
     "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
    ],
@@ -2973,6 +3200,7 @@
    "article_kind": "Madde",
    "number": "23",
    "title": "Yasaklar ve yaptırımlar",
+   "status": null,
    "path": [
     "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
    ],
@@ -2985,6 +3213,7 @@
    "article_kind": "Madde",
    "number": "24",
    "title": "Psikiyatri uzmanı muayenesi",
+   "status": null,
    "path": [
     "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
    ],
@@ -2997,6 +3226,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [
     "4 SAYILI CETVEL: PSİKO-TEKNİK DEĞERLENDİRME VE PSİKİYATRİ UZMANI MUAYENESİNDE SÜRÜCÜLERDE ARANILACAK ŞARTLAR İLE DEĞERLENDİRME VE MUAYENEYE İLİŞKİN USUL VE ESASLAR"
    ],
@@ -3009,6 +3239,7 @@
    "article_kind": "",
    "number": "",
    "title": "EK-1* RUHSAT BAŞVURU DİLEKÇESİ",
+   "status": null,
    "path": [
     "EK-1*: RUHSAT BAŞVURU DİLEKÇESİ"
    ],
@@ -3021,6 +3252,7 @@
    "article_kind": "",
    "number": "",
    "title": "EK-2*",
+   "status": null,
    "path": [
     "EK-2*"
    ],
@@ -3033,6 +3265,7 @@
    "article_kind": "",
    "number": "",
    "title": "EK-3*",
+   "status": null,
    "path": [
     "EK-3*"
    ],
@@ -3045,6 +3278,7 @@
    "article_kind": "",
    "number": "",
    "title": "EK-4*",
+   "status": null,
    "path": [
     "EK-4*"
    ],

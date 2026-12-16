@@ -21,6 +21,7 @@
    "article_kind": "Madde",
    "number": "1",
    "title": "Amaç:",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "394 c70df3d9b502 Amaç:\nMadde 1 – (Değişik: 16/6/1989-3582/1 md.)\nBu Kanunun amacı; fakru zaruret "
@@ -31,6 +32,7 @@
    "article_kind": "Madde",
    "number": "2",
    "title": "Kapsam:",
+   "status": null,
    "path": [],
    "footnotes": [
     "1",
@@ -45,6 +47,7 @@
    "article_kind": "Madde",
    "number": "3",
    "title": "Kuruluş:",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "245 40f203b696b9 Kuruluş:\nMadde 3 – Bu Kanunda öngörülen hizmetlerin gerçekleştirilmesi için Cumh"
@@ -55,6 +58,7 @@
    "article_kind": "Madde",
    "number": "4",
    "title": "Fonun gelirleri:",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "1990 8b8883428e36 Fonun gelirleri:\nMadde 4 – Sosyal Yardımlaşma ve Dayanışmayı Teşvik Fonunun geli"
@@ -65,6 +69,7 @@
    "article_kind": "Madde",
    "number": "5",
    "title": "Fonun çalışma usul ve esasları:",
+   "status": null,
    "path": [],
    "footnotes": [
     "4"
@@ -77,6 +82,7 @@
    "article_kind": "Madde",
    "number": "6",
    "title": "Fonun denetimi:",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "131 cb38bdb9d20d Fonun denetimi:\nMadde 6 – Sosyal Yardımlaşma ve Dayanışmayı Teşvik Fonunun denet"
@@ -87,6 +93,7 @@
    "article_kind": "Madde",
    "number": "7",
    "title": "Vakıflar:",
+   "status": null,
    "path": [],
    "footnotes": [
     "5"
@@ -99,6 +106,7 @@
    "article_kind": "Madde",
    "number": "8",
    "title": "Vakfın gelirleri:",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "390 39a73b7687fb Vakfın gelirleri:\nMadde 8 – Sosyal Yardımlaşma ve Dayanışma Vakıflarının gelirle"
@@ -109,6 +117,7 @@
    "article_kind": "Madde",
    "number": "9",
    "title": "Muafiyetler:",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "818 c5c9958e1b55 Muafiyetler:\nMadde 9 – Bu Kanunla kurulan Sosyal Yardımlaşma ve Dayanışmayı Teşv"
@@ -119,6 +128,7 @@
    "article_kind": "Madde",
    "number": "10",
    "title": "Kaldırılan hükümler:",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "249 baa919f5bcd5 Kaldırılan hükümler:\nMadde 10 – 23 Haziran 1983 tarihli ve 2860 sayılı Yardım To"
@@ -129,6 +139,7 @@
    "article_kind": "Ek Madde",
    "number": "1",
    "title": "Tahsil şekli ve müeyyide:",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "685 6a7c6448018c Tahsil şekli ve müeyyide:\nEk Madde 1 – (Ek: 16/6/1989 - 3582/5 md.)\n4 üncü madde"
@@ -139,6 +150,7 @@
    "article_kind": "Ek Madde",
    "number": "2",
    "title": "Sosyal yardımların ve desteklerin haczedilemeyeceği:",
+   "status": null,
    "path": [],
    "footnotes": [
     "6"
@@ -151,6 +163,7 @@
    "article_kind": "Ek Madde",
    "number": "3",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "764 f69a21d0729c Ek Madde 3 – (Ek: 6/2/2014-6518/34 md.)\nSosyal Yardımlaşma ve Dayanışma Vakıflar"
@@ -161,6 +174,7 @@
    "article_kind": "Ek Madde",
    "number": "4",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "858 2f0d71c3a3c9 Ek Madde 4 – (Ek: 6/2/2014-6518/35 md.)\nSosyal Yardımlaşma ve Dayanışma Vakıflar"
@@ -171,6 +185,7 @@
    "article_kind": "Ek Madde",
    "number": "5",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [
     "7"
@@ -183,6 +198,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "311 8c3a7a946cd0 Geçici Madde 1 – (3294 sayılı Kanunun kendi numarasız geçici maddesi olup 1/2/19"
@@ -193,6 +209,7 @@
    "article_kind": "Geçici Madde",
    "number": "2",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "1008 550f11417c09 Geçici Madde 2 – (Ek: 6/2/2014-6518/36 md.)\nBu maddenin yürürlüğe girdiği tariht"
@@ -203,6 +220,7 @@
    "article_kind": "Geçici Madde",
    "number": "3",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "205 563e020ea5bf Geçici Madde 3 – (Ek: 6/2/2014-6518/37 md.)\nBu maddenin yürürlüğe girdiği tarih "
@@ -213,6 +231,7 @@
    "article_kind": "Madde",
    "number": "11",
    "title": "Yürürlük:",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "63 093d7eca0cce Yürürlük:\nMadde 11 – Bu Kanun yayımı tarihinde yürürlüğe girer."
@@ -223,6 +242,7 @@
    "article_kind": "Madde",
    "number": "12",
    "title": "Yürütme:",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "54 7b04cb9c15cc Yürütme:\nMadde 12 – Bu Kanunu Bakanlar Kurulu yürütür."
@@ -233,6 +253,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [
     "29/5/1986 TARİHLİ VE 3294 SAYILI ANA KANUNA İŞLENEMEYEN GEÇİCİ MADDELER:",
     "1) 25/6/1992 tarihli ve 3824 sayılı Kanunun geçici maddesi:"
@@ -246,6 +267,7 @@
    "article_kind": "",
    "number": "",
    "title": "3294 SAYILI KANUNA EK VE DEĞİŞİKLİK GETİREN MEVZUATIN",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "1203 9fbada74b27d 3294 SAYILI KANUNA EK VE DEĞİŞİKLİK GETİREN MEVZUATIN\nYÜRÜRLÜĞE GİRİŞ TARİHLERİN"

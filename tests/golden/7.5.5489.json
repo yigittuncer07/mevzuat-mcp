@@ -32,6 +32,7 @@
    "article_kind": "Madde",
    "number": "1",
    "title": "Amaç",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM",
     "BİRİNCİ BÖLÜM: Amaç, Kapsam ve Tanımlar"
@@ -45,6 +46,7 @@
    "article_kind": "Madde",
    "number": "2",
    "title": "Kapsam ve Dayanak",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM",
     "BİRİNCİ BÖLÜM: Amaç, Kapsam ve Tanımlar"
@@ -58,6 +60,7 @@
    "article_kind": "Madde",
    "number": "3",
    "title": "Tanımlar",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM",
     "BİRİNCİ BÖLÜM: Amaç, Kapsam ve Tanımlar"
@@ -71,6 +74,7 @@
    "article_kind": "Madde",
    "number": "4",
    "title": "Teşkilat ve Bağlılık",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM",
     "İKİNCİ BÖLÜM: Teşkilat"
@@ -84,6 +88,7 @@
    "article_kind": "Madde",
    "number": "5",
    "title": "Görev Merkezi",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM",
     "İKİNCİ BÖLÜM: Teşkilat"
@@ -97,6 +102,7 @@
    "article_kind": "Madde",
    "number": "6",
    "title": "Teftiş Kurulu Başkanlığının Görevleri",
+   "status": null,
    "path": [
     "İKİNCİ KISIM",
     "BİRİNCİ BÖLÜM: Teftiş Kurulu"
@@ -110,6 +116,7 @@
    "article_kind": "Madde",
    "number": "7",
    "title": "",
+   "status": null,
    "path": [
     "İKİNCİ KISIM",
     "İKİNCİ BÖLÜM: Teftiş Kurulu Başkanı"
@@ -123,6 +130,7 @@
    "article_kind": "Madde",
    "number": "8",
    "title": "Teftiş Kurulu Başkanına Yardım",
+   "status": null,
    "path": [
     "İKİNCİ KISIM",
     "İKİNCİ BÖLÜM: Teftiş Kurulu Başkanı"
@@ -136,6 +144,7 @@
    "article_kind": "Madde",
    "number": "9",
    "title": "Müfettişlerin Görev,Yetki ve Sorumlulukları",
+   "status": null,
    "path": [
     "İKİNCİ KISIM",
     "ÜÇÜNCÜ BÖLÜM: Müfettişler"
@@ -149,6 +158,7 @@
    "article_kind": "Madde",
    "number": "10",
    "title": "Teftiş ve Tahkik Sırasında Memurları Görevden Uzaklaştırmak ve Kanunu Takibat",
+   "status": null,
    "path": [
     "İKİNCİ KISIM",
     "ÜÇÜNCÜ BÖLÜM: Müfettişler"
@@ -162,6 +172,7 @@
    "article_kind": "Madde",
    "number": "11",
    "title": "Görevlendirme",
+   "status": null,
    "path": [
     "İKİNCİ KISIM",
     "ÜÇÜNCÜ BÖLÜM: Müfettişler"
@@ -175,6 +186,7 @@
    "article_kind": "Madde",
    "number": "12",
    "title": "Müşterek Çalışmalar",
+   "status": null,
    "path": [
     "İKİNCİ KISIM",
     "ÜÇÜNCÜ BÖLÜM: Müfettişler"
@@ -188,6 +200,7 @@
    "article_kind": "Madde",
    "number": "13",
    "title": "İşlerin Süresinde Bitirilmemesi ve İşin Devri",
+   "status": null,
    "path": [
     "İKİNCİ KISIM",
     "ÜÇÜNCÜ BÖLÜM: Müfettişler"
@@ -201,6 +214,7 @@
    "article_kind": "Madde",
    "number": "14",
    "title": "Müfettişlerin Riayet Edecekleri Hususlar",
+   "status": null,
    "path": [
     "İKİNCİ KISIM",
     "ÜÇÜNCÜ BÖLÜM: Müfettişler"
@@ -214,6 +228,7 @@
    "article_kind": "Madde",
    "number": "15",
    "title": "Teftiş Kurulu Şube Müdürü ile Diğer Görevlilerin Görev Yetki ve Sorumlulukları",
+   "status": null,
    "path": [
     "İKİNCİ KISIM",
     "DÖRDÜNCÜ BÖLÜM: Teftiş Kurulu Şube Müdürlüğü"
@@ -227,6 +242,7 @@
    "article_kind": "Madde",
    "number": "16",
    "title": "",
+   "status": null,
    "path": [
     "İKİNCİ KISIM",
     "BEŞİNCİ BÖLÜM: Teftişe Tabi Olanların Sorumlulukları"
@@ -240,6 +256,7 @@
    "article_kind": "Madde",
    "number": "17",
    "title": "Teftiş Kurulu Başkanının Atanması",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM",
     "BİRİNCİ BÖLÜM: Teftiş Kurulu Başkanının Atanması, Başkanlığa Vekalet, Kurum Müfettişliğine Giriş"
@@ -253,6 +270,7 @@
    "article_kind": "Madde",
    "number": "18",
    "title": "Başkanlığa Vekalet",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM",
     "BİRİNCİ BÖLÜM: Teftiş Kurulu Başkanının Atanması, Başkanlığa Vekalet, Kurum Müfettişliğine Giriş"
@@ -266,6 +284,7 @@
    "article_kind": "Madde",
    "number": "19",
    "title": "Kurum Müfettişliğine Giriş",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM",
     "BİRİNCİ BÖLÜM: Teftiş Kurulu Başkanının Atanması, Başkanlığa Vekalet, Kurum Müfettişliğine Giriş"
@@ -279,6 +298,7 @@
    "article_kind": "Madde",
    "number": "20",
    "title": "Müfettiş Yardımcılığı Giriş Sınavı Kurulu",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM",
     "BİRİNCİ BÖLÜM: Teftiş Kurulu Başkanının Atanması, Başkanlığa Vekalet, Kurum Müfettişliğine Giriş"
@@ -292,6 +312,7 @@
    "article_kind": "Madde",
    "number": "21",
    "title": "Müfettiş Yardımcığı Giriş Sınavı İlanı",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM",
     "BİRİNCİ BÖLÜM: Teftiş Kurulu Başkanının Atanması, Başkanlığa Vekalet, Kurum Müfettişliğine Giriş"
@@ -305,6 +326,7 @@
    "article_kind": "Madde",
    "number": "22",
    "title": "Müfettiş Yardımcılığı Giriş Sınavı Şartları",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM",
     "BİRİNCİ BÖLÜM: Teftiş Kurulu Başkanının Atanması, Başkanlığa Vekalet, Kurum Müfettişliğine Giriş"
@@ -318,6 +340,7 @@
    "article_kind": "Madde",
    "number": "23",
    "title": "Müfettiş Yardımcılığı Giriş Sınavı İşlemleri",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM",
     "BİRİNCİ BÖLÜM: Teftiş Kurulu Başkanının Atanması, Başkanlığa Vekalet, Kurum Müfettişliğine Giriş"
@@ -331,6 +354,7 @@
    "article_kind": "Madde",
    "number": "24",
    "title": "Müfettiş Yardımcılığı Giriş Sınavı Yerleri",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM",
     "BİRİNCİ BÖLÜM: Teftiş Kurulu Başkanının Atanması, Başkanlığa Vekalet, Kurum Müfettişliğine Giriş"
@@ -344,6 +368,7 @@
    "article_kind": "Madde",
    "number": "25",
    "title": "Müfettiş Yardımcılığı Giriş Sınavı Adaylık Belgesi",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM",
     "BİRİNCİ BÖLÜM: Teftiş Kurulu Başkanının Atanması, Başkanlığa Vekalet, Kurum Müfettişliğine Giriş"
@@ -357,6 +382,7 @@
    "article_kind": "Madde",
    "number": "26",
    "title": "Müfettiş Yardımcılığı Giriş Sınavı Konuları",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM",
     "BİRİNCİ BÖLÜM: Teftiş Kurulu Başkanının Atanması, Başkanlığa Vekalet, Kurum Müfettişliğine Giriş"
@@ -370,6 +396,7 @@
    "article_kind": "Madde",
    "number": "27",
    "title": "Müfettiş Yardımcılığı Giriş Sınav Notlarının Değerlendirilmesi",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM",
     "BİRİNCİ BÖLÜM: Teftiş Kurulu Başkanının Atanması, Başkanlığa Vekalet, Kurum Müfettişliğine Giriş"
@@ -383,6 +410,7 @@
    "article_kind": "Madde",
    "number": "28",
    "title": "Yeterlilik Sınavında Önce Kurulda Çıkarılma",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM",
     "BİRİNCİ BÖLÜM: Teftiş Kurulu Başkanının Atanması, Başkanlığa Vekalet, Kurum Müfettişliğine Giriş"
@@ -396,6 +424,7 @@
    "article_kind": "Madde",
    "number": "29",
    "title": "",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM",
     "İKİNCİ BÖLÜM: Müfettiş Yardımcılarının Yetiştirilmesinde Esaslar"
@@ -409,6 +438,7 @@
    "article_kind": "Madde",
    "number": "30",
    "title": "Müfettiş Yardımcıları Yetiştirme Programı",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM",
     "İKİNCİ BÖLÜM: Müfettiş Yardımcılarının Yetiştirilmesinde Esaslar"
@@ -422,6 +452,7 @@
    "article_kind": "Madde",
    "number": "31",
    "title": "Yeterlilik Sınavı ve Sınav Notlarının Değerlendirilmesi",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM",
     "İKİNCİ BÖLÜM: Müfettiş Yardımcılarının Yetiştirilmesinde Esaslar"
@@ -435,6 +466,7 @@
    "article_kind": "Madde",
    "number": "32",
    "title": "Müfettişlik Yeterlik Sınavı Kurulu ve Sınav Programı",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM",
     "ÜÇÜNCÜ BÖLÜM: Müfettişliğe Tayin"
@@ -448,6 +480,7 @@
    "article_kind": "Madde",
    "number": "33",
    "title": "Yetişme Notu",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM",
     "ÜÇÜNCÜ BÖLÜM: Müfettişliğe Tayin"
@@ -461,6 +494,7 @@
    "article_kind": "Madde",
    "number": "34",
    "title": "Yeterlik Sınavını Kazanamayanlar ve Sınava Girmeyenler",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM",
     "ÜÇÜNCÜ BÖLÜM: Müfettişliğe Tayin"
@@ -474,6 +508,7 @@
    "article_kind": "Madde",
    "number": "35",
    "title": "Müfettişlerin Terfii",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM",
     "DÖRDÜNCÜ BÖLÜM: Yükselme, Kıdem ve Müfettişlik Güvencesi"
@@ -487,6 +522,7 @@
    "article_kind": "Madde",
    "number": "36",
    "title": "Başmüfettişliğe Terfii",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM",
     "DÖRDÜNCÜ BÖLÜM: Yükselme, Kıdem ve Müfettişlik Güvencesi"
@@ -500,6 +536,7 @@
    "article_kind": "Madde",
    "number": "37",
    "title": "Müfettişlerin Kıdemi",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM",
     "DÖRDÜNCÜ BÖLÜM: Yükselme, Kıdem ve Müfettişlik Güvencesi"
@@ -513,6 +550,7 @@
    "article_kind": "Madde",
    "number": "38",
    "title": "Teftiş Kurulundan Nakil ve İstifa Suretiyle Ayrılan Müfettişlerin Tekrar Kabulleri",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM",
     "DÖRDÜNCÜ BÖLÜM: Yükselme, Kıdem ve Müfettişlik Güvencesi"
@@ -526,6 +564,7 @@
    "article_kind": "Madde",
    "number": "39",
    "title": "Müfettişlik Güvencesi",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM",
     "DÖRDÜNCÜ BÖLÜM: Yükselme, Kıdem ve Müfettişlik Güvencesi"
@@ -539,6 +578,7 @@
    "article_kind": "Madde",
    "number": "40",
    "title": "Çalışma Esasları",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM",
     "BİRİNCİ BÖLÜM: Kurum Müfettişlerinin Çalışma Esasları"
@@ -552,6 +592,7 @@
    "article_kind": "Madde",
    "number": "41",
    "title": "Teftiş Programları",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM",
     "BİRİNCİ BÖLÜM: Kurum Müfettişlerinin Çalışma Esasları"
@@ -565,6 +606,7 @@
    "article_kind": "Madde",
    "number": "42",
    "title": "Teftiş İşleri",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM",
     "BİRİNCİ BÖLÜM: Kurum Müfettişlerinin Çalışma Esasları"
@@ -578,6 +620,7 @@
    "article_kind": "Madde",
    "number": "43",
    "title": "Yabancı Memleketlerde Staj",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM",
     "BİRİNCİ BÖLÜM: Kurum Müfettişlerinin Çalışma Esasları"
@@ -591,6 +634,7 @@
    "article_kind": "Madde",
    "number": "44",
    "title": "Yabancı Dil Sınavı",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM",
     "BİRİNCİ BÖLÜM: Kurum Müfettişlerinin Çalışma Esasları"
@@ -604,6 +648,7 @@
    "article_kind": "Madde",
    "number": "46",
    "title": "Rapor Çeşitleri",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM",
     "BİRİNCİ BÖLÜM: Raporlar"
@@ -617,6 +662,7 @@
    "article_kind": "Madde",
    "number": "47",
    "title": "Cevaplı Teftiş Raporları",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM",
     "BİRİNCİ BÖLÜM: Raporlar"
@@ -630,6 +676,7 @@
    "article_kind": "Madde",
    "number": "48",
    "title": "Cevaplı Teftiş Raporlarının cevaplandırılması",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM",
     "BİRİNCİ BÖLÜM: Raporlar"
@@ -643,6 +690,7 @@
    "article_kind": "Madde",
    "number": "49",
    "title": "Müfettişin Son Mütalaası",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM",
     "BİRİNCİ BÖLÜM: Raporlar"
@@ -656,6 +704,7 @@
    "article_kind": "Madde",
    "number": "50",
    "title": "Cevaplı Raporla İlgili Teftiş Kurulu Başkanlığınca Yapılacak İşlem",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM",
     "BİRİNCİ BÖLÜM: Raporlar"
@@ -669,6 +718,7 @@
    "article_kind": "Madde",
    "number": "51",
    "title": "Genel Raporlar",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM",
     "BİRİNCİ BÖLÜM: Raporlar"
@@ -682,6 +732,7 @@
    "article_kind": "Madde",
    "number": "52",
    "title": "Tetkik Raporları",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM",
     "BİRİNCİ BÖLÜM: Raporlar"
@@ -695,6 +746,7 @@
    "article_kind": "Madde",
    "number": "53",
    "title": "Tahkikat Raporları",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM",
     "BİRİNCİ BÖLÜM: Raporlar"
@@ -708,6 +760,7 @@
    "article_kind": "Madde",
    "number": "54",
    "title": "Raporların Tevdii",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM",
     "BİRİNCİ BÖLÜM: Raporlar"
@@ -721,6 +774,7 @@
    "article_kind": "Madde",
    "number": "55",
    "title": "Aylık Yolluk ve Diğer Hakların Alınması",
+   "status": null,
    "path": [
     "ALTINCI KISIM",
     "BİRİNCİ BÖLÜM: Çeşitli Hükümler"
@@ -734,6 +788,7 @@
    "article_kind": "Madde",
    "number": "56",
    "title": "Çalışma ve Hakediş Cetveli",
+   "status": null,
    "path": [
     "ALTINCI KISIM",
     "BİRİNCİ BÖLÜM: Çeşitli Hükümler"
@@ -747,6 +802,7 @@
    "article_kind": "Madde",
    "number": "57",
    "title": "Görev Yerine Varış ve Ayrılışlarının Bildirilmesi",
+   "status": null,
    "path": [
     "ALTINCI KISIM",
     "BİRİNCİ BÖLÜM: Çeşitli Hükümler"
@@ -760,6 +816,7 @@
    "article_kind": "Madde",
    "number": "58",
    "title": "İzin Kullanılması",
+   "status": null,
    "path": [
     "ALTINCI KISIM",
     "BİRİNCİ BÖLÜM: Çeşitli Hükümler"
@@ -773,6 +830,7 @@
    "article_kind": "Madde",
    "number": "59",
    "title": "Müfettişlik Mühür ve Belgeleri, Demirbaşlar",
+   "status": null,
    "path": [
     "ALTINCI KISIM",
     "BİRİNCİ BÖLÜM: Çeşitli Hükümler"
@@ -786,6 +844,7 @@
    "article_kind": "Madde",
    "number": "60",
    "title": "Haberleşme",
+   "status": null,
    "path": [
     "ALTINCI KISIM",
     "BİRİNCİ BÖLÜM: Çeşitli Hükümler"
@@ -799,6 +858,7 @@
    "article_kind": "Madde",
    "number": "61",
    "title": "Kayıt ve Dosya İşleri",
+   "status": null,
    "path": [
     "ALTINCI KISIM",
     "BİRİNCİ BÖLÜM: Çeşitli Hükümler"
@@ -812,6 +872,7 @@
    "article_kind": "Madde",
    "number": "62",
    "title": "Teknik Müfettiş Yardımcısı Alınması İçin Gerekli Esaslar",
+   "status": "repealed",
    "path": [
     "ALTINCI KISIM",
     "BİRİNCİ BÖLÜM: Çeşitli Hükümler"
@@ -825,6 +886,7 @@
    "article_kind": "Madde",
    "number": "63",
    "title": "Kaldırılan Hükümler",
+   "status": null,
    "path": [
     "ALTINCI KISIM",
     "İKİNCİ BÖLÜM: Kaldırılan hükümler-Yürürlük, Yürütme"
@@ -838,6 +900,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [
     "ALTINCI KISIM",
     "İKİNCİ BÖLÜM: Kaldırılan hükümler-Yürürlük, Yürütme"
@@ -851,6 +914,7 @@
    "article_kind": "Madde",
    "number": "64",
    "title": "Yürürlük",
+   "status": null,
    "path": [
     "ALTINCI KISIM",
     "İKİNCİ BÖLÜM: Kaldırılan hükümler-Yürürlük, Yürütme"
@@ -864,6 +928,7 @@
    "article_kind": "Madde",
    "number": "65",
    "title": "Yürütme",
+   "status": null,
    "path": [
     "ALTINCI KISIM",
     "İKİNCİ BÖLÜM: Kaldırılan hükümler-Yürürlük, Yürütme"
@@ -877,6 +942,7 @@
    "article_kind": "",
    "number": "",
    "title": "Yönetmeliğin Yayımlandığı Resmî Gazete’nin",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "194 27f7e96d403f Yönetmeliğin Yayımlandığı Resmî Gazete’nin\nTarihi | Sayısı\n5/10/1993 | 21719\nYön"

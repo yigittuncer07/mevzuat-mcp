@@ -46,6 +46,7 @@
    "article_kind": "Madde",
    "number": "1",
    "title": "Amaç ve kapsam",
+   "status": "repealed",
    "path": [
     "BİRİNCİ BÖLÜM: Amaç, Kapsam ve Görevler"
    ],
@@ -58,6 +59,7 @@
    "article_kind": "Madde",
    "number": "2",
    "title": "Görevler",
+   "status": "repealed",
    "path": [
     "BİRİNCİ BÖLÜM: Amaç, Kapsam ve Görevler"
    ],
@@ -70,6 +72,7 @@
    "article_kind": "Madde",
    "number": "3",
    "title": "Teşkilat",
+   "status": "repealed",
    "path": [
     "İKİNCİ BÖLÜM: Bakanlık Teşkilatı"
    ],
@@ -82,6 +85,7 @@
    "article_kind": "Madde",
    "number": "4",
    "title": "Bakan",
+   "status": "repealed",
    "path": [
     "İKİNCİ BÖLÜM: Bakanlık Teşkilatı"
    ],
@@ -94,6 +98,7 @@
    "article_kind": "Madde",
    "number": "5",
    "title": "Müsteşar ve Müsteşar Yardımcıları",
+   "status": "repealed",
    "path": [
     "İKİNCİ BÖLÜM: Bakanlık Teşkilatı"
    ],
@@ -106,6 +111,7 @@
    "article_kind": "Madde",
    "number": "6",
    "title": "Sağlık Politikaları Kurulu",
+   "status": "repealed",
    "path": [
     "İKİNCİ BÖLÜM: Bakanlık Teşkilatı"
    ],
@@ -118,6 +124,7 @@
    "article_kind": "Madde",
    "number": "7",
    "title": "Hizmet birimleri",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Hizmet Birimleri"
    ],
@@ -130,6 +137,7 @@
    "article_kind": "Madde",
    "number": "8",
    "title": "Sağlık Hizmetleri Genel Müdürlüğü",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Hizmet Birimleri"
    ],
@@ -142,6 +150,7 @@
    "article_kind": "Madde",
    "number": "9",
    "title": "Acil Sağlık Hizmetleri Genel Müdürlüğü",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Hizmet Birimleri"
    ],
@@ -154,6 +163,7 @@
    "article_kind": "Madde",
    "number": "10",
    "title": "Sağlığın Geliştirilmesi Genel Müdürlüğü",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Hizmet Birimleri"
    ],
@@ -166,6 +176,7 @@
    "article_kind": "Madde",
    "number": "11",
    "title": "Sağlık Bilgi Sistemleri Genel Müdürlüğü",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Hizmet Birimleri"
    ],
@@ -178,6 +189,7 @@
    "article_kind": "Madde",
    "number": "12",
    "title": "Sağlık Araştırmaları Genel Müdürlüğü",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Hizmet Birimleri"
    ],
@@ -190,6 +202,7 @@
    "article_kind": "Madde",
    "number": "13",
    "title": "Sağlık Yatırımları Genel Müdürlüğü",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Hizmet Birimleri"
    ],
@@ -202,6 +215,7 @@
    "article_kind": "Madde",
    "number": "14",
    "title": "Dış İlişkiler ve Avrupa Birliği Genel Müdürlüğü",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Hizmet Birimleri"
    ],
@@ -214,6 +228,7 @@
    "article_kind": "Madde",
    "number": "14/A",
    "title": "Halk Sağlığı Genel Müdürlüğü",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Hizmet Birimleri"
    ],
@@ -226,6 +241,7 @@
    "article_kind": "Madde",
    "number": "14/B",
    "title": "Kamu Hastaneleri Genel Müdürlüğü",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Hizmet Birimleri"
    ],
@@ -238,6 +254,7 @@
    "article_kind": "Madde",
    "number": "15",
    "title": "Hukuk Müşavirliği",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Hizmet Birimleri"
    ],
@@ -250,6 +267,7 @@
    "article_kind": "Madde",
    "number": "16",
    "title": "Denetim Hizmetleri Başkanlığı",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Hizmet Birimleri"
    ],
@@ -262,6 +280,7 @@
    "article_kind": "Madde",
    "number": "17",
    "title": "Strateji Geliştirme Başkanlığı",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Hizmet Birimleri"
    ],
@@ -274,6 +293,7 @@
    "article_kind": "Madde",
    "number": "18",
    "title": "Yönetim Hizmetleri Genel Müdürlüğü",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Hizmet Birimleri"
    ],
@@ -286,6 +306,7 @@
    "article_kind": "Madde",
    "number": "19",
    "title": "Özel Kalem Müdürlüğü",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Hizmet Birimleri"
    ],
@@ -298,6 +319,7 @@
    "article_kind": "Madde",
    "number": "19/A",
    "title": "Basın ve Halkla İlişkiler Müşavirliği",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Hizmet Birimleri"
    ],
@@ -310,6 +332,7 @@
    "article_kind": "Madde",
    "number": "20",
    "title": "Bakanlık Müşavirleri",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Hizmet Birimleri"
    ],
@@ -322,6 +345,7 @@
    "article_kind": "Madde",
    "number": "21",
    "title": "Yüksek Sağlık Şûrası",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Yüksek Sağlık Şûrası, Tıpta Uzmanlık Kurulu, Sağlık Meslekleri Kurulu"
    ],
@@ -334,6 +358,7 @@
    "article_kind": "Madde",
    "number": "22",
    "title": "Tıpta Uzmanlık Kurulu",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Yüksek Sağlık Şûrası, Tıpta Uzmanlık Kurulu, Sağlık Meslekleri Kurulu"
    ],
@@ -346,6 +371,7 @@
    "article_kind": "Madde",
    "number": "23",
    "title": "Sağlık Meslekleri Kurulunun görevleri",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Yüksek Sağlık Şûrası, Tıpta Uzmanlık Kurulu, Sağlık Meslekleri Kurulu"
    ],
@@ -360,6 +386,7 @@
    "article_kind": "Madde",
    "number": "24",
    "title": "Uzlaştırma prosedürü",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Yüksek Sağlık Şûrası, Tıpta Uzmanlık Kurulu, Sağlık Meslekleri Kurulu"
    ],
@@ -372,6 +399,7 @@
    "article_kind": "Madde",
    "number": "25",
    "title": "Taşra teşkilatı",
+   "status": "repealed",
    "path": [
     "BEŞİNCİ BÖLÜM: Taşra Teşkilatı"
    ],
@@ -384,6 +412,7 @@
    "article_kind": "Madde",
    "number": "25/A",
    "title": "Hastane koordinasyon kurulu ve görevleri",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Taşra Teşkilatı"
    ],
@@ -396,6 +425,7 @@
    "article_kind": "Madde",
    "number": "26",
    "title": "Türkiye Halk Sağlığı Kurumu",
+   "status": "repealed",
    "path": [
     "ALTINCI BÖLÜM: Bağlı Kuruluşlar"
    ],
@@ -408,6 +438,7 @@
    "article_kind": "Madde",
    "number": "27",
    "title": "Türkiye İlaç ve Tıbbî Cihaz Kurumu",
+   "status": "repealed",
    "path": [
     "ALTINCI BÖLÜM: Bağlı Kuruluşlar"
    ],
@@ -420,6 +451,7 @@
    "article_kind": "Madde",
    "number": "28",
    "title": "Türkiye Hudut ve Sahiller Sağlık Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI BÖLÜM: Bağlı Kuruluşlar"
    ],
@@ -435,6 +467,7 @@
    "article_kind": "Madde",
    "number": "29",
    "title": "Türkiye Kamu Hastaneleri Kurumu",
+   "status": "repealed",
    "path": [
     "ALTINCI BÖLÜM: Bağlı Kuruluşlar"
    ],
@@ -447,6 +480,7 @@
    "article_kind": "Madde",
    "number": "30",
    "title": "Kamu Hastaneleri Birliklerinin kuruluşu",
+   "status": "repealed",
    "path": [
     "ALTINCI BÖLÜM: Bağlı Kuruluşlar"
    ],
@@ -459,6 +493,7 @@
    "article_kind": "Madde",
    "number": "31",
    "title": "Genel Sekreterin ve hastane yöneticisinin görev, yetki ve sorumlulukları",
+   "status": "repealed",
    "path": [
     "ALTINCI BÖLÜM: Bağlı Kuruluşlar"
    ],
@@ -471,6 +506,7 @@
    "article_kind": "Madde",
    "number": "32",
    "title": "Birlik personelinin niteliği ve statüsü",
+   "status": "repealed",
    "path": [
     "ALTINCI BÖLÜM: Bağlı Kuruluşlar"
    ],
@@ -483,6 +519,7 @@
    "article_kind": "Madde",
    "number": "33",
    "title": "Sözleşmeli personelin malî hakları ve yükümlülükleri",
+   "status": "repealed",
    "path": [
     "ALTINCI BÖLÜM: Bağlı Kuruluşlar"
    ],
@@ -495,6 +532,7 @@
    "article_kind": "Madde",
    "number": "34",
    "title": "Birlik hastanelerinin gruplandırılması ve denetimi",
+   "status": "repealed",
    "path": [
     "ALTINCI BÖLÜM: Bağlı Kuruluşlar"
    ],
@@ -507,6 +545,7 @@
    "article_kind": "Madde",
    "number": "35",
    "title": "Bağlı kuruluşların teşkilatı",
+   "status": "repealed",
    "path": [
     "YEDİNCİ BÖLÜM: Bağlı Kuruluşların Teşkilat Yapısı"
    ],
@@ -519,6 +558,7 @@
    "article_kind": "Madde",
    "number": "36",
    "title": "Bağlı kuruluş yöneticilerinin görev, yetki ve sorumlulukları",
+   "status": "repealed",
    "path": [
     "YEDİNCİ BÖLÜM: Bağlı Kuruluşların Teşkilat Yapısı"
    ],
@@ -531,6 +571,7 @@
    "article_kind": "Madde",
    "number": "37",
    "title": "Yöneticilerin sorumlulukları",
+   "status": "repealed",
    "path": [
     "SEKİZİNCİ BÖLÜM: Sorumluluk ve Yetkiler"
    ],
@@ -543,6 +584,7 @@
    "article_kind": "Madde",
    "number": "38",
    "title": "Yetki devri",
+   "status": "repealed",
    "path": [
     "SEKİZİNCİ BÖLÜM: Sorumluluk ve Yetkiler"
    ],
@@ -555,6 +597,7 @@
    "article_kind": "Madde",
    "number": "39",
    "title": "Koordinasyon ve işbirliği",
+   "status": "repealed",
    "path": [
     "SEKİZİNCİ BÖLÜM: Sorumluluk ve Yetkiler"
    ],
@@ -567,6 +610,7 @@
    "article_kind": "Madde",
    "number": "40",
    "title": "Düzenleme yetkisi",
+   "status": "repealed",
    "path": [
     "SEKİZİNCİ BÖLÜM: Sorumluluk ve Yetkiler"
    ],
@@ -579,6 +623,7 @@
    "article_kind": "Madde",
    "number": "41",
    "title": "Performans değerlendirmesi",
+   "status": "repealed",
    "path": [
     "SEKİZİNCİ BÖLÜM: Sorumluluk ve Yetkiler"
    ],
@@ -591,6 +636,7 @@
    "article_kind": "Madde",
    "number": "42",
    "title": "Atama, personelin niteliği ve mali haklar",
+   "status": null,
    "path": [
     "DOKUZUNCU BÖLÜM: Personele İlişkin Hükümler"
    ],
@@ -608,6 +654,7 @@
    "article_kind": "Madde",
    "number": "43",
    "title": "Kadrolar",
+   "status": "repealed",
    "path": [
     "DOKUZUNCU BÖLÜM: Personele İlişkin Hükümler"
    ],
@@ -620,6 +667,7 @@
    "article_kind": "Madde",
    "number": "44",
    "title": "Uzman ve Denetçi istihdamı",
+   "status": "repealed",
    "path": [
     "DOKUZUNCU BÖLÜM: Personele İlişkin Hükümler"
    ],
@@ -632,6 +680,7 @@
    "article_kind": "Madde",
    "number": "44/A",
    "title": "Ürün denetmenliği",
+   "status": "repealed",
    "path": [
     "DOKUZUNCU BÖLÜM: Personele İlişkin Hükümler"
    ],
@@ -644,6 +693,7 @@
    "article_kind": "Madde",
    "number": "45",
    "title": "Sözleşmeli uzman çalıştırılması",
+   "status": null,
    "path": [
     "DOKUZUNCU BÖLÜM: Personele İlişkin Hükümler"
    ],
@@ -658,6 +708,7 @@
    "article_kind": "Madde",
    "number": "45/A",
    "title": "Sözleşmeli sağlık personeli istihdamı",
+   "status": null,
    "path": [
     "DOKUZUNCU BÖLÜM: Personele İlişkin Hükümler"
    ],
@@ -673,6 +724,7 @@
    "article_kind": "Madde",
    "number": "46",
    "title": "Komisyonlarda yer alacaklara yapılacak ödeme",
+   "status": "repealed",
    "path": [
     "DOKUZUNCU BÖLÜM: Personele İlişkin Hükümler"
    ],
@@ -685,6 +737,7 @@
    "article_kind": "Madde",
    "number": "47",
    "title": "Bilgi toplama, işleme ve paylaşma yetkisi",
+   "status": "repealed",
    "path": [
     "ONUNCU BÖLÜM: Hizmete İlişkin Hükümler"
    ],
@@ -697,6 +750,7 @@
    "article_kind": "Madde",
    "number": "48",
    "title": "Hizmet binası ve sağlık tesisi yaptırma",
+   "status": "repealed",
    "path": [
     "ONUNCU BÖLÜM: Hizmete İlişkin Hükümler"
    ],
@@ -709,6 +763,7 @@
    "article_kind": "Madde",
    "number": "49",
    "title": "Sağlık Serbest Bölgeleri",
+   "status": "repealed",
    "path": [
     "ONUNCU BÖLÜM: Hizmete İlişkin Hükümler"
    ],
@@ -721,6 +776,7 @@
    "article_kind": "Madde",
    "number": "50",
    "title": "Tıbbî ürün ve hizmetlerin üretiminin teşvik edilmesi",
+   "status": "repealed",
    "path": [
     "ONUNCU BÖLÜM: Hizmete İlişkin Hükümler"
    ],
@@ -733,6 +789,7 @@
    "article_kind": "Madde",
    "number": "51",
    "title": "Yurt dışı sağlık hizmet birimleri",
+   "status": null,
    "path": [
     "ONUNCU BÖLÜM: Hizmete İlişkin Hükümler"
    ],
@@ -748,6 +805,7 @@
    "article_kind": "Madde",
    "number": "52",
    "title": "Gönüllü sağlık hizmeti ve sağlık gözlemciliği",
+   "status": "repealed",
    "path": [
     "ONUNCU BÖLÜM: Hizmete İlişkin Hükümler"
    ],
@@ -760,6 +818,7 @@
    "article_kind": "Madde",
    "number": "53",
    "title": "Yayın zorunluluğu",
+   "status": "repealed",
    "path": [
     "ONUNCU BÖLÜM: Hizmete İlişkin Hükümler"
    ],
@@ -772,6 +831,7 @@
    "article_kind": "Madde",
    "number": "54",
    "title": "Hukukî yardım",
+   "status": null,
    "path": [
     "ONUNCU BÖLÜM: Hizmete İlişkin Hükümler"
    ],
@@ -784,6 +844,7 @@
    "article_kind": "Madde",
    "number": "55",
    "title": "Sağlık personelinin ihtiyaç hâlinde çağrıya uyması",
+   "status": "repealed",
    "path": [
     "ONUNCU BÖLÜM: Hizmete İlişkin Hükümler"
    ],
@@ -796,6 +857,7 @@
    "article_kind": "Madde",
    "number": "56",
    "title": "Uzmanlık eğitimi yaptırılması",
+   "status": null,
    "path": [
     "ONUNCU BÖLÜM: Hizmete İlişkin Hükümler"
    ],
@@ -810,6 +872,7 @@
    "article_kind": "Madde",
    "number": "57",
    "title": "Ruhsatlandırma ve lisans bedeli",
+   "status": null,
    "path": [
     "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -822,6 +885,7 @@
    "article_kind": "Madde",
    "number": "58",
    "title": "Atıflar, değiştirilen ve yürürlükten kaldırılan hükümler",
+   "status": null,
    "path": [
     "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -840,6 +904,7 @@
    "article_kind": "Ek Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [
     "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -852,6 +917,7 @@
    "article_kind": "Ek Madde",
    "number": "2",
    "title": "",
+   "status": null,
    "path": [
     "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -864,6 +930,7 @@
    "article_kind": "Ek Madde",
    "number": "3",
    "title": "",
+   "status": null,
    "path": [
     "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -876,6 +943,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "",
+   "status": "repealed",
    "path": [
     "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -888,6 +956,7 @@
    "article_kind": "Geçici Madde",
    "number": "2",
    "title": "",
+   "status": "repealed",
    "path": [
     "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -900,6 +969,7 @@
    "article_kind": "Geçici Madde",
    "number": "3",
    "title": "",
+   "status": "repealed",
    "path": [
     "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -912,6 +982,7 @@
    "article_kind": "Geçici Madde",
    "number": "4",
    "title": "",
+   "status": "repealed",
    "path": [
     "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -924,6 +995,7 @@
    "article_kind": "Geçici Madde",
    "number": "5",
    "title": "",
+   "status": "repealed",
    "path": [
     "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -936,6 +1008,7 @@
    "article_kind": "Geçici Madde",
    "number": "6",
    "title": "",
+   "status": "repealed",
    "path": [
     "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -948,6 +1021,7 @@
    "article_kind": "Geçici Madde",
    "number": "7",
    "title": "",
+   "status": "repealed",
    "path": [
     "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -960,6 +1034,7 @@
    "article_kind": "Geçici Madde",
    "number": "8",
    "title": "",
+   "status": "repealed",
    "path": [
     "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -972,6 +1047,7 @@
    "article_kind": "Geçici Madde",
    "number": "9",
    "title": "",
+   "status": "repealed",
    "path": [
     "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -984,6 +1060,7 @@
    "article_kind": "Geçici Madde",
    "number": "10",
    "title": "",
+   "status": "repealed",
    "path": [
     "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -996,6 +1073,7 @@
    "article_kind": "Geçici Madde",
    "number": "11",
    "title": "",
+   "status": "repealed",
    "path": [
     "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -1008,6 +1086,7 @@
    "article_kind": "Geçici Madde",
    "number": "12",
    "title": "",
+   "status": "repealed",
    "path": [
     "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -1020,6 +1099,7 @@
    "article_kind": "Geçici Madde",
    "number": "13",
    "title": "",
+   "status": "repealed",
    "path": [
     "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -1032,6 +1112,7 @@
    "article_kind": "Geçici Madde",
    "number": "14",
    "title": "",
+   "status": "repealed",
    "path": [
     "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -1044,6 +1125,7 @@
    "article_kind": "Geçici Madde",
    "number": "15",
    "title": "",
+   "status": "repealed",
    "path": [
     "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -1056,6 +1138,7 @@
    "article_kind": "Geçici Madde",
    "number": "16",
    "title": "",
+   "status": null,
    "path": [
     "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -1068,6 +1151,7 @@
    "article_kind": "Geçici Madde",
    "number": "17",
    "title": "",
+   "status": null,
    "path": [
     "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -1080,6 +1164,7 @@
    "article_kind": "Madde",
    "number": "59",
    "title": "Yürürlük",
+   "status": null,
    "path": [
     "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -1092,6 +1177,7 @@
    "article_kind": "Madde",
    "number": "60",
    "title": "Yürütme",
+   "status": null,
    "path": [
     "ONBİRİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -1104,6 +1190,7 @@
    "article_kind": "",
    "number": "",
    "title": "(I) SAYILI CETVEL SAĞLIK BAKANLIĞI TEŞKİLATI",
+   "status": null,
    "path": [
     "(I) SAYILI CETVEL: SAĞLIK BAKANLIĞI TEŞKİLATI"
    ],
@@ -1116,6 +1203,7 @@
    "article_kind": "",
    "number": "",
    "title": "(II) SAYILI CETVEL[20] (Değişik: 15/8/2017-KHK-694/194 md.; Aynen kabul: 1/2/2018-7078/187 md.)",
+   "status": null,
    "path": [
     "(II) SAYILI CETVEL[20]: (Değişik: 15/8/2017-KHK-694/194 md.; Aynen kabul: 1/2/2018-7078/187 md.)"
    ],
@@ -1128,6 +1216,7 @@
    "article_kind": "",
    "number": "",
    "title": "(III) SAYILI CETVEL (Değişik: 15/8/2017-KHK-694/194 md.; Aynen kabul: 1/2/2018-7078/187 md.)",
+   "status": null,
    "path": [
     "(III) SAYILI CETVEL: (Değişik: 15/8/2017-KHK-694/194 md.; Aynen kabul: 1/2/2018-7078/187 md.)"
    ],
@@ -1140,6 +1229,7 @@
    "article_kind": "",
    "number": "",
    "title": "663 SAYILI KHK'YE EK VE DEĞİŞİKLİK GETİREN MEVZUATIN VEYA",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "2503 2951cb9014e7 663 SAYILI KHK'YE EK VE DEĞİŞİKLİK GETİREN MEVZUATIN VEYA\nANAYASA MAHKEMESİ KARA"

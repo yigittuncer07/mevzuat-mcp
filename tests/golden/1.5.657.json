@@ -428,6 +428,7 @@
    "article_kind": "Madde",
    "number": "1",
    "title": "Kapsam:",
+   "status": null,
    "path": [
     "KISIM - I: Genel Hükümler",
     "BÖLÜM: 1: Kapsam, Amaç, Temel İlkeler, İstihdam Şekilleri"
@@ -443,6 +444,7 @@
    "article_kind": "Madde",
    "number": "2",
    "title": "Amaç:",
+   "status": null,
    "path": [
     "KISIM - I: Genel Hükümler",
     "BÖLÜM: 1: Kapsam, Amaç, Temel İlkeler, İstihdam Şekilleri"
@@ -458,6 +460,7 @@
    "article_kind": "Madde",
    "number": "3",
    "title": "Temel ilkeler:",
+   "status": null,
    "path": [
     "KISIM - I: Genel Hükümler",
     "BÖLÜM: 1: Kapsam, Amaç, Temel İlkeler, İstihdam Şekilleri"
@@ -471,6 +474,7 @@
    "article_kind": "Madde",
    "number": "4",
    "title": "İstihdam şekilleri:",
+   "status": null,
    "path": [
     "KISIM - I: Genel Hükümler",
     "BÖLÜM: 1: Kapsam, Amaç, Temel İlkeler, İstihdam Şekilleri"
@@ -495,6 +499,7 @@
    "article_kind": "Madde",
    "number": "5",
    "title": "Dört istihdam şekli dışında personel çalıştırılamıyacağı:",
+   "status": null,
    "path": [
     "KISIM - I: Genel Hükümler",
     "BÖLÜM: 1: Kapsam, Amaç, Temel İlkeler, İstihdam Şekilleri"
@@ -508,6 +513,7 @@
    "article_kind": "Madde",
    "number": "6",
    "title": "Sadakat:",
+   "status": null,
    "path": [
     "KISIM - I: Genel Hükümler",
     "BÖLÜM: 2: Ödevler ve Sorumluluklar"
@@ -521,6 +527,7 @@
    "article_kind": "Madde",
    "number": "7",
    "title": "Tarafsızlık ve devlete bağlılık:",
+   "status": null,
    "path": [
     "KISIM - I: Genel Hükümler",
     "BÖLÜM: 2: Ödevler ve Sorumluluklar"
@@ -534,6 +541,7 @@
    "article_kind": "Madde",
    "number": "8",
    "title": "Davranış ve işbirliği:",
+   "status": null,
    "path": [
     "KISIM - I: Genel Hükümler",
     "BÖLÜM: 2: Ödevler ve Sorumluluklar"
@@ -547,6 +555,7 @@
    "article_kind": "Madde",
    "number": "9",
    "title": "Yurt dışında davranış:",
+   "status": null,
    "path": [
     "KISIM - I: Genel Hükümler",
     "BÖLÜM: 2: Ödevler ve Sorumluluklar"
@@ -560,6 +569,7 @@
    "article_kind": "Madde",
    "number": "10",
    "title": "Amir durumda olan devlet memurlarının görev ve sorumlulukları:",
+   "status": null,
    "path": [
     "KISIM - I: Genel Hükümler",
     "BÖLÜM: 2: Ödevler ve Sorumluluklar"
@@ -575,6 +585,7 @@
    "article_kind": "Madde",
    "number": "11",
    "title": "Devlet memurlarının görev ve sorumlulukları:",
+   "status": null,
    "path": [
     "KISIM - I: Genel Hükümler",
     "BÖLÜM: 2: Ödevler ve Sorumluluklar"
@@ -591,6 +602,7 @@
    "article_kind": "Madde",
    "number": "12",
    "title": "Kişisel sorumluluk ve zarar:",
+   "status": null,
    "path": [
     "KISIM - I: Genel Hükümler",
     "BÖLÜM: 2: Ödevler ve Sorumluluklar"
@@ -604,6 +616,7 @@
    "article_kind": "Madde",
    "number": "13",
    "title": "Kişilerin uğradıkları zararlar:",
+   "status": null,
    "path": [
     "KISIM - I: Genel Hükümler",
     "BÖLÜM: 2: Ödevler ve Sorumluluklar"
@@ -619,6 +632,7 @@
    "article_kind": "Madde",
    "number": "14",
    "title": "Mal bildirimi:",
+   "status": null,
    "path": [
     "KISIM - I: Genel Hükümler",
     "BÖLÜM: 2: Ödevler ve Sorumluluklar"
@@ -632,6 +646,7 @@
    "article_kind": "Madde",
    "number": "15",
    "title": "Basına bilgi veya demeç verme:",
+   "status": null,
    "path": [
     "KISIM - I: Genel Hükümler",
     "BÖLÜM: 2: Ödevler ve Sorumluluklar"
@@ -647,6 +662,7 @@
    "article_kind": "Madde",
    "number": "16",
    "title": "Resmi belge, araç ve gereçlerin yetki verilen mahaller dışına çıkarılmaması ve iadesi:",
+   "status": null,
    "path": [
     "KISIM - I: Genel Hükümler",
     "BÖLÜM: 2: Ödevler ve Sorumluluklar"
@@ -660,6 +676,7 @@
    "article_kind": "Madde",
    "number": "17",
    "title": "Uygulamayı isteme hakkı:",
+   "status": null,
    "path": [
     "KISIM - I: Genel Hükümler",
     "BÖLÜM: 3: Genel Haklar"
@@ -675,6 +692,7 @@
    "article_kind": "Madde",
    "number": "18",
    "title": "Güvenlik:",
+   "status": null,
    "path": [
     "KISIM - I: Genel Hükümler",
     "BÖLÜM: 3: Genel Haklar"
@@ -688,6 +706,7 @@
    "article_kind": "Madde",
    "number": "19",
    "title": "Emeklilik:",
+   "status": null,
    "path": [
     "KISIM - I: Genel Hükümler",
     "BÖLÜM: 3: Genel Haklar"
@@ -701,6 +720,7 @@
    "article_kind": "Madde",
    "number": "20",
    "title": "Çekilme:",
+   "status": null,
    "path": [
     "KISIM - I: Genel Hükümler",
     "BÖLÜM: 3: Genel Haklar"
@@ -714,6 +734,7 @@
    "article_kind": "Madde",
    "number": "21",
    "title": "Müracaat, şikayet ve dava açma:",
+   "status": null,
    "path": [
     "KISIM - I: Genel Hükümler",
     "BÖLÜM: 3: Genel Haklar"
@@ -729,6 +750,7 @@
    "article_kind": "Madde",
    "number": "22",
    "title": "Sendika kurma:",
+   "status": null,
    "path": [
     "KISIM - I: Genel Hükümler",
     "BÖLÜM: 3: Genel Haklar"
@@ -742,6 +764,7 @@
    "article_kind": "Madde",
    "number": "23",
    "title": "İzin",
+   "status": null,
    "path": [
     "KISIM - I: Genel Hükümler",
     "BÖLÜM: 3: Genel Haklar"
@@ -755,6 +778,7 @@
    "article_kind": "Madde",
    "number": "24",
    "title": "Kovuşturma ve yargılama:",
+   "status": null,
    "path": [
     "KISIM - I: Genel Hükümler",
     "BÖLÜM: 3: Genel Haklar"
@@ -768,6 +792,7 @@
    "article_kind": "Madde",
    "number": "25",
    "title": "İsnat ve iftiralara karşı koruma:",
+   "status": null,
    "path": [
     "KISIM - I: Genel Hükümler",
     "BÖLÜM: 3: Genel Haklar"
@@ -781,6 +806,7 @@
    "article_kind": "Madde",
    "number": "26",
    "title": "Toplu eylem ve hareketlerde bulunma yasağı:",
+   "status": null,
    "path": [
     "KISIM - I: Genel Hükümler",
     "BÖLÜM: 4: Yasaklar"
@@ -794,6 +820,7 @@
    "article_kind": "Madde",
    "number": "27",
    "title": "Grev yasağı:",
+   "status": null,
    "path": [
     "KISIM - I: Genel Hükümler",
     "BÖLÜM: 4: Yasaklar"
@@ -807,6 +834,7 @@
    "article_kind": "Madde",
    "number": "28",
    "title": "Ticaret ve diğer kazanç getirici faaliyetlerde bulunma yasağı:",
+   "status": null,
    "path": [
     "KISIM - I: Genel Hükümler",
     "BÖLÜM: 4: Yasaklar"
@@ -822,6 +850,7 @@
    "article_kind": "Madde",
    "number": "29",
    "title": "Hediye alma, menfaat sağlama yasağı:",
+   "status": null,
    "path": [
     "KISIM - I: Genel Hükümler",
     "BÖLÜM: 4: Yasaklar"
@@ -835,6 +864,7 @@
    "article_kind": "Madde",
    "number": "30",
    "title": "Denetimindeki teşebbüsten menfaat sağlama yasağı:",
+   "status": null,
    "path": [
     "KISIM - I: Genel Hükümler",
     "BÖLÜM: 4: Yasaklar"
@@ -848,6 +878,7 @@
    "article_kind": "Madde",
    "number": "31",
    "title": "Gizli bilgileri açıklama yasağı:",
+   "status": null,
    "path": [
     "KISIM - I: Genel Hükümler",
     "BÖLÜM: 4: Yasaklar"
@@ -861,6 +892,7 @@
    "article_kind": "Madde",
    "number": "32",
    "title": "Sınıf:",
+   "status": "repealed",
    "path": [
     "KISIM - II: Sınıflandırma"
    ],
@@ -873,6 +905,7 @@
    "article_kind": "Madde",
    "number": "33",
    "title": "Kadroların tespiti:",
+   "status": null,
    "path": [
     "KISIM - II: Sınıflandırma"
    ],
@@ -885,6 +918,7 @@
    "article_kind": "Madde",
    "number": "34",
    "title": "Kadroların hazırlanması:",
+   "status": "repealed",
    "path": [
     "KISIM - II: Sınıflandırma"
    ],
@@ -897,6 +931,7 @@
    "article_kind": "Madde",
    "number": "35",
    "title": "Kadro cetvelleri:",
+   "status": "repealed",
    "path": [
     "KISIM - II: Sınıflandırma"
    ],
@@ -909,6 +944,7 @@
    "article_kind": "Madde",
    "number": "36",
    "title": "Tesis edilen sınıflar:",
+   "status": null,
    "path": [
     "KISIM - II: Sınıflandırma"
    ],
@@ -1004,6 +1040,7 @@
    "article_kind": "Madde",
    "number": "37",
    "title": "Yükselinebilecek derecenin üstünde bir dereceye yükselme:",
+   "status": null,
    "path": [
     "KISIM - II: Sınıflandırma"
    ],
@@ -1018,6 +1055,7 @@
    "article_kind": "Madde",
    "number": "38",
    "title": "Kademe:",
+   "status": "repealed",
    "path": [
     "KISIM - II: Sınıflandırma"
    ],
@@ -1030,6 +1068,7 @@
    "article_kind": "Madde",
    "number": "39",
    "title": "Sınıf dışında kadro ihdas edilemiyeceği:",
+   "status": null,
    "path": [
     "KISIM - II: Sınıflandırma"
    ],
@@ -1042,6 +1081,7 @@
    "article_kind": "Madde",
    "number": "40",
    "title": "Memuriyete girişte yaş:",
+   "status": null,
    "path": [
     "KISIM - II: Sınıflandırma"
    ],
@@ -1054,6 +1094,7 @@
    "article_kind": "Madde",
    "number": "41",
    "title": "Sınıflandırmada öğrenim unsuru:",
+   "status": null,
    "path": [
     "KISIM - II: Sınıflandırma"
    ],
@@ -1068,6 +1109,7 @@
    "article_kind": "Madde",
    "number": "42",
    "title": "Yetişme ve deneme süresi:",
+   "status": "repealed",
    "path": [
     "KISIM - II: Sınıflandırma"
    ],
@@ -1080,6 +1122,7 @@
    "article_kind": "Madde",
    "number": "43",
    "title": "Göstergeler:",
+   "status": null,
    "path": [
     "KISIM - II: Sınıflandırma"
    ],
@@ -1096,6 +1139,7 @@
    "article_kind": "Madde",
    "number": "44",
    "title": "Çalışma yaş hadleri:",
+   "status": "repealed",
    "path": [
     "KISIM - II: Sınıflandırma"
    ],
@@ -1108,6 +1152,7 @@
    "article_kind": "Madde",
    "number": "45",
    "title": "Memurun başka sınıfta ve derecesinin altında bir görevde çalıştırılmıyacağı:",
+   "status": null,
    "path": [
     "KISIM - II: Sınıflandırma"
    ],
@@ -1120,6 +1165,7 @@
    "article_kind": "Madde",
    "number": "46",
    "title": "Atama yapılacak boş kadroların bildirilmesi:",
+   "status": null,
    "path": [
     "KISIM - III: Devlet Memurluğuna Alınma",
     "BÖLÜM:1: Usul"
@@ -1133,6 +1179,7 @@
    "article_kind": "Madde",
    "number": "47",
    "title": "Duyurma:",
+   "status": null,
    "path": [
     "KISIM - III: Devlet Memurluğuna Alınma",
     "BÖLÜM:1: Usul"
@@ -1148,6 +1195,7 @@
    "article_kind": "Madde",
    "number": "48",
    "title": "Genel ve özel şartlar:",
+   "status": null,
    "path": [
     "KISIM - III: Devlet Memurluğuna Alınma",
     "BÖLÜM : 2: Şartlar"
@@ -1165,6 +1213,7 @@
    "article_kind": "Madde",
    "number": "49",
    "title": "Sınavlara katılma:",
+   "status": null,
    "path": [
     "KISIM - III: Devlet Memurluğuna Alınma",
     "BÖLÜM : 2: Şartlar"
@@ -1178,6 +1227,7 @@
    "article_kind": "Madde",
    "number": "50",
    "title": "Sınav şartı:",
+   "status": null,
    "path": [
     "KISIM - III: Devlet Memurluğuna Alınma",
     "BÖLÜM : 2: Şartlar"
@@ -1191,6 +1241,7 @@
    "article_kind": "Madde",
    "number": "51",
    "title": "Sınav sonuçları:",
+   "status": null,
    "path": [
     "KISIM - III: Devlet Memurluğuna Alınma",
     "BÖLÜM : 2: Şartlar"
@@ -1204,6 +1255,7 @@
    "article_kind": "Madde",
    "number": "52",
    "title": "Kurumların memur ihtiyaçlarını karşılama şekli:",
+   "status": null,
    "path": [
     "KISIM - III: Devlet Memurluğuna Alınma",
     "BÖLÜM : 2: Şartlar"
@@ -1217,6 +1269,7 @@
    "article_kind": "Madde",
    "number": "53",
    "title": "Engelli personel çalıştırma yükümlülüğü:",
+   "status": null,
    "path": [
     "KISIM - III: Devlet Memurluğuna Alınma",
     "BÖLÜM : 2: Şartlar"
@@ -1233,6 +1286,7 @@
    "article_kind": "Madde",
    "number": "54",
    "title": "Adaylığa kabul edilme:",
+   "status": null,
    "path": [
     "KISIM - III: Devlet Memurluğuna Alınma",
     "BÖLÜM: 3: Adaylık"
@@ -1246,6 +1300,7 @@
    "article_kind": "Madde",
    "number": "55",
    "title": "Adayların yetiştirilmesi:",
+   "status": null,
    "path": [
     "KISIM - III: Devlet Memurluğuna Alınma",
     "BÖLÜM: 3: Adaylık"
@@ -1261,6 +1316,7 @@
    "article_kind": "Madde",
    "number": "56",
    "title": "Adaylık devresi içinde göreve son verme:",
+   "status": null,
    "path": [
     "KISIM - III: Devlet Memurluğuna Alınma",
     "BÖLÜM: 3: Adaylık"
@@ -1274,6 +1330,7 @@
    "article_kind": "Madde",
    "number": "57",
    "title": "Adaylık süresi sonunda başarısızlık:",
+   "status": "repealed",
    "path": [
     "KISIM - III: Devlet Memurluğuna Alınma",
     "BÖLÜM: 3: Adaylık"
@@ -1287,6 +1344,7 @@
    "article_kind": "Madde",
    "number": "58",
    "title": "Asli memurluğa atanma:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 1: Atanma"
@@ -1302,6 +1360,7 @@
    "article_kind": "Madde",
    "number": "59",
    "title": "İstisnai memurluklar:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 1: Atanma"
@@ -1335,6 +1394,7 @@
    "article_kind": "Madde",
    "number": "60",
    "title": "İstisnai memurluklara atanmada aranacak şartlar:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 1: Atanma"
@@ -1350,6 +1410,7 @@
    "article_kind": "Madde",
    "number": "61",
    "title": "İstisnai memurluklara atananlara bu Kanunun uygulanacak hükümleri:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 1: Atanma"
@@ -1365,6 +1426,7 @@
    "article_kind": "Madde",
    "number": "61/A",
    "title": "Bakan müşaviri",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 1: Atanma"
@@ -1378,6 +1440,7 @@
    "article_kind": "Madde",
    "number": "62",
    "title": "Atamalarda görev yerine hareket ve işe başlama süresi:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 1: Atanma"
@@ -1393,6 +1456,7 @@
    "article_kind": "Madde",
    "number": "63",
    "title": "İşe başlamama halinde yapılacak işlem:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 1: Atanma"
@@ -1406,6 +1470,7 @@
    "article_kind": "Madde",
    "number": "64",
    "title": "Kademe ve kademe ilerlemesi:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM : 2: Devlet Memurluğunda İlerleme ve Yükselmeler"
@@ -1421,6 +1486,7 @@
    "article_kind": "Madde",
    "number": "65",
    "title": "Kademe ilerlemelerinin toplu onayla yapılması:",
+   "status": "repealed",
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM : 2: Devlet Memurluğunda İlerleme ve Yükselmeler"
@@ -1434,6 +1500,7 @@
    "article_kind": "Madde",
    "number": "66",
    "title": "Derece yükselmelerinde ve kademe ilerlemelerinde onay merci:",
+   "status": "repealed",
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM : 2: Devlet Memurluğunda İlerleme ve Yükselmeler"
@@ -1447,6 +1514,7 @@
    "article_kind": "Madde",
    "number": "67",
    "title": "Kadrosuzluk sebebiyle derece yükselmesi yapamayanların aylıkları:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM : 2: Devlet Memurluğunda İlerleme ve Yükselmeler"
@@ -1462,6 +1530,7 @@
    "article_kind": "Madde",
    "number": "68",
    "title": "Derece yükselmesinin usul ve şartları:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM : 2: Devlet Memurluğunda İlerleme ve Yükselmeler"
@@ -1478,6 +1547,7 @@
    "article_kind": "Madde",
    "number": "69",
    "title": "İdari görevlere atanma:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM : 2: Devlet Memurluğunda İlerleme ve Yükselmeler"
@@ -1491,6 +1561,7 @@
    "article_kind": "Madde",
    "number": "70",
    "title": "İstisnai memurluklarda derece yükselmeleri ve kademe ilerlemeleri:",
+   "status": "repealed",
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM : 2: Devlet Memurluğunda İlerleme ve Yükselmeler"
@@ -1504,6 +1575,7 @@
    "article_kind": "Madde",
    "number": "71",
    "title": "Bir sınıftan başka bir sınıfa geçme:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM : 2: Devlet Memurluğunda İlerleme ve Yükselmeler"
@@ -1519,6 +1591,7 @@
    "article_kind": "Madde",
    "number": "72",
    "title": "Yer değiştirme suretiyle atanma:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 3: Yer Değiştirmeler"
@@ -1532,6 +1605,7 @@
    "article_kind": "Madde",
    "number": "73",
    "title": "Karşılıklı olarak yer değiştirme:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 3: Yer Değiştirmeler"
@@ -1545,6 +1619,7 @@
    "article_kind": "Madde",
    "number": "74",
    "title": "Memurların bir kurumdan diğerine nakilleri:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 3: Yer Değiştirmeler"
@@ -1560,6 +1635,7 @@
    "article_kind": "Madde",
    "number": "75",
    "title": "Memurların diğer kurumlardan bu Kanuna tabi kurumlara geçmeleri:",
+   "status": "repealed",
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 3: Yer Değiştirmeler"
@@ -1573,6 +1649,7 @@
    "article_kind": "Madde",
    "number": "76",
    "title": "Memurların kurumlarınca görevlerinin ve yerlerinin değiştirilmesi:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 3: Yer Değiştirmeler"
@@ -1586,6 +1663,7 @@
    "article_kind": "Madde",
    "number": "77",
    "title": "Yabancı bir memleket veya uluslararası kuruluşta hizmet alma:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 3: Yer Değiştirmeler"
@@ -1601,6 +1679,7 @@
    "article_kind": "Madde",
    "number": "78",
    "title": "Bilgilerini artırmak üzere dış memleketlere gönderilme:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 3: Yer Değiştirmeler"
@@ -1614,6 +1693,7 @@
    "article_kind": "Madde",
    "number": "79",
    "title": "Bilgilerini artırmak için yabancı memlekete gönderilenlerin hak ve yükümlülükleri:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 3: Yer Değiştirmeler"
@@ -1629,6 +1709,7 @@
    "article_kind": "Madde",
    "number": "80",
    "title": "Bilgilerini artırmak üzere dış memleketlere gönderilme esasları",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 3: Yer Değiştirmeler"
@@ -1647,6 +1728,7 @@
    "article_kind": "Madde",
    "number": "81",
    "title": "Silah altına alınma:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 3: Yer Değiştirmeler"
@@ -1660,6 +1742,7 @@
    "article_kind": "Madde",
    "number": "82",
    "title": "Terhis edilenlerin görevlerine dönmeleri:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 3: Yer Değiştirmeler"
@@ -1673,6 +1756,7 @@
    "article_kind": "Madde",
    "number": "83",
    "title": "Muvazzaf askerliğe ayrılan memurların terhislerinde göreve başlatılmaları ile muvazzaf askerlikte geçen sürelerin kademe ve derece intibaklarında değerlendirilmesi:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 3: Yer Değiştirmeler"
@@ -1686,6 +1770,7 @@
    "article_kind": "Madde",
    "number": "84",
    "title": "Muvazzaf askerliğini yaptıktan sonra Devlet memurluğuna girenlerin kademe intibakları:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 3: Yer Değiştirmeler"
@@ -1699,6 +1784,7 @@
    "article_kind": "Madde",
    "number": "85",
    "title": "Seferde veya talim ve manevra için hazarda silah altına alınanların askerlik sürelerinin kademe ve derece intibakları:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 3: Yer Değiştirmeler"
@@ -1712,6 +1798,7 @@
    "article_kind": "Madde",
    "number": "86",
    "title": "Vekalet görevi ve aylık verilmesinin şartları:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 3: Yer Değiştirmeler"
@@ -1730,6 +1817,7 @@
    "article_kind": "Madde",
    "number": "87",
    "title": "İkinci görev yasağı:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 3: Yer Değiştirmeler"
@@ -1745,6 +1833,7 @@
    "article_kind": "Madde",
    "number": "88",
    "title": "İkinci görev verilecek memurlar ve görevler:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 3: Yer Değiştirmeler"
@@ -1760,6 +1849,7 @@
    "article_kind": "Madde",
    "number": "89",
    "title": "Ders görevi:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 3: Yer Değiştirmeler"
@@ -1775,6 +1865,7 @@
    "article_kind": "Madde",
    "number": "90",
    "title": "Birleşemiyecek görevler:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 3: Yer Değiştirmeler"
@@ -1788,6 +1879,7 @@
    "article_kind": "Madde",
    "number": "91",
    "title": "Kadroları kaldırılan devlet memurları:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 3: Yer Değiştirmeler"
@@ -1801,6 +1893,7 @@
    "article_kind": "Madde",
    "number": "92",
    "title": "Memurluktan çekilenlerin yeniden atanmaları:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 3: Yer Değiştirmeler"
@@ -1814,6 +1907,7 @@
    "article_kind": "Madde",
    "number": "93",
    "title": "Emeklilerin yeniden hizmete alınması:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 3: Yer Değiştirmeler"
@@ -1827,6 +1921,7 @@
    "article_kind": "Madde",
    "number": "94",
    "title": "Çekilme:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 4: Memurluğun Sona Ermesi"
@@ -1840,6 +1935,7 @@
    "article_kind": "Madde",
    "number": "95",
    "title": "Çekilmede devir ve teslim süresi:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 4: Memurluğun Sona Ermesi"
@@ -1853,6 +1949,7 @@
    "article_kind": "Madde",
    "number": "96",
    "title": "Olağanüstü yönetim hallerinde çekilme usulü:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 4: Memurluğun Sona Ermesi"
@@ -1866,6 +1963,7 @@
    "article_kind": "Madde",
    "number": "97",
    "title": "Çekilen ve çekilmiş sayılanların yeniden atanmaları:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 4: Memurluğun Sona Ermesi"
@@ -1879,6 +1977,7 @@
    "article_kind": "Madde",
    "number": "98",
    "title": "Memurluğun sona ermesi:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 4: Memurluğun Sona Ermesi"
@@ -1894,6 +1993,7 @@
    "article_kind": "Madde",
    "number": "99",
    "title": "Çalışma saatleri:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 5: Çalışma Saatleri, İzinler"
@@ -1909,6 +2009,7 @@
    "article_kind": "Madde",
    "number": "100",
    "title": "Günlük çalışma saatlerinin tesbiti:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 5: Çalışma Saatleri, İzinler"
@@ -1925,6 +2026,7 @@
    "article_kind": "Madde",
    "number": "101",
    "title": "Günün 24 saatinde devamlılık gösteren hizmetlerde çalışma saat ve usulünün tesbiti:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 5: Çalışma Saatleri, İzinler"
@@ -1941,6 +2043,7 @@
    "article_kind": "Madde",
    "number": "102",
    "title": "Yıllık izin:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 5: Çalışma Saatleri, İzinler"
@@ -1954,6 +2057,7 @@
    "article_kind": "Madde",
    "number": "103",
    "title": "Yıllık izinlerin kullanılışı:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 5: Çalışma Saatleri, İzinler"
@@ -1967,6 +2071,7 @@
    "article_kind": "Madde",
    "number": "104",
    "title": "Mazeret izni:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 5: Çalışma Saatleri, İzinler"
@@ -1987,6 +2092,7 @@
    "article_kind": "Madde",
    "number": "105",
    "title": "Hastalık ve refakat izni:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 5: Çalışma Saatleri, İzinler"
@@ -2002,6 +2108,7 @@
    "article_kind": "Madde",
    "number": "106",
    "title": "İyileşme halinde göreve dönüş:",
+   "status": "repealed",
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 5: Çalışma Saatleri, İzinler"
@@ -2015,6 +2122,7 @@
    "article_kind": "Madde",
    "number": "107",
    "title": "Raporları verecek hekim ve sağlık kurulları hakkında Yönetmelik:",
+   "status": "repealed",
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 5: Çalışma Saatleri, İzinler"
@@ -2028,6 +2136,7 @@
    "article_kind": "Madde",
    "number": "108",
    "title": "Aylıksız izin:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 5: Çalışma Saatleri, İzinler"
@@ -2045,6 +2154,7 @@
    "article_kind": "Madde",
    "number": "109",
    "title": "Memur bilgi sistemi, özlük dosyası:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 6: [176] Özlük Dosyası"
@@ -2060,6 +2170,7 @@
    "article_kind": "Madde",
    "number": "110",
    "title": "Sicil dosyası:",
+   "status": "repealed",
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 6: [176] Özlük Dosyası"
@@ -2073,6 +2184,7 @@
    "article_kind": "Madde",
    "number": "111",
    "title": "Özlük ve sicil dosyasının önemi:",
+   "status": "repealed",
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 6: [176] Özlük Dosyası"
@@ -2086,6 +2198,7 @@
    "article_kind": "Madde",
    "number": "112",
    "title": "Sicil amirleri:",
+   "status": "repealed",
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 6: [176] Özlük Dosyası"
@@ -2099,6 +2212,7 @@
    "article_kind": "Madde",
    "number": "113",
    "title": "Sicil raporlarında belirtilecek hususlar:",
+   "status": "repealed",
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 6: [176] Özlük Dosyası"
@@ -2112,6 +2226,7 @@
    "article_kind": "Madde",
    "number": "114",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 6: [176] Özlük Dosyası"
@@ -2125,6 +2240,7 @@
    "article_kind": "Madde",
    "number": "115",
    "title": "Sicil raporlarının doldurulması:",
+   "status": "repealed",
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 6: [176] Özlük Dosyası"
@@ -2138,6 +2254,7 @@
    "article_kind": "Madde",
    "number": "116",
    "title": "Değerlendirme kurulları:",
+   "status": "repealed",
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 6: [176] Özlük Dosyası"
@@ -2151,6 +2268,7 @@
    "article_kind": "Madde",
    "number": "117",
    "title": "Memurların uyarılmaları:",
+   "status": "repealed",
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 6: [176] Özlük Dosyası"
@@ -2164,6 +2282,7 @@
    "article_kind": "Madde",
    "number": "118",
    "title": "İtiraz hakkı:",
+   "status": "repealed",
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 6: [176] Özlük Dosyası"
@@ -2177,6 +2296,7 @@
    "article_kind": "Madde",
    "number": "119",
    "title": "Olumlu ve olumsuz sicil:",
+   "status": "repealed",
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 6: [176] Özlük Dosyası"
@@ -2190,6 +2310,7 @@
    "article_kind": "Madde",
    "number": "120",
    "title": "Olumsuz sicil:",
+   "status": "repealed",
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 6: [176] Özlük Dosyası"
@@ -2203,6 +2324,7 @@
    "article_kind": "Madde",
    "number": "121",
    "title": "Sicil yönetmeliği:",
+   "status": "repealed",
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 6: [176] Özlük Dosyası"
@@ -2216,6 +2338,7 @@
    "article_kind": "Madde",
    "number": "122",
    "title": "Başarı, üstün başarı değerlendirmesi ve ödül:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 6: [176] Özlük Dosyası"
@@ -2233,6 +2356,7 @@
    "article_kind": "Madde",
    "number": "123",
    "title": "Ödül:",
+   "status": "repealed",
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 6: [176] Özlük Dosyası"
@@ -2246,6 +2370,7 @@
    "article_kind": "Madde",
    "number": "124",
    "title": "Disiplin amiri ve disiplin cezaları:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 7: Disiplin"
@@ -2261,6 +2386,7 @@
    "article_kind": "Madde",
    "number": "125",
    "title": "Disiplin cezalarının çeşitleri ile ceza uygulanacak fiil ve haller:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 7: Disiplin"
@@ -2278,6 +2404,7 @@
    "article_kind": "Madde",
    "number": "126",
    "title": "Disiplin cezası vermeye yetkili amir ve kurullar:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 7: Disiplin"
@@ -2293,6 +2420,7 @@
    "article_kind": "Madde",
    "number": "127",
    "title": "Zamanaşımı:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 7: Disiplin"
@@ -2306,6 +2434,7 @@
    "article_kind": "Madde",
    "number": "128",
    "title": "Karar süresi:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 7: Disiplin"
@@ -2319,6 +2448,7 @@
    "article_kind": "Madde",
    "number": "129",
    "title": "Yüksek disiplin kurullarının karar usulü, memurun hakkı:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 7: Disiplin"
@@ -2335,6 +2465,7 @@
    "article_kind": "Madde",
    "number": "130",
    "title": "Savunma hakkı:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 7: Disiplin"
@@ -2348,6 +2479,7 @@
    "article_kind": "Madde",
    "number": "131",
    "title": "Cezai kovuşturma ile disiplin kovuşturmasının bir arada yürütülmesi:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 7: Disiplin"
@@ -2364,6 +2496,7 @@
    "article_kind": "Madde",
    "number": "132",
    "title": "Uygulama:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 7: Disiplin"
@@ -2379,6 +2512,7 @@
    "article_kind": "Madde",
    "number": "133",
    "title": "Disiplin cezalarının bir süre sonra özlük dosyasından silinmesi:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 7: Disiplin"
@@ -2394,6 +2528,7 @@
    "article_kind": "Madde",
    "number": "134",
    "title": "Disiplin kurulları ve disiplin amirleri:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 7: Disiplin"
@@ -2410,6 +2545,7 @@
    "article_kind": "Madde",
    "number": "135",
    "title": "İtiraz:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 7: Disiplin"
@@ -2423,6 +2559,7 @@
    "article_kind": "Madde",
    "number": "136",
    "title": "İtiraz süresi ve yapılacak işlem:",
+   "status": "repealed",
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 7: Disiplin"
@@ -2436,6 +2573,7 @@
    "article_kind": "Madde",
    "number": "137",
    "title": "Görevden uzaklaştırma:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 8: Görevden Uzaklaştırma"
@@ -2449,6 +2587,7 @@
    "article_kind": "Madde",
    "number": "138",
    "title": "Yetkililer:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 8: Görevden Uzaklaştırma"
@@ -2462,6 +2601,7 @@
    "article_kind": "Madde",
    "number": "139",
    "title": "Görevden uzaklaştıran amirin sorumluluğu:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 8: Görevden Uzaklaştırma"
@@ -2475,6 +2615,7 @@
    "article_kind": "Madde",
    "number": "140",
    "title": "Ceza kovuşturması sırasında görevden uzaklaştırma:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 8: Görevden Uzaklaştırma"
@@ -2488,6 +2629,7 @@
    "article_kind": "Madde",
    "number": "141",
    "title": "Görevden uzaklaştırılan veya görevinden uzak kalan memurların hak ve yükümlülüğü:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 8: Görevden Uzaklaştırma"
@@ -2501,6 +2643,7 @@
    "article_kind": "Madde",
    "number": "142",
    "title": "Tedbirin kaldırılması:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 8: Görevden Uzaklaştırma"
@@ -2514,6 +2657,7 @@
    "article_kind": "Madde",
    "number": "143",
    "title": "Memurun göreve tekrar başlatılması zorunlu olan haller:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 8: Görevden Uzaklaştırma"
@@ -2527,6 +2671,7 @@
    "article_kind": "Madde",
    "number": "144",
    "title": "Görevden uzaklaştırma tedbirinin kaldırılmasında amirin takdiri:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 8: Görevden Uzaklaştırma"
@@ -2540,6 +2685,7 @@
    "article_kind": "Madde",
    "number": "145",
    "title": "Süre:",
+   "status": null,
    "path": [
     "KISIM - IV: Hizmet Şartları ve Şekilleri",
     "BÖLÜM: 8: Görevden Uzaklaştırma"
@@ -2553,6 +2699,7 @@
    "article_kind": "Madde",
    "number": "146",
    "title": "Kapsam:",
+   "status": null,
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -2569,6 +2716,7 @@
    "article_kind": "Madde",
    "number": "147",
    "title": "Deyimler:",
+   "status": null,
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -2581,6 +2729,7 @@
    "article_kind": "Madde",
    "number": "148",
    "title": "Gösterge tabloları:",
+   "status": "repealed",
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -2593,6 +2742,7 @@
    "article_kind": "Madde",
    "number": "149",
    "title": "Kademe aylığı:",
+   "status": null,
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -2605,6 +2755,7 @@
    "article_kind": "Madde",
    "number": "150",
    "title": "Derece aylığı:",
+   "status": null,
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -2617,6 +2768,7 @@
    "article_kind": "Madde",
    "number": "151",
    "title": "Derecelerin ilk ve en yüksek kademe aylıkları:",
+   "status": null,
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -2629,6 +2781,7 @@
    "article_kind": "Madde",
    "number": "152",
    "title": "Zam ve Tazminatlar",
+   "status": null,
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -2712,6 +2865,7 @@
    "article_kind": "Madde",
    "number": "153",
    "title": "Her sınıfın son aylık derecesi ve en çok aylık miktarı:",
+   "status": "repealed",
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -2724,6 +2878,7 @@
    "article_kind": "Madde",
    "number": "154",
    "title": "Katsayı:",
+   "status": null,
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -2738,6 +2893,7 @@
    "article_kind": "Madde",
    "number": "155",
    "title": "Memurlara ödenecek aylık tutarları:",
+   "status": null,
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -2750,6 +2906,7 @@
    "article_kind": "Madde",
    "number": "156",
    "title": "Yurt dışında aylıklar:",
+   "status": null,
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -2765,6 +2922,7 @@
    "article_kind": "Madde",
    "number": "157",
    "title": "Dış memleketler aylık katsayısı:",
+   "status": null,
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -2777,6 +2935,7 @@
    "article_kind": "Madde",
    "number": "158",
    "title": "Adayların aylıkları:",
+   "status": null,
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -2789,6 +2948,7 @@
    "article_kind": "Madde",
    "number": "159",
    "title": "Asaleti onaylanan memurların kademe ilerlemeleri:",
+   "status": null,
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -2801,6 +2961,7 @@
    "article_kind": "Madde",
    "number": "160",
    "title": "Kademe ilerlemesinde verilecek aylık:",
+   "status": null,
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -2813,6 +2974,7 @@
    "article_kind": "Madde",
    "number": "161",
    "title": "Derece değişikliğinde verilecek aylık:",
+   "status": null,
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -2825,6 +2987,7 @@
    "article_kind": "Madde",
    "number": "162",
    "title": "Başka sınıfa geçen memurun alacağı aylık:",
+   "status": "repealed",
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -2837,6 +3000,7 @@
    "article_kind": "Madde",
    "number": "163",
    "title": "İstisnai memurluklardan ayrılanların durumu:",
+   "status": null,
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -2849,6 +3013,7 @@
    "article_kind": "Madde",
    "number": "164",
    "title": "Aylığın ödeme zamanı ve Esasları:",
+   "status": null,
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -2863,6 +3028,7 @@
    "article_kind": "Madde",
    "number": "165",
    "title": "Açıktan atanmada aylığa hak kazanma:",
+   "status": null,
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -2875,6 +3041,7 @@
    "article_kind": "Madde",
    "number": "166",
    "title": "Kademe ilerlemesinde aylığa hak kazanma:",
+   "status": null,
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -2887,6 +3054,7 @@
    "article_kind": "Madde",
    "number": "167",
    "title": "Derece değişikliğinde aylığa hak kazanma:",
+   "status": null,
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -2899,6 +3067,7 @@
    "article_kind": "Madde",
    "number": "168",
    "title": "Başka bir sınıfa geçmede aylığa hak kazanma:",
+   "status": "repealed",
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -2911,6 +3080,7 @@
    "article_kind": "Madde",
    "number": "169",
    "title": "Görev yeri değiştirilen memurların aylıkları:",
+   "status": null,
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -2923,6 +3093,7 @@
    "article_kind": "Madde",
    "number": "170",
    "title": "İzin veya geçici görevde iken görev yeri değiştirilen memurların aylıkları:",
+   "status": null,
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -2935,6 +3106,7 @@
    "article_kind": "Madde",
    "number": "171",
    "title": "Sayman ve sayman mutemetlerinin devir süreleri ve aylıkları:",
+   "status": null,
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -2947,6 +3119,7 @@
    "article_kind": "Madde",
    "number": "172",
    "title": "Görev yeri değiştirilenlerden eski görevlerine devamları tebliğ edilenlerin aylıkları:",
+   "status": null,
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -2959,6 +3132,7 @@
    "article_kind": "Madde",
    "number": "173",
    "title": "Vekalet aylığına hak kazanma:",
+   "status": "repealed",
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -2971,6 +3145,7 @@
    "article_kind": "Madde",
    "number": "174",
    "title": "Vekalet görevinin fiilen yapılması şartı:",
+   "status": null,
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -2983,6 +3158,7 @@
    "article_kind": "Madde",
    "number": "175",
    "title": "Vekalet, ikinci görev aylık ve ücretleri ile diğer ödemeler:",
+   "status": null,
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -2997,6 +3173,7 @@
    "article_kind": "Madde",
    "number": "176",
    "title": "Ders ve konferans ücretleri:",
+   "status": null,
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -3011,6 +3188,7 @@
    "article_kind": "Madde",
    "number": "177",
    "title": "Yolluk giderleri ve gündelikleri:",
+   "status": null,
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -3023,6 +3201,7 @@
    "article_kind": "Madde",
    "number": "178",
    "title": "Fazla çalışma ücreti:",
+   "status": null,
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -3038,6 +3217,7 @@
    "article_kind": "Madde",
    "number": "179",
    "title": "Temsil giderleri ve yönetmeliği:",
+   "status": null,
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -3050,6 +3230,7 @@
    "article_kind": "Madde",
    "number": "180",
    "title": "Sürekli görevle yurt dışında bulunan memurların aylıkları:",
+   "status": null,
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -3062,6 +3243,7 @@
    "article_kind": "Madde",
    "number": "181",
    "title": "Yurt dışındaki memurlardan geçici görevle merkeze çağrılanların aylıkları:",
+   "status": null,
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -3074,6 +3256,7 @@
    "article_kind": "Madde",
    "number": "182",
    "title": "Yurt dışında görevli memurlardan farklı katsayılı memlekete atananların aylıkları:",
+   "status": null,
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -3086,6 +3269,7 @@
    "article_kind": "Madde",
    "number": "183",
    "title": "Hazarda eğitim ve manevra için silah altına alınanların aylıklarının ödenmesi:",
+   "status": null,
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -3098,6 +3282,7 @@
    "article_kind": "Madde",
    "number": "184",
    "title": "Seferde muvazzaflık hizmeti dışında silah altına alınan memurların aylıklarının ödenmesi:",
+   "status": null,
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -3110,6 +3295,7 @@
    "article_kind": "Madde",
    "number": "185",
    "title": "Sefer haline geçişte silah altında bulunan memurların aylıkları:",
+   "status": null,
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -3122,6 +3308,7 @@
    "article_kind": "Madde",
    "number": "186",
    "title": "Silah altına alınmazdan önce kadrolarından açıkta bulunanların aylıkları:",
+   "status": null,
    "path": [
     "KISIM - V: Mali Hükümler"
    ],
@@ -3134,6 +3321,7 @@
    "article_kind": "Madde",
    "number": "187",
    "title": "Emeklilik hakları:",
+   "status": null,
    "path": [
     "KISIM - VI: Sosyal Haklar ve Yardımlar"
    ],
@@ -3146,6 +3334,7 @@
    "article_kind": "Madde",
    "number": "188",
    "title": "Hastalık ve analık sigortası:",
+   "status": null,
    "path": [
     "KISIM - VI: Sosyal Haklar ve Yardımlar"
    ],
@@ -3158,6 +3347,7 @@
    "article_kind": "Madde",
    "number": "189",
    "title": "Yeniden işe alıştırma:",
+   "status": null,
    "path": [
     "KISIM - VI: Sosyal Haklar ve Yardımlar"
    ],
@@ -3170,6 +3360,7 @@
    "article_kind": "Madde",
    "number": "190",
    "title": "Ek sosyal sigorta ve Yardımlaşma:",
+   "status": "repealed",
    "path": [
     "KISIM - VI: Sosyal Haklar ve Yardımlar"
    ],
@@ -3182,6 +3373,7 @@
    "article_kind": "Madde",
    "number": "191",
    "title": "Memurların sosyal tesis ihtiyaçları:",
+   "status": null,
    "path": [
     "KISIM - VI: Sosyal Haklar ve Yardımlar"
    ],
@@ -3194,6 +3386,7 @@
    "article_kind": "Madde",
    "number": "192",
    "title": "Devlet memurları için konut kredisi:",
+   "status": null,
    "path": [
     "KISIM - VI: Sosyal Haklar ve Yardımlar"
    ],
@@ -3206,6 +3399,7 @@
    "article_kind": "Madde",
    "number": "193",
    "title": "Devlet memurları için konut:",
+   "status": null,
    "path": [
     "KISIM - VI: Sosyal Haklar ve Yardımlar"
    ],
@@ -3220,6 +3414,7 @@
    "article_kind": "Madde",
    "number": "194",
    "title": "Bazı devlet memurları için konut tahsisi:",
+   "status": "repealed",
    "path": [
     "KISIM - VI: Sosyal Haklar ve Yardımlar"
    ],
@@ -3232,6 +3427,7 @@
    "article_kind": "Madde",
    "number": "195",
    "title": "Mahrumiyet yeri ödeneği:",
+   "status": "repealed",
    "path": [
     "KISIM - VI: Sosyal Haklar ve Yardımlar"
    ],
@@ -3244,6 +3440,7 @@
    "article_kind": "Madde",
    "number": "196",
    "title": "Ödeme usulü ve mahrumiyet yeri derecesi:",
+   "status": "repealed",
    "path": [
     "KISIM - VI: Sosyal Haklar ve Yardımlar"
    ],
@@ -3256,6 +3453,7 @@
    "article_kind": "Madde",
    "number": "197",
    "title": "Miktarı:",
+   "status": "repealed",
    "path": [
     "KISIM - VI: Sosyal Haklar ve Yardımlar"
    ],
@@ -3268,6 +3466,7 @@
    "article_kind": "Madde",
    "number": "198",
    "title": "Mahrumiyet yeri ödeneğinin ödenme usulü:",
+   "status": "repealed",
    "path": [
     "KISIM - VI: Sosyal Haklar ve Yardımlar"
    ],
@@ -3280,6 +3479,7 @@
    "article_kind": "Madde",
    "number": "199",
    "title": "Öğrenim bursları ve yurtları:",
+   "status": null,
    "path": [
     "KISIM - VI: Sosyal Haklar ve Yardımlar"
    ],
@@ -3292,6 +3492,7 @@
    "article_kind": "Madde",
    "number": "200",
    "title": "Sınıfta kalan çocuklar için burs verilemiyeceği:",
+   "status": null,
    "path": [
     "KISIM - VI: Sosyal Haklar ve Yardımlar"
    ],
@@ -3304,6 +3505,7 @@
    "article_kind": "Madde",
    "number": "201",
    "title": "Mahrumiyet yerinden başka yere atanan, ölen, emekliye ayrılanların burs haklarının devamı:",
+   "status": null,
    "path": [
     "KISIM - VI: Sosyal Haklar ve Yardımlar"
    ],
@@ -3316,6 +3518,7 @@
    "article_kind": "Madde",
    "number": "202",
    "title": "Aile yardımı ödeneği:",
+   "status": null,
    "path": [
     "KISIM - VI: Sosyal Haklar ve Yardımlar"
    ],
@@ -3333,6 +3536,7 @@
    "article_kind": "Madde",
    "number": "203",
    "title": "Aile yardımı ödeneğinin ödeme usulü:",
+   "status": null,
    "path": [
     "KISIM - VI: Sosyal Haklar ve Yardımlar"
    ],
@@ -3345,6 +3549,7 @@
    "article_kind": "Madde",
    "number": "204",
    "title": "Aile yardımı ödeneğine hak kazanma:",
+   "status": null,
    "path": [
     "KISIM - VI: Sosyal Haklar ve Yardımlar"
    ],
@@ -3357,6 +3562,7 @@
    "article_kind": "Madde",
    "number": "205",
    "title": "Aile yardımı ödeneği hakkını kaybetme:",
+   "status": null,
    "path": [
     "KISIM - VI: Sosyal Haklar ve Yardımlar"
    ],
@@ -3369,6 +3575,7 @@
    "article_kind": "Madde",
    "number": "206",
    "title": "Çocuk için aile yardımı ödeneği verilmiyecek haller:",
+   "status": null,
    "path": [
     "KISIM - VI: Sosyal Haklar ve Yardımlar"
    ],
@@ -3381,6 +3588,7 @@
    "article_kind": "Madde",
    "number": "207",
    "title": "Doğum yardımı ödeneği:",
+   "status": "repealed",
    "path": [
     "KISIM - VI: Sosyal Haklar ve Yardımlar"
    ],
@@ -3393,6 +3601,7 @@
    "article_kind": "Madde",
    "number": "208",
    "title": "Ölüm yardımı ödeneği:",
+   "status": null,
    "path": [
     "KISIM - VI: Sosyal Haklar ve Yardımlar"
    ],
@@ -3407,6 +3616,7 @@
    "article_kind": "Madde",
    "number": "209",
    "title": "Tedavi yardımı:",
+   "status": "repealed",
    "path": [
     "KISIM - VI: Sosyal Haklar ve Yardımlar"
    ],
@@ -3419,6 +3629,7 @@
    "article_kind": "Madde",
    "number": "210",
    "title": "Cenaze giderleri:",
+   "status": null,
    "path": [
     "KISIM - VI: Sosyal Haklar ve Yardımlar"
    ],
@@ -3433,6 +3644,7 @@
    "article_kind": "Madde",
    "number": "211",
    "title": "Giyecek yardımı:",
+   "status": null,
    "path": [
     "KISIM - VI: Sosyal Haklar ve Yardımlar"
    ],
@@ -3445,6 +3657,7 @@
    "article_kind": "Madde",
    "number": "212",
    "title": "Yiyecek yardımı:",
+   "status": null,
    "path": [
     "KISIM - VI: Sosyal Haklar ve Yardımlar"
    ],
@@ -3457,6 +3670,7 @@
    "article_kind": "Madde",
    "number": "213",
    "title": "Yakacak yardımı:",
+   "status": null,
    "path": [
     "KISIM - VI: Sosyal Haklar ve Yardımlar"
    ],
@@ -3469,6 +3683,7 @@
    "article_kind": "Madde",
    "number": "214",
    "title": "Kurumların memurlarını hizmet içinde yetiştirme esasları:",
+   "status": null,
    "path": [
     "KISIM - VII: Devlet Memurlarının Yetiştirilmesi"
    ],
@@ -3481,6 +3696,7 @@
    "article_kind": "Madde",
    "number": "215",
    "title": "Eğitim birimleri:",
+   "status": null,
    "path": [
     "KISIM - VII: Devlet Memurlarının Yetiştirilmesi"
    ],
@@ -3493,6 +3709,7 @@
    "article_kind": "Madde",
    "number": "216",
    "title": "Eğitim merkezleri:",
+   "status": null,
    "path": [
     "KISIM - VII: Devlet Memurlarının Yetiştirilmesi"
    ],
@@ -3507,6 +3724,7 @@
    "article_kind": "Madde",
    "number": "217",
    "title": "Devlet memurları eğitimi genel planı:",
+   "status": null,
    "path": [
     "KISIM - VII: Devlet Memurlarının Yetiştirilmesi"
    ],
@@ -3521,6 +3739,7 @@
    "article_kind": "Madde",
    "number": "218",
    "title": "Yurt dışında yetiştirme:",
+   "status": null,
    "path": [
     "KISIM - VII: Devlet Memurlarının Yetiştirilmesi"
    ],
@@ -3533,6 +3752,7 @@
    "article_kind": "Madde",
    "number": "219",
    "title": "Rapor verme:",
+   "status": null,
    "path": [
     "KISIM - VII: Devlet Memurlarının Yetiştirilmesi"
    ],
@@ -3545,6 +3765,7 @@
    "article_kind": "Madde",
    "number": "220",
    "title": "Koordinasyon ve denetleme:",
+   "status": null,
    "path": [
     "KISIM - VII: Devlet Memurlarının Yetiştirilmesi"
    ],
@@ -3557,6 +3778,7 @@
    "article_kind": "Madde",
    "number": "221",
    "title": "Devlet memurluğuna eleman yetiştirilmesi:",
+   "status": null,
    "path": [
     "KISIM - VII: Devlet Memurlarının Yetiştirilmesi"
    ],
@@ -3569,6 +3791,7 @@
    "article_kind": "Madde",
    "number": "222",
    "title": "Seçme usulü:",
+   "status": null,
    "path": [
     "KISIM - VII: Devlet Memurlarının Yetiştirilmesi"
    ],
@@ -3581,6 +3804,7 @@
    "article_kind": "Madde",
    "number": "223",
    "title": "Öğrenci okutma şartlarını düzenliyen yönetmelikler:",
+   "status": null,
    "path": [
     "KISIM - VII: Devlet Memurlarının Yetiştirilmesi"
    ],
@@ -3593,6 +3817,7 @@
    "article_kind": "Madde",
    "number": "224",
    "title": "Mecburi hizmet:",
+   "status": null,
    "path": [
     "KISIM - VII: Devlet Memurlarının Yetiştirilmesi"
    ],
@@ -3608,6 +3833,7 @@
    "article_kind": "Madde",
    "number": "225",
    "title": "Mecburi hizmetle ilgili yükümlülükler:",
+   "status": null,
    "path": [
     "KISIM - VII: Devlet Memurlarının Yetiştirilmesi"
    ],
@@ -3622,6 +3848,7 @@
    "article_kind": "Madde",
    "number": "226",
    "title": "Danışma kurulları:",
+   "status": "repealed",
    "path": [
     "KISIM - VIII: Çeşitli Hükümler"
    ],
@@ -3634,6 +3861,7 @@
    "article_kind": "Madde",
    "number": "227",
    "title": "Yüksek danışma kurulu:",
+   "status": "repealed",
    "path": [
     "KISIM - VIII: Çeşitli Hükümler"
    ],
@@ -3646,6 +3874,7 @@
    "article_kind": "Madde",
    "number": "228",
    "title": "Kamu personeli yüksek kurulu karar verme usulü:",
+   "status": "repealed",
    "path": [
     "KISIM - VIII: Çeşitli Hükümler"
    ],
@@ -3658,6 +3887,7 @@
    "article_kind": "Madde",
    "number": "229",
    "title": "Devlet memurlurı yüksek kurulu:",
+   "status": "repealed",
    "path": [
     "KISIM - VIII: Çeşitli Hükümler"
    ],
@@ -3670,6 +3900,7 @@
    "article_kind": "Madde",
    "number": "230",
    "title": "Diğer personel için kurulacak kurullar:",
+   "status": "repealed",
    "path": [
     "KISIM - VIII: Çeşitli Hükümler"
    ],
@@ -3682,6 +3913,7 @@
    "article_kind": "Madde",
    "number": "231",
    "title": "Kamu personeli bilgi sistemi:",
+   "status": null,
    "path": [
     "KISIM - VIII: Çeşitli Hükümler"
    ],
@@ -3697,6 +3929,7 @@
    "article_kind": "Madde",
    "number": "232",
    "title": "Türk silahlı kuvvetlerinde çalışan memurlara uygulanmıyacak maddeler:",
+   "status": null,
    "path": [
     "KISIM - VIII: Çeşitli Hükümler"
    ],
@@ -3709,6 +3942,7 @@
    "article_kind": "Madde",
    "number": "233",
    "title": "Türk Silahlı Kuvvetlerinde çalışan memurlara uygulanmaya devam olunacak hükümler:",
+   "status": null,
    "path": [
     "KISIM - VIII: Çeşitli Hükümler"
    ],
@@ -3721,6 +3955,7 @@
    "article_kind": "Madde",
    "number": "234",
    "title": "İktisadi ve Ticari İlimler Akademileri öğrenim üyeleri ve yardımcılarına uygulanmıyacak maddeler:",
+   "status": "repealed",
    "path": [
     "KISIM - VIII: Çeşitli Hükümler"
    ],
@@ -3733,6 +3968,7 @@
    "article_kind": "Madde",
    "number": "235",
    "title": "Dışişleri Bakanlığınca derhal gerekli görülecek kadrolar:",
+   "status": "repealed",
    "path": [
     "KISIM - VIII: Çeşitli Hükümler"
    ],
@@ -3745,6 +3981,7 @@
    "article_kind": "Madde",
    "number": "236",
    "title": "22 Ocak 1962 tarihli ve 1 sayılı kanunun değiştirilmesi:",
+   "status": "repealed",
    "path": [
     "KISIM - VIII: Çeşitli Hükümler"
    ],
@@ -3757,6 +3994,7 @@
    "article_kind": "Ek Madde",
    "number": "1",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -3770,6 +4008,7 @@
    "article_kind": "Ek Madde",
    "number": "2",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -3783,6 +4022,7 @@
    "article_kind": "Ek Madde",
    "number": "3",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -3796,6 +4036,7 @@
    "article_kind": "Ek Madde",
    "number": "4",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -3809,6 +4050,7 @@
    "article_kind": "Ek Madde",
    "number": "5",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -3822,6 +4064,7 @@
    "article_kind": "Ek Madde",
    "number": "6",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -3835,6 +4078,7 @@
    "article_kind": "Ek Madde",
    "number": "7",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -3848,6 +4092,7 @@
    "article_kind": "Ek Madde",
    "number": "8",
    "title": "Kurumlar arası geçici süreli görevlendirme:",
+   "status": null,
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -3863,6 +4108,7 @@
    "article_kind": "Ek Madde",
    "number": "9",
    "title": "Geçici süreli görevlendirme şartları:",
+   "status": "repealed",
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -3876,6 +4122,7 @@
    "article_kind": "Ek Madde",
    "number": "10",
    "title": "",
+   "status": null,
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -3889,6 +4136,7 @@
    "article_kind": "Ek Madde",
    "number": "11",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -3902,6 +4150,7 @@
    "article_kind": "Ek Madde",
    "number": "12",
    "title": "",
+   "status": null,
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -3917,6 +4166,7 @@
    "article_kind": "Ek Madde",
    "number": "13",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -3930,6 +4180,7 @@
    "article_kind": "Ek Madde",
    "number": "14",
    "title": "",
+   "status": null,
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -3945,6 +4196,7 @@
    "article_kind": "Ek Madde",
    "number": "15",
    "title": "",
+   "status": null,
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -3958,6 +4210,7 @@
    "article_kind": "Ek Madde",
    "number": "16",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -3971,6 +4224,7 @@
    "article_kind": "Ek Madde",
    "number": "17",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -3984,6 +4238,7 @@
    "article_kind": "Ek Madde",
    "number": "18",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -3997,6 +4252,7 @@
    "article_kind": "Ek Madde",
    "number": "19",
    "title": "Kıyafet mecburiyeti:",
+   "status": null,
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -4012,6 +4268,7 @@
    "article_kind": "Ek Madde",
    "number": "20",
    "title": "İkamet mecburiyeti:",
+   "status": "repealed",
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -4025,6 +4282,7 @@
    "article_kind": "Ek Madde",
    "number": "21",
    "title": "Bazı görevlere atamalar:",
+   "status": "repealed",
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -4038,6 +4296,7 @@
    "article_kind": "Ek Madde",
    "number": "22",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -4051,6 +4310,7 @@
    "article_kind": "Ek Madde",
    "number": "23",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -4064,6 +4324,7 @@
    "article_kind": "Ek Madde",
    "number": "24",
    "title": "",
+   "status": null,
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -4079,6 +4340,7 @@
    "article_kind": "Ek Madde",
    "number": "25",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -4092,6 +4354,7 @@
    "article_kind": "Ek Madde",
    "number": "26",
    "title": "",
+   "status": null,
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -4108,6 +4371,7 @@
    "article_kind": "Ek Madde",
    "number": "27",
    "title": "(Son fıkra mülga: 23/2/1995 – KHK-547/13 md.)",
+   "status": null,
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -4121,6 +4385,7 @@
    "article_kind": "Ek Madde",
    "number": "28",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -4134,6 +4399,7 @@
    "article_kind": "Ek Madde",
    "number": "29",
    "title": "",
+   "status": null,
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -4150,6 +4416,7 @@
    "article_kind": "Ek Madde",
    "number": "30",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -4163,6 +4430,7 @@
    "article_kind": "Ek Madde",
    "number": "31",
    "title": "",
+   "status": null,
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -4176,6 +4444,7 @@
    "article_kind": "Ek Madde",
    "number": "32",
    "title": "",
+   "status": null,
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -4192,6 +4461,7 @@
    "article_kind": "Ek Madde",
    "number": "33",
    "title": "",
+   "status": null,
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -4209,6 +4479,7 @@
    "article_kind": "Ek Madde",
    "number": "34",
    "title": "Yurtdışı Eğitim Masraflarının Tahsili",
+   "status": null,
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -4224,6 +4495,7 @@
    "article_kind": "Ek Madde",
    "number": "35",
    "title": "Yurt İçinde Okutulan Öğrencilerin Mecburi Hizmet Yükümlülüğü",
+   "status": null,
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -4239,6 +4511,7 @@
    "article_kind": "Ek Madde",
    "number": "36",
    "title": "Bakanlıklararası Ortak Kültür Komisyonu tarafından yurt dışında görevlendirme",
+   "status": null,
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -4256,6 +4529,7 @@
    "article_kind": "Ek Madde",
    "number": "37",
    "title": "",
+   "status": null,
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -4269,6 +4543,7 @@
    "article_kind": "Ek Madde",
    "number": "38",
    "title": "Yurt dışı eğitim",
+   "status": null,
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -4282,6 +4557,7 @@
    "article_kind": "Ek Madde",
    "number": "39",
    "title": "",
+   "status": null,
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -4297,6 +4573,7 @@
    "article_kind": "Ek Madde",
    "number": "40",
    "title": "",
+   "status": null,
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -4310,6 +4587,7 @@
    "article_kind": "Ek Madde",
    "number": "41",
    "title": "Uzman istihdamı",
+   "status": null,
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -4329,6 +4607,7 @@
    "article_kind": "Ek Madde",
    "number": "42",
    "title": "",
+   "status": null,
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -4342,6 +4621,7 @@
    "article_kind": "Ek Madde",
    "number": "43",
    "title": "Doğum sonrası yarım zamanlı çalışma",
+   "status": null,
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -4357,6 +4637,7 @@
    "article_kind": "Ek Madde",
    "number": "44",
    "title": "Taşra teşkilatında uzman istihdamı",
+   "status": null,
    "path": [
     "KISIM - VIII: Çeşitli Hükümler",
     "EK MADDELER"
@@ -4370,6 +4651,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "Sınıf hakkındaki tekliflerin iki ay zarfında bildirilmesi:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4382,6 +4664,7 @@
    "article_kind": "Geçici Madde",
    "number": "2",
    "title": "Düzenlenecek kadroların Başbakanlık Devlet Personel Başkanlığı ile Maliye Bakanlığına bildirilmesi:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4394,6 +4677,7 @@
    "article_kind": "Geçici Madde",
    "number": "3",
    "title": "İntibak işlemlerinin başlangıç tarihi:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4406,6 +4690,7 @@
    "article_kind": "Geçici Madde",
    "number": "4",
    "title": "Sınıflara girecek personelin intibakını yapacak merci:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4418,6 +4703,7 @@
    "article_kind": "Geçici Madde",
    "number": "5",
    "title": "Memurların intibakında mali esaslar:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4430,6 +4716,7 @@
    "article_kind": "Geçici Madde",
    "number": "6",
    "title": "Daimi hizmetlilerin intibakında mali esaslar:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4442,6 +4729,7 @@
    "article_kind": "Geçici Madde",
    "number": "7",
    "title": "Geçici hizmetlilerin intibakında mali esaslar:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4454,6 +4742,7 @@
    "article_kind": "Geçici Madde",
    "number": "8",
    "title": "Kadroya bağlı yevmiyeli personel ile işçilerin intibakında mali esaslar:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4466,6 +4755,7 @@
    "article_kind": "Geçici Madde",
    "number": "9",
    "title": "Belirli sınıflara döneceklerin kıdem hakkı:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4478,6 +4768,7 @@
    "article_kind": "Geçici Madde",
    "number": "10",
    "title": "Belirli sınıflara dönecekler:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4490,6 +4781,7 @@
    "article_kind": "Geçici Madde",
    "number": "11",
    "title": "Öğretmenlik mesleğine döneceklere tanınan kıdem hakkı:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4502,6 +4794,7 @@
    "article_kind": "Geçici Madde",
    "number": "12",
    "title": "Memuriyet dışında sağlık hizmetleri ve teknik hizmetlerde çalışmış olanların geçmiş hizmetlerinin değerlendirilmesi:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4514,6 +4807,7 @@
    "article_kind": "Geçici Madde",
    "number": "13",
    "title": "Sağlık hizmetlerinin sosyalleştirilmesinde çalıştırılan personele uygulanacak mali hükümler:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4526,6 +4820,7 @@
    "article_kind": "Geçici Madde",
    "number": "14",
    "title": "İntibak işlerinde uyulacak esas ve ölçüler:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4538,6 +4833,7 @@
    "article_kind": "Geçici Madde",
    "number": "15",
    "title": "Eski hükümlerin kimlere uygulanacağı:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4550,6 +4846,7 @@
    "article_kind": "Geçici Madde",
    "number": "16",
    "title": "Ödeneklerle ilgili eski hükümlerin uygulanma süresi:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4562,6 +4859,7 @@
    "article_kind": "Geçici Madde",
    "number": "17",
    "title": "Kademelerde ve kademe içinde intibak:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4574,6 +4872,7 @@
    "article_kind": "Geçici Madde",
    "number": "18",
    "title": "334 sayılı kanundan faydalananların emekli ikramiyesi:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4586,6 +4885,7 @@
    "article_kind": "Geçici Madde",
    "number": "19",
    "title": "İntibak hükümlerinin şekil ve şartlarının yönetmelikte belirtilmesi:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4598,6 +4898,7 @@
    "article_kind": "Geçici Madde",
    "number": "20",
    "title": "Bu Kanunda öngörülen tüzük ve yönetmelikler yürürlüğe konuluncaya kadar eskilerinin hükümlerinin uygulanmasına devam olunacağı:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4610,6 +4911,7 @@
    "article_kind": "Geçici Madde",
    "number": "21",
    "title": "Ödemelerin başlangıç tarihi:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4622,6 +4924,7 @@
    "article_kind": "Geçici Madde",
    "number": "22",
    "title": "İntibak ve uygulama komisyonu:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4634,6 +4937,7 @@
    "article_kind": "Geçici Madde",
    "number": "23",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4646,6 +4950,7 @@
    "article_kind": "Geçici Madde",
    "number": "24",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4658,6 +4963,7 @@
    "article_kind": "Geçici Madde",
    "number": "25",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4670,6 +4976,7 @@
    "article_kind": "Geçici Madde",
    "number": "26",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4682,6 +4989,7 @@
    "article_kind": "Geçici Madde",
    "number": "27",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4694,6 +5002,7 @@
    "article_kind": "Geçici Madde",
    "number": "28",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4706,6 +5015,7 @@
    "article_kind": "Geçici Madde",
    "number": "29",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4718,6 +5028,7 @@
    "article_kind": "Geçici Madde",
    "number": "30",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4730,6 +5041,7 @@
    "article_kind": "Geçici Madde",
    "number": "31",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4742,6 +5054,7 @@
    "article_kind": "Geçici Madde",
    "number": "32",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4756,6 +5069,7 @@
    "article_kind": "Geçici Madde",
    "number": "33",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4768,6 +5082,7 @@
    "article_kind": "Geçici Madde",
    "number": "34",
    "title": "",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4780,6 +5095,7 @@
    "article_kind": "Geçici Madde",
    "number": "35",
    "title": "Avukatlık vekâlet ücreti",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4792,6 +5108,7 @@
    "article_kind": "Geçici Madde",
    "number": "36",
    "title": "Geçiş hükümleri:",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4804,6 +5121,7 @@
    "article_kind": "Geçici Madde",
    "number": "37",
    "title": "",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4816,6 +5134,7 @@
    "article_kind": "Geçici Madde",
    "number": "38",
    "title": "",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4828,6 +5147,7 @@
    "article_kind": "Geçici Madde",
    "number": "39",
    "title": "",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4843,6 +5163,7 @@
    "article_kind": "Geçici Madde",
    "number": "40",
    "title": "",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4855,6 +5176,7 @@
    "article_kind": "Geçici Madde",
    "number": "41",
    "title": "",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4869,6 +5191,7 @@
    "article_kind": "Geçici Madde",
    "number": "42",
    "title": "",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4881,6 +5204,7 @@
    "article_kind": "Geçici Madde",
    "number": "43",
    "title": "",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4893,6 +5217,7 @@
    "article_kind": "Geçici Madde",
    "number": "44",
    "title": "",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4905,6 +5230,7 @@
    "article_kind": "Geçici Madde",
    "number": "45",
    "title": "",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4917,6 +5243,7 @@
    "article_kind": "Geçici Madde",
    "number": "46",
    "title": "",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4929,6 +5256,7 @@
    "article_kind": "Geçici Madde",
    "number": "47",
    "title": "",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4943,6 +5271,7 @@
    "article_kind": "Geçici Madde",
    "number": "48",
    "title": "",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4955,6 +5284,7 @@
    "article_kind": "Geçici Madde",
    "number": "49",
    "title": "",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4967,6 +5297,7 @@
    "article_kind": "Geçici Madde",
    "number": "50",
    "title": "",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4979,6 +5310,7 @@
    "article_kind": "Geçici Madde",
    "number": "51",
    "title": "",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -4991,6 +5323,7 @@
    "article_kind": "Geçici Madde",
    "number": "52",
    "title": "",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler"
    ],
@@ -5003,6 +5336,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "1",
    "title": "Sınıflara intibak:",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5016,6 +5350,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "2",
    "title": "Öğrenim durumu değişmeyenlerin derece ve kademelere intibak:",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5029,6 +5364,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "3",
    "title": "Öğrenim durumları değişenlerin intibakı:",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5042,6 +5378,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "4",
    "title": "İntibakta esas alınacak derece ve kademeleri ayrıca tespit olunanlar:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5055,6 +5392,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "5",
    "title": "İstisnai memuriyet kadrolarında olanların durumu:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5068,6 +5406,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "6",
    "title": "Sonsuz izinli cami görevlilerinin durumu:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5081,6 +5420,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "7",
    "title": "Hakimler, hakim yardımcıları, savcılar, savcı yardımcıları, Danıştay ve Sayıştay meslek mensupları:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5094,6 +5434,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "8",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5107,6 +5448,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "9",
    "title": "3659 ve 2847 sayılı kanunlar ile bunların ek ve değişikliklerine tabi kurumlar:",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5122,6 +5464,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "10",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5135,6 +5478,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "11",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5148,6 +5492,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "12",
    "title": "Tiyatro, opera, bale sanatkarları ve orkestra teknik personeli:",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5161,6 +5506,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "13",
    "title": "Belediye Opera ve Tiyatroları, Şehir ve Belediye Konservatuvar ve Orkestrası:",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5174,6 +5520,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "14",
    "title": "Cumhurbaşkanlığı senfoni orkestrası üyeleri:",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5187,6 +5534,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "15",
    "title": "Tiyatro, opera, bale sanatkarları ile orkestra teknik personelinin intibakı:",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5200,6 +5548,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "16",
    "title": "Devlet sanatçıları ve sanatkarlar:",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5217,6 +5566,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "17",
    "title": "Genelkurmay Başkanlığı Mehteran Bölüğü Sanatkarları:",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5230,6 +5580,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "18",
    "title": "Bu Kanuna tabi kurumlarda işçi statüsünde çalışanlar ile sözleşmeli personel hakkında uygulanacak hükümler:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5243,6 +5594,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "19",
    "title": "657 sayılı Kanun kapsamı dışında kalan kurumlar mensuplarına uygulanacak katsayı:",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5256,6 +5608,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "20",
    "title": "Memur Yardımlaşma Kurumu Keseneği:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5269,6 +5622,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "21",
    "title": "Ek geçici 7, 9, 12,13 ve 14 üncü maddeler kapsamına giren personele, bu kanuna tabi memurlara, ödenenler dışında ödeme yapılamıyacağı ve bunlara uygulanacak diğer hükümler:",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5282,6 +5636,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "22",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5295,6 +5650,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "23",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5308,6 +5664,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "24",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5321,6 +5678,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "25",
    "title": "",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5334,6 +5692,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "26",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5347,6 +5706,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "27",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5360,6 +5720,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "28",
    "title": "36 ncı maddenin (A) bendinin 11 inci fıkrasında sayılan memurlukları özel kanun, tüzük ve yönetmelik hükümlerine dayanılarak almış bulunanların durumları:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5373,6 +5734,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "29",
    "title": "Doktora Master ve Uzmanlık yapanların intibaklarında değerlendirilecek süre:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5386,6 +5748,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "30",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5399,6 +5762,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "31",
    "title": "Bu Kanun kapsamı dışında kalan kurumlar personeline 68 inci maddenin uygulanacağı:",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5412,6 +5776,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "32",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5425,6 +5790,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "33",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5438,6 +5804,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "34",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5451,6 +5818,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "35",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5464,6 +5832,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "36",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5477,6 +5846,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "37",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5490,6 +5860,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "38",
    "title": "",
+   "status": "annulled",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5503,6 +5874,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "39",
    "title": "Memurlardan üst derecede öğrenim sayılmayan mesleki öğrenim görenlere kademe ilerlemesi uygulanacağı:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5516,6 +5888,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "40",
    "title": "Dışişleri Bakanlığı dış kuruluşlarında çalışan hizmetlilerin intibakı:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5529,6 +5902,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "41",
    "title": "İntibaklar sırasında görevde olmayanlar hakkında uygulanacak işlem:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5542,6 +5916,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "42",
    "title": "Mecburi hizmetlilerin yükümlülüklerinin ortadan kalkması:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5555,6 +5930,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "43",
    "title": "1, 2, 3 ve 4 üncü derece görevlere 1/12/1971 tarihinden sonra atananların bu görevlerde evvelce geçen sürelerinin değerlendirilmesi:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5568,6 +5944,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "44",
    "title": "Aylık ve yevmiye tutarları arasındaki farkın tanımı:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5581,6 +5958,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "45",
    "title": "İntibak işlemlerini yapacak mercii:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5594,6 +5972,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "46",
    "title": "68 inci madde uyarınca yapılacak atamalarda dikkate alınacak süreler:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5607,6 +5986,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "47",
    "title": "Toprak ve Tarım Reformu Müsteşarlığı ile Geliştirilecek Haşhaş İkame Bölgesi Teşkilatında çalıştırılacakların istihdam esasları:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5620,6 +6000,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "48",
    "title": "",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5635,6 +6016,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "49",
    "title": "Ek geçici 8 inci madde kapsamına girenlerin intibakı:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5648,6 +6030,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "50",
    "title": "Ek geçici 40 ıncı madde kapsamına girenlerin intibakı:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5661,6 +6044,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "51",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5674,6 +6058,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "52",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5687,6 +6072,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "53",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5700,6 +6086,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "54",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5713,6 +6100,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "55",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5726,6 +6114,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "56",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5739,6 +6128,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "57",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5752,6 +6142,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "58",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5765,6 +6156,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "59",
    "title": "",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5778,6 +6170,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "",
    "title": "",
+   "status": "annulled",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5791,6 +6184,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "",
    "title": "",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5804,6 +6198,7 @@
    "article_kind": "Madde",
    "number": "237",
    "title": "Yürürlükten kaldırılan hükümler:",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5819,6 +6214,7 @@
    "article_kind": "Madde",
    "number": "238",
    "title": "Kanunun yürürlüğe girmesi:",
+   "status": "repealed",
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5832,6 +6228,7 @@
    "article_kind": "Madde",
    "number": "239",
    "title": "",
+   "status": null,
    "path": [
     "KISIM - IX: Geçici Hükümler",
     "EK GEÇİCİ MADDELER"
@@ -5845,6 +6242,7 @@
    "article_kind": "",
    "number": "",
    "title": "I SAYILI CETVEL (Ek: 9/4/1990-KHK-418/3 md.; İptal: Anayasa Mahkemesinin 5/2/1992 tarihli ve",
+   "status": null,
    "path": [
     "I SAYILI CETVEL: (Ek: 9/4/1990-KHK-418/3 md.; İptal: Anayasa Mahkemesinin 5/2/1992 tarihli ve"
    ],
@@ -5861,6 +6259,7 @@
    "article_kind": "",
    "number": "",
    "title": "(Ek cetvel: 9/4/1990 – KHK-418/3 md.; İptal: Anayasa Mahkemesinin 5/2/1992 tarihli ve E.1990/22, K.1992/6 sayı kararı ile; Yeniden düzenleme: 18/5/1994 – KHK-527/3 md.) (Değişik:1/7/2022-7417/6 md.) KADROLARI GENEL İDARE HİZMETLERİ SINIFININ BİRİNCİ",
+   "status": null,
    "path": [
     "(Ek cetvel: 9/4/1990 – KHK-418/3 md.; İptal: Anayasa Mahkemesinin 5/2/1992 tarihli ve E.1990/22, K.1992/6 sayı kararı ile; Yeniden düzenleme: 18/5/1994 – KHK-527/3 md.) (Değişik:1/7/2022-7417/6 md.): KADROLARI GENEL İDARE HİZMETLERİ SINIFININ BİRİNCİ"
    ],
@@ -5875,6 +6274,7 @@
    "article_kind": "",
    "number": "",
    "title": "III SAYILI CETVEL SAYIŞTAY BAŞKANI, DAİRE BAŞKAN VE ÜYELERİ İLE SAYIŞTAY MESLEK MENSUPLARI",
+   "status": null,
    "path": [
     "III SAYILI CETVEL: SAYIŞTAY BAŞKANI, DAİRE BAŞKAN VE ÜYELERİ İLE SAYIŞTAY MESLEK MENSUPLARI"
    ],
@@ -5887,6 +6287,7 @@
    "article_kind": "",
    "number": "",
    "title": "IV SAYILI MAKAM TAZMİNATI CETVELİ: (Ek: 9/4/1990 – KHK-418/10 md.; Değişik: 20/3/1997 – KHK-570/10 md.)",
+   "status": null,
    "path": [
     "IV SAYILI MAKAM TAZMİNATI CETVELİ:: (Ek: 9/4/1990 – KHK-418/10 md.; Değişik: 20/3/1997 – KHK-570/10 md.)"
    ],
@@ -5933,6 +6334,7 @@
    "article_kind": "",
    "number": "",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN"
    ],
@@ -5945,6 +6347,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "1) 15/5/1975 tarihli ve 1897 sayılı Kanunun geçici maddeleri:"
@@ -5958,6 +6361,7 @@
    "article_kind": "Geçici Madde",
    "number": "2",
    "title": "Bu Kanuna göre yapılacak intibak esasları:",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "1) 15/5/1975 tarihli ve 1897 sayılı Kanunun geçici maddeleri:"
@@ -5971,6 +6375,7 @@
    "article_kind": "Geçici Madde",
    "number": "3",
    "title": "Bu Kanun ile yapılan intibaklar sonunda bulunacak derece ve kademe üzerinden yapılacak ödemelere 1/3/1975 tarihinden itibaren başlanacağı:",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "1) 15/5/1975 tarihli ve 1897 sayılı Kanunun geçici maddeleri:"
@@ -5984,6 +6389,7 @@
    "article_kind": "Geçici Madde",
    "number": "4",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "1) 15/5/1975 tarihli ve 1897 sayılı Kanunun geçici maddeleri:"
@@ -5997,6 +6403,7 @@
    "article_kind": "Geçici Madde",
    "number": "5",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "1) 15/5/1975 tarihli ve 1897 sayılı Kanunun geçici maddeleri:"
@@ -6010,6 +6417,7 @@
    "article_kind": "Geçici Madde",
    "number": "6",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "1) 15/5/1975 tarihli ve 1897 sayılı Kanunun geçici maddeleri:"
@@ -6023,6 +6431,7 @@
    "article_kind": "Geçici Madde",
    "number": "7",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "1) 15/5/1975 tarihli ve 1897 sayılı Kanunun geçici maddeleri:"
@@ -6036,6 +6445,7 @@
    "article_kind": "Geçici Madde",
    "number": "8",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "1) 15/5/1975 tarihli ve 1897 sayılı Kanunun geçici maddeleri:"
@@ -6049,6 +6459,7 @@
    "article_kind": "Geçici Madde",
    "number": "9",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "1) 15/5/1975 tarihli ve 1897 sayılı Kanunun geçici maddeleri:"
@@ -6062,6 +6473,7 @@
    "article_kind": "Geçici Madde",
    "number": "",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "2) 2/2/1981 tarihli ve 2381 sayılı Kanunun geçici maddesi:"
@@ -6077,6 +6489,7 @@
    "article_kind": "Geçici Madde",
    "number": "",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "3) 20/8/1981 tarihli ve 2509 sayılı Kanunun geçici maddesi:"
@@ -6090,6 +6503,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "4) 12/2/1982 tarihli ve 2595 sayılı Kanunun geçici maddeleri:"
@@ -6103,6 +6517,7 @@
    "article_kind": "Geçici Madde",
    "number": "2",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "4) 12/2/1982 tarihli ve 2595 sayılı Kanunun geçici maddeleri:"
@@ -6116,6 +6531,7 @@
    "article_kind": "Geçici Madde",
    "number": "3",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "4) 12/2/1982 tarihli ve 2595 sayılı Kanunun geçici maddeleri:"
@@ -6129,6 +6545,7 @@
    "article_kind": "Geçici Madde",
    "number": "4",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "4) 12/2/1982 tarihli ve 2595 sayılı Kanunun geçici maddeleri:"
@@ -6142,6 +6559,7 @@
    "article_kind": "Geçici Madde",
    "number": "5",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "4) 12/2/1982 tarihli ve 2595 sayılı Kanunun geçici maddeleri:"
@@ -6155,6 +6573,7 @@
    "article_kind": "Geçici Madde",
    "number": "6",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "4) 12/2/1982 tarihli ve 2595 sayılı Kanunun geçici maddeleri:"
@@ -6168,6 +6587,7 @@
    "article_kind": "Geçici Madde",
    "number": "7",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "4) 12/2/1982 tarihli ve 2595 sayılı Kanunun geçici maddeleri:"
@@ -6183,6 +6603,7 @@
    "article_kind": "Geçici Madde",
    "number": "8",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "4) 12/2/1982 tarihli ve 2595 sayılı Kanunun geçici maddeleri:"
@@ -6196,6 +6617,7 @@
    "article_kind": "Geçici Madde",
    "number": "9",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "4) 12/2/1982 tarihli ve 2595 sayılı Kanunun geçici maddeleri:"
@@ -6209,6 +6631,7 @@
    "article_kind": "Geçici Madde",
    "number": "10",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "4) 12/2/1982 tarihli ve 2595 sayılı Kanunun geçici maddeleri:"
@@ -6222,6 +6645,7 @@
    "article_kind": "Geçici Madde",
    "number": "5",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "5) 24/2/1988 tarihli ve 3409 sayılı Kanunun geçici maddesi:"
@@ -6235,6 +6659,7 @@
    "article_kind": "",
    "number": "",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN"
    ],
@@ -6247,6 +6672,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "Bu kararnameye göre yapılacak intibakların esasları:",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "1) 23/12/1972 tarihli ve 2 sayılı Kanun Hükmünde Kararnamenin geçici maddeleri:"
@@ -6260,6 +6686,7 @@
    "article_kind": "Geçici Madde",
    "number": "2",
    "title": "Bu Kararname ile yapılan intibaklar sonunda memurlar lehine doğan farkların 1/6/1973 den itibaren ödeneceği:",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "1) 23/12/1972 tarihli ve 2 sayılı Kanun Hükmünde Kararnamenin geçici maddeleri:"
@@ -6273,6 +6700,7 @@
    "article_kind": "Geçici Madde",
    "number": "3",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "2) 30/5/1973 tarihli ve 5 sayılı Kanun Hükmünde Kararnamenin 2 sayılı Kanun Hükmünde Kararnameye eklenen hükümleri:"
@@ -6286,6 +6714,7 @@
    "article_kind": "Geçici Madde",
    "number": "4",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "2) 30/5/1973 tarihli ve 5 sayılı Kanun Hükmünde Kararnamenin 2 sayılı Kanun Hükmünde Kararnameye eklenen hükümleri:"
@@ -6299,6 +6728,7 @@
    "article_kind": "Geçici Madde",
    "number": "5",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "2) 30/5/1973 tarihli ve 5 sayılı Kanun Hükmünde Kararnamenin 2 sayılı Kanun Hükmünde Kararnameye eklenen hükümleri:"
@@ -6312,6 +6742,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "3) 8/10/1973 tarihli ve 8 sayılı Kanun Hükmünde Kararnamenin geçici maddesi:"
@@ -6325,6 +6756,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "4) 15/1/1974 tarihli ve 9 sayılı Kanun Hükmünde Kararnamenin geçici maddeleri:"
@@ -6338,6 +6770,7 @@
    "article_kind": "Geçici Madde",
    "number": "2",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "4) 15/1/1974 tarihli ve 9 sayılı Kanun Hükmünde Kararnamenin geçici maddeleri:"
@@ -6351,6 +6784,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "5) 26/6/1984 tarihli ve 241 sayılı Kanun Hükmünde Kararnamenin geçici maddeleri:"
@@ -6364,6 +6798,7 @@
    "article_kind": "Geçici Madde",
    "number": "2",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "5) 26/6/1984 tarihli ve 241 sayılı Kanun Hükmünde Kararnamenin geçici maddeleri:"
@@ -6377,6 +6812,7 @@
    "article_kind": "Geçici Madde",
    "number": "3",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "5) 26/6/1984 tarihli ve 241 sayılı Kanun Hükmünde Kararnamenin geçici maddeleri:"
@@ -6390,6 +6826,7 @@
    "article_kind": "Geçici Madde",
    "number": "4",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "5) 26/6/1984 tarihli ve 241 sayılı Kanun Hükmünde Kararnamenin geçici maddeleri:"
@@ -6403,6 +6840,7 @@
    "article_kind": "Geçici Madde",
    "number": "5",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "5) 26/6/1984 tarihli ve 241 sayılı Kanun Hükmünde Kararnamenin geçici maddeleri:"
@@ -6416,6 +6854,7 @@
    "article_kind": "Geçici Madde",
    "number": "2",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "6) 29/11/1984 tarihli ve 243 sayılı Kanun Hükmünde Kararnamenin geçici maddesi:"
@@ -6429,6 +6868,7 @@
    "article_kind": "Geçici Madde",
    "number": "",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "7) 23/1/1987 tarihli ve 269 sayılı Kanun Hükmünde Kararnamenin geçici maddesi:"
@@ -6444,6 +6884,7 @@
    "article_kind": "Geçici Madde",
    "number": "",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "8) 18/5/1987 tarihli ve 281 sayılı Kanun Hükmünde Kararnamenin geçici maddesi:"
@@ -6457,6 +6898,7 @@
    "article_kind": "Geçici Madde",
    "number": "",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "9) 30/12/1987 tarihli ve 306 sayılı Kanun Hükmünde Kararnamenin geçici maddesi:"
@@ -6470,6 +6912,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "10) 28/3/1988 tarihli ve 318 sayılı Kanun Hükmünde Kararnamenin geçici maddeleri:"
@@ -6483,6 +6926,7 @@
    "article_kind": "Geçici Madde",
    "number": "2",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "10) 28/3/1988 tarihli ve 318 sayılı Kanun Hükmünde Kararnamenin geçici maddeleri:"
@@ -6496,6 +6940,7 @@
    "article_kind": "Geçici Madde",
    "number": "",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "11) 23/12/1988 tarihli ve 351 sayılı Kanun Hükmünde Kararnamenin geçici maddesi:"
@@ -6509,6 +6954,7 @@
    "article_kind": "Madde",
    "number": "3",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "12) 27/6/1989 tarihli ve 375 sayılı Kanun Hükmünde Kararnamenin hükmü:"
@@ -6522,6 +6968,7 @@
    "article_kind": "Geçici Madde",
    "number": "4",
    "title": "",
+   "status": null,
    "path": [
     "14/7/1965 TARİHLİ VE 657 SAYILI ANA KANUNA İŞLENEMEYEN",
     "13) 27/12/1991 tarihli ve 475 sayılı Kanun Hükmünde Kararnamenin geçici maddesi:"
@@ -6535,6 +6982,7 @@
    "article_kind": "",
    "number": "",
    "title": "657 SAYILI KANUNDA EK VE DEĞİŞİKLİK YAPAN MEVZUATIN YÜRÜRLÜKTEN KALDIRDIĞI KANUN VE HÜKÜMLERİ GÖSTERİR LİSTE",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "31056 af5214dbdabc 657 SAYILI KANUNDA EK VE DEĞİŞİKLİK YAPAN MEVZUATIN YÜRÜRLÜKTEN KALDIRDIĞI KANUN"

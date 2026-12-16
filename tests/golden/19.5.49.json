@@ -24,6 +24,7 @@
    "article_kind": "Madde",
    "number": "1",
    "title": "Amaç",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Amaç, Kapsam, Tanımlar ve İlkeler"
    ],
@@ -36,6 +37,7 @@
    "article_kind": "Madde",
    "number": "2",
    "title": "Kapsam",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Amaç, Kapsam, Tanımlar ve İlkeler"
    ],
@@ -48,6 +50,7 @@
    "article_kind": "Madde",
    "number": "3",
    "title": "Tanımlar",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Amaç, Kapsam, Tanımlar ve İlkeler"
    ],
@@ -62,6 +65,7 @@
    "article_kind": "Madde",
    "number": "4",
    "title": "İlkeler",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Amaç, Kapsam, Tanımlar ve İlkeler"
    ],
@@ -74,6 +78,7 @@
    "article_kind": "Madde",
    "number": "5",
    "title": "Bakanlığın görev ve yetkileri",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Görev, Yetki ve Sorumluluk"
    ],
@@ -86,6 +91,7 @@
    "article_kind": "Madde",
    "number": "6",
    "title": "Kamu kurum ve kuruluşlarının görev ve yetkileri",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Görev, Yetki ve Sorumluluk"
    ],
@@ -98,6 +104,7 @@
    "article_kind": "Madde",
    "number": "7",
    "title": "Gerçek ve tüzel kişilerin yetki ve sorumlulukları",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Görev, Yetki ve Sorumluluk"
    ],
@@ -110,6 +117,7 @@
    "article_kind": "Madde",
    "number": "8",
    "title": "Türkiye Coğrafi Bilgi Sistemi Kurulu",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Kurullar, Çalışma Heyetleri ve Uzman İstihdamı"
    ],
@@ -125,6 +133,7 @@
    "article_kind": "Madde",
    "number": "9",
    "title": "Türkiye Coğrafi Bilgi Sistemi Yürütme Kurulu",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Kurullar, Çalışma Heyetleri ve Uzman İstihdamı"
    ],
@@ -137,6 +146,7 @@
    "article_kind": "Madde",
    "number": "10",
    "title": "Çalışma heyetleri",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Kurullar, Çalışma Heyetleri ve Uzman İstihdamı"
    ],
@@ -149,6 +159,7 @@
    "article_kind": "Madde",
    "number": "11",
    "title": "Uzman istihdamı",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Kurullar, Çalışma Heyetleri ve Uzman İstihdamı"
    ],
@@ -161,6 +172,7 @@
    "article_kind": "Madde",
    "number": "12",
    "title": "Coğrafi veri temaları",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Ulusal Coğrafi Bilgi Sistemi Altyapısı"
    ],
@@ -173,6 +185,7 @@
    "article_kind": "Madde",
    "number": "13",
    "title": "Coğrafi veri hizmetleri, veri bilgisi",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Ulusal Coğrafi Bilgi Sistemi Altyapısı"
    ],
@@ -185,6 +198,7 @@
    "article_kind": "Madde",
    "number": "14",
    "title": "Ulusal coğrafi bilgi platformu, coğrafi veri erişimi, paylaşımı ve kullanımı",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Ulusal Coğrafi Bilgi Sistemi Altyapısı"
    ],
@@ -199,6 +213,7 @@
    "article_kind": "Madde",
    "number": "15",
    "title": "İzleme ve raporlama",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Ulusal Coğrafi Bilgi Sistemi Altyapısı"
    ],
@@ -211,6 +226,7 @@
    "article_kind": "Madde",
    "number": "16",
    "title": "Birlikte çalışabilirlik",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Ulusal Coğrafi Bilgi Sistemi Altyapısı"
    ],
@@ -223,6 +239,7 @@
    "article_kind": "Madde",
    "number": "17",
    "title": "Güvenlik ve gizlilik",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Ulusal Coğrafi Bilgi Sistemi Altyapısı"
    ],
@@ -235,6 +252,7 @@
    "article_kind": "Madde",
    "number": "18",
    "title": "Mali hükümler",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -247,6 +265,7 @@
    "article_kind": "Madde",
    "number": "19",
    "title": "Kadrolar",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -262,6 +281,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "Geçiş hükümleri",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -274,6 +294,7 @@
    "article_kind": "Madde",
    "number": "20",
    "title": "Yürürlük",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -286,6 +307,7 @@
    "article_kind": "Madde",
    "number": "21",
    "title": "Yürütme",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -298,6 +320,7 @@
    "article_kind": "",
    "number": "",
    "title": "49 SAYILI CUMHURBAŞKANLIĞI KARANAMESİNDE DEĞİŞİKLİK YAPAN CUMHURBAŞKANLIĞI KARARNAMELERİNE İLİŞKİN TABLO",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "564 2d4572964adf 49 SAYILI CUMHURBAŞKANLIĞI KARANAMESİNDE DEĞİŞİKLİK YAPAN CUMHURBAŞKANLIĞI KARAR"
@@ -308,6 +331,7 @@
    "article_kind": "",
    "number": "",
    "title": "(1) SAYILI LİSTE COĞRAFİ VERİ TEMALARI",
+   "status": null,
    "path": [
     "(1) SAYILI LİSTE: COĞRAFİ VERİ TEMALARI"
    ],

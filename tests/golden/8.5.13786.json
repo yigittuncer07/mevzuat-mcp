@@ -15,6 +15,7 @@
    "article_kind": "Madde",
    "number": "1",
    "title": "Amaç",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Amaç, Kapsam, Dayanak ve Tanımlar"
    ],
@@ -27,6 +28,7 @@
    "article_kind": "Madde",
    "number": "2",
    "title": "Kapsam",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Amaç, Kapsam, Dayanak ve Tanımlar"
    ],
@@ -39,6 +41,7 @@
    "article_kind": "Madde",
    "number": "3",
    "title": "Dayanak",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Amaç, Kapsam, Dayanak ve Tanımlar"
    ],
@@ -51,6 +54,7 @@
    "article_kind": "Madde",
    "number": "4",
    "title": "Tanımlar",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Amaç, Kapsam, Dayanak ve Tanımlar"
    ],
@@ -63,6 +67,7 @@
    "article_kind": "Madde",
    "number": "5",
    "title": "Amaç",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Merkezin Amacı ve Faaliyet Alanları"
    ],
@@ -75,6 +80,7 @@
    "article_kind": "Madde",
    "number": "6",
    "title": "Faaliyet alanları",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Merkezin Amacı ve Faaliyet Alanları"
    ],
@@ -87,6 +93,7 @@
    "article_kind": "Madde",
    "number": "7",
    "title": "Merkezin yönetim organları",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Merkezin Yönetim Organları ve Görevleri"
    ],
@@ -99,6 +106,7 @@
    "article_kind": "Madde",
    "number": "8",
    "title": "Müdür",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Merkezin Yönetim Organları ve Görevleri"
    ],
@@ -111,6 +119,7 @@
    "article_kind": "Madde",
    "number": "9",
    "title": "Müdürün görevleri",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Merkezin Yönetim Organları ve Görevleri"
    ],
@@ -123,6 +132,7 @@
    "article_kind": "Madde",
    "number": "10",
    "title": "Yönetim kurulu",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Merkezin Yönetim Organları ve Görevleri"
    ],
@@ -135,6 +145,7 @@
    "article_kind": "Madde",
    "number": "11",
    "title": "Yönetim kurulunun görevleri",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Merkezin Yönetim Organları ve Görevleri"
    ],
@@ -147,6 +158,7 @@
    "article_kind": "Madde",
    "number": "12",
    "title": "Danışma kurulu",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Merkezin Yönetim Organları ve Görevleri"
    ],
@@ -159,6 +171,7 @@
    "article_kind": "Madde",
    "number": "13",
    "title": "Danışma kurulunun görevleri",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Merkezin Yönetim Organları ve Görevleri"
    ],
@@ -171,6 +184,7 @@
    "article_kind": "Madde",
    "number": "14",
    "title": "Hüküm bulunmayan haller",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -183,6 +197,7 @@
    "article_kind": "Madde",
    "number": "15",
    "title": "Yürürlük",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -195,6 +210,7 @@
    "article_kind": "Madde",
    "number": "16",
    "title": "Yürütme",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -207,6 +223,7 @@
    "article_kind": "",
    "number": "",
    "title": "Yönetmeliğin Yayımlandığı Resmî Gazete’nin",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "196 2ee6214396a4 Yönetmeliğin Yayımlandığı Resmî Gazete’nin\nTarihi | Sayısı\n10/2/2010 | 27489\nYön"

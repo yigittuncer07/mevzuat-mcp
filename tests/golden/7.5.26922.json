@@ -23,6 +23,7 @@
    "article_kind": "Madde",
    "number": "1",
    "title": "Amaç",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Amaç, Kapsam, Dayanak ve Tanımlar"
    ],
@@ -35,6 +36,7 @@
    "article_kind": "Madde",
    "number": "2",
    "title": "Kapsam",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Amaç, Kapsam, Dayanak ve Tanımlar"
    ],
@@ -47,6 +49,7 @@
    "article_kind": "Madde",
    "number": "3",
    "title": "Dayanak",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Amaç, Kapsam, Dayanak ve Tanımlar"
    ],
@@ -59,6 +62,7 @@
    "article_kind": "Madde",
    "number": "4",
    "title": "Tanımlar",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Amaç, Kapsam, Dayanak ve Tanımlar"
    ],
@@ -71,6 +75,7 @@
    "article_kind": "Madde",
    "number": "5",
    "title": "Genel İlkeler",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Genel İlkeler"
    ],
@@ -83,6 +88,7 @@
    "article_kind": "Madde",
    "number": "6",
    "title": "Parsel büyüklükleri",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Arsalara İlişkin Hükümler"
    ],
@@ -95,6 +101,7 @@
    "article_kind": "Madde",
    "number": "7",
    "title": "İfraz ve tevhit",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Arsalara İlişkin Hükümler"
    ],
@@ -107,6 +114,7 @@
    "article_kind": "Madde",
    "number": "8",
    "title": "Parsellerde yapılanma şartları",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Arsalara İlişkin Hükümler"
    ],
@@ -119,6 +127,7 @@
    "article_kind": "Madde",
    "number": "9",
    "title": "Yol genişliklerine göre bina kat adetleri",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
    ],
@@ -131,6 +140,7 @@
    "article_kind": "Madde",
    "number": "10",
    "title": "Binalara kot verilmesine ilişkin esaslar",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
    ],
@@ -143,6 +153,7 @@
    "article_kind": "Madde",
    "number": "11",
    "title": "Yoldan kotlandırma",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
    ],
@@ -155,6 +166,7 @@
    "article_kind": "Madde",
    "number": "12",
    "title": "Tabii zeminden kotlandırma",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
    ],
@@ -167,6 +179,7 @@
    "article_kind": "Madde",
    "number": "13",
    "title": "Köşe başı parsellerde kotlandırma",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
    ],
@@ -179,6 +192,7 @@
    "article_kind": "Madde",
    "number": "14",
    "title": "İki yola bakan ara parsellerde kotlandırma",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
    ],
@@ -191,6 +205,7 @@
    "article_kind": "Madde",
    "number": "15",
    "title": "Bahçe tesviyelerine ilişkin esaslar",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
    ],
@@ -203,6 +218,7 @@
    "article_kind": "Madde",
    "number": "16",
    "title": "Ön bahçelerin tesviyesi",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
    ],
@@ -215,6 +231,7 @@
    "article_kind": "Madde",
    "number": "17",
    "title": "Yan bahçelerin tesviyesi",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
    ],
@@ -227,6 +244,7 @@
    "article_kind": "Madde",
    "number": "18",
    "title": "Arka bahçelerin tesviyesi",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
    ],
@@ -239,6 +257,7 @@
    "article_kind": "Madde",
    "number": "19",
    "title": "Parsel kullanım fonksiyonlarına göre yapılaşma koşulları",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
    ],
@@ -251,6 +270,7 @@
    "article_kind": "Madde",
    "number": "20",
    "title": "Taban alanı",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
    ],
@@ -263,6 +283,7 @@
    "article_kind": "Madde",
    "number": "21",
    "title": "Katlar alanı",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
    ],
@@ -275,6 +296,7 @@
    "article_kind": "Madde",
    "number": "22",
    "title": "Katlar alanı hesabına dâhil edilmeyen kullanımlar",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
    ],
@@ -287,6 +309,7 @@
    "article_kind": "Madde",
    "number": "23",
    "title": "Bahçe mesafeleri",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
    ],
@@ -301,6 +324,7 @@
    "article_kind": "Madde",
    "number": "24",
    "title": "Bir parselde birden fazla bina yapılması",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
    ],
@@ -313,6 +337,7 @@
    "article_kind": "Madde",
    "number": "25",
    "title": "Eksik katlı bina yapılması",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
    ],
@@ -325,6 +350,7 @@
    "article_kind": "Madde",
    "number": "26",
    "title": "Yapılaşmada idarenin yükümlülükleri",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
    ],
@@ -337,6 +363,7 @@
    "article_kind": "Madde",
    "number": "27",
    "title": "Yapıların Estetiğinde Belediye Yetkisi",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
    ],
@@ -349,6 +376,7 @@
    "article_kind": "Madde",
    "number": "28",
    "title": "Otopark Uygulamaları ve Raylı Sistem Güzergahları",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Yapılaşmaya İlişkin Hükümler"
    ],
@@ -361,6 +389,7 @@
    "article_kind": "Madde",
    "number": "29",
    "title": "Yapı ünite fonksiyonlarına göre yapılaşma koşulları",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
    ],
@@ -373,6 +402,7 @@
    "article_kind": "Madde",
    "number": "30",
    "title": "Kat yükseklikleri",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
    ],
@@ -385,6 +415,7 @@
    "article_kind": "Madde",
    "number": "31",
    "title": "Yapı piyesleri ve ölçüleri",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
    ],
@@ -397,6 +428,7 @@
    "article_kind": "Madde",
    "number": "32",
    "title": "Bina girişleri ve rampaları",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
    ],
@@ -409,6 +441,7 @@
    "article_kind": "Madde",
    "number": "33",
    "title": "Merdivenler",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
    ],
@@ -421,6 +454,7 @@
    "article_kind": "Madde",
    "number": "34",
    "title": "Işıklıklar ve hava bacaları",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
    ],
@@ -433,6 +467,7 @@
    "article_kind": "Madde",
    "number": "35",
    "title": "Bacalar",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
    ],
@@ -445,6 +480,7 @@
    "article_kind": "Madde",
    "number": "36",
    "title": "Asansörler",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
    ],
@@ -457,6 +493,7 @@
    "article_kind": "Madde",
    "number": "37",
    "title": "Akaryakıt servis istasyonları",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
    ],
@@ -469,6 +506,7 @@
    "article_kind": "Madde",
    "number": "38",
    "title": "Su depoları",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
    ],
@@ -481,6 +519,7 @@
    "article_kind": "Madde",
    "number": "39",
    "title": "Fosseptikler",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
    ],
@@ -493,6 +532,7 @@
    "article_kind": "Madde",
    "number": "40",
    "title": "Korkuluklar",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
    ],
@@ -505,6 +545,7 @@
    "article_kind": "Madde",
    "number": "41",
    "title": "Kapı ve pencereler",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
    ],
@@ -517,6 +558,7 @@
    "article_kind": "Madde",
    "number": "42",
    "title": "Çatılar",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
    ],
@@ -531,6 +573,7 @@
    "article_kind": "Madde",
    "number": "43",
    "title": "Çıkmalar",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
    ],
@@ -543,6 +586,7 @@
    "article_kind": "Madde",
    "number": "44",
    "title": "Saçaklar",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
    ],
@@ -555,6 +599,7 @@
    "article_kind": "Madde",
    "number": "45",
    "title": "Bahçe duvarları ve istinat duvarları",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
    ],
@@ -567,6 +612,7 @@
    "article_kind": "Madde",
    "number": "46",
    "title": "Kapıcı dairesi, bekçi odası ve kontrol kulübeleri",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
    ],
@@ -579,6 +625,7 @@
    "article_kind": "Madde",
    "number": "47",
    "title": "Portikler",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
    ],
@@ -591,6 +638,7 @@
    "article_kind": "Madde",
    "number": "48",
    "title": "Fırınlar",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
    ],
@@ -603,6 +651,7 @@
    "article_kind": "Madde",
    "number": "49",
    "title": "Pasajlar ve alışveriş merkezleri",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
    ],
@@ -615,6 +664,7 @@
    "article_kind": "Madde",
    "number": "50",
    "title": "Tuvaletler",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
    ],
@@ -627,6 +677,7 @@
    "article_kind": "Madde",
    "number": "51",
    "title": "Çay ocakları",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
    ],
@@ -639,6 +690,7 @@
    "article_kind": "Madde",
    "number": "52",
    "title": "Yığma, ahşap ve kâgir yapılarda aranan şartlar",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
    ],
@@ -651,6 +703,7 @@
    "article_kind": "Madde",
    "number": "53",
    "title": "Bodrumlar",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
    ],
@@ -663,6 +716,7 @@
    "article_kind": "Madde",
    "number": "54",
    "title": "Müştemilatlar",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
    ],
@@ -675,6 +729,7 @@
    "article_kind": "Madde",
    "number": "55",
    "title": "Paratonerler",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Yapılara İlişkin Hükümler"
    ],
@@ -687,6 +742,7 @@
    "article_kind": "Madde",
    "number": "56",
    "title": "Projeler ve yapı izin belgelerine ilişkin hususlar",
+   "status": null,
    "path": [
     "ALTINCI BÖLÜM: Projeler ve Yapı İzin Belgeleri"
    ],
@@ -699,6 +755,7 @@
    "article_kind": "Madde",
    "number": "57",
    "title": "Yapı ruhsatı işlemleri",
+   "status": "repealed",
    "path": [
     "ALTINCI BÖLÜM: Projeler ve Yapı İzin Belgeleri"
    ],
@@ -711,6 +768,7 @@
    "article_kind": "Madde",
    "number": "58",
    "title": "Kamu alanlarında yapılacak yapılarda ruhsat",
+   "status": "repealed",
    "path": [
     "ALTINCI BÖLÜM: Projeler ve Yapı İzin Belgeleri"
    ],
@@ -723,6 +781,7 @@
    "article_kind": "Madde",
    "number": "59",
    "title": "Yapı projeleri",
+   "status": "repealed",
    "path": [
     "ALTINCI BÖLÜM: Projeler ve Yapı İzin Belgeleri"
    ],
@@ -735,6 +794,7 @@
    "article_kind": "Madde",
    "number": "60",
    "title": "Esaslı tadilat",
+   "status": "repealed",
    "path": [
     "ALTINCI BÖLÜM: Projeler ve Yapı İzin Belgeleri"
    ],
@@ -747,6 +807,7 @@
    "article_kind": "Madde",
    "number": "61",
    "title": "Yapı ruhsatı gerekmeyen inşai faaliyetler",
+   "status": "repealed",
    "path": [
     "ALTINCI BÖLÜM: Projeler ve Yapı İzin Belgeleri"
    ],
@@ -759,6 +820,7 @@
    "article_kind": "Madde",
    "number": "62",
    "title": "İstinat duvarları",
+   "status": "repealed",
    "path": [
     "ALTINCI BÖLÜM: Projeler ve Yapı İzin Belgeleri"
    ],
@@ -771,6 +833,7 @@
    "article_kind": "Madde",
    "number": "63",
    "title": "Muvakkat yapı",
+   "status": "repealed",
    "path": [
     "ALTINCI BÖLÜM: Projeler ve Yapı İzin Belgeleri"
    ],
@@ -783,6 +846,7 @@
    "article_kind": "Madde",
    "number": "64",
    "title": "Elektronik haberleşme istasyonları",
+   "status": "repealed",
    "path": [
     "ALTINCI BÖLÜM: Projeler ve Yapı İzin Belgeleri"
    ],
@@ -795,6 +859,7 @@
    "article_kind": "Madde",
    "number": "65",
    "title": "Şantiye binaları",
+   "status": "repealed",
    "path": [
     "ALTINCI BÖLÜM: Projeler ve Yapı İzin Belgeleri"
    ],
@@ -807,6 +872,7 @@
    "article_kind": "Madde",
    "number": "66",
    "title": "Yapı kullanma izni",
+   "status": "repealed",
    "path": [
     "ALTINCI BÖLÜM: Projeler ve Yapı İzin Belgeleri"
    ],
@@ -819,6 +885,7 @@
    "article_kind": "Madde",
    "number": "67",
    "title": "Yapı kullanma izinlerinde başvuru sahibinden bilgi ve belge istenmesine ilişkin esaslar",
+   "status": "repealed",
    "path": [
     "ALTINCI BÖLÜM: Projeler ve Yapı İzin Belgeleri"
    ],
@@ -831,6 +898,7 @@
    "article_kind": "Madde",
    "number": "68",
    "title": "Mimari estetik komisyonları",
+   "status": "repealed",
    "path": [
     "ALTINCI BÖLÜM: Projeler ve Yapı İzin Belgeleri"
    ],
@@ -843,6 +911,7 @@
    "article_kind": "Madde",
    "number": "69",
    "title": "Bakanlığın denetim yetkisi",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: Denetime Dair Hükümler"
    ],
@@ -855,6 +924,7 @@
    "article_kind": "Madde",
    "number": "70",
    "title": "Fenni mesuliyet",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: Denetime Dair Hükümler"
    ],
@@ -867,6 +937,7 @@
    "article_kind": "Madde",
    "number": "71",
    "title": "Yönetmeliğin uygulanmasına ilişkin esaslar",
+   "status": null,
    "path": [
     "SEKİZİNCİ BÖLÜM: Yönetmeliğin Uygulanmasına İlişkin Esaslar"
    ],
@@ -879,6 +950,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "Bakanlık denetçilerinin yetkilendirilmesi ve özellikleri",
+   "status": null,
    "path": [
     "DOKUZUNCU BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -891,6 +963,7 @@
    "article_kind": "Geçici Madde",
    "number": "2",
    "title": "Mevcut teşekkül",
+   "status": null,
    "path": [
     "DOKUZUNCU BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -903,6 +976,7 @@
    "article_kind": "Geçici Madde",
    "number": "3",
    "title": "Mevcut yapı ruhsatı başvuruları",
+   "status": null,
    "path": [
     "DOKUZUNCU BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -915,6 +989,7 @@
    "article_kind": "Geçici Madde",
    "number": "4",
    "title": "Mevcut haberleşme istasyonları",
+   "status": null,
    "path": [
     "DOKUZUNCU BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -927,6 +1002,7 @@
    "article_kind": "Madde",
    "number": "72",
    "title": "Yürürlük",
+   "status": null,
    "path": [
     "DOKUZUNCU BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -939,6 +1015,7 @@
    "article_kind": "Madde",
    "number": "73",
    "title": "Yürütme",
+   "status": null,
    "path": [
     "DOKUZUNCU BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -951,6 +1028,7 @@
    "article_kind": "",
    "number": "",
    "title": "Yönetmeliğin Yayımlandığı Resmî Gazete’nin",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "194 7a5b04b3ac2d Yönetmeliğin Yayımlandığı Resmî Gazete’nin\nTarihi | Sayısı\n1/11/2018 | 30582\nYön"

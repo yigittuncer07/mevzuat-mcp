@@ -10,6 +10,7 @@
    "article_kind": "Madde",
    "number": "1-2",
    "title": "",
+   "status": "merged",
    "path": [],
    "footnotes": [],
    "text": "131 d2024c4cf6cd MADDE 1 – 2 – (21/7/1953 tarihli ve 6183 sayılı Amme Alacaklarının Tahsil Usulü "
@@ -20,6 +21,7 @@
    "article_kind": "Madde",
    "number": "3",
    "title": "",
+   "status": "merged",
    "path": [],
    "footnotes": [],
    "text": "103 43d05e75e9bc MADDE 3 – (13/7/1956 tarihli ve 6802 sayılı Gider Vergileri Kanunu ile ilgili ol"
@@ -30,6 +32,7 @@
    "article_kind": "Madde",
    "number": "4-13",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "110 6b13135450d1 MADDE 4 – ilâ 13 – (31/12/1960 tarihli ve 193 sayılı Gelir Vergisi Kanunu ile il"
@@ -40,6 +43,7 @@
    "article_kind": "Madde",
    "number": "14-16",
    "title": "",
+   "status": "merged",
    "path": [],
    "footnotes": [],
    "text": "104 294460144775 MADDE 14 ilâ 16 – (4/1/1961 tarihli ve 213 sayılı Vergi Usul Kanunu ile ilgili o"
@@ -50,6 +54,7 @@
    "article_kind": "Madde",
    "number": "17",
    "title": "",
+   "status": "merged",
    "path": [],
    "footnotes": [],
    "text": "100 16e750818fc1 MADDE 17 – (1/7/1964 tarihli ve 488 sayılı Damga Vergisi Kanunu ile ilgili olup "
@@ -60,6 +65,7 @@
    "article_kind": "Madde",
    "number": "18-20",
    "title": "",
+   "status": "merged",
    "path": [],
    "footnotes": [],
    "text": "101 1aec44fca500 MADDE 18 ilâ 20 – (2/7/1964 tarihli ve 492 sayılı Harçlar Kanunu ile ilgili olup"
@@ -70,6 +76,7 @@
    "article_kind": "Madde",
    "number": "21-25",
    "title": "",
+   "status": "merged",
    "path": [],
    "footnotes": [],
    "text": "116 626c369c0b39 MADDE 21 ilâ 25 – (25/10/1984 tarihli ve 3065 sayılı Katma Değer Vergisi Kanunu "
@@ -80,6 +87,7 @@
    "article_kind": "Madde",
    "number": "26-27",
    "title": "",
+   "status": "merged",
    "path": [],
    "footnotes": [],
    "text": "112 8fcc9dc9e47d MADDE 26 – 27 – (25/8/1999 tarihli ve 4447 sayılı İşsizlik Sigortası Kanunu ile "
@@ -90,6 +98,7 @@
    "article_kind": "Madde",
    "number": "28",
    "title": "",
+   "status": "merged",
    "path": [],
    "footnotes": [],
    "text": "106 b788875b8665 MADDE 28 – (20/2/2001 tarihli ve 4628 sayılı Elektrik Piyasası Kanunu ile ilgili"
@@ -100,6 +109,7 @@
    "article_kind": "Madde",
    "number": "29-31",
    "title": "",
+   "status": "merged",
    "path": [],
    "footnotes": [],
    "text": "115 ba856e36cdda MADDE 29 ila 31 – (6/6/2002 tarihli ve 4760 sayılı Özel Tüketim Vergisi Kanunu i"
@@ -110,6 +120,7 @@
    "article_kind": "Madde",
    "number": "32-33",
    "title": "",
+   "status": "merged",
    "path": [],
    "footnotes": [],
    "text": "137 61ee63edca2b MADDE 32 – 33 – (31/5/2006 tarihli ve 5510 sayılı Sosyal Sigortalar ve Genel Sağ"
@@ -120,6 +131,7 @@
    "article_kind": "Madde",
    "number": "34-40",
    "title": "",
+   "status": "merged",
    "path": [],
    "footnotes": [],
    "text": "112 1979632f1940 MADDE 34 ila 40 – (13/6/2006 tarihli ve 5520 sayılı Kurumlar Vergisi Kanunu ile "
@@ -130,6 +142,7 @@
    "article_kind": "Madde",
    "number": "41",
    "title": "",
+   "status": "merged",
    "path": [],
    "footnotes": [],
    "text": "133 6a3dc06f3ba9 MADDE 41 – (18/2/2009 tarihli ve 5838 sayılı Bazı Kanunlarda Değişiklik Yapılmas"
@@ -140,6 +153,7 @@
    "article_kind": "Madde",
    "number": "42",
    "title": "",
+   "status": "merged",
    "path": [],
    "footnotes": [],
    "text": "267 64fd532a4cb8 MADDE 42 – (13/2/2011 tarihli ve 6111 sayılı Bazı Alacakların Yeniden Yapılandır"
@@ -150,6 +164,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "1218 9772dbed623f GEÇİCİ MADDE 1 - T.C. Devlet Demiryolları İşletmesi Genel Müdürlüğünün yol bakım"
@@ -160,6 +175,7 @@
    "article_kind": "Madde",
    "number": "43",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "1093 e1ca49206cc9 MADDE 43 – Bu Kanunun;\na) 3 üncü, 12 nci ve 28 inci maddeleri ile 10 uncu maddes"
@@ -170,6 +186,7 @@
    "article_kind": "Madde",
    "number": "44",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "56 9257c48dbe4a MADDE 44 – Bu Kanun hükümlerini Bakanlar Kurulu yürütür."

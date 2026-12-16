@@ -15,6 +15,7 @@
    "article_kind": "Madde",
    "number": "1",
    "title": "Amaç",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Başlangıç Hükümleri"
    ],
@@ -27,6 +28,7 @@
    "article_kind": "Madde",
    "number": "2",
    "title": "Kapsam",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Başlangıç Hükümleri"
    ],
@@ -39,6 +41,7 @@
    "article_kind": "Madde",
    "number": "3",
    "title": "Dayanak",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Başlangıç Hükümleri"
    ],
@@ -51,6 +54,7 @@
    "article_kind": "Madde",
    "number": "4",
    "title": "Tanımlar",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Başlangıç Hükümleri"
    ],
@@ -63,6 +67,7 @@
    "article_kind": "Madde",
    "number": "5",
    "title": "Merkezin amaçları",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Merkezin Amaçları ve Faaliyet Alanları"
    ],
@@ -75,6 +80,7 @@
    "article_kind": "Madde",
    "number": "6",
    "title": "Merkezin faaliyet alanları",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Merkezin Amaçları ve Faaliyet Alanları"
    ],
@@ -87,6 +93,7 @@
    "article_kind": "Madde",
    "number": "7",
    "title": "Merkezin yönetim organları",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Merkezin Yönetim Organları ve Görevleri"
    ],
@@ -99,6 +106,7 @@
    "article_kind": "Madde",
    "number": "8",
    "title": "Müdür",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Merkezin Yönetim Organları ve Görevleri"
    ],
@@ -111,6 +119,7 @@
    "article_kind": "Madde",
    "number": "9",
    "title": "Müdürün görevleri",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Merkezin Yönetim Organları ve Görevleri"
    ],
@@ -123,6 +132,7 @@
    "article_kind": "Madde",
    "number": "10",
    "title": "Yönetim Kurulu",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Merkezin Yönetim Organları ve Görevleri"
    ],
@@ -135,6 +145,7 @@
    "article_kind": "Madde",
    "number": "11",
    "title": "Yönetim Kurulunun görevleri",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Merkezin Yönetim Organları ve Görevleri"
    ],
@@ -147,6 +158,7 @@
    "article_kind": "Madde",
    "number": "12",
    "title": "Danışma Kurulu ve görevi",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Merkezin Yönetim Organları ve Görevleri"
    ],
@@ -159,6 +171,7 @@
    "article_kind": "Madde",
    "number": "13",
    "title": "Personel ihtiyacı",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -171,6 +184,7 @@
    "article_kind": "Madde",
    "number": "14",
    "title": "Harcama yetkilisi",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -183,6 +197,7 @@
    "article_kind": "Madde",
    "number": "15",
    "title": "Yürürlükten kaldırılan yönetmelik",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -195,6 +210,7 @@
    "article_kind": "Madde",
    "number": "16",
    "title": "Yürürlük",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -207,6 +223,7 @@
    "article_kind": "Madde",
    "number": "17",
    "title": "Yürütme",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Çeşitli ve Son Hükümler"
    ],

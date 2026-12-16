@@ -88,6 +88,7 @@
    "article_kind": "Madde",
    "number": "1",
    "title": "Kapsam ve Amaç",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: Genel Hükümler"
    ],
@@ -100,6 +101,7 @@
    "article_kind": "Madde",
    "number": "2",
    "title": "Tanımlar ve kısaltmalar:",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: Genel Hükümler"
    ],
@@ -112,6 +114,7 @@
    "article_kind": "Madde",
    "number": "3",
    "title": "Teşebbüslerin kurulması:",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Teşebbüs, Müessese, Bağlı Ortaklık ve İştirakler",
     "BİRİNCİ BÖLÜM: Teşebbüsler"
@@ -127,6 +130,7 @@
    "article_kind": "Madde",
    "number": "4",
    "title": "Teşebbüslerin nitelikleri:",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Teşebbüs, Müessese, Bağlı Ortaklık ve İştirakler",
     "BİRİNCİ BÖLÜM: Teşebbüsler"
@@ -142,6 +146,7 @@
    "article_kind": "Madde",
    "number": "5",
    "title": "Teşebbüslerin organları:",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Teşebbüs, Müessese, Bağlı Ortaklık ve İştirakler",
     "BİRİNCİ BÖLÜM: Teşebbüsler"
@@ -155,6 +160,7 @@
    "article_kind": "Madde",
    "number": "6",
    "title": "Teşebbüs Yönetim Kurulu'nun teşkili:",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Teşebbüs, Müessese, Bağlı Ortaklık ve İştirakler",
     "BİRİNCİ BÖLÜM: Teşebbüsler"
@@ -168,6 +174,7 @@
    "article_kind": "Madde",
    "number": "7",
    "title": "Teşebbüs Yönetim Kurulu Üyelerinin nitelik ve şartları:",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Teşebbüs, Müessese, Bağlı Ortaklık ve İştirakler",
     "BİRİNCİ BÖLÜM: Teşebbüsler"
@@ -181,6 +188,7 @@
    "article_kind": "Madde",
    "number": "8",
    "title": "Teşebbüs Yönetim Kurulu Üyelerinin görev süresi:",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Teşebbüs, Müessese, Bağlı Ortaklık ve İştirakler",
     "BİRİNCİ BÖLÜM: Teşebbüsler"
@@ -194,6 +202,7 @@
    "article_kind": "Madde",
    "number": "9",
    "title": "Teşebbüs Yönetim Kurulunun görev ve yetkileri:",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Teşebbüs, Müessese, Bağlı Ortaklık ve İştirakler",
     "BİRİNCİ BÖLÜM: Teşebbüsler"
@@ -210,6 +219,7 @@
    "article_kind": "Madde",
    "number": "10",
    "title": "Teşebbüs Yönetim Kurulunun toplantı ve karar yeter sayısı:",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Teşebbüs, Müessese, Bağlı Ortaklık ve İştirakler",
     "BİRİNCİ BÖLÜM: Teşebbüsler"
@@ -223,6 +233,7 @@
    "article_kind": "Madde",
    "number": "11",
    "title": "Teşebbüs Genel Müdürlüğü:",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Teşebbüs, Müessese, Bağlı Ortaklık ve İştirakler",
     "BİRİNCİ BÖLÜM: Teşebbüsler"
@@ -236,6 +247,7 @@
    "article_kind": "Madde",
    "number": "12",
    "title": "Teşebbüs Genel Müdürü:",
+   "status": "repealed",
    "path": [
     "İKİNCİ KISIM: Teşebbüs, Müessese, Bağlı Ortaklık ve İştirakler",
     "BİRİNCİ BÖLÜM: Teşebbüsler"
@@ -249,6 +261,7 @@
    "article_kind": "Madde",
    "number": "13",
    "title": "Teşebbüs Genel Müdürünün görev ve yetkileri:",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Teşebbüs, Müessese, Bağlı Ortaklık ve İştirakler",
     "BİRİNCİ BÖLÜM: Teşebbüsler"
@@ -264,6 +277,7 @@
    "article_kind": "Madde",
    "number": "14",
    "title": "Teşebbüs Genel Müdür Yardımcıları:",
+   "status": "repealed",
    "path": [
     "İKİNCİ KISIM: Teşebbüs, Müessese, Bağlı Ortaklık ve İştirakler",
     "BİRİNCİ BÖLÜM: Teşebbüsler"
@@ -277,6 +291,7 @@
    "article_kind": "Madde",
    "number": "15",
    "title": "Müesseseler ve kuruluşları:",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Teşebbüs, Müessese, Bağlı Ortaklık ve İştirakler",
     "İKİNCİ BÖLÜM: Müesseseler"
@@ -290,6 +305,7 @@
    "article_kind": "Madde",
    "number": "16",
    "title": "Müesseselerin nitelikleri:",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Teşebbüs, Müessese, Bağlı Ortaklık ve İştirakler",
     "İKİNCİ BÖLÜM: Müesseseler"
@@ -303,6 +319,7 @@
    "article_kind": "Madde",
    "number": "17",
    "title": "Müesseselerin organları:",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Teşebbüs, Müessese, Bağlı Ortaklık ve İştirakler",
     "İKİNCİ BÖLÜM: Müesseseler"
@@ -316,6 +333,7 @@
    "article_kind": "Madde",
    "number": "18",
    "title": "Müessese yönetim komitesinin teşkili:",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Teşebbüs, Müessese, Bağlı Ortaklık ve İştirakler",
     "İKİNCİ BÖLÜM: Müesseseler"
@@ -329,6 +347,7 @@
    "article_kind": "Madde",
    "number": "19",
    "title": "Yönetim komitesinin görev, yetki ve toplanması:",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Teşebbüs, Müessese, Bağlı Ortaklık ve İştirakler",
     "İKİNCİ BÖLÜM: Müesseseler"
@@ -342,6 +361,7 @@
    "article_kind": "Madde",
    "number": "20",
    "title": "Müessese Müdürü:",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Teşebbüs, Müessese, Bağlı Ortaklık ve İştirakler",
     "İKİNCİ BÖLÜM: Müesseseler"
@@ -355,6 +375,7 @@
    "article_kind": "Madde",
    "number": "21",
    "title": "Müessese Müdürünün görev ve yetkileri:",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Teşebbüs, Müessese, Bağlı Ortaklık ve İştirakler",
     "İKİNCİ BÖLÜM: Müesseseler"
@@ -370,6 +391,7 @@
    "article_kind": "Madde",
    "number": "22",
    "title": "Bağlı ortaklıkların kuruluşu:8",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Teşebbüs, Müessese, Bağlı Ortaklık ve İştirakler",
     "ÜÇÜNCÜ BÖLÜM: Bağlı Ortaklıklar"
@@ -383,6 +405,7 @@
    "article_kind": "Madde",
    "number": "23",
    "title": "Bağlı ortaklıklara uygulanacak hükümler:",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Teşebbüs, Müessese, Bağlı Ortaklık ve İştirakler",
     "ÜÇÜNCÜ BÖLÜM: Bağlı Ortaklıklar"
@@ -396,6 +419,7 @@
    "article_kind": "Madde",
    "number": "24",
    "title": "Bağlı ortaklıkların Yönetim Kurulu, Genel Müdürü ve atamalar:",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Teşebbüs, Müessese, Bağlı Ortaklık ve İştirakler",
     "ÜÇÜNCÜ BÖLÜM: Bağlı Ortaklıklar"
@@ -409,6 +433,7 @@
    "article_kind": "Madde",
    "number": "25",
    "title": "Bağlı ortaklık denetçilerinin seçimi:",
+   "status": "repealed",
    "path": [
     "İKİNCİ KISIM: Teşebbüs, Müessese, Bağlı Ortaklık ve İştirakler",
     "ÜÇÜNCÜ BÖLÜM: Bağlı Ortaklıklar"
@@ -424,6 +449,7 @@
    "article_kind": "Madde",
    "number": "26",
    "title": "Bağlı ortaklık Yönetim Kurulunun ibrası:",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Teşebbüs, Müessese, Bağlı Ortaklık ve İştirakler",
     "ÜÇÜNCÜ BÖLÜM: Bağlı Ortaklıklar"
@@ -437,6 +463,7 @@
    "article_kind": "Madde",
    "number": "27",
    "title": "İştiraklerin teşkili ve nitelikleri:",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Teşebbüs, Müessese, Bağlı Ortaklık ve İştirakler",
     "DÖRDÜNCÜ BÖLÜM: İştirakler"
@@ -450,6 +477,7 @@
    "article_kind": "Madde",
    "number": "28",
    "title": "İştiraklerin yönetimi:",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Teşebbüs, Müessese, Bağlı Ortaklık ve İştirakler",
     "DÖRDÜNCÜ BÖLÜM: İştirakler"
@@ -463,6 +491,7 @@
    "article_kind": "Madde",
    "number": "29",
    "title": "Teşebbüs plan, program ve bütçesi:",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Mali Hükümler, Tasfiye ve Denetim",
     "BİRİNCİ BÖLÜM: Teşebbüslere ait Mali Hükümler"
@@ -476,6 +505,7 @@
    "article_kind": "Madde",
    "number": "30",
    "title": "Teşebbüs yatırım projelerinin hazırlanması:",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Mali Hükümler, Tasfiye ve Denetim",
     "BİRİNCİ BÖLÜM: Teşebbüslere ait Mali Hükümler",
@@ -492,6 +522,7 @@
    "article_kind": "Madde",
    "number": "31",
    "title": "Teşebbüs küçük tamamlama, idame ve yenileme yatırımları:",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Mali Hükümler, Tasfiye ve Denetim",
     "BİRİNCİ BÖLÜM: Teşebbüslere ait Mali Hükümler",
@@ -506,6 +537,7 @@
    "article_kind": "Madde",
    "number": "32",
    "title": "Teşebbüslerin yatırım ve finansman programları:",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ KISIM: Mali Hükümler, Tasfiye ve Denetim",
     "BİRİNCİ BÖLÜM: Teşebbüslere ait Mali Hükümler",
@@ -520,6 +552,7 @@
    "article_kind": "Madde",
    "number": "33",
    "title": "Teşebbüslerin muhasebe sistemleri:",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Mali Hükümler, Tasfiye ve Denetim",
     "BİRİNCİ BÖLÜM: Teşebbüslere ait Mali Hükümler",
@@ -534,6 +567,7 @@
    "article_kind": "Madde",
    "number": "34",
    "title": "Teşebbüslerin bilançoları, netice hesapları ve faaliyet raporları:",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Mali Hükümler, Tasfiye ve Denetim",
     "BİRİNCİ BÖLÜM: Teşebbüslere ait Mali Hükümler",
@@ -548,6 +582,7 @@
    "article_kind": "Madde",
    "number": "35",
    "title": "Teşebbüslerin uygulayacakları fiyatlar ve görev zararı uygulaması:",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Mali Hükümler, Tasfiye ve Denetim",
     "BİRİNCİ BÖLÜM: Teşebbüslere ait Mali Hükümler",
@@ -565,6 +600,7 @@
    "article_kind": "Madde",
    "number": "36",
    "title": "Teşekküllerde kar dağıtımı:",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Mali Hükümler, Tasfiye ve Denetim",
     "İKİNCİ BÖLÜM: Teşekküllere Ait Mali Hükümler"
@@ -581,6 +617,7 @@
    "article_kind": "Madde",
    "number": "37",
    "title": "Kamu iktisadi kuruluşlarına ait mali hükümler:",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Mali Hükümler, Tasfiye ve Denetim",
     "ÜÇÜNCÜ BÖLÜM: Kuruluşlara Ait Mali Hükümler"
@@ -594,6 +631,7 @@
    "article_kind": "Madde",
    "number": "37/A",
    "title": "Teşebbüslerin temettü ödemeleri",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Mali Hükümler, Tasfiye ve Denetim",
     "ÜÇÜNCÜ BÖLÜM: Kuruluşlara Ait Mali Hükümler"
@@ -607,6 +645,7 @@
    "article_kind": "Madde",
    "number": "38",
    "title": "Teşebbüsler, müesseseler, bağlı ortaklıklar, işletmeler ve işletme birimlerinin ve iştiraklerin tasfiyesi veya satılması:",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Mali Hükümler, Tasfiye ve Denetim",
     "DÖRDÜNCÜ BÖLÜM: Tasfiye"
@@ -620,6 +659,7 @@
    "article_kind": "Madde",
    "number": "39",
    "title": "Mali, idari ve teknik denetim, denetleme raporları:",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Mali Hükümler, Tasfiye ve Denetim",
     "BEŞİNCİ BÖLÜM: Denetleme"
@@ -633,6 +673,7 @@
    "article_kind": "Madde",
    "number": "40",
    "title": "İlgili Bakanlığın gözetim ve denetimi:",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Mali Hükümler, Tasfiye ve Denetim",
     "BEŞİNCİ BÖLÜM: Denetleme"
@@ -648,6 +689,7 @@
    "article_kind": "Madde",
    "number": "41",
    "title": "Temel İlkeler",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Personele İlişkin Hükümler"
    ],
@@ -660,6 +702,7 @@
    "article_kind": "Madde",
    "number": "42",
    "title": "İstihdam Şekilleri",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Personele İlişkin Hükümler"
    ],
@@ -672,6 +715,7 @@
    "article_kind": "Madde",
    "number": "43",
    "title": "Personel İhtiyacı",
+   "status": "annulled",
    "path": [
     "DÖRDÜNCÜ KISIM: Personele İlişkin Hükümler"
    ],
@@ -684,6 +728,7 @@
    "article_kind": "Madde",
    "number": "44",
    "title": "İşe Alma",
+   "status": "annulled",
    "path": [
     "DÖRDÜNCÜ KISIM: Personele İlişkin Hükümler"
    ],
@@ -696,6 +741,7 @@
    "article_kind": "Madde",
    "number": "45",
    "title": "Sözleşme Ücreti ve Diğer Haklar",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Personele İlişkin Hükümler"
    ],
@@ -708,6 +754,7 @@
    "article_kind": "Madde",
    "number": "46",
    "title": "Prim ve Ödül",
+   "status": "annulled",
    "path": [
     "DÖRDÜNCÜ KISIM: Personele İlişkin Hükümler"
    ],
@@ -720,6 +767,7 @@
    "article_kind": "Madde",
    "number": "47",
    "title": "Teşebbüs Personelinin Yükümlülük ve Sorumlulukları",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Personele İlişkin Hükümler"
    ],
@@ -732,6 +780,7 @@
    "article_kind": "Madde",
    "number": "48",
    "title": "Yurt Dışında Görevlendirme",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Personele İlişkin Hükümler"
    ],
@@ -744,6 +793,7 @@
    "article_kind": "Madde",
    "number": "49",
    "title": "Başka İş ve Hizmet Yasağı",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Personele İlişkin Hükümler"
    ],
@@ -756,6 +806,7 @@
    "article_kind": "Madde",
    "number": "50",
    "title": "Yönetim ve Danışma Kurulu Başkan ve Üyesi, Denetçi ve Tasfiye Kurulu Üyelerinin Ücret ve Hakları",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Personele İlişkin Hükümler"
    ],
@@ -768,6 +819,7 @@
    "article_kind": "Madde",
    "number": "51",
    "title": "Siyasi Faaliyet Yasağı",
+   "status": "annulled",
    "path": [
     "DÖRDÜNCÜ KISIM: Personele İlişkin Hükümler"
    ],
@@ -780,6 +832,7 @@
    "article_kind": "Madde",
    "number": "52",
    "title": "Vekalet Ücreti",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: Personele İlişkin Hükümler"
    ],
@@ -792,6 +845,7 @@
    "article_kind": "Madde",
    "number": "53",
    "title": "Yüksek Planlama Kurulunun Yetkisi",
+   "status": "annulled",
    "path": [
     "DÖRDÜNCÜ KISIM: Personele İlişkin Hükümler"
    ],
@@ -804,6 +858,7 @@
    "article_kind": "Madde",
    "number": "54",
    "title": "Teşebbüslerin amaç ve faaliyet alanları:",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Çeşitli, Geçici ve Son Hükümler",
     "BİRİNCİ BÖLÜM: Çeşitli Hükümler"
@@ -819,6 +874,7 @@
    "article_kind": "Madde",
    "number": "55",
    "title": "Hazineye intikal eden hisse senetleri:",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Çeşitli, Geçici ve Son Hükümler",
     "BİRİNCİ BÖLÜM: Çeşitli Hükümler"
@@ -832,6 +888,7 @@
    "article_kind": "Madde",
    "number": "56",
    "title": "Bağlantı yerlerinin değiştirilmesi:",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Çeşitli, Geçici ve Son Hükümler",
     "BİRİNCİ BÖLÜM: Çeşitli Hükümler"
@@ -847,6 +904,7 @@
    "article_kind": "Madde",
    "number": "57",
    "title": "Devlet malı sayılma:",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Çeşitli, Geçici ve Son Hükümler",
     "BİRİNCİ BÖLÜM: Çeşitli Hükümler"
@@ -860,6 +918,7 @@
    "article_kind": "Madde",
    "number": "58",
    "title": "İstisnalar:",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Çeşitli, Geçici ve Son Hükümler",
     "BİRİNCİ BÖLÜM: Çeşitli Hükümler"
@@ -875,6 +934,7 @@
    "article_kind": "Madde",
    "number": "59",
    "title": "Tüzük:",
+   "status": "repealed",
    "path": [
     "BEŞİNCİ KISIM: Çeşitli, Geçici ve Son Hükümler",
     "BİRİNCİ BÖLÜM: Çeşitli Hükümler"
@@ -888,6 +948,7 @@
    "article_kind": "Madde",
    "number": "60",
    "title": "Teşebbüslere ait liste:",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Çeşitli, Geçici ve Son Hükümler",
     "BİRİNCİ BÖLÜM: Çeşitli Hükümler"
@@ -901,6 +962,7 @@
    "article_kind": "Madde",
    "number": "61",
    "title": "Diğer haklar:",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Çeşitli, Geçici ve Son Hükümler",
     "BİRİNCİ BÖLÜM: Çeşitli Hükümler"
@@ -914,6 +976,7 @@
    "article_kind": "Madde",
    "number": "62",
    "title": "Tahvil çıkarma:",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Çeşitli, Geçici ve Son Hükümler",
     "BİRİNCİ BÖLÜM: Çeşitli Hükümler"
@@ -927,6 +990,7 @@
    "article_kind": "Madde",
    "number": "63",
    "title": "Kaldırılan hükümler:",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Çeşitli, Geçici ve Son Hükümler",
     "BİRİNCİ BÖLÜM: Çeşitli Hükümler"
@@ -940,6 +1004,7 @@
    "article_kind": "Ek Madde",
    "number": "",
    "title": "",
+   "status": "repealed",
    "path": [
     "BEŞİNCİ KISIM: Çeşitli, Geçici ve Son Hükümler",
     "BİRİNCİ BÖLÜM: Çeşitli Hükümler"
@@ -953,6 +1018,7 @@
    "article_kind": "Ek Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Çeşitli, Geçici ve Son Hükümler",
     "BİRİNCİ BÖLÜM: Çeşitli Hükümler"
@@ -966,6 +1032,7 @@
    "article_kind": "Ek Madde",
    "number": "2",
    "title": "",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Çeşitli, Geçici ve Son Hükümler",
     "BİRİNCİ BÖLÜM: Çeşitli Hükümler"
@@ -979,6 +1046,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "Kapsam dışında kalan kuruluşların yönetimi:",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Çeşitli, Geçici ve Son Hükümler",
     "İKİNCİ BÖLÜM: Geçici Hükümler"
@@ -992,6 +1060,7 @@
    "article_kind": "Geçici Madde",
    "number": "2",
    "title": "İştirak paylarının devir ve tasfiyesi:",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Çeşitli, Geçici ve Son Hükümler",
     "İKİNCİ BÖLÜM: Geçici Hükümler"
@@ -1005,6 +1074,7 @@
    "article_kind": "Geçici Madde",
    "number": "3",
    "title": "İştirak paylarının toplanması:",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Çeşitli, Geçici ve Son Hükümler",
     "İKİNCİ BÖLÜM: Geçici Hükümler"
@@ -1018,6 +1088,7 @@
    "article_kind": "Geçici Madde",
    "number": "4",
    "title": "Limited şirket statüsündeki ortaklıklar:",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Çeşitli, Geçici ve Son Hükümler",
     "İKİNCİ BÖLÜM: Geçici Hükümler"
@@ -1031,6 +1102,7 @@
    "article_kind": "Geçici Madde",
    "number": "5",
    "title": "Geçiş dönemine ait hükümler:",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Çeşitli, Geçici ve Son Hükümler",
     "İKİNCİ BÖLÜM: Geçici Hükümler"
@@ -1044,6 +1116,7 @@
    "article_kind": "Geçici Madde",
    "number": "6",
    "title": "",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Çeşitli, Geçici ve Son Hükümler",
     "İKİNCİ BÖLÜM: Geçici Hükümler"
@@ -1059,6 +1132,7 @@
    "article_kind": "Geçici Madde",
    "number": "7",
    "title": "",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Çeşitli, Geçici ve Son Hükümler",
     "İKİNCİ BÖLÜM: Geçici Hükümler"
@@ -1072,6 +1146,7 @@
    "article_kind": "Geçici Madde",
    "number": "8",
    "title": "",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Çeşitli, Geçici ve Son Hükümler",
     "İKİNCİ BÖLÜM: Geçici Hükümler"
@@ -1085,6 +1160,7 @@
    "article_kind": "Geçici Madde",
    "number": "9",
    "title": "",
+   "status": "annulled",
    "path": [
     "BEŞİNCİ KISIM: Çeşitli, Geçici ve Son Hükümler",
     "İKİNCİ BÖLÜM: Geçici Hükümler"
@@ -1098,6 +1174,7 @@
    "article_kind": "Geçici Madde",
    "number": "10",
    "title": "Türkiye Şeker Fabrikaları A.Ş.’ye ait görev zararı:",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Çeşitli, Geçici ve Son Hükümler",
     "İKİNCİ BÖLÜM: Geçici Hükümler"
@@ -1111,6 +1188,7 @@
    "article_kind": "Madde",
    "number": "64",
    "title": "Yürürlük:",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Çeşitli, Geçici ve Son Hükümler",
     "ÜÇÜNCÜ BÖLÜM: Son Hükümler"
@@ -1124,6 +1202,7 @@
    "article_kind": "Madde",
    "number": "65",
    "title": "Yürütme:",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Çeşitli, Geçici ve Son Hükümler",
     "ÜÇÜNCÜ BÖLÜM: Son Hükümler"
@@ -1137,6 +1216,7 @@
    "article_kind": "Geçici Madde",
    "number": "",
    "title": "",
+   "status": "repealed",
    "path": [
     "8/6/1984 TARİH VE 233 SAYILI K.H.K.'YE İŞLENEMİYEN HÜKÜMLER",
     "1) 1/5/1988 Tarih ve 308 sayılı K.H.K. Hükümleri"
@@ -1150,6 +1230,7 @@
    "article_kind": "Geçici Madde",
    "number": "",
    "title": "",
+   "status": null,
    "path": [
     "8/6/1984 TARİH VE 233 SAYILI K.H.K.'YE İŞLENEMİYEN HÜKÜMLER",
     "1) 1/5/1988 Tarih ve 308 sayılı K.H.K. Hükümleri"
@@ -1163,6 +1244,7 @@
    "article_kind": "Madde",
    "number": "17",
    "title": "",
+   "status": null,
    "path": [
     "8/6/1984 TARİH VE 233 SAYILI K.H.K.'YE İŞLENEMİYEN HÜKÜMLER",
     "1) 1/5/1988 Tarih ve 308 sayılı K.H.K. Hükümleri"
@@ -1176,6 +1258,7 @@
    "article_kind": "Madde",
    "number": "11",
    "title": "",
+   "status": null,
    "path": [
     "8/6/1984 TARİH VE 233 SAYILI K.H.K.'YE İŞLENEMİYEN HÜKÜMLER",
     "2) 26/10/1988 tarih ve 338 sayılı K.H.K. Hükmü"
@@ -1189,6 +1272,7 @@
    "article_kind": "Geçici Madde",
    "number": "",
    "title": "",
+   "status": null,
    "path": [
     "8/6/1984 TARİH VE 233 SAYILI K.H.K.'YE İŞLENEMİYEN HÜKÜMLER",
     "3) 12/12/1991 tarih ve 465 sayılı KHK Hükmü"
@@ -1238,6 +1322,7 @@
    "article_kind": "",
    "number": "",
    "title": "233 SAYILI KHK'YE EK VE DEĞİŞİKLİK GETİREN MEVZUATIN",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "1756 99d2020dde0a 233 SAYILI KHK'YE EK VE DEĞİŞİKLİK GETİREN MEVZUATIN\nYÜRÜRLÜĞE GİRİŞ TARİHLERİNİ"

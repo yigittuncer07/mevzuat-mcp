@@ -132,6 +132,7 @@ A chunk (`tools/sample.py` shows random ones):
  "article_kind": "Madde",            // Madde | Geçici Madde | Ek Madde | Ek Geçici Madde | Mükerrer Madde | Muvakkat Madde
  "number": "5",                      // "5", "35/A", "56-62", "" (unnumbered "Geçici Madde –")
  "title": "Hukuk mahkemelerinin kuruluşu",
+ "status": null,                     // null | "repealed" | "annulled" | "merged" (see below)
  "path": ["İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri", "BİRİNCİ BÖLÜM: Hukuk Mahkemeleri"],
  "text": "Hukuk mahkemelerinin kuruluşu\nMadde 5- Hukuk mahkemeleri, ...",
  "footnotes": [{"id": "1", "text": "[1] 22/7/2020 tarihli ve 7251 sayılı Kanunun ..."}],
@@ -139,6 +140,18 @@ A chunk (`tools/sample.py` shows random ones):
               "title": "ADLÎ YARGI İLK DERECE ...", "dates": {...}}
 }
 ```
+
+`status` says what the text records about an article whose text is gone. It is
+set only when the article's whole body after its label is one parenthesised note.
+The last action in the note counts:
+- `repealed`: `(Mülga: ...)`, `yürürlükten kaldırılmıştır`;
+- `annulled`: `(İptal: Anayasa Mahkemesinin ...)`;
+- `merged`: an article of an amending act, written into the law it amended
+  (`(... ile ilgili olup yerine işlenmiştir.)`).
+
+`null` means the article's text is present. That is not a claim that the article
+is in force: the parser cannot know whether a temporary article has expired or a
+provision has yet to take effect, so it does not guess.
 
 Chunk text is the source text as written (one line per paragraph), including
 amendment marks such as `(Değişik: 18/6/2014–6545/48 md.)` and footnote marks
@@ -283,7 +296,8 @@ are mostly faithful to the source:
 
 - Dependencies: `lxml`, `pytest`.
 - Only the current consolidated text; no reconstruction of historical versions.
-- Repealed (mülga) articles are kept as their own small chunks.
+- Repealed (mülga) articles are kept as their own small chunks, with a `status`
+  (no "in force" value: the text cannot tell us that).
 - Tables become ` | `-separated rows inside their chunk.
 - Editorial notes (the list of amending acts at the end) are `note` chunks with
   an empty path. One list is one note.

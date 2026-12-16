@@ -31,6 +31,7 @@
    "article_kind": "Madde",
    "number": "1",
    "title": "Konu:",
+   "status": null,
    "path": [
     "I. BÖLÜM: Konu ve kapsam"
    ],
@@ -43,6 +44,7 @@
    "article_kind": "Madde",
    "number": "2",
    "title": "Kapsam:",
+   "status": null,
    "path": [
     "I. BÖLÜM: Konu ve kapsam"
    ],
@@ -55,6 +57,7 @@
    "article_kind": "Madde",
    "number": "3",
    "title": "Tedavi ve yol giderlerinden yararlanacak olanlar:",
+   "status": null,
    "path": [
     "II. BÖLÜM: Tedavi ve yol giderlerinin kimler için, hangi hal ve şartlarda sağlanacağı"
    ],
@@ -67,6 +70,7 @@
    "article_kind": "Madde",
    "number": "4",
    "title": "Yurt dışında tedavinin sağlanması yolları:",
+   "status": null,
    "path": [
     "II. BÖLÜM: Tedavi ve yol giderlerinin kimler için, hangi hal ve şartlarda sağlanacağı"
    ],
@@ -79,6 +83,7 @@
    "article_kind": "Madde",
    "number": "5",
    "title": "Yurt içinde tedavinin mümkün olmaması hali:",
+   "status": "repealed",
    "path": [
     "II. BÖLÜM: Tedavi ve yol giderlerinin kimler için, hangi hal ve şartlarda sağlanacağı"
    ],
@@ -91,6 +96,7 @@
    "article_kind": "Madde",
    "number": "6",
    "title": "Yurt içinde tedavinin yapılacağı resmi veya özel sağlık kurumları ile kuruluşları:",
+   "status": null,
    "path": [
     "II. BÖLÜM: Tedavi ve yol giderlerinin kimler için, hangi hal ve şartlarda sağlanacağı"
    ],
@@ -103,6 +109,7 @@
    "article_kind": "Madde",
    "number": "7",
    "title": "Tedavi şekilleri:",
+   "status": null,
    "path": [
     "II. BÖLÜM: Tedavi ve yol giderlerinin kimler için, hangi hal ve şartlarda sağlanacağı"
    ],
@@ -115,6 +122,7 @@
    "article_kind": "Madde",
    "number": "8",
    "title": "Memurun yurt içinde ve görevinin bulunduğu yerde hastalanması hali:",
+   "status": null,
    "path": [
     "III. BÖLÜM: Hastalık halinde başvurma ve bunun üzerine yürütülecek işlem"
    ],
@@ -127,6 +135,7 @@
    "article_kind": "Madde",
    "number": "9",
    "title": "Memurun, yurt içinde, görevinin bulunduğu yer dışında hastalanması hali:",
+   "status": null,
    "path": [
     "III. BÖLÜM: Hastalık halinde başvurma ve bunun üzerine yürütülecek işlem"
    ],
@@ -139,6 +148,7 @@
    "article_kind": "Madde",
    "number": "10",
    "title": "Hastanın gönderildiği resmi sağlık kurumunda tedavinin sağlanamaması hali:",
+   "status": null,
    "path": [
     "III. BÖLÜM: Hastalık halinde başvurma ve bunun üzerine yürütülecek işlem"
    ],
@@ -151,6 +161,7 @@
    "article_kind": "Madde",
    "number": "11",
    "title": "Muayene ve tedavi sonucunun bildirilmesi:",
+   "status": null,
    "path": [
     "III. BÖLÜM: Hastalık halinde başvurma ve bunun üzerine yürütülecek işlem"
    ],
@@ -163,6 +174,7 @@
    "article_kind": "Madde",
    "number": "12",
    "title": "Yurtdışında bulunanların hastalanması hali:",
+   "status": null,
    "path": [
     "III. BÖLÜM: Hastalık halinde başvurma ve bunun üzerine yürütülecek işlem"
    ],
@@ -175,6 +187,7 @@
    "article_kind": "Madde",
    "number": "13",
    "title": "Memurun eşi ve bakmakla yükümlü olduğu ana, baba ve aile yardımı ödeneğine müstehak çocuklarının hastalanması hali:",
+   "status": null,
    "path": [
     "III. BÖLÜM: Hastalık halinde başvurma ve bunun üzerine yürütülecek işlem"
    ],
@@ -187,6 +200,7 @@
    "article_kind": "Madde",
    "number": "14",
    "title": "Hastalığın devamı halinde:",
+   "status": null,
    "path": [
     "III. BÖLÜM: Hastalık halinde başvurma ve bunun üzerine yürütülecek işlem"
    ],
@@ -199,6 +213,7 @@
    "article_kind": "Madde",
    "number": "15",
    "title": "Acil vakalar:",
+   "status": null,
    "path": [
     "III. BÖLÜM: Hastalık halinde başvurma ve bunun üzerine yürütülecek işlem"
    ],
@@ -211,6 +226,7 @@
    "article_kind": "Madde",
    "number": "16",
    "title": "Genel olarak raporların düzenlenmesi:",
+   "status": null,
    "path": [
     "IV. BÖLÜM: Raporların düzenlenmesi"
    ],
@@ -223,6 +239,7 @@
    "article_kind": "Madde",
    "number": "17",
    "title": "Sağlık durumu dolayısiyle naklen tayinin gerektiği hallerde düzenlenecek rapor:",
+   "status": null,
    "path": [
     "IV. BÖLÜM: Raporların düzenlenmesi"
    ],
@@ -235,6 +252,7 @@
    "article_kind": "Madde",
    "number": "18",
    "title": "Fizik tedaviyi öngören raporların düzenlenmesi:",
+   "status": null,
    "path": [
     "IV. BÖLÜM: Raporların düzenlenmesi"
    ],
@@ -247,6 +265,7 @@
    "article_kind": "Madde",
    "number": "19",
    "title": "Resmi sağlık kuruluşlarında tedavi:",
+   "status": null,
    "path": [
     "V. BÖLÜM: Tedavi giderleri",
     "I. Kesim: Yurt içinde"
@@ -260,6 +279,7 @@
    "article_kind": "Madde",
    "number": "20",
    "title": "Resmi sağlık kurumlarında tedavi:",
+   "status": null,
    "path": [
     "V. BÖLÜM: Tedavi giderleri",
     "I. Kesim: Yurt içinde"
@@ -273,6 +293,7 @@
    "article_kind": "Madde",
    "number": "21",
    "title": "Tedavide yatak ayrılması:",
+   "status": null,
    "path": [
     "V. BÖLÜM: Tedavi giderleri",
     "I. Kesim: Yurt içinde"
@@ -286,6 +307,7 @@
    "article_kind": "Madde",
    "number": "22",
    "title": "Özel sağlık kuruluşlarında tedavi:",
+   "status": null,
    "path": [
     "V. BÖLÜM: Tedavi giderleri",
     "I. Kesim: Yurt içinde"
@@ -299,6 +321,7 @@
    "article_kind": "Madde",
    "number": "23",
    "title": "Özel sağlık kurumlarında tedavi:",
+   "status": null,
    "path": [
     "V. BÖLÜM: Tedavi giderleri",
     "I. Kesim: Yurt içinde"
@@ -312,6 +335,7 @@
    "article_kind": "Madde",
    "number": "24",
    "title": "Sağlık memuru, hemşire veya ebe tarafından ilk sağlık yardımı ve bakımının yapılması hali:",
+   "status": null,
    "path": [
     "V. BÖLÜM: Tedavi giderleri",
     "I. Kesim: Yurt içinde"
@@ -325,6 +349,7 @@
    "article_kind": "Madde",
    "number": "25",
    "title": "Acil vakalarda:",
+   "status": null,
    "path": [
     "V. BÖLÜM: Tedavi giderleri",
     "I. Kesim: Yurt içinde"
@@ -338,6 +363,7 @@
    "article_kind": "Madde",
    "number": "26",
    "title": "Başka yerde tedavi:",
+   "status": null,
    "path": [
     "V. BÖLÜM: Tedavi giderleri",
     "I. Kesim: Yurt içinde"
@@ -351,6 +377,7 @@
    "article_kind": "Madde",
    "number": "27",
    "title": "Eşlik etme zorunluğu:",
+   "status": null,
    "path": [
     "V. BÖLÜM: Tedavi giderleri",
     "I. Kesim: Yurt içinde"
@@ -364,6 +391,7 @@
    "article_kind": "Madde",
    "number": "28",
    "title": "İçmece ve kaplıca tedavisi:",
+   "status": null,
    "path": [
     "V. BÖLÜM: Tedavi giderleri",
     "I. Kesim: Yurt içinde"
@@ -377,6 +405,7 @@
    "article_kind": "Madde",
    "number": "29",
    "title": "Tedavi ile ilgili gider belgeleri:",
+   "status": null,
    "path": [
     "V. BÖLÜM: Tedavi giderleri",
     "2. Kesim: Yurt dışında"
@@ -390,6 +419,7 @@
    "article_kind": "Madde",
    "number": "30",
    "title": "Tedavi giderlerinin ödenmesi:",
+   "status": null,
    "path": [
     "V. BÖLÜM: Tedavi giderleri",
     "2. Kesim: Yurt dışında"
@@ -403,6 +433,7 @@
    "article_kind": "Madde",
    "number": "31",
    "title": "Diş hastalıklarının tedavisi:",
+   "status": null,
    "path": [
     "V. BÖLÜM: Tedavi giderleri",
     "3. Kesim: Özel hükümler"
@@ -416,6 +447,7 @@
    "article_kind": "Madde",
    "number": "32",
    "title": "Doğum:",
+   "status": null,
    "path": [
     "V. BÖLÜM: Tedavi giderleri",
     "3. Kesim: Özel hükümler"
@@ -429,6 +461,7 @@
    "article_kind": "Madde",
    "number": "33",
    "title": "Gözlük:",
+   "status": null,
    "path": [
     "V. BÖLÜM: Tedavi giderleri",
     "3. Kesim: Özel hükümler"
@@ -442,6 +475,7 @@
    "article_kind": "Madde",
    "number": "34",
    "title": "İşitme cihazı:",
+   "status": null,
    "path": [
     "V. BÖLÜM: Tedavi giderleri",
     "3. Kesim: Özel hükümler"
@@ -455,6 +489,7 @@
    "article_kind": "Madde",
    "number": "35",
    "title": "Çeşitli protezler:",
+   "status": null,
    "path": [
     "V. BÖLÜM: Tedavi giderleri",
     "3. Kesim: Özel hükümler"
@@ -468,6 +503,7 @@
    "article_kind": "Madde",
    "number": "36",
    "title": "Estetik bakımdan yapılan müdahaleler:",
+   "status": null,
    "path": [
     "V. BÖLÜM: Tedavi giderleri",
     "3. Kesim: Özel hükümler"
@@ -481,6 +517,7 @@
    "article_kind": "Madde",
    "number": "37",
    "title": "Sağlık karnesine işleme:",
+   "status": null,
    "path": [
     "V. BÖLÜM: Tedavi giderleri",
     "3. Kesim: Özel hükümler"
@@ -494,6 +531,7 @@
    "article_kind": "Madde",
    "number": "38",
    "title": "Sağlık karnesi:",
+   "status": null,
    "path": [
     "VI. BÖLÜM: Sağlık karnesi"
    ],
@@ -506,6 +544,7 @@
    "article_kind": "Madde",
    "number": "39",
    "title": "Sağlık dosyası:",
+   "status": null,
    "path": [
     "VI. BÖLÜM: Sağlık karnesi"
    ],
@@ -518,6 +557,7 @@
    "article_kind": "Madde",
    "number": "40",
    "title": "Bakmakla yükümlü olduğu kişileri bildirme:",
+   "status": null,
    "path": [
     "VI. BÖLÜM: Sağlık karnesi"
    ],
@@ -532,6 +572,7 @@
    "article_kind": "Madde",
    "number": "41",
    "title": "Sağlık karnesini gösterme yükümlülüğü:",
+   "status": null,
    "path": [
     "VI. BÖLÜM: Sağlık karnesi"
    ],
@@ -544,6 +585,7 @@
    "article_kind": "Madde",
    "number": "42",
    "title": "Sağlık karnesinin işlenmesi:",
+   "status": null,
    "path": [
     "VI. BÖLÜM: Sağlık karnesi"
    ],
@@ -556,6 +598,7 @@
    "article_kind": "Madde",
    "number": "43",
    "title": "Sağlık karnesinin yenilenmesi:",
+   "status": null,
    "path": [
     "VI. BÖLÜM: Sağlık karnesi"
    ],
@@ -568,6 +611,7 @@
    "article_kind": "Madde",
    "number": "44",
    "title": "Sağlık karnesinin iptali:",
+   "status": null,
    "path": [
     "VI. BÖLÜM: Sağlık karnesi"
    ],
@@ -580,6 +624,7 @@
    "article_kind": "Madde",
    "number": "45",
    "title": "Kimlere ait cenaze masraflarının verileceği:",
+   "status": null,
    "path": [
     "VII. BÖLÜM: Cenaze Giderlerinin Kimler İçin Hangi Hal ve Şartlarda Ne Şekilde Karşılanacağı"
    ],
@@ -594,6 +639,7 @@
    "article_kind": "Madde",
    "number": "46",
    "title": "Cenaze giderleri:",
+   "status": null,
    "path": [
     "VII. BÖLÜM: Cenaze Giderlerinin Kimler İçin Hangi Hal ve Şartlarda Ne Şekilde Karşılanacağı"
    ],
@@ -606,6 +652,7 @@
    "article_kind": "Madde",
    "number": "47",
    "title": "Cenazelerin yurda getirilmesi için zaruri giderler:",
+   "status": null,
    "path": [
     "VII. BÖLÜM: Cenaze Giderlerinin Kimler İçin Hangi Hal ve Şartlarda Ne Şekilde Karşılanacağı"
    ],
@@ -618,6 +665,7 @@
    "article_kind": "Madde",
    "number": "48",
    "title": "Devlet Memurları Kanunu Kapsamı dışında olanların durumu:",
+   "status": null,
    "path": [
     "VIII. BÖLÜM: Çeşitli Hükümler, Yürürlük, Yürütme"
    ],
@@ -630,6 +678,7 @@
    "article_kind": "Madde",
    "number": "49",
    "title": "Yürürlükten kaldırma:",
+   "status": null,
    "path": [
     "VIII. BÖLÜM: Çeşitli Hükümler, Yürürlük, Yürütme"
    ],
@@ -642,6 +691,7 @@
    "article_kind": "Ek Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [
     "VIII. BÖLÜM: Çeşitli Hükümler, Yürürlük, Yürütme"
    ],
@@ -654,6 +704,7 @@
    "article_kind": "Ek Madde",
    "number": "2",
    "title": "Özel sağlık kurum ve kuruluşlarında tedavi:",
+   "status": null,
    "path": [
     "VIII. BÖLÜM: Çeşitli Hükümler, Yürürlük, Yürütme"
    ],
@@ -668,6 +719,7 @@
    "article_kind": "Ek Madde",
    "number": "3",
    "title": "Sendika yöneticisi kamu görevlilerinin hastane sevk işlemleri",
+   "status": null,
    "path": [
     "VIII. BÖLÜM: Çeşitli Hükümler, Yürürlük, Yürütme"
    ],
@@ -680,6 +732,7 @@
    "article_kind": "Madde",
    "number": "50",
    "title": "Yürürlük:",
+   "status": null,
    "path": [
     "VIII. BÖLÜM: Çeşitli Hükümler, Yürürlük, Yürütme"
    ],
@@ -692,6 +745,7 @@
    "article_kind": "Madde",
    "number": "51",
    "title": "Yürütme:",
+   "status": null,
    "path": [
     "VIII. BÖLÜM: Çeşitli Hükümler, Yürürlük, Yürütme"
    ],
@@ -708,6 +762,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [
     "27/7/1973 TARİHLİ VE 7/6913 SAYILI BAKANLAR KURULU KARARI İLE YÜRÜRLÜĞE KONAN YÖNETMELİĞE İŞLENEMEYEN HÜKÜMLER",
     "1 – 14/5/2001 tarihli ve 2001/2473 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konan Yönetmeliğin hükmüdür:"
@@ -721,6 +776,7 @@
    "article_kind": "",
    "number": "",
    "title": "27/7/1973 TARİH VE 7/6913 SAYILI BAKANLAR KURULU KARARI İLE YÜRÜRLÜĞE KONULAN YÖNETMELİĞE EK VE DEĞİŞİKLİK GETİREN YÖNETMELİKLERİN YÜRÜRLÜĞE GİRİŞ TARİHLERİNİ GÖSTEREN ÇİZELGE",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "639 39836f729865 27/7/1973 TARİH VE 7/6913 SAYILI BAKANLAR KURULU KARARI İLE YÜRÜRLÜĞE KONULAN YÖ"

@@ -23,6 +23,7 @@
    "article_kind": "Madde",
    "number": "1",
    "title": "Amaç",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: Amaç, Kapsam ve Tarifler"
    ],
@@ -35,6 +36,7 @@
    "article_kind": "Madde",
    "number": "2",
    "title": "Kapsam",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: Amaç, Kapsam ve Tarifler"
    ],
@@ -47,6 +49,7 @@
    "article_kind": "Madde",
    "number": "3",
    "title": "Hukuki Dayanak",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: Amaç, Kapsam ve Tarifler"
    ],
@@ -59,6 +62,7 @@
    "article_kind": "Madde",
    "number": "4",
    "title": "Tarifler",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: Amaç, Kapsam ve Tarifler"
    ],
@@ -71,6 +75,7 @@
    "article_kind": "Madde",
    "number": "5",
    "title": "Görev ve Sorumluluk",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: Amaç, Kapsam ve Tarifler"
    ],
@@ -83,6 +88,7 @@
    "article_kind": "Madde",
    "number": "6",
    "title": "Arşiv Hizmetlerinde Görevlendirilecek Personel",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: Amaç, Kapsam ve Tarifler"
    ],
@@ -95,6 +101,7 @@
    "article_kind": "Madde",
    "number": "7",
    "title": "Koruma Yükümlülüğü",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Arşiv Malzemesi ile Arşivlik Malzemenin Korunması, Birim ve Üniversite Arşivinde Saklanması ve Yararlanma"
    ],
@@ -107,6 +114,7 @@
    "article_kind": "Madde",
    "number": "8",
    "title": "Üniversite ve Birim Arşivleri",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Arşiv Malzemesi ile Arşivlik Malzemenin Korunması, Birim ve Üniversite Arşivinde Saklanması ve Yararlanma"
    ],
@@ -119,6 +127,7 @@
    "article_kind": "Madde",
    "number": "9",
    "title": "Arşiv Malzemesinin Gizliliği",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Arşiv Malzemesi ile Arşivlik Malzemenin Korunması, Birim ve Üniversite Arşivinde Saklanması ve Yararlanma"
    ],
@@ -131,6 +140,7 @@
    "article_kind": "Madde",
    "number": "10",
    "title": "Arşivlerden Yararlanma",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Arşiv Malzemesi ile Arşivlik Malzemenin Korunması, Birim ve Üniversite Arşivinde Saklanması ve Yararlanma"
    ],
@@ -143,6 +153,7 @@
    "article_kind": "Madde",
    "number": "11",
    "title": "Yararlanma Usul ve Esasları",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Arşiv Malzemesi ile Arşivlik Malzemenin Korunması, Birim ve Üniversite Arşivinde Saklanması ve Yararlanma"
    ],
@@ -155,6 +166,7 @@
    "article_kind": "Madde",
    "number": "12",
    "title": "Birim Arşivine Verilecek Malzemenin Ayırımı ve Hazırlanması",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri"
    ],
@@ -167,6 +179,7 @@
    "article_kind": "Madde",
    "number": "13",
    "title": "Uygunluk Kontrolü",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri"
    ],
@@ -179,6 +192,7 @@
    "article_kind": "Madde",
    "number": "14",
    "title": "Malzemenin Birim Arşivine Devri",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri"
    ],
@@ -191,6 +205,7 @@
    "article_kind": "Madde",
    "number": "15",
    "title": "Birim Arşivine Devredilmesi Gerekmeyen Malzeme",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri"
    ],
@@ -203,6 +218,7 @@
    "article_kind": "Madde",
    "number": "16",
    "title": "Malzemenin Birim Arşivinde Tasnifi ve Yerleştirilmesi",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri"
    ],
@@ -215,6 +231,7 @@
    "article_kind": "Madde",
    "number": "17",
    "title": "Malzemenin Birim Arşivinde Saklanma Süresi",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri"
    ],
@@ -227,6 +244,7 @@
    "article_kind": "Madde",
    "number": "18",
    "title": "Birim Arşivinden Yararlanma",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri"
    ],
@@ -239,6 +257,7 @@
    "article_kind": "Madde",
    "number": "19",
    "title": "Birim Arşivinde Ayıklama ve İmha",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri"
    ],
@@ -251,6 +270,7 @@
    "article_kind": "Madde",
    "number": "20",
    "title": "Üniversite Arşivine Devredilecek Malzemenin Ayrılması",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri"
    ],
@@ -263,6 +283,7 @@
    "article_kind": "Madde",
    "number": "21",
    "title": "Üniversite Arşivine Devretme",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri"
    ],
@@ -275,6 +296,7 @@
    "article_kind": "Madde",
    "number": "22",
    "title": "Uygunluk Kontrolü",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri",
     "Üniversite Arşivi İşlemleri"
@@ -288,6 +310,7 @@
    "article_kind": "Madde",
    "number": "23",
    "title": "Üniversite Arşivinde Ayıklama ve İmha",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri",
     "Üniversite Arşivi İşlemleri"
@@ -301,6 +324,7 @@
    "article_kind": "Madde",
    "number": "24",
    "title": "Damgalama",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri",
     "Üniversite Arşivi İşlemleri"
@@ -314,6 +338,7 @@
    "article_kind": "Madde",
    "number": "25",
    "title": "Malzemenin Üniversite Arşivinde Tasnifi ve Yerleştirilmesi",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri",
     "Üniversite Arşivi İşlemleri"
@@ -327,6 +352,7 @@
    "article_kind": "Madde",
    "number": "26",
    "title": "Elektronik Ortamlarda Kaydedilen Arşiv Malzemesi",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri",
     "Üniversite Arşivi İşlemleri"
@@ -340,6 +366,7 @@
    "article_kind": "Madde",
    "number": "27",
    "title": "Malzemenin Üniversite Arşivinde Saklanma Süresi",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri",
     "Üniversite Arşivi İşlemleri"
@@ -353,6 +380,7 @@
    "article_kind": "Madde",
    "number": "28",
    "title": "Malzemenin Envanterlerinin Çıkarılması, Kataloglarının Hazırlanması",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri",
     "Üniversite Arşivi İşlemleri"
@@ -366,6 +394,7 @@
    "article_kind": "Madde",
    "number": "29",
    "title": "Üniversite Arşivinden Yararlanma",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri",
     "Üniversite Arşivi İşlemleri"
@@ -379,6 +408,7 @@
    "article_kind": "Madde",
    "number": "30",
    "title": "Devlet Arşivleri Genel Müdürlüğüne Devredilecek Malzemenin Ayrılması ve Teslimi",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri",
     "Üniversite Arşivi İşlemleri"
@@ -392,6 +422,7 @@
    "article_kind": "Madde",
    "number": "31",
    "title": "Arşiv Malzemesi Devir-Teslim ve Envanter Formunun Düzenlenmesi",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Birim Arşivi İşlemleri",
     "Üniversite Arşivi İşlemleri"
@@ -405,6 +436,7 @@
    "article_kind": "Madde",
    "number": "32",
    "title": "İmha Edilecek Malzemenin Tesbit Ölçüsü",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Muhafazasına Lüzum Kalmayan ve İmha Edilecek Malzeme Ayıklama ve İmha Komisyonları"
    ],
@@ -417,6 +449,7 @@
    "article_kind": "Madde",
    "number": "33",
    "title": "İmha Edilecek Malzeme",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Muhafazasına Lüzum Kalmayan ve İmha Edilecek Malzeme Ayıklama ve İmha Komisyonları"
    ],
@@ -429,6 +462,7 @@
    "article_kind": "Madde",
    "number": "34",
    "title": "Üniversite Arşivinde Yapılacak Ayıklama ve İmha",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Muhafazasına Lüzum Kalmayan ve İmha Edilecek Malzeme Ayıklama ve İmha Komisyonları"
    ],
@@ -441,6 +475,7 @@
    "article_kind": "Madde",
    "number": "35",
    "title": "Ayıklama ve İmha Komisyonlarının Teşkili",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Muhafazasına Lüzum Kalmayan ve İmha Edilecek Malzeme Ayıklama ve İmha Komisyonları"
    ],
@@ -453,6 +488,7 @@
    "article_kind": "Madde",
    "number": "36",
    "title": "Ayıklama ve İmha Komisyonlarının Yetki ve Sorumlulukları",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Muhafazasına Lüzum Kalmayan ve İmha Edilecek Malzeme Ayıklama ve İmha Komisyonları"
    ],
@@ -465,6 +501,7 @@
    "article_kind": "Madde",
    "number": "37",
    "title": "Ayıklama ve İmha Komisyonlarının Çalışma Esasları",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Muhafazasına Lüzum Kalmayan ve İmha Edilecek Malzeme Ayıklama ve İmha Komisyonları"
    ],
@@ -477,6 +514,7 @@
    "article_kind": "Madde",
    "number": "38",
    "title": "Ayıklama ve Tasnif",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: İmha İşlemleri"
    ],
@@ -489,6 +527,7 @@
    "article_kind": "Madde",
    "number": "39",
    "title": "İmha Listelerinin Düzenlenmesi",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: İmha İşlemleri"
    ],
@@ -501,6 +540,7 @@
    "article_kind": "Madde",
    "number": "40",
    "title": "İmha Listelerinin Kesinlik Kazanması",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: İmha İşlemleri"
    ],
@@ -513,6 +553,7 @@
    "article_kind": "Madde",
    "number": "41",
    "title": "İmha Şekilleri",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: İmha İşlemleri"
    ],
@@ -525,6 +566,7 @@
    "article_kind": "Madde",
    "number": "42",
    "title": "İmha Edilecek Malzemenin Ayıklanması",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: İmha İşlemleri"
    ],
@@ -537,6 +579,7 @@
    "article_kind": "Madde",
    "number": "43",
    "title": "İmha Tutanağı",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: İmha İşlemleri"
    ],
@@ -549,6 +592,7 @@
    "article_kind": "Madde",
    "number": "44",
    "title": "İmha Listeleri ve Tutanaklarının Saklanması ve Denetleme",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: İmha İşlemleri"
    ],
@@ -561,6 +605,7 @@
    "article_kind": "Madde",
    "number": "45",
    "title": "Faaliyet Raporu",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Çeşitli ve Son Hükümler"
    ],
@@ -573,6 +618,7 @@
    "article_kind": "Madde",
    "number": "46",
    "title": "Eski Harfli Türkçe (Osmanlıca) Arşiv Malzemesi",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Çeşitli ve Son Hükümler"
    ],
@@ -585,6 +631,7 @@
    "article_kind": "Madde",
    "number": "47",
    "title": "Devlet Arşivleri Genel Müdürlüğü ile İşbirliği",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Çeşitli ve Son Hükümler"
    ],
@@ -597,6 +644,7 @@
    "article_kind": "Madde",
    "number": "48",
    "title": "Yönetmelikte Hüküm Bulunmayan Haller",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Çeşitli ve Son Hükümler"
    ],
@@ -609,6 +657,7 @@
    "article_kind": "Madde",
    "number": "49",
    "title": "Tedbirler",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Çeşitli ve Son Hükümler"
    ],
@@ -621,6 +670,7 @@
    "article_kind": "Ek Madde",
    "number": "1",
    "title": "Yürürlükten Kaldırılan Yönetmelikler",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Çeşitli ve Son Hükümler"
    ],
@@ -633,6 +683,7 @@
    "article_kind": "Madde",
    "number": "50",
    "title": "Yürürlük",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Çeşitli ve Son Hükümler"
    ],
@@ -645,6 +696,7 @@
    "article_kind": "Madde",
    "number": "51",
    "title": "Yürütme",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Çeşitli ve Son Hükümler"
    ],
@@ -657,6 +709,7 @@
    "article_kind": "",
    "number": "",
    "title": "Ek: 1 ARŞİV YER DAMGASI (Evrakın arka yüzüne)",
+   "status": null,
    "path": [
     "Ek: 1: ARŞİV YER DAMGASI (Evrakın arka yüzüne)"
    ],
@@ -669,6 +722,7 @@
    "article_kind": "",
    "number": "",
    "title": "Ek: 2",
+   "status": null,
    "path": [
     "Ek: 2"
    ],
@@ -681,6 +735,7 @@
    "article_kind": "",
    "number": "",
    "title": "Ek: 3 ETİKET (Kutu veya klâsörün sırt kısmına)",
+   "status": null,
    "path": [
     "Ek: 3: ETİKET (Kutu veya klâsörün sırt kısmına)"
    ],
@@ -693,6 +748,7 @@
    "article_kind": "",
    "number": "",
    "title": "Ek: 4",
+   "status": null,
    "path": [
     "Ek: 4"
    ],
@@ -705,6 +761,7 @@
    "article_kind": "",
    "number": "",
    "title": "Ek: 5",
+   "status": null,
    "path": [
     "Ek: 5"
    ],

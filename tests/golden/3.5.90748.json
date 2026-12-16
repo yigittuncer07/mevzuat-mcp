@@ -19,6 +19,7 @@
    "article_kind": "Madde",
    "number": "1",
    "title": "Amaç",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Genel Hükümler"
    ],
@@ -31,6 +32,7 @@
    "article_kind": "Madde",
    "number": "2",
    "title": "Haksız mal edinme",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Genel Hükümler"
    ],
@@ -43,6 +45,7 @@
    "article_kind": "Madde",
    "number": "3",
    "title": "Mal bildiriminde bulunacaklar",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Mal Bildiriminde Bulunacaklar ve Verileceği Merciler"
    ],
@@ -55,6 +58,7 @@
    "article_kind": "Madde",
    "number": "4",
    "title": "Eşlerin mal bildirimi",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Mal Bildiriminde Bulunacaklar ve Verileceği Merciler"
    ],
@@ -67,6 +71,7 @@
    "article_kind": "Madde",
    "number": "5",
    "title": "Birden fazla mal bildirimi",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Mal Bildiriminde Bulunacaklar ve Verileceği Merciler"
    ],
@@ -79,6 +84,7 @@
    "article_kind": "Madde",
    "number": "6",
    "title": "Mal bildiriminin verileceği merciler",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Mal Bildiriminde Bulunacaklar ve Verileceği Merciler"
    ],
@@ -91,6 +97,7 @@
    "article_kind": "Madde",
    "number": "7",
    "title": "Sorumluluk",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Mal Bildiriminde Bulunacaklar ve Verileceği Merciler"
    ],
@@ -103,6 +110,7 @@
    "article_kind": "Madde",
    "number": "8",
    "title": "Mal bildiriminin konusu",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Mal Bildirimleri"
    ],
@@ -115,6 +123,7 @@
    "article_kind": "Madde",
    "number": "9",
    "title": "Mal bildiriminin verilme zamanı",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Mal Bildirimleri"
    ],
@@ -127,6 +136,7 @@
    "article_kind": "Madde",
    "number": "10",
    "title": "Ek mal bildirimi",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Mal Bildirimleri"
    ],
@@ -139,6 +149,7 @@
    "article_kind": "Madde",
    "number": "11",
    "title": "Mal bildiriminin yenilenmesi",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Mal Bildirimleri"
    ],
@@ -151,6 +162,7 @@
    "article_kind": "Madde",
    "number": "12",
    "title": "Mal bildirim formunun doldurulması",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Mal Bildirimleri"
    ],
@@ -163,6 +175,7 @@
    "article_kind": "Madde",
    "number": "13",
    "title": "Hediye ve hibe",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Hediye ve Hibeler"
    ],
@@ -175,6 +188,7 @@
    "article_kind": "Madde",
    "number": "14",
    "title": "Hediye ve hibe eşyalarda yapılacak işlem",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Hediye ve Hibeler"
    ],
@@ -187,6 +201,7 @@
    "article_kind": "Madde",
    "number": "15",
    "title": "Mal bildirimlerinin gizliliği",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Çeşitli Hükümler"
    ],
@@ -199,6 +214,7 @@
    "article_kind": "Madde",
    "number": "16",
    "title": "Bilgi verme zorunluluğu",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Çeşitli Hükümler"
    ],
@@ -211,6 +227,7 @@
    "article_kind": "Madde",
    "number": "17",
    "title": "Süresinde mal bildiriminde bulunmama",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Çeşitli Hükümler"
    ],
@@ -223,6 +240,7 @@
    "article_kind": "Madde",
    "number": "18",
    "title": "Mal bildirimlerinin karşılaştırılması",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Çeşitli Hükümler"
    ],
@@ -235,6 +253,7 @@
    "article_kind": "Madde",
    "number": "19",
    "title": "Hukuki dayanak",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Çeşitli Hükümler"
    ],
@@ -247,6 +266,7 @@
    "article_kind": "Madde",
    "number": "20",
    "title": "Yürürlük",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Çeşitli Hükümler"
    ],
@@ -259,6 +279,7 @@
    "article_kind": "Madde",
    "number": "21",
    "title": "Yürütme",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Çeşitli Hükümler"
    ],
@@ -273,6 +294,7 @@
    "article_kind": "",
    "number": "",
    "title": "",
+   "status": null,
    "path": [
     "BÖLÜM - 1: KİMLİK BİLGİLERİ"
    ],
@@ -285,6 +307,7 @@
    "article_kind": "",
    "number": "",
    "title": "YÜRÜRLÜĞE KONULAN YÖNETMELİĞE EK VE DEĞİŞİKLİK GETİREN",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "384 608e9cab352d YÜRÜRLÜĞE KONULAN YÖNETMELİĞE EK VE DEĞİŞİKLİK GETİREN\nYÖNETMELİKLERİN YÜRÜRLÜĞE"

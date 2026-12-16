@@ -21,6 +21,7 @@
    "article_kind": "Madde",
    "number": "1",
    "title": "Amaç",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Amaç, Kapsam, Dayanak ve Tanımlar"
    ],
@@ -33,6 +34,7 @@
    "article_kind": "Madde",
    "number": "2",
    "title": "Kapsam",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Amaç, Kapsam, Dayanak ve Tanımlar"
    ],
@@ -45,6 +47,7 @@
    "article_kind": "Madde",
    "number": "3",
    "title": "Dayanak",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Amaç, Kapsam, Dayanak ve Tanımlar"
    ],
@@ -57,6 +60,7 @@
    "article_kind": "Madde",
    "number": "4",
    "title": "Tanımlar",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Amaç, Kapsam, Dayanak ve Tanımlar"
    ],
@@ -69,6 +73,7 @@
    "article_kind": "Madde",
    "number": "5",
    "title": "Eğitim-öğretim türleri",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Eğitim-Öğretim ile İlgili Esaslar"
    ],
@@ -81,6 +86,7 @@
    "article_kind": "Madde",
    "number": "6",
    "title": "Eğitim-öğretim süreleri",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Eğitim-Öğretim ile İlgili Esaslar"
    ],
@@ -93,6 +99,7 @@
    "article_kind": "Madde",
    "number": "7",
    "title": "Eğitim-öğretim dönemleri ve akademik takvim",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Eğitim-Öğretim ile İlgili Esaslar"
    ],
@@ -105,6 +112,7 @@
    "article_kind": "Madde",
    "number": "8",
    "title": "Sınıf veya ders geçme",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Eğitim-Öğretim ile İlgili Esaslar"
    ],
@@ -117,6 +125,7 @@
    "article_kind": "Madde",
    "number": "9",
    "title": "Hazırlık sınıfı, yeterlik ve muafiyet sınavları",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Eğitim-Öğretim ile İlgili Esaslar"
    ],
@@ -129,6 +138,7 @@
    "article_kind": "Madde",
    "number": "10",
    "title": "Yan dal programı",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Eğitim-Öğretim ile İlgili Esaslar"
    ],
@@ -141,6 +151,7 @@
    "article_kind": "Madde",
    "number": "11",
    "title": "Çift ana dal programı",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Eğitim-Öğretim ile İlgili Esaslar"
    ],
@@ -153,6 +164,7 @@
    "article_kind": "Madde",
    "number": "12",
    "title": "Yatay geçişler",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Eğitim-Öğretim ile İlgili Esaslar"
    ],
@@ -165,6 +177,7 @@
    "article_kind": "Madde",
    "number": "13",
    "title": "Dikey geçişler",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Eğitim-Öğretim ile İlgili Esaslar"
    ],
@@ -177,6 +190,7 @@
    "article_kind": "Madde",
    "number": "14",
    "title": "Üniversiteye kabul ve kayıt",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Öğrenci Kabul-Kayıt İşlemleri"
    ],
@@ -189,6 +203,7 @@
    "article_kind": "Madde",
    "number": "15",
    "title": "Danışman tayini",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Öğrenci Kabul-Kayıt İşlemleri"
    ],
@@ -201,6 +216,7 @@
    "article_kind": "Madde",
    "number": "16",
    "title": "Katkı payı, öğrenim ücreti",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Öğrenci Kabul-Kayıt İşlemleri"
    ],
@@ -213,6 +229,7 @@
    "article_kind": "Madde",
    "number": "17",
    "title": "Kayıt yenileme",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Öğrenci Kabul-Kayıt İşlemleri"
    ],
@@ -225,6 +242,7 @@
    "article_kind": "Madde",
    "number": "18",
    "title": "Öğrenci kimlik kartı",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Öğrenci Kabul-Kayıt İşlemleri"
    ],
@@ -237,6 +255,7 @@
    "article_kind": "Madde",
    "number": "19",
    "title": "Kayıt dondurma",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Öğrenci Kabul-Kayıt İşlemleri"
    ],
@@ -249,6 +268,7 @@
    "article_kind": "Madde",
    "number": "20",
    "title": "Kayıt silme veya sildirme",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Öğrenci Kabul-Kayıt İşlemleri"
    ],
@@ -261,6 +281,7 @@
    "article_kind": "Madde",
    "number": "21",
    "title": "Adres bildirme ve tebligat",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Öğrenci Kabul-Kayıt İşlemleri"
    ],
@@ -273,6 +294,7 @@
    "article_kind": "Madde",
    "number": "22",
    "title": "Dersler ile ilgili esaslar",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Dersler, Ders Kaydı, Ders Muafiyeti ve Devam Durumu"
    ],
@@ -285,6 +307,7 @@
    "article_kind": "Madde",
    "number": "23",
    "title": "Ders kayıt ve ders tekrarı",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Dersler, Ders Kaydı, Ders Muafiyeti ve Devam Durumu"
    ],
@@ -297,6 +320,7 @@
    "article_kind": "Madde",
    "number": "24",
    "title": "Zorunlu, ortak zorunlu, kurul/komite ve seçmeli dersler",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Dersler, Ders Kaydı, Ders Muafiyeti ve Devam Durumu"
    ],
@@ -309,6 +333,7 @@
    "article_kind": "Madde",
    "number": "25",
    "title": "Ön koşullu dersler",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Dersler, Ders Kaydı, Ders Muafiyeti ve Devam Durumu"
    ],
@@ -321,6 +346,7 @@
    "article_kind": "Madde",
    "number": "26",
    "title": "Ders muafiyeti",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Dersler, Ders Kaydı, Ders Muafiyeti ve Devam Durumu"
    ],
@@ -333,6 +359,7 @@
    "article_kind": "Madde",
    "number": "27",
    "title": "Ders alma, transfer etme, değişim programı ve özel öğrenci",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Dersler, Ders Kaydı, Ders Muafiyeti ve Devam Durumu"
    ],
@@ -345,6 +372,7 @@
    "article_kind": "Madde",
    "number": "28",
    "title": "İşyeri eğitimi, bitirme ödevi, bitirme projesi, bitirme tasarım projesi ve staj",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Dersler, Ders Kaydı, Ders Muafiyeti ve Devam Durumu"
    ],
@@ -357,6 +385,7 @@
    "article_kind": "Madde",
    "number": "29",
    "title": "Devam durumu",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Dersler, Ders Kaydı, Ders Muafiyeti ve Devam Durumu"
    ],
@@ -369,6 +398,7 @@
    "article_kind": "Madde",
    "number": "30",
    "title": "Sınavların şekline ve yapılışına ilişkin esaslar",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Sınavlar ve Değerlendirme"
    ],
@@ -381,6 +411,7 @@
    "article_kind": "Madde",
    "number": "31",
    "title": "Sınavlara girme şartları",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Sınavlar ve Değerlendirme"
    ],
@@ -393,6 +424,7 @@
    "article_kind": "Madde",
    "number": "32",
    "title": "Sınav programı",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Sınavlar ve Değerlendirme"
    ],
@@ -405,6 +437,7 @@
    "article_kind": "Madde",
    "number": "33",
    "title": "Sınav türleri",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Sınavlar ve Değerlendirme"
    ],
@@ -419,6 +452,7 @@
    "article_kind": "Madde",
    "number": "34",
    "title": "Sınav değerlendirme esasları",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Sınavlar ve Değerlendirme"
    ],
@@ -431,6 +465,7 @@
    "article_kind": "Madde",
    "number": "35",
    "title": "Ağırlıklı ortalamalar",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Sınavlar ve Değerlendirme"
    ],
@@ -443,6 +478,7 @@
    "article_kind": "Madde",
    "number": "36",
    "title": "Kredi hesabı",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Sınavlar ve Değerlendirme"
    ],
@@ -455,6 +491,7 @@
    "article_kind": "Madde",
    "number": "37",
    "title": "Sınav notuna itiraz ve ilan edilen notun değiştirilmesi",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Sınavlar ve Değerlendirme"
    ],
@@ -467,6 +504,7 @@
    "article_kind": "Madde",
    "number": "38",
    "title": "Mezuniyet",
+   "status": null,
    "path": [
     "ALTINCI BÖLÜM: Mezuniyet, Onur ve Yüksek Onur, Diploma, Ön Lisansa İntibak"
    ],
@@ -479,6 +517,7 @@
    "article_kind": "Madde",
    "number": "39",
    "title": "Onur ve yüksek onur öğrencileri",
+   "status": null,
    "path": [
     "ALTINCI BÖLÜM: Mezuniyet, Onur ve Yüksek Onur, Diploma, Ön Lisansa İntibak"
    ],
@@ -491,6 +530,7 @@
    "article_kind": "Madde",
    "number": "40",
    "title": "Diplomalar",
+   "status": null,
    "path": [
     "ALTINCI BÖLÜM: Mezuniyet, Onur ve Yüksek Onur, Diploma, Ön Lisansa İntibak"
    ],
@@ -503,6 +543,7 @@
    "article_kind": "Madde",
    "number": "41",
    "title": "Ön lisansa intibak",
+   "status": null,
    "path": [
     "ALTINCI BÖLÜM: Mezuniyet, Onur ve Yüksek Onur, Diploma, Ön Lisansa İntibak"
    ],
@@ -515,6 +556,7 @@
    "article_kind": "Madde",
    "number": "42",
    "title": "Haklı ve geçerli mazeretler",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -527,6 +569,7 @@
    "article_kind": "Madde",
    "number": "43",
    "title": "Engelli öğrenciler",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -539,6 +582,7 @@
    "article_kind": "Madde",
    "number": "44",
    "title": "Disiplin işleri",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -551,6 +595,7 @@
    "article_kind": "Madde",
    "number": "45",
    "title": "Lisans tamamlama",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -563,6 +608,7 @@
    "article_kind": "Madde",
    "number": "46",
    "title": "Yönetmelikte hüküm bulunmayan haller",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -575,6 +621,7 @@
    "article_kind": "Madde",
    "number": "47",
    "title": "Yürürlükten kaldırılan yönetmelikler",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: Çeşitli ve Son Hükümler"
    ],
@@ -587,6 +634,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: Çeşitli ve Son Hükümler",
     "Geçici hükümler"
@@ -600,6 +648,7 @@
    "article_kind": "Madde",
    "number": "48",
    "title": "Yürürlük",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: Çeşitli ve Son Hükümler",
     "Geçici hükümler"
@@ -613,6 +662,7 @@
    "article_kind": "Madde",
    "number": "49",
    "title": "Yürütme",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: Çeşitli ve Son Hükümler",
     "Geçici hükümler"
@@ -626,6 +676,7 @@
    "article_kind": "",
    "number": "",
    "title": "Yönetmeliğin Yayımlandığı Resmî Gazete’nin",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "192 12f9a1c35330 Yönetmeliğin Yayımlandığı Resmî Gazete’nin\nTarihi | Sayısı\n26/7/2020 | 31197\nYön"

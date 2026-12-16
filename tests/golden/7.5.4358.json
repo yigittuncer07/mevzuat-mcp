@@ -15,6 +15,7 @@
    "article_kind": "Madde",
    "number": "1",
    "title": "Amaç",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Amaç, Kapsam, Dayanak ve Tanımlar"
    ],
@@ -27,6 +28,7 @@
    "article_kind": "Madde",
    "number": "2",
    "title": "Kapsam",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Amaç, Kapsam, Dayanak ve Tanımlar"
    ],
@@ -39,6 +41,7 @@
    "article_kind": "Madde",
    "number": "3",
    "title": "Dayanak",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Amaç, Kapsam, Dayanak ve Tanımlar"
    ],
@@ -51,6 +54,7 @@
    "article_kind": "Madde",
    "number": "4",
    "title": "Tanımlar",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Amaç, Kapsam, Dayanak ve Tanımlar"
    ],
@@ -63,6 +67,7 @@
    "article_kind": "Madde",
    "number": "5",
    "title": "Altyapılı Arsa Üretimi ve Tahsis Komisyonu",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Altyapılı Arsa Üretimi ve Tahsis Komisyonu"
    ],
@@ -75,6 +80,7 @@
    "article_kind": "Madde",
    "number": "6",
    "title": "Ön Yapılabilirlik Raporlarının Hazırlanması ve Arazi - Arsa Seçimi",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Altyapılı Arsa Üretimi ve Tahsis Komisyonu"
    ],
@@ -87,6 +93,7 @@
    "article_kind": "Madde",
    "number": "7",
    "title": "Arsa ve Arazi Temini",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Altyapılı Arsa Üretimi"
    ],
@@ -99,6 +106,7 @@
    "article_kind": "Madde",
    "number": "8",
    "title": "Altyapılı Arsa Üretimi İçin Yerine Getirilmesi Gereken Hizmetler",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Altyapılı Arsa Üretimi"
    ],
@@ -111,6 +119,7 @@
    "article_kind": "Madde",
    "number": "9",
    "title": "Altyapılı Arsa Değerinin Belirlenmesi ve Tahsis Kararının Alınması",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Altyapılı Arsa Üretimi"
    ],
@@ -123,6 +132,7 @@
    "article_kind": "Madde",
    "number": "10",
    "title": "Tahsis Yoluyla Altyapılı Arsa Satışı",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Tahsis Yoluyla Altyapılı Arsa Satış İşlemleri"
    ],
@@ -135,6 +145,7 @@
    "article_kind": "Madde",
    "number": "11",
    "title": "Altyapılı Arsa Tahsis Şartları",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Tahsis Yoluyla Altyapılı Arsa Satış İşlemleri"
    ],
@@ -147,6 +158,7 @@
    "article_kind": "Madde",
    "number": "12",
    "title": "İlan ve Başvuru",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Tahsis Yoluyla Altyapılı Arsa Satış İşlemleri"
    ],
@@ -159,6 +171,7 @@
    "article_kind": "Madde",
    "number": "13",
    "title": "Tahsis Teminatı",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Tahsis Yoluyla Altyapılı Arsa Satış İşlemleri"
    ],
@@ -171,6 +184,7 @@
    "article_kind": "Madde",
    "number": "14",
    "title": "Ödeme Şartları",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Tahsis Yoluyla Altyapılı Arsa Satış İşlemleri"
    ],
@@ -183,6 +197,7 @@
    "article_kind": "Madde",
    "number": "15",
    "title": "Tahsis ve Teslim",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Tahsis Yoluyla Altyapılı Arsa Satış İşlemleri"
    ],
@@ -195,6 +210,7 @@
    "article_kind": "Madde",
    "number": "16",
    "title": "Yapım Süreci",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Tahsis Yoluyla Altyapılı Arsa Satış İşlemleri"
    ],
@@ -207,6 +223,7 @@
    "article_kind": "Madde",
    "number": "17",
    "title": "Tescil",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Tahsis Yoluyla Altyapılı Arsa Satış İşlemleri"
    ],
@@ -219,6 +236,7 @@
    "article_kind": "Madde",
    "number": "18",
    "title": "Devir",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Tahsis Yoluyla Altyapılı Arsa Satış İşlemleri"
    ],
@@ -231,6 +249,7 @@
    "article_kind": "Madde",
    "number": "19",
    "title": "Tahsis Yoluyla Altyapılı Arsa Satış Sözleşmesine Aykırılık Halleri",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Tahsis Yoluyla Altyapılı Arsa Satış İşlemleri"
    ],
@@ -243,6 +262,7 @@
    "article_kind": "Madde",
    "number": "20",
    "title": "Yürürlükten Kaldırma",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Tahsis Yoluyla Altyapılı Arsa Satış İşlemleri"
    ],
@@ -255,6 +275,7 @@
    "article_kind": "Madde",
    "number": "21",
    "title": "Yürürlük",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Tahsis Yoluyla Altyapılı Arsa Satış İşlemleri"
    ],
@@ -267,6 +288,7 @@
    "article_kind": "Madde",
    "number": "22",
    "title": "Yürütme",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Tahsis Yoluyla Altyapılı Arsa Satış İşlemleri"
    ],

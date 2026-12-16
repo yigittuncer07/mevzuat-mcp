@@ -326,6 +326,7 @@
    "article_kind": "Madde",
    "number": "1",
    "title": "Cumhurbaşkanı",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: CUMHURBAŞKANLIĞI MAKAMI"
    ],
@@ -338,6 +339,7 @@
    "article_kind": "Madde",
    "number": "2",
    "title": "Cumhurbaşkanı Özel Kalem Müdürlüğü",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: CUMHURBAŞKANLIĞI MAKAMI"
    ],
@@ -350,6 +352,7 @@
    "article_kind": "Madde",
    "number": "3",
    "title": "Cumhurbaşkanı Başdanışmanı ve Danışmanı",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: CUMHURBAŞKANLIĞI MAKAMI"
    ],
@@ -362,6 +365,7 @@
    "article_kind": "Madde",
    "number": "4",
    "title": "Özel temsilci",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: CUMHURBAŞKANLIĞI MAKAMI"
    ],
@@ -374,6 +378,7 @@
    "article_kind": "Madde",
    "number": "4/A",
    "title": "Cumhurbaşkanlığı Yüksek İstişare Kurulu",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: CUMHURBAŞKANLIĞI MAKAMI"
    ],
@@ -386,6 +391,7 @@
    "article_kind": "Madde",
    "number": "5",
    "title": "Genel Sekreter",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: CUMHURBAŞKANLIĞI GENEL SEKRETERLİĞİ[1]"
    ],
@@ -400,6 +406,7 @@
    "article_kind": "Madde",
    "number": "6",
    "title": "Görevler ve birimler",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: CUMHURBAŞKANLIĞI GENEL SEKRETERLİĞİ[1]"
    ],
@@ -414,6 +421,7 @@
    "article_kind": "Madde",
    "number": "7",
    "title": "Hukuk ve Mevzuat Genel Müdürlüğü",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: CUMHURBAŞKANLIĞI GENEL SEKRETERLİĞİ[1]"
    ],
@@ -426,6 +434,7 @@
    "article_kind": "Madde",
    "number": "8",
    "title": "Personel ve Prensipler Genel Müdürlüğü",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: CUMHURBAŞKANLIĞI GENEL SEKRETERLİĞİ[1]"
    ],
@@ -443,6 +452,7 @@
    "article_kind": "Madde",
    "number": "9",
    "title": "Güvenlik İşleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: CUMHURBAŞKANLIĞI GENEL SEKRETERLİĞİ[1]"
    ],
@@ -455,6 +465,7 @@
    "article_kind": "Madde",
    "number": "10",
    "title": "Destek ve Mali Hizmetler Genel Müdürlüğü",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: CUMHURBAŞKANLIĞI GENEL SEKRETERLİĞİ[1]"
    ],
@@ -467,6 +478,7 @@
    "article_kind": "Madde",
    "number": "10/A",
    "title": "Koruma Hizmetleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: CUMHURBAŞKANLIĞI GENEL SEKRETERLİĞİ[1]"
    ],
@@ -483,6 +495,7 @@
    "article_kind": "Madde",
    "number": "11",
    "title": "Kadrolar",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: CUMHURBAŞKANLIĞI GENEL SEKRETERLİĞİ[1]"
    ],
@@ -497,6 +510,7 @@
    "article_kind": "Madde",
    "number": "12",
    "title": "Atama ve görevlendirmeler",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: CUMHURBAŞKANLIĞI GENEL SEKRETERLİĞİ[1]"
    ],
@@ -513,6 +527,7 @@
    "article_kind": "Madde",
    "number": "13",
    "title": "Personelin statüsü",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: CUMHURBAŞKANLIĞI GENEL SEKRETERLİĞİ[1]"
    ],
@@ -530,6 +545,7 @@
    "article_kind": "Madde",
    "number": "14",
    "title": "Sözleşmeli personele ilişkin hükümler",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: CUMHURBAŞKANLIĞI GENEL SEKRETERLİĞİ[1]"
    ],
@@ -545,6 +561,7 @@
    "article_kind": "Madde",
    "number": "14/A",
    "title": "Hizmetine ihtiyaç kalmayan sözleşmeli personel",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: CUMHURBAŞKANLIĞI GENEL SEKRETERLİĞİ[1]"
    ],
@@ -557,6 +574,7 @@
    "article_kind": "Madde",
    "number": "15",
    "title": "Personele ilişkin diğer işlemler",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: CUMHURBAŞKANLIĞI GENEL SEKRETERLİĞİ[1]"
    ],
@@ -572,6 +590,7 @@
    "article_kind": "Madde",
    "number": "16",
    "title": "Yöneticilerin sorumlulukları ve yetki devri",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: CUMHURBAŞKANLIĞI GENEL SEKRETERLİĞİ[1]"
    ],
@@ -586,6 +605,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: CUMHURBAŞKANLIĞI GENEL SEKRETERLİĞİ[1]"
    ],
@@ -598,6 +618,7 @@
    "article_kind": "Geçici Madde",
    "number": "2",
    "title": "",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: CUMHURBAŞKANLIĞI GENEL SEKRETERLİĞİ[1]"
    ],
@@ -610,6 +631,7 @@
    "article_kind": "Madde",
    "number": "17",
    "title": "Cumhurbaşkanı Yardımcıları",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURBAŞKANI YARDIMCILARI VE CUMHURBAŞKANINA VEKÂLET"
    ],
@@ -622,6 +644,7 @@
    "article_kind": "Madde",
    "number": "18",
    "title": "Cumhurbaşkanına vekâlet",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURBAŞKANI YARDIMCILARI VE CUMHURBAŞKANINA VEKÂLET"
    ],
@@ -634,6 +657,7 @@
    "article_kind": "Madde",
    "number": "19",
    "title": "Cumhurbaşkanı Yardımcıları Özel Kalem Müdürlükleri",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURBAŞKANI YARDIMCILARI VE CUMHURBAŞKANINA VEKÂLET"
    ],
@@ -648,6 +672,7 @@
    "article_kind": "Madde",
    "number": "20",
    "title": "Kuruluş",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: CUMHURBAŞKANLIĞI POLİTİKA KURULLARI",
     "BİRİNCİ BÖLÜM: Kurulların Oluşumu"
@@ -663,6 +688,7 @@
    "article_kind": "Madde",
    "number": "21",
    "title": "Kurul Başkanı, başkanvekilleri ve üyeleri",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: CUMHURBAŞKANLIĞI POLİTİKA KURULLARI",
     "BİRİNCİ BÖLÜM: Kurulların Oluşumu"
@@ -676,6 +702,7 @@
    "article_kind": "Madde",
    "number": "22",
    "title": "Kurulların genel görev ve yetkileri",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: CUMHURBAŞKANLIĞI POLİTİKA KURULLARI",
     "BİRİNCİ BÖLÜM: Kurulların Oluşumu"
@@ -689,6 +716,7 @@
    "article_kind": "Madde",
    "number": "23",
    "title": "Bilim, Teknoloji ve Yenilik Politikaları Kurulu",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: CUMHURBAŞKANLIĞI POLİTİKA KURULLARI",
     "İKİNCİ BÖLÜM: Kurullar"
@@ -702,6 +730,7 @@
    "article_kind": "Madde",
    "number": "24",
    "title": "Eğitim ve Öğretim Politikaları Kurulu",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: CUMHURBAŞKANLIĞI POLİTİKA KURULLARI",
     "İKİNCİ BÖLÜM: Kurullar"
@@ -715,6 +744,7 @@
    "article_kind": "Madde",
    "number": "25",
    "title": "Ekonomi Politikaları Kurulu",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: CUMHURBAŞKANLIĞI POLİTİKA KURULLARI",
     "İKİNCİ BÖLÜM: Kurullar"
@@ -728,6 +758,7 @@
    "article_kind": "Madde",
    "number": "26",
    "title": "Güvenlik ve Dış Politikalar Kurulu",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: CUMHURBAŞKANLIĞI POLİTİKA KURULLARI",
     "İKİNCİ BÖLÜM: Kurullar"
@@ -741,6 +772,7 @@
    "article_kind": "Madde",
    "number": "27",
    "title": "Hukuk Politikaları Kurulu",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: CUMHURBAŞKANLIĞI POLİTİKA KURULLARI",
     "İKİNCİ BÖLÜM: Kurullar"
@@ -754,6 +786,7 @@
    "article_kind": "Madde",
    "number": "28",
    "title": "Kültür ve Sanat Politikaları Kurulu",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: CUMHURBAŞKANLIĞI POLİTİKA KURULLARI",
     "İKİNCİ BÖLÜM: Kurullar"
@@ -767,6 +800,7 @@
    "article_kind": "Madde",
    "number": "29",
    "title": "Sağlık Politikaları Kurulu",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: CUMHURBAŞKANLIĞI POLİTİKA KURULLARI",
     "İKİNCİ BÖLÜM: Kurullar"
@@ -780,6 +814,7 @@
    "article_kind": "Madde",
    "number": "30",
    "title": "Sosyal ve Gençlik Politikaları Kurulu",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: CUMHURBAŞKANLIĞI POLİTİKA KURULLARI",
     "İKİNCİ BÖLÜM: Kurullar"
@@ -795,6 +830,7 @@
    "article_kind": "Madde",
    "number": "30/A",
    "title": "Tarım ve Gıda Politikaları Kurulu",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: CUMHURBAŞKANLIĞI POLİTİKA KURULLARI",
     "İKİNCİ BÖLÜM: Kurullar"
@@ -808,6 +844,7 @@
    "article_kind": "Madde",
    "number": "31",
    "title": "Yerel Yönetim ve Afet Politikaları Kurulu",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: CUMHURBAŞKANLIĞI POLİTİKA KURULLARI",
     "İKİNCİ BÖLÜM: Kurullar"
@@ -823,6 +860,7 @@
    "article_kind": "Madde",
    "number": "32",
    "title": "Bakanlıklar ile kurum ve kuruluşlarla koordinasyon toplantıları",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: CUMHURBAŞKANLIĞI POLİTİKA KURULLARI",
     "ÜÇÜNCÜ BÖLÜM: Koordinasyon Toplantıları"
@@ -836,6 +874,7 @@
    "article_kind": "Madde",
    "number": "33",
    "title": "Kurulların çalışma usul ve esasları",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: CUMHURBAŞKANLIĞI POLİTİKA KURULLARI",
     "DÖRDÜNCÜ BÖLÜM: Çalışma Usul ve Esasları ile Mali Hükümler"
@@ -849,6 +888,7 @@
    "article_kind": "Madde",
    "number": "34",
    "title": "Personel ve sekretarya",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: CUMHURBAŞKANLIĞI POLİTİKA KURULLARI",
     "DÖRDÜNCÜ BÖLÜM: Çalışma Usul ve Esasları ile Mali Hükümler"
@@ -864,6 +904,7 @@
    "article_kind": "Madde",
    "number": "35",
    "title": "Mali hükümler",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: CUMHURBAŞKANLIĞI POLİTİKA KURULLARI",
     "DÖRDÜNCÜ BÖLÜM: Çalışma Usul ve Esasları ile Mali Hükümler"
@@ -877,6 +918,7 @@
    "article_kind": "Madde",
    "number": "36",
    "title": "Bilgi toplama ve sır saklama yükümlülüğü",
+   "status": "annulled",
    "path": [
     "DÖRDÜNCÜ KISIM: CUMHURBAŞKANLIĞI POLİTİKA KURULLARI",
     "DÖRDÜNCÜ BÖLÜM: Çalışma Usul ve Esasları ile Mali Hükümler"
@@ -890,6 +932,7 @@
    "article_kind": "Madde",
    "number": "37",
    "title": "",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: CUMHURBAŞKANLIĞINA BAĞLI KURUM VE KURULUŞLAR"
    ],
@@ -904,6 +947,7 @@
    "article_kind": "Madde",
    "number": "38",
    "title": "Görev",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BİRİNCİ BÖLÜM: Adalet Bakanlığı"
@@ -919,6 +963,7 @@
    "article_kind": "Madde",
    "number": "39",
    "title": "Teşkilat",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BİRİNCİ BÖLÜM: Adalet Bakanlığı"
@@ -932,6 +977,7 @@
    "article_kind": "Madde",
    "number": "40",
    "title": "Hizmet birimleri",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BİRİNCİ BÖLÜM: Adalet Bakanlığı"
@@ -948,6 +994,7 @@
    "article_kind": "Madde",
    "number": "41",
    "title": "Ceza İşleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BİRİNCİ BÖLÜM: Adalet Bakanlığı"
@@ -961,6 +1008,7 @@
    "article_kind": "Madde",
    "number": "41/A",
    "title": "Hukuk İşleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BİRİNCİ BÖLÜM: Adalet Bakanlığı"
@@ -974,6 +1022,7 @@
    "article_kind": "Madde",
    "number": "42",
    "title": "Mevzuat Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BİRİNCİ BÖLÜM: Adalet Bakanlığı"
@@ -987,6 +1036,7 @@
    "article_kind": "Madde",
    "number": "43",
    "title": "Ceza ve Tevkifevleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BİRİNCİ BÖLÜM: Adalet Bakanlığı"
@@ -1002,6 +1052,7 @@
    "article_kind": "Madde",
    "number": "44",
    "title": "Adli Sicil ve İstatistik Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BİRİNCİ BÖLÜM: Adalet Bakanlığı"
@@ -1015,6 +1066,7 @@
    "article_kind": "Madde",
    "number": "45",
    "title": "Dış İlişkiler ve Avrupa Birliği Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BİRİNCİ BÖLÜM: Adalet Bakanlığı"
@@ -1032,6 +1084,7 @@
    "article_kind": "Madde",
    "number": "46",
    "title": "Personel Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BİRİNCİ BÖLÜM: Adalet Bakanlığı"
@@ -1045,6 +1098,7 @@
    "article_kind": "Madde",
    "number": "46/A",
    "title": "Hukuk Hizmetleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BİRİNCİ BÖLÜM: Adalet Bakanlığı"
@@ -1058,6 +1112,7 @@
    "article_kind": "Madde",
    "number": "46/B",
    "title": "Bilgi İşlem Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BİRİNCİ BÖLÜM: Adalet Bakanlığı"
@@ -1071,6 +1126,7 @@
    "article_kind": "Madde",
    "number": "47",
    "title": "Teftiş Kurulu Başkanlığı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BİRİNCİ BÖLÜM: Adalet Bakanlığı"
@@ -1086,6 +1142,7 @@
    "article_kind": "Madde",
    "number": "48",
    "title": "Strateji Geliştirme Başkanlığı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BİRİNCİ BÖLÜM: Adalet Bakanlığı"
@@ -1101,6 +1158,7 @@
    "article_kind": "Madde",
    "number": "49",
    "title": "İnsan Hakları Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BİRİNCİ BÖLÜM: Adalet Bakanlığı"
@@ -1116,6 +1174,7 @@
    "article_kind": "Madde",
    "number": "50",
    "title": "Eğitim Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BİRİNCİ BÖLÜM: Adalet Bakanlığı"
@@ -1131,6 +1190,7 @@
    "article_kind": "Madde",
    "number": "51",
    "title": "İcra İşleri Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BİRİNCİ BÖLÜM: Adalet Bakanlığı"
@@ -1147,6 +1207,7 @@
    "article_kind": "Madde",
    "number": "52",
    "title": "Destek Hizmetleri Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BİRİNCİ BÖLÜM: Adalet Bakanlığı"
@@ -1162,6 +1223,7 @@
    "article_kind": "Madde",
    "number": "53",
    "title": "Adli Destek ve Mağdur Hizmetleri Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BİRİNCİ BÖLÜM: Adalet Bakanlığı"
@@ -1175,6 +1237,7 @@
    "article_kind": "Madde",
    "number": "54",
    "title": "Acil Durumlar ve Savunma Planlaması Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BİRİNCİ BÖLÜM: Adalet Bakanlığı"
@@ -1188,6 +1251,7 @@
    "article_kind": "Madde",
    "number": "55",
    "title": "Basın ve Halkla İlişkiler Müşavirliği",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BİRİNCİ BÖLÜM: Adalet Bakanlığı"
@@ -1201,6 +1265,7 @@
    "article_kind": "Madde",
    "number": "56",
    "title": "Özel Kalem Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BİRİNCİ BÖLÜM: Adalet Bakanlığı"
@@ -1214,6 +1279,7 @@
    "article_kind": "Madde",
    "number": "57",
    "title": "Taşra Teşkilatı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BİRİNCİ BÖLÜM: Adalet Bakanlığı"
@@ -1227,6 +1293,7 @@
    "article_kind": "Madde",
    "number": "58",
    "title": "Yurtdışı teşkilatı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BİRİNCİ BÖLÜM: Adalet Bakanlığı"
@@ -1240,6 +1307,7 @@
    "article_kind": "Madde",
    "number": "59",
    "title": "Kadrolar",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BİRİNCİ BÖLÜM: Adalet Bakanlığı"
@@ -1253,6 +1321,7 @@
    "article_kind": "Madde",
    "number": "60",
    "title": "Hakim ve Savcı Eğitim Merkezi",
+   "status": "repealed",
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BİRİNCİ BÖLÜM: Adalet Bakanlığı"
@@ -1266,6 +1335,7 @@
    "article_kind": "Madde",
    "number": "61",
    "title": "Personel eğitim merkezleri",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BİRİNCİ BÖLÜM: Adalet Bakanlığı"
@@ -1279,6 +1349,7 @@
    "article_kind": "Madde",
    "number": "62",
    "title": "Adalet uzman ve uzman yardımcısı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BİRİNCİ BÖLÜM: Adalet Bakanlığı"
@@ -1292,6 +1363,7 @@
    "article_kind": "Madde",
    "number": "63",
    "title": "Kontrolörler",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BİRİNCİ BÖLÜM: Adalet Bakanlığı"
@@ -1307,6 +1379,7 @@
    "article_kind": "Madde",
    "number": "63/A",
    "title": "Sözleşmeli bilişim personeli",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BİRİNCİ BÖLÜM: Adalet Bakanlığı"
@@ -1320,6 +1393,7 @@
    "article_kind": "Madde",
    "number": "64",
    "title": "Komisyon kurma yetkisi",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BİRİNCİ BÖLÜM: Adalet Bakanlığı"
@@ -1333,6 +1407,7 @@
    "article_kind": "Madde",
    "number": "65",
    "title": "Görev",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "İKİNCİ BÖLÜM: Aile ve Sosyal Hizmetler Bakanlığı[45][46][47]"
@@ -1346,6 +1421,7 @@
    "article_kind": "Madde",
    "number": "66",
    "title": "Teşkilat",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "İKİNCİ BÖLÜM: Aile ve Sosyal Hizmetler Bakanlığı[45][46][47]"
@@ -1359,6 +1435,7 @@
    "article_kind": "Madde",
    "number": "67",
    "title": "Hizmet birimleri",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "İKİNCİ BÖLÜM: Aile ve Sosyal Hizmetler Bakanlığı[45][46][47]"
@@ -1374,6 +1451,7 @@
    "article_kind": "Madde",
    "number": "68",
    "title": "Aile ve Toplum Hizmetleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "İKİNCİ BÖLÜM: Aile ve Sosyal Hizmetler Bakanlığı[45][46][47]"
@@ -1387,6 +1465,7 @@
    "article_kind": "Madde",
    "number": "69",
    "title": "Çocuk Hizmetleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "İKİNCİ BÖLÜM: Aile ve Sosyal Hizmetler Bakanlığı[45][46][47]"
@@ -1402,6 +1481,7 @@
    "article_kind": "Madde",
    "number": "70",
    "title": "Kadının Statüsü Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "İKİNCİ BÖLÜM: Aile ve Sosyal Hizmetler Bakanlığı[45][46][47]"
@@ -1415,6 +1495,7 @@
    "article_kind": "Madde",
    "number": "71",
    "title": "Engelli ve Yaşlı Hizmetleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "İKİNCİ BÖLÜM: Aile ve Sosyal Hizmetler Bakanlığı[45][46][47]"
@@ -1430,6 +1511,7 @@
    "article_kind": "Madde",
    "number": "72",
    "title": "Şehit Yakınları ve Gaziler Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "İKİNCİ BÖLÜM: Aile ve Sosyal Hizmetler Bakanlığı[45][46][47]"
@@ -1445,6 +1527,7 @@
    "article_kind": "Madde",
    "number": "73",
    "title": "Sosyal Yardımlar Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "İKİNCİ BÖLÜM: Aile ve Sosyal Hizmetler Bakanlığı[45][46][47]"
@@ -1458,6 +1541,7 @@
    "article_kind": "Madde",
    "number": "74",
    "title": "Hukuk Hizmetleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "İKİNCİ BÖLÜM: Aile ve Sosyal Hizmetler Bakanlığı[45][46][47]"
@@ -1471,6 +1555,7 @@
    "article_kind": "Madde",
    "number": "75",
    "title": "Personel Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "İKİNCİ BÖLÜM: Aile ve Sosyal Hizmetler Bakanlığı[45][46][47]"
@@ -1484,6 +1569,7 @@
    "article_kind": "Madde",
    "number": "76",
    "title": "Bilgi Teknolojileri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "İKİNCİ BÖLÜM: Aile ve Sosyal Hizmetler Bakanlığı[45][46][47]"
@@ -1497,6 +1583,7 @@
    "article_kind": "Madde",
    "number": "77",
    "title": "Rehberlik ve Teftiş Başkanlığı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "İKİNCİ BÖLÜM: Aile ve Sosyal Hizmetler Bakanlığı[45][46][47]"
@@ -1510,6 +1597,7 @@
    "article_kind": "Madde",
    "number": "77/A",
    "title": "Strateji Geliştirme Başkanlığı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "İKİNCİ BÖLÜM: Aile ve Sosyal Hizmetler Bakanlığı[45][46][47]"
@@ -1523,6 +1611,7 @@
    "article_kind": "Madde",
    "number": "77/B",
    "title": "Avrupa Birliği ve Dış İlişkiler Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "İKİNCİ BÖLÜM: Aile ve Sosyal Hizmetler Bakanlığı[45][46][47]"
@@ -1536,6 +1625,7 @@
    "article_kind": "Madde",
    "number": "77/C",
    "title": "Eğitim ve Yayın Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "İKİNCİ BÖLÜM: Aile ve Sosyal Hizmetler Bakanlığı[45][46][47]"
@@ -1549,6 +1639,7 @@
    "article_kind": "Madde",
    "number": "78",
    "title": "Destek Hizmetleri Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "İKİNCİ BÖLÜM: Aile ve Sosyal Hizmetler Bakanlığı[45][46][47]"
@@ -1564,6 +1655,7 @@
    "article_kind": "Madde",
    "number": "78/A",
    "title": "Acil Durumlar ve Savunma Planlaması Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "İKİNCİ BÖLÜM: Aile ve Sosyal Hizmetler Bakanlığı[45][46][47]"
@@ -1577,6 +1669,7 @@
    "article_kind": "Madde",
    "number": "79",
    "title": "Basın ve Halkla İlişkiler Müşavirliği",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "İKİNCİ BÖLÜM: Aile ve Sosyal Hizmetler Bakanlığı[45][46][47]"
@@ -1590,6 +1683,7 @@
    "article_kind": "Madde",
    "number": "80",
    "title": "Özel Kalem Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "İKİNCİ BÖLÜM: Aile ve Sosyal Hizmetler Bakanlığı[45][46][47]"
@@ -1603,6 +1697,7 @@
    "article_kind": "Madde",
    "number": "81",
    "title": "Ortak görevler",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "İKİNCİ BÖLÜM: Aile ve Sosyal Hizmetler Bakanlığı[45][46][47]"
@@ -1616,6 +1711,7 @@
    "article_kind": "Madde",
    "number": "82",
    "title": "Çalışma grupları",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "İKİNCİ BÖLÜM: Aile ve Sosyal Hizmetler Bakanlığı[45][46][47]"
@@ -1629,6 +1725,7 @@
    "article_kind": "Madde",
    "number": "83",
    "title": "Uzman istihdamı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "İKİNCİ BÖLÜM: Aile ve Sosyal Hizmetler Bakanlığı[45][46][47]"
@@ -1642,6 +1739,7 @@
    "article_kind": "Madde",
    "number": "84",
    "title": "Sosyal hizmet kuruluşlarının devri",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "İKİNCİ BÖLÜM: Aile ve Sosyal Hizmetler Bakanlığı[45][46][47]"
@@ -1655,6 +1753,7 @@
    "article_kind": "Madde",
    "number": "85",
    "title": "Döner sermaye işletmesi",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "İKİNCİ BÖLÜM: Aile ve Sosyal Hizmetler Bakanlığı[45][46][47]"
@@ -1668,6 +1767,7 @@
    "article_kind": "Madde",
    "number": "86",
    "title": "Görev",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "ÜÇÜNCÜ BÖLÜM: Çalışma ve Sosyal Güvenlik Bakanlığı[53]"
@@ -1681,6 +1781,7 @@
    "article_kind": "Madde",
    "number": "87",
    "title": "Teşkilat",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "ÜÇÜNCÜ BÖLÜM: Çalışma ve Sosyal Güvenlik Bakanlığı[53]"
@@ -1694,6 +1795,7 @@
    "article_kind": "Madde",
    "number": "88",
    "title": "Hizmet birimleri",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "ÜÇÜNCÜ BÖLÜM: Çalışma ve Sosyal Güvenlik Bakanlığı[53]"
@@ -1709,6 +1811,7 @@
    "article_kind": "Madde",
    "number": "89",
    "title": "Çalışma Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "ÜÇÜNCÜ BÖLÜM: Çalışma ve Sosyal Güvenlik Bakanlığı[53]"
@@ -1722,6 +1825,7 @@
    "article_kind": "Madde",
    "number": "90",
    "title": "İş Sağlığı ve Güvenliği Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "ÜÇÜNCÜ BÖLÜM: Çalışma ve Sosyal Güvenlik Bakanlığı[53]"
@@ -1735,6 +1839,7 @@
    "article_kind": "Madde",
    "number": "91",
    "title": "Uluslararası İşgücü Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "ÜÇÜNCÜ BÖLÜM: Çalışma ve Sosyal Güvenlik Bakanlığı[53]"
@@ -1748,6 +1853,7 @@
    "article_kind": "Madde",
    "number": "92",
    "title": "Dış İlişkiler ve Avrupa Birliği Genel Müdürlüğü (Değişik başlık:RG-29/11/2023-32384-CK-157/2 md.)",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "ÜÇÜNCÜ BÖLÜM: Çalışma ve Sosyal Güvenlik Bakanlığı[53]"
@@ -1763,6 +1869,7 @@
    "article_kind": "Madde",
    "number": "93",
    "title": "Hukuk Hizmetleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "ÜÇÜNCÜ BÖLÜM: Çalışma ve Sosyal Güvenlik Bakanlığı[53]"
@@ -1776,6 +1883,7 @@
    "article_kind": "Madde",
    "number": "94",
    "title": "Bilgi Teknolojileri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "ÜÇÜNCÜ BÖLÜM: Çalışma ve Sosyal Güvenlik Bakanlığı[53]"
@@ -1789,6 +1897,7 @@
    "article_kind": "Madde",
    "number": "95",
    "title": "Rehberlik ve Teftiş Başkanlığı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "ÜÇÜNCÜ BÖLÜM: Çalışma ve Sosyal Güvenlik Bakanlığı[53]"
@@ -1802,6 +1911,7 @@
    "article_kind": "Madde",
    "number": "96",
    "title": "Strateji Geliştirme Başkanlığı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "ÜÇÜNCÜ BÖLÜM: Çalışma ve Sosyal Güvenlik Bakanlığı[53]"
@@ -1815,6 +1925,7 @@
    "article_kind": "Madde",
    "number": "96/A",
    "title": "Avrupa Birliği ve Mali Yardımlar Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "ÜÇÜNCÜ BÖLÜM: Çalışma ve Sosyal Güvenlik Bakanlığı[53]"
@@ -1828,6 +1939,7 @@
    "article_kind": "Madde",
    "number": "96/B",
    "title": "Personel Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "ÜÇÜNCÜ BÖLÜM: Çalışma ve Sosyal Güvenlik Bakanlığı[53]"
@@ -1841,6 +1953,7 @@
    "article_kind": "Madde",
    "number": "96/C",
    "title": "Destek Hizmetleri Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "ÜÇÜNCÜ BÖLÜM: Çalışma ve Sosyal Güvenlik Bakanlığı[53]"
@@ -1854,6 +1967,7 @@
    "article_kind": "Madde",
    "number": "96/Ç",
    "title": "Acil Durumlar ve Savunma Planlaması Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "ÜÇÜNCÜ BÖLÜM: Çalışma ve Sosyal Güvenlik Bakanlığı[53]"
@@ -1869,6 +1983,7 @@
    "article_kind": "Madde",
    "number": "96/D",
    "title": "Basın ve Halkla İlişkiler Müşavirliği",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "ÜÇÜNCÜ BÖLÜM: Çalışma ve Sosyal Güvenlik Bakanlığı[53]"
@@ -1882,6 +1997,7 @@
    "article_kind": "Madde",
    "number": "96/E",
    "title": "Özel Kalem Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "ÜÇÜNCÜ BÖLÜM: Çalışma ve Sosyal Güvenlik Bakanlığı[53]"
@@ -1895,6 +2011,7 @@
    "article_kind": "Madde",
    "number": "96/F",
    "title": "Çalışma Meclisi",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "ÜÇÜNCÜ BÖLÜM: Çalışma ve Sosyal Güvenlik Bakanlığı[53]"
@@ -1910,6 +2027,7 @@
    "article_kind": "Madde",
    "number": "96/G",
    "title": "Çalışma grupları",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "ÜÇÜNCÜ BÖLÜM: Çalışma ve Sosyal Güvenlik Bakanlığı[53]"
@@ -1923,6 +2041,7 @@
    "article_kind": "Madde",
    "number": "96/Ğ",
    "title": "Uzman istihdamı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "ÜÇÜNCÜ BÖLÜM: Çalışma ve Sosyal Güvenlik Bakanlığı[53]"
@@ -1936,6 +2055,7 @@
    "article_kind": "Madde",
    "number": "96/H",
    "title": "Döner sermaye işletmesi",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "ÜÇÜNCÜ BÖLÜM: Çalışma ve Sosyal Güvenlik Bakanlığı[53]"
@@ -1949,6 +2069,7 @@
    "article_kind": "Madde",
    "number": "97",
    "title": "Görev",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "DÖRDÜNCÜ BÖLÜM: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı[58]"
@@ -1965,6 +2086,7 @@
    "article_kind": "Madde",
    "number": "98",
    "title": "Teşkilat",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "DÖRDÜNCÜ BÖLÜM: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı[58]"
@@ -1980,6 +2102,7 @@
    "article_kind": "Madde",
    "number": "99",
    "title": "Hizmet birimleri",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "DÖRDÜNCÜ BÖLÜM: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı[58]"
@@ -1996,6 +2119,7 @@
    "article_kind": "Madde",
    "number": "100",
    "title": "Yerel Yönetimler Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "DÖRDÜNCÜ BÖLÜM: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı[58]"
@@ -2011,6 +2135,7 @@
    "article_kind": "Madde",
    "number": "101",
    "title": "Milli Emlak Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "DÖRDÜNCÜ BÖLÜM: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı[58]"
@@ -2026,6 +2151,7 @@
    "article_kind": "Madde",
    "number": "102",
    "title": "Mekânsal Planlama Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "DÖRDÜNCÜ BÖLÜM: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı[58]"
@@ -2039,6 +2165,7 @@
    "article_kind": "Madde",
    "number": "103",
    "title": "Çevre Yönetimi Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "DÖRDÜNCÜ BÖLÜM: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı[58]"
@@ -2054,6 +2181,7 @@
    "article_kind": "Madde",
    "number": "104",
    "title": "Çevresel Etki Değerlendirmesi, İzin ve Denetim Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "DÖRDÜNCÜ BÖLÜM: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı[58]"
@@ -2067,6 +2195,7 @@
    "article_kind": "Madde",
    "number": "105",
    "title": "Yapı İşleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "DÖRDÜNCÜ BÖLÜM: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı[58]"
@@ -2082,6 +2211,7 @@
    "article_kind": "Madde",
    "number": "106",
    "title": "Altyapı ve Kentsel Dönüşüm Hizmetleri Genel Müdürlüğü",
+   "status": "repealed",
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "DÖRDÜNCÜ BÖLÜM: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı[58]"
@@ -2095,6 +2225,7 @@
    "article_kind": "Madde",
    "number": "107",
    "title": "Mesleki Hizmetler Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "DÖRDÜNCÜ BÖLÜM: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı[58]"
@@ -2108,6 +2239,7 @@
    "article_kind": "Madde",
    "number": "108",
    "title": "Coğrafi Bilgi Sistemleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "DÖRDÜNCÜ BÖLÜM: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı[58]"
@@ -2121,6 +2253,7 @@
    "article_kind": "Madde",
    "number": "108/A",
    "title": "Çölleşme ve Erozyonla Mücadele Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "DÖRDÜNCÜ BÖLÜM: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı[58]"
@@ -2134,6 +2267,7 @@
    "article_kind": "Madde",
    "number": "109",
    "title": "Tabiat Varlıklarını Koruma Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "DÖRDÜNCÜ BÖLÜM: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı[58]"
@@ -2147,6 +2281,7 @@
    "article_kind": "Madde",
    "number": "109/A",
    "title": "Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "DÖRDÜNCÜ BÖLÜM: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı[58]"
@@ -2160,6 +2295,7 @@
    "article_kind": "Madde",
    "number": "109/B",
    "title": "Personel Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "DÖRDÜNCÜ BÖLÜM: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı[58]"
@@ -2173,6 +2309,7 @@
    "article_kind": "Madde",
    "number": "109/C",
    "title": "Hukuk Hizmetleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "DÖRDÜNCÜ BÖLÜM: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı[58]"
@@ -2186,6 +2323,7 @@
    "article_kind": "Madde",
    "number": "110",
    "title": "Rehberlik ve Teftiş Başkanlığı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "DÖRDÜNCÜ BÖLÜM: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı[58]"
@@ -2199,6 +2337,7 @@
    "article_kind": "Madde",
    "number": "111",
    "title": "Strateji Geliştirme Başkanlığı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "DÖRDÜNCÜ BÖLÜM: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı[58]"
@@ -2212,6 +2351,7 @@
    "article_kind": "Madde",
    "number": "112",
    "title": "Yüksek Fen Kurulu Başkanlığı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "DÖRDÜNCÜ BÖLÜM: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı[58]"
@@ -2228,6 +2368,7 @@
    "article_kind": "Madde",
    "number": "113",
    "title": "Avrupa Birliği ve Dış İlişkiler Dairesi Başkanlığı",
+   "status": "repealed",
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "DÖRDÜNCÜ BÖLÜM: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı[58]"
@@ -2241,6 +2382,7 @@
    "article_kind": "Madde",
    "number": "114",
    "title": "Personel Dairesi Başkanlığı",
+   "status": "repealed",
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "DÖRDÜNCÜ BÖLÜM: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı[58]"
@@ -2254,6 +2396,7 @@
    "article_kind": "Madde",
    "number": "115",
    "title": "Eğitim ve Yayın Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "DÖRDÜNCÜ BÖLÜM: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı[58]"
@@ -2267,6 +2410,7 @@
    "article_kind": "Madde",
    "number": "116",
    "title": "Destek Hizmetleri Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "DÖRDÜNCÜ BÖLÜM: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı[58]"
@@ -2280,6 +2424,7 @@
    "article_kind": "Madde",
    "number": "117",
    "title": "Acil Durumlar ve Savunma Planlaması Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "DÖRDÜNCÜ BÖLÜM: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı[58]"
@@ -2293,6 +2438,7 @@
    "article_kind": "Madde",
    "number": "118",
    "title": "Basın ve Halkla İlişkiler Müşavirliği",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "DÖRDÜNCÜ BÖLÜM: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı[58]"
@@ -2306,6 +2452,7 @@
    "article_kind": "Madde",
    "number": "119",
    "title": "Özel Kalem Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "DÖRDÜNCÜ BÖLÜM: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı[58]"
@@ -2319,6 +2466,7 @@
    "article_kind": "Madde",
    "number": "120",
    "title": "Taşra Teşkilatı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "DÖRDÜNCÜ BÖLÜM: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı[58]"
@@ -2332,6 +2480,7 @@
    "article_kind": "Madde",
    "number": "120/A",
    "title": "Yurtdışı teşkilatı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "DÖRDÜNCÜ BÖLÜM: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı[58]"
@@ -2345,6 +2494,7 @@
    "article_kind": "Madde",
    "number": "121",
    "title": "Çalışma grupları",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "DÖRDÜNCÜ BÖLÜM: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı[58]"
@@ -2358,6 +2508,7 @@
    "article_kind": "Madde",
    "number": "122",
    "title": "Döner sermaye",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "DÖRDÜNCÜ BÖLÜM: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı[58]"
@@ -2371,6 +2522,7 @@
    "article_kind": "Madde",
    "number": "123",
    "title": "Kamu kurum ve kuruluşlarının yükümlülüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "DÖRDÜNCÜ BÖLÜM: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı[58]"
@@ -2384,6 +2536,7 @@
    "article_kind": "Madde",
    "number": "124",
    "title": "Kadrolar",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "DÖRDÜNCÜ BÖLÜM: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı[58]"
@@ -2397,6 +2550,7 @@
    "article_kind": "Madde",
    "number": "125",
    "title": "Uzman ve denetmen istihdamı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "DÖRDÜNCÜ BÖLÜM: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı[58]"
@@ -2412,6 +2566,7 @@
    "article_kind": "Madde",
    "number": "126",
    "title": "Yerli veya yabancı personel istihdamı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "DÖRDÜNCÜ BÖLÜM: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı[58]"
@@ -2425,6 +2580,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "Atıflar",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "DÖRDÜNCÜ BÖLÜM: Çevre, Şehircilik ve İklim Değişikliği Bakanlığı[58]"
@@ -2438,6 +2594,7 @@
    "article_kind": "Madde",
    "number": "127",
    "title": "İlkeler",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2451,6 +2608,7 @@
    "article_kind": "Madde",
    "number": "128",
    "title": "Görev",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2464,6 +2622,7 @@
    "article_kind": "Madde",
    "number": "129",
    "title": "Teşkilat",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2480,6 +2639,7 @@
    "article_kind": "Madde",
    "number": "130",
    "title": "İkili İlişkiler Genel Müdürlükleri",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2493,6 +2653,7 @@
    "article_kind": "Madde",
    "number": "131",
    "title": "Uluslararası Güvenlik Genel Müdürlüğü (Değişik başlık:RG-6/4/2024-32512-CK-158/4 md.)",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2508,6 +2669,7 @@
    "article_kind": "Madde",
    "number": "132",
    "title": "Çok Taraflı İlişkiler Genel Müdürlükleri",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2521,6 +2683,7 @@
    "article_kind": "Madde",
    "number": "133",
    "title": "İnsani ve Teknik Yardımlar Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2534,6 +2697,7 @@
    "article_kind": "Madde",
    "number": "134",
    "title": "Dış Politika Plan ve Eşgüdüm Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2547,6 +2711,7 @@
    "article_kind": "Madde",
    "number": "135",
    "title": "Uluslararası Ekonomik İşler Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2560,6 +2725,7 @@
    "article_kind": "Madde",
    "number": "136",
    "title": "İkili Ekonomik İşler Genel Müdürlükleri",
+   "status": "repealed",
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2573,6 +2739,7 @@
    "article_kind": "Madde",
    "number": "137",
    "title": "Uluslararası Hukuk ve Andlaşmalar Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2586,6 +2753,7 @@
    "article_kind": "Madde",
    "number": "138",
    "title": "Andlaşmalar Genel Müdürlüğü",
+   "status": "repealed",
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2599,6 +2767,7 @@
    "article_kind": "Madde",
    "number": "139",
    "title": "Konsolosluk Hizmetleri ve Yurtdışında Yaşayan Vatandaşlar Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2612,6 +2781,7 @@
    "article_kind": "Madde",
    "number": "139/A",
    "title": "Göç Politikaları ve Vize İşlemleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2625,6 +2795,7 @@
    "article_kind": "Madde",
    "number": "140",
    "title": "İstihbarat ve Güvenlik İşleri Genel Müdürlüğü (Değişik:RG-6/4/2024-32512-CK-158/14 md.)",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2640,6 +2811,7 @@
    "article_kind": "Madde",
    "number": "141",
    "title": "Kamu Diplomasisi ve Stratejik İletişim Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2653,6 +2825,7 @@
    "article_kind": "Madde",
    "number": "142",
    "title": "Yurtdışı Tanıtım ve Kültürel İşler Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2668,6 +2841,7 @@
    "article_kind": "Madde",
    "number": "143",
    "title": "Protokol ve Diplomatik İşlemler Genel Müdürlüğü (Değişik başlık:RG-6/4/2024-32512-CK-158/17 md.)",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2684,6 +2858,7 @@
    "article_kind": "Madde",
    "number": "143/A",
    "title": "Personel Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2697,6 +2872,7 @@
    "article_kind": "Madde",
    "number": "143/B",
    "title": "Hukuk Hizmetleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2710,6 +2886,7 @@
    "article_kind": "Madde",
    "number": "143/C",
    "title": "Destek Hizmetleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2725,6 +2902,7 @@
    "article_kind": "Madde",
    "number": "143/Ç",
    "title": "Bilgi Teknolojileri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2738,6 +2916,7 @@
    "article_kind": "Madde",
    "number": "143/D",
    "title": "Enerji, Çevre ve Sınıraşan Sular Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2751,6 +2930,7 @@
    "article_kind": "Madde",
    "number": "143/E",
    "title": "Bilim ve Teknoloji Politikaları Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2764,6 +2944,7 @@
    "article_kind": "Madde",
    "number": "143/F",
    "title": "Uluslararası Arabuluculuk Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2777,6 +2958,7 @@
    "article_kind": "Madde",
    "number": "143/G",
    "title": "Diplomatik Arşiv Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2790,6 +2972,7 @@
    "article_kind": "Madde",
    "number": "143/Ğ",
    "title": "Diplomatik Güvenlik Genel Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2805,6 +2988,7 @@
    "article_kind": "Madde",
    "number": "144",
    "title": "Dış Politika Danışma Kurulu",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2818,6 +3002,7 @@
    "article_kind": "Madde",
    "number": "145",
    "title": "Teftiş Kurulu Başkanlığı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2831,6 +3016,7 @@
    "article_kind": "Madde",
    "number": "146",
    "title": "Strateji Geliştirme Başkanlığı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2844,6 +3030,7 @@
    "article_kind": "Madde",
    "number": "147",
    "title": "Stratejik Araştırmalar Merkezi Başkanlığı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2859,6 +3046,7 @@
    "article_kind": "Madde",
    "number": "148",
    "title": "Personel Dairesi Başkanlığı",
+   "status": "repealed",
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2872,6 +3060,7 @@
    "article_kind": "Madde",
    "number": "149",
    "title": "Diplomasi Akademisi Başkanlığı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2887,6 +3076,7 @@
    "article_kind": "Madde",
    "number": "150",
    "title": "Destek Hizmetleri Dairesi Başkanlığı",
+   "status": "repealed",
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2900,6 +3090,7 @@
    "article_kind": "Madde",
    "number": "151",
    "title": "Bilgi İşlem Dairesi Başkanlığı",
+   "status": "repealed",
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2913,6 +3104,7 @@
    "article_kind": "Madde",
    "number": "152",
    "title": "Diplomatik Arşiv Dairesi Başkanlığı",
+   "status": "repealed",
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2926,6 +3118,7 @@
    "article_kind": "Madde",
    "number": "153",
    "title": "Tercüme Dairesi Başkanlığı",
+   "status": "repealed",
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2939,6 +3132,7 @@
    "article_kind": "Madde",
    "number": "154",
    "title": "Acil Durumlar ve Savunma Planlaması Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2952,6 +3146,7 @@
    "article_kind": "Madde",
    "number": "155",
    "title": "Özel Müşavir",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2965,6 +3160,7 @@
    "article_kind": "Madde",
    "number": "156",
    "title": "Özel Kalem Müdürlüğü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2978,6 +3174,7 @@
    "article_kind": "Madde",
    "number": "156/A",
    "title": "Bakanlık Sözcüsü",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -2991,6 +3188,7 @@
    "article_kind": "Madde",
    "number": "157",
    "title": "Bakanlık Komisyonu",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -3004,6 +3202,7 @@
    "article_kind": "Madde",
    "number": "158",
    "title": "İrtibat büroları",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -3019,6 +3218,7 @@
    "article_kind": "Madde",
    "number": "159",
    "title": "Yurtdışı teşkilatı",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -3032,6 +3232,7 @@
    "article_kind": "Madde",
    "number": "160",
    "title": "Bakanlık personeli",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -3048,6 +3249,7 @@
    "article_kind": "Madde",
    "number": "161",
    "title": "Yurtdışı teşkilatında unvanlar ve görev süreleri",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -3063,6 +3265,7 @@
    "article_kind": "Madde",
    "number": "162",
    "title": "Merkez teşkilatındaki unvanlar ve atamalar",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -3076,6 +3279,7 @@
    "article_kind": "Madde",
    "number": "163",
    "title": "Yurtdışı sürekli görevlere ilişkin genel esaslar",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -3089,6 +3293,7 @@
    "article_kind": "Madde",
    "number": "164",
    "title": "Diğer hükümler",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -3102,6 +3307,7 @@
    "article_kind": "Madde",
    "number": "165",
    "title": "Kadrolar",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -3115,6 +3321,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [
     "ALTINCI KISIM: BAKANLIKLAR",
     "BEŞİNCİ BÖLÜM: Dışişleri Bakanlığı"
@@ -3128,6 +3335,7 @@
    "article_kind": "",
    "number": "",
    "title": "(1) SAYILI LİSTE",
+   "status": null,
    "path": [
     "(1) SAYILI LİSTE"
    ],
@@ -3140,6 +3348,7 @@
    "article_kind": "",
    "number": "",
    "title": "(2) SAYILI LİSTE",
+   "status": null,
    "path": [
     "(2) SAYILI LİSTE"
    ],
@@ -3152,6 +3361,7 @@
    "article_kind": "",
    "number": "",
    "title": "(3) SAYILI LİSTE MESLEK MEMURLARI UNVAN GRUPLARI",
+   "status": null,
    "path": [
     "(3) SAYILI LİSTE: MESLEK MEMURLARI UNVAN GRUPLARI"
    ],
@@ -3164,6 +3374,7 @@
    "article_kind": "",
    "number": "",
    "title": "(4) SAYILI LİSTE KONSOLOSLUK VE İHTİSAS MEMURLARI",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI"
    ],
@@ -3176,6 +3387,7 @@
    "article_kind": "Madde",
    "number": "166",
    "title": "Görev",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ALTINCI BÖLÜM: Enerji ve Tabii Kaynaklar Bakanlığı"
@@ -3189,6 +3401,7 @@
    "article_kind": "Madde",
    "number": "167",
    "title": "Teşkilat",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ALTINCI BÖLÜM: Enerji ve Tabii Kaynaklar Bakanlığı"
@@ -3204,6 +3417,7 @@
    "article_kind": "Madde",
    "number": "168",
    "title": "Hizmet birimleri",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ALTINCI BÖLÜM: Enerji ve Tabii Kaynaklar Bakanlığı"
@@ -3222,6 +3436,7 @@
    "article_kind": "Madde",
    "number": "169",
    "title": "Enerji İşleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ALTINCI BÖLÜM: Enerji ve Tabii Kaynaklar Bakanlığı"
@@ -3235,6 +3450,7 @@
    "article_kind": "Madde",
    "number": "170",
    "title": "Nükleer Enerji Genel Müdürlüğü (Değişik başlık:RG-16/5/2019-30776-CK-37/2 md.)",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ALTINCI BÖLÜM: Enerji ve Tabii Kaynaklar Bakanlığı"
@@ -3252,6 +3468,7 @@
    "article_kind": "Madde",
    "number": "171",
    "title": "Dış İlişkiler Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ALTINCI BÖLÜM: Enerji ve Tabii Kaynaklar Bakanlığı"
@@ -3267,6 +3484,7 @@
    "article_kind": "Madde",
    "number": "171/A",
    "title": "Hukuk Hizmetleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ALTINCI BÖLÜM: Enerji ve Tabii Kaynaklar Bakanlığı"
@@ -3280,6 +3498,7 @@
    "article_kind": "Madde",
    "number": "171/B",
    "title": "Yönetim Hizmetleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ALTINCI BÖLÜM: Enerji ve Tabii Kaynaklar Bakanlığı"
@@ -3293,6 +3512,7 @@
    "article_kind": "Madde",
    "number": "171/C",
    "title": "Bilgi Teknolojileri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ALTINCI BÖLÜM: Enerji ve Tabii Kaynaklar Bakanlığı"
@@ -3306,6 +3526,7 @@
    "article_kind": "Madde",
    "number": "172",
    "title": "Teftiş Kurulu Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ALTINCI BÖLÜM: Enerji ve Tabii Kaynaklar Bakanlığı"
@@ -3319,6 +3540,7 @@
    "article_kind": "Madde",
    "number": "173",
    "title": "Strateji Geliştirme Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ALTINCI BÖLÜM: Enerji ve Tabii Kaynaklar Bakanlığı"
@@ -3332,6 +3554,7 @@
    "article_kind": "Madde",
    "number": "174",
    "title": "Enerji Verimliliği ve Çevre Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ALTINCI BÖLÜM: Enerji ve Tabii Kaynaklar Bakanlığı"
@@ -3347,6 +3570,7 @@
    "article_kind": "Madde",
    "number": "175",
    "title": "Tabii Kaynaklar Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ALTINCI BÖLÜM: Enerji ve Tabii Kaynaklar Bakanlığı"
@@ -3360,6 +3584,7 @@
    "article_kind": "Madde",
    "number": "176",
    "title": "Destek Hizmetleri Dairesi Başkanlığı",
+   "status": "repealed",
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ALTINCI BÖLÜM: Enerji ve Tabii Kaynaklar Bakanlığı"
@@ -3373,6 +3598,7 @@
    "article_kind": "Madde",
    "number": "177",
    "title": "Bilgi İşlem Dairesi Başkanlığı",
+   "status": "repealed",
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ALTINCI BÖLÜM: Enerji ve Tabii Kaynaklar Bakanlığı"
@@ -3386,6 +3612,7 @@
    "article_kind": "Madde",
    "number": "177/A",
    "title": "Acil Durumlar ve Savunma Planlaması Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ALTINCI BÖLÜM: Enerji ve Tabii Kaynaklar Bakanlığı"
@@ -3399,6 +3626,7 @@
    "article_kind": "Madde",
    "number": "178",
    "title": "Basın ve Halkla İlişkiler Müşavirliği",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ALTINCI BÖLÜM: Enerji ve Tabii Kaynaklar Bakanlığı"
@@ -3412,6 +3640,7 @@
    "article_kind": "Madde",
    "number": "178/A",
    "title": "Özel Kalem Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ALTINCI BÖLÜM: Enerji ve Tabii Kaynaklar Bakanlığı"
@@ -3425,6 +3654,7 @@
    "article_kind": "Madde",
    "number": "179",
    "title": "Taşra Teşkilatı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ALTINCI BÖLÜM: Enerji ve Tabii Kaynaklar Bakanlığı"
@@ -3438,6 +3668,7 @@
    "article_kind": "Madde",
    "number": "179/A",
    "title": "Yurtdışı teşkilatı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ALTINCI BÖLÜM: Enerji ve Tabii Kaynaklar Bakanlığı"
@@ -3451,6 +3682,7 @@
    "article_kind": "Madde",
    "number": "180",
    "title": "Mahalli idarelerle koordinasyon sorumluluğu",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ALTINCI BÖLÜM: Enerji ve Tabii Kaynaklar Bakanlığı"
@@ -3464,6 +3696,7 @@
    "article_kind": "Madde",
    "number": "181",
    "title": "Kadrolar",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ALTINCI BÖLÜM: Enerji ve Tabii Kaynaklar Bakanlığı"
@@ -3477,6 +3710,7 @@
    "article_kind": "Madde",
    "number": "182",
    "title": "Uzman istihdamı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ALTINCI BÖLÜM: Enerji ve Tabii Kaynaklar Bakanlığı"
@@ -3490,6 +3724,7 @@
    "article_kind": "Madde",
    "number": "183",
    "title": "Müfettiş istihdamı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ALTINCI BÖLÜM: Enerji ve Tabii Kaynaklar Bakanlığı"
@@ -3503,6 +3738,7 @@
    "article_kind": "Madde",
    "number": "184",
    "title": "Görev",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3516,6 +3752,7 @@
    "article_kind": "Madde",
    "number": "185",
    "title": "Teşkilat",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3529,6 +3766,7 @@
    "article_kind": "Madde",
    "number": "186",
    "title": "Hizmet birimleri",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3545,6 +3783,7 @@
    "article_kind": "Madde",
    "number": "187",
    "title": "Gençlik Hizmetleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3558,6 +3797,7 @@
    "article_kind": "Madde",
    "number": "188",
    "title": "Kredi ve Yurtlar Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3571,6 +3811,7 @@
    "article_kind": "Madde",
    "number": "189",
    "title": "Spor Hizmetleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3584,6 +3825,7 @@
    "article_kind": "Madde",
    "number": "190",
    "title": "Eğitim, Araştırma ve Koordinasyon Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3597,6 +3839,7 @@
    "article_kind": "Madde",
    "number": "191",
    "title": "Yatırım ve İşletmeler Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3610,6 +3853,7 @@
    "article_kind": "Madde",
    "number": "192",
    "title": "Uluslararası Organizasyonlar ve Dış İlişkiler Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3625,6 +3869,7 @@
    "article_kind": "Madde",
    "number": "193",
    "title": "Personel Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3638,6 +3883,7 @@
    "article_kind": "Madde",
    "number": "193/A",
    "title": "Hukuk Hizmetleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3651,6 +3897,7 @@
    "article_kind": "Madde",
    "number": "193/B",
    "title": "Bilgi Teknolojileri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3664,6 +3911,7 @@
    "article_kind": "Madde",
    "number": "194",
    "title": "Rehberlik ve Teftiş Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3680,6 +3928,7 @@
    "article_kind": "Madde",
    "number": "195",
    "title": "Strateji Geliştirme Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3693,6 +3942,7 @@
    "article_kind": "Madde",
    "number": "196",
    "title": "Sosyal İlişkiler ve İletişim Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3706,6 +3956,7 @@
    "article_kind": "Madde",
    "number": "197",
    "title": "Destek Hizmetleri Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3719,6 +3970,7 @@
    "article_kind": "Madde",
    "number": "198",
    "title": "Bilgi İşlem Dairesi Başkanlığı",
+   "status": "repealed",
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3732,6 +3984,7 @@
    "article_kind": "Madde",
    "number": "199",
    "title": "Acil Durumlar ve Savunma Planlaması Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3745,6 +3998,7 @@
    "article_kind": "Madde",
    "number": "200",
    "title": "Basın ve Halkla İlişkiler Müşavirliği",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3758,6 +4012,7 @@
    "article_kind": "Madde",
    "number": "201",
    "title": "Özel Kalem Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3771,6 +4026,7 @@
    "article_kind": "Madde",
    "number": "202",
    "title": "Taşra teşkilatı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3784,6 +4040,7 @@
    "article_kind": "Madde",
    "number": "203",
    "title": "Yurtdışı teşkilatı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3797,6 +4054,7 @@
    "article_kind": "Madde",
    "number": "204",
    "title": "Kadrolar",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3810,6 +4068,7 @@
    "article_kind": "Madde",
    "number": "205",
    "title": "Uzman istihdamı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3823,6 +4082,7 @@
    "article_kind": "Madde",
    "number": "206",
    "title": "Müfettiş istihdamı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3836,6 +4096,7 @@
    "article_kind": "Madde",
    "number": "207",
    "title": "Görevlendirme",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3849,6 +4110,7 @@
    "article_kind": "Madde",
    "number": "208",
    "title": "Denetmen istihdamı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3862,6 +4124,7 @@
    "article_kind": "Madde",
    "number": "209",
    "title": "Gençlik merkezleri ile gençlik ve izcilik kampları",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3875,6 +4138,7 @@
    "article_kind": "Madde",
    "number": "210",
    "title": "Çalışma grupları",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3888,6 +4152,7 @@
    "article_kind": "Madde",
    "number": "211",
    "title": "İl ve ilçe düzeyinde yapılması gereken iş ve işlemler",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3901,6 +4166,7 @@
    "article_kind": "Madde",
    "number": "212",
    "title": "Sürekli kurullar",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3914,6 +4180,7 @@
    "article_kind": "Madde",
    "number": "213",
    "title": "Fahri görev",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3927,6 +4194,7 @@
    "article_kind": "Madde",
    "number": "214",
    "title": "Spor Eğitimi, Sağlık ve Araştırma Merkezi",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3940,6 +4208,7 @@
    "article_kind": "Madde",
    "number": "215",
    "title": "Türkiye Ulusal Gençlik Konseyi",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3953,6 +4222,7 @@
    "article_kind": "Madde",
    "number": "216",
    "title": "Koordinasyon ve işbirliği",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3966,6 +4236,7 @@
    "article_kind": "Madde",
    "number": "216/A",
    "title": "Olimpik ve paralimpik sporcu yetiştirme",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3979,6 +4250,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "YEDİNCİ BÖLÜM: Gençlik ve Spor Bakanlığı"
@@ -3992,6 +4264,7 @@
    "article_kind": "Madde",
    "number": "217",
    "title": "Görev",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4013,6 +4286,7 @@
    "article_kind": "Madde",
    "number": "218",
    "title": "Teşkilat",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4026,6 +4300,7 @@
    "article_kind": "Madde",
    "number": "219",
    "title": "Hizmet birimleri",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4043,6 +4318,7 @@
    "article_kind": "Madde",
    "number": "220",
    "title": "Başhukuk Müşavirliği ve Muhakemat Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4058,6 +4334,7 @@
    "article_kind": "Madde",
    "number": "220/A",
    "title": "Kamu Mali Yönetim ve Dönüşüm Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4074,6 +4351,7 @@
    "article_kind": "Madde",
    "number": "221",
    "title": "Muhasebat Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4089,6 +4367,7 @@
    "article_kind": "Madde",
    "number": "222",
    "title": "Risk Analizi Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4102,6 +4381,7 @@
    "article_kind": "Madde",
    "number": "223",
    "title": "Kamu Finansmanı Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4117,6 +4397,7 @@
    "article_kind": "Madde",
    "number": "223/A",
    "title": "Borçlanma Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4130,6 +4411,7 @@
    "article_kind": "Madde",
    "number": "224",
    "title": "Kamu Sermayeli Kuruluş ve İşletmeler Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4143,6 +4425,7 @@
    "article_kind": "Madde",
    "number": "225",
    "title": "Dış Ekonomik İlişkiler Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4159,6 +4442,7 @@
    "article_kind": "Madde",
    "number": "225/A",
    "title": "Finansal Piyasalar ve Kambiyo Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4172,6 +4456,7 @@
    "article_kind": "Madde",
    "number": "226",
    "title": "Sigortacılık Genel Müdürlüğü",
+   "status": "repealed",
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4185,6 +4470,7 @@
    "article_kind": "Madde",
    "number": "226/A",
    "title": "Ekonomik Programlar ve Araştırmalar Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4198,6 +4484,7 @@
    "article_kind": "Madde",
    "number": "227",
    "title": "Personel Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4211,6 +4498,7 @@
    "article_kind": "Madde",
    "number": "227/A",
    "title": "Bilgi Teknolojileri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4224,6 +4512,7 @@
    "article_kind": "Madde",
    "number": "227/B",
    "title": "Teftiş Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4237,6 +4526,7 @@
    "article_kind": "Madde",
    "number": "228",
    "title": "Vergi Denetim Kurulu Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4254,6 +4544,7 @@
    "article_kind": "Madde",
    "number": "229",
    "title": "Hazine Kontrolörleri Kurulu Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4269,6 +4560,7 @@
    "article_kind": "Madde",
    "number": "230",
    "title": "Sigorta Denetleme Kurulu Başkanlığı",
+   "status": "repealed",
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4284,6 +4576,7 @@
    "article_kind": "Madde",
    "number": "231",
    "title": "Malî Suçları Araştırma Kurulu Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4297,6 +4590,7 @@
    "article_kind": "Madde",
    "number": "232",
    "title": "Malî Suçlarla Mücadele Koordinasyon Kurulu",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4312,6 +4606,7 @@
    "article_kind": "Madde",
    "number": "233",
    "title": "Strateji Geliştirme Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4325,6 +4620,7 @@
    "article_kind": "Madde",
    "number": "234",
    "title": "Destek Hizmetleri Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4338,6 +4634,7 @@
    "article_kind": "Madde",
    "number": "235",
    "title": "Acil Durumlar ve Savunma Planlaması Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4351,6 +4648,7 @@
    "article_kind": "Madde",
    "number": "236",
    "title": "Basın ve Halkla İlişkiler Müşavirliği",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4364,6 +4662,7 @@
    "article_kind": "Madde",
    "number": "237",
    "title": "Özel Kalem Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4377,6 +4676,7 @@
    "article_kind": "Madde",
    "number": "238",
    "title": "Vergi Konseyi",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4390,6 +4690,7 @@
    "article_kind": "Madde",
    "number": "238/A",
    "title": "Mükellef Hakları Kurulu",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4403,6 +4704,7 @@
    "article_kind": "Madde",
    "number": "239",
    "title": "Taşra teşkilatı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4416,6 +4718,7 @@
    "article_kind": "Madde",
    "number": "240",
    "title": "Yurtdışı teşkilatı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4429,6 +4732,7 @@
    "article_kind": "Madde",
    "number": "241",
    "title": "Uzman ve Denetmen İstihdamı (Değişik başlık:RG-25/8/2021-31579-CK-83/2 md.)",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4445,6 +4749,7 @@
    "article_kind": "Madde",
    "number": "242",
    "title": "Kadrolar",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4458,6 +4763,7 @@
    "article_kind": "Madde",
    "number": "243",
    "title": "Defterdar",
+   "status": "repealed",
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4471,6 +4777,7 @@
    "article_kind": "Madde",
    "number": "244",
    "title": "Deftardarlık Birimleri",
+   "status": "repealed",
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4484,6 +4791,7 @@
    "article_kind": "Madde",
    "number": "245",
    "title": "Muhasebat Birimleri",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4497,6 +4805,7 @@
    "article_kind": "Madde",
    "number": "246",
    "title": "Muhasebe Müdürlükleri",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4512,6 +4821,7 @@
    "article_kind": "Madde",
    "number": "247",
    "title": "Saymanlık Müdürlükleri",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4527,6 +4837,7 @@
    "article_kind": "Madde",
    "number": "248",
    "title": "Malmüdürlükleri",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4542,6 +4853,7 @@
    "article_kind": "Madde",
    "number": "249",
    "title": "Muhakemat Birimleri",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4555,6 +4867,7 @@
    "article_kind": "Madde",
    "number": "250",
    "title": "Personel Müdürlükleri",
+   "status": "repealed",
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4568,6 +4881,7 @@
    "article_kind": "Madde",
    "number": "251",
    "title": "Döner sermaye",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4581,6 +4895,7 @@
    "article_kind": "Madde",
    "number": "252",
    "title": "Sözleşme ile araştırma, etüt ve proje yaptırma",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4594,6 +4909,7 @@
    "article_kind": "Madde",
    "number": "253",
    "title": "Bireysel Katılım Sermayesi",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4607,6 +4923,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4620,6 +4937,7 @@
    "article_kind": "Geçici Madde",
    "number": "2",
    "title": "",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4633,6 +4951,7 @@
    "article_kind": "Geçici Madde",
    "number": "3",
    "title": "",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4646,6 +4965,7 @@
    "article_kind": "Geçici Madde",
    "number": "4",
    "title": "",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4659,6 +4979,7 @@
    "article_kind": "Geçici Madde",
    "number": "5",
    "title": "",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "SEKİZİNCİ BÖLÜM: Hazine ve Maliye Bakanlığı"
@@ -4672,6 +4993,7 @@
    "article_kind": "Madde",
    "number": "254",
    "title": "Görev",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "DOKUZUNCU BÖLÜM: İçişleri Bakanlığı"
@@ -4685,6 +5007,7 @@
    "article_kind": "Madde",
    "number": "255",
    "title": "Teşkilat",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "DOKUZUNCU BÖLÜM: İçişleri Bakanlığı"
@@ -4698,6 +5021,7 @@
    "article_kind": "Madde",
    "number": "256",
    "title": "Hizmet birimleri",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "DOKUZUNCU BÖLÜM: İçişleri Bakanlığı"
@@ -4717,6 +5041,7 @@
    "article_kind": "Madde",
    "number": "257",
    "title": "İller İdaresi Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "DOKUZUNCU BÖLÜM: İçişleri Bakanlığı"
@@ -4732,6 +5057,7 @@
    "article_kind": "Madde",
    "number": "258",
    "title": "Nüfus ve Vatandaşlık İşleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "DOKUZUNCU BÖLÜM: İçişleri Bakanlığı"
@@ -4745,6 +5071,7 @@
    "article_kind": "Madde",
    "number": "258/A",
    "title": "112 Acil Çağrı ve Koordinasyon Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "DOKUZUNCU BÖLÜM: İçişleri Bakanlığı"
@@ -4758,6 +5085,7 @@
    "article_kind": "Madde",
    "number": "259",
    "title": "Personel Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "DOKUZUNCU BÖLÜM: İçişleri Bakanlığı"
@@ -4771,6 +5099,7 @@
    "article_kind": "Madde",
    "number": "259/A",
    "title": "Hukuk Hizmetleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "DOKUZUNCU BÖLÜM: İçişleri Bakanlığı"
@@ -4784,6 +5113,7 @@
    "article_kind": "Madde",
    "number": "259/B",
    "title": "Bilgi Teknolojileri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "DOKUZUNCU BÖLÜM: İçişleri Bakanlığı"
@@ -4797,6 +5127,7 @@
    "article_kind": "Madde",
    "number": "260",
    "title": "Teftiş Kurulu Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "DOKUZUNCU BÖLÜM: İçişleri Bakanlığı"
@@ -4812,6 +5143,7 @@
    "article_kind": "Madde",
    "number": "261",
    "title": "Strateji Geliştirme Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "DOKUZUNCU BÖLÜM: İçişleri Bakanlığı"
@@ -4825,6 +5157,7 @@
    "article_kind": "Madde",
    "number": "262",
    "title": "Kaçakçılık İstihbarat, Harekat ve Bilgi Toplama Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "DOKUZUNCU BÖLÜM: İçişleri Bakanlığı"
@@ -4838,6 +5171,7 @@
    "article_kind": "Madde",
    "number": "263",
    "title": "Sivil Toplumla İlişkiler Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "DOKUZUNCU BÖLÜM: İçişleri Bakanlığı"
@@ -4856,6 +5190,7 @@
    "article_kind": "Madde",
    "number": "263/A",
    "title": "Güvenlik ve Acil Durumlar Koordinasyon Merkezi",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "DOKUZUNCU BÖLÜM: İçişleri Bakanlığı"
@@ -4869,6 +5204,7 @@
    "article_kind": "Madde",
    "number": "264",
    "title": "Avrupa Birliği ve Dış İlişkiler Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "DOKUZUNCU BÖLÜM: İçişleri Bakanlığı"
@@ -4882,6 +5218,7 @@
    "article_kind": "Madde",
    "number": "265",
    "title": "Eğitim Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "DOKUZUNCU BÖLÜM: İçişleri Bakanlığı"
@@ -4895,6 +5232,7 @@
    "article_kind": "Madde",
    "number": "266",
    "title": "Destek Hizmetleri Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "DOKUZUNCU BÖLÜM: İçişleri Bakanlığı"
@@ -4908,6 +5246,7 @@
    "article_kind": "Madde",
    "number": "267",
    "title": "Bilgi İşlem Dairesi Başkanlığı",
+   "status": "repealed",
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "DOKUZUNCU BÖLÜM: İçişleri Bakanlığı"
@@ -4921,6 +5260,7 @@
    "article_kind": "Madde",
    "number": "267/A",
    "title": "İç Güvenlik Stratejileri Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "DOKUZUNCU BÖLÜM: İçişleri Bakanlığı"
@@ -4934,6 +5274,7 @@
    "article_kind": "Madde",
    "number": "268",
    "title": "Acil Durumlar ve Savunma Planlaması Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "DOKUZUNCU BÖLÜM: İçişleri Bakanlığı"
@@ -4947,6 +5288,7 @@
    "article_kind": "Madde",
    "number": "269",
    "title": "Basın ve Halkla İlişkiler Müşavirliği",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "DOKUZUNCU BÖLÜM: İçişleri Bakanlığı"
@@ -4960,6 +5302,7 @@
    "article_kind": "Madde",
    "number": "270",
    "title": "Özel Kalem Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "DOKUZUNCU BÖLÜM: İçişleri Bakanlığı"
@@ -4973,6 +5316,7 @@
    "article_kind": "Madde",
    "number": "271",
    "title": "Taşra teşkilatı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "DOKUZUNCU BÖLÜM: İçişleri Bakanlığı"
@@ -4988,6 +5332,7 @@
    "article_kind": "Madde",
    "number": "272",
    "title": "Yurtdışı Teşkilatı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "DOKUZUNCU BÖLÜM: İçişleri Bakanlığı"
@@ -5001,6 +5346,7 @@
    "article_kind": "Madde",
    "number": "273",
    "title": "Yatırım İzleme ve Koordinasyon Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "DOKUZUNCU BÖLÜM: İçişleri Bakanlığı"
@@ -5016,6 +5362,7 @@
    "article_kind": "Madde",
    "number": "274",
    "title": "Kadrolar",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "DOKUZUNCU BÖLÜM: İçişleri Bakanlığı"
@@ -5029,6 +5376,7 @@
    "article_kind": "Madde",
    "number": "274/A",
    "title": "Kaymakam adayları",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "DOKUZUNCU BÖLÜM: İçişleri Bakanlığı"
@@ -5042,6 +5390,7 @@
    "article_kind": "Madde",
    "number": "275",
    "title": "Uzman istihdamı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "DOKUZUNCU BÖLÜM: İçişleri Bakanlığı"
@@ -5055,6 +5404,7 @@
    "article_kind": "Madde",
    "number": "276",
    "title": "Dernekler denetçisi ve mahalli idareler kontrolörü istihdamı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "DOKUZUNCU BÖLÜM: İçişleri Bakanlığı"
@@ -5071,6 +5421,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "DOKUZUNCU BÖLÜM: İçişleri Bakanlığı"
@@ -5084,6 +5435,7 @@
    "article_kind": "Geçici Madde",
    "number": "2",
    "title": "",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "DOKUZUNCU BÖLÜM: İçişleri Bakanlığı"
@@ -5097,6 +5449,7 @@
    "article_kind": "Geçici Madde",
    "number": "3",
    "title": "",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "DOKUZUNCU BÖLÜM: İçişleri Bakanlığı"
@@ -5110,6 +5463,7 @@
    "article_kind": "Geçici Madde",
    "number": "4",
    "title": "",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "DOKUZUNCU BÖLÜM: İçişleri Bakanlığı"
@@ -5123,6 +5477,7 @@
    "article_kind": "Geçici Madde",
    "number": "5",
    "title": "",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "DOKUZUNCU BÖLÜM: İçişleri Bakanlığı"
@@ -5136,6 +5491,7 @@
    "article_kind": "Madde",
    "number": "277",
    "title": "Görev",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONUNCU BÖLÜM: Kültür ve Turizm Bakanlığı"
@@ -5151,6 +5507,7 @@
    "article_kind": "Madde",
    "number": "278",
    "title": "Teşkilat",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONUNCU BÖLÜM: Kültür ve Turizm Bakanlığı"
@@ -5164,6 +5521,7 @@
    "article_kind": "Madde",
    "number": "279",
    "title": "Hizmet Birimleri",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONUNCU BÖLÜM: Kültür ve Turizm Bakanlığı"
@@ -5182,6 +5540,7 @@
    "article_kind": "Madde",
    "number": "280",
    "title": "Güzel Sanatlar Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONUNCU BÖLÜM: Kültür ve Turizm Bakanlığı"
@@ -5195,6 +5554,7 @@
    "article_kind": "Madde",
    "number": "281",
    "title": "Kültür Varlıkları ve Müzeler Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONUNCU BÖLÜM: Kültür ve Turizm Bakanlığı"
@@ -5208,6 +5568,7 @@
    "article_kind": "Madde",
    "number": "282",
    "title": "Kütüphaneler ve Yayımlar Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONUNCU BÖLÜM: Kültür ve Turizm Bakanlığı"
@@ -5224,6 +5585,7 @@
    "article_kind": "Madde",
    "number": "283",
    "title": "Telif Hakları Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONUNCU BÖLÜM: Kültür ve Turizm Bakanlığı"
@@ -5237,6 +5599,7 @@
    "article_kind": "Madde",
    "number": "284",
    "title": "Sinema Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONUNCU BÖLÜM: Kültür ve Turizm Bakanlığı"
@@ -5250,6 +5613,7 @@
    "article_kind": "Madde",
    "number": "285",
    "title": "Yatırım ve İşletmeler Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONUNCU BÖLÜM: Kültür ve Turizm Bakanlığı"
@@ -5266,6 +5630,7 @@
    "article_kind": "Madde",
    "number": "286",
    "title": "Yaşayan Miras ve Kültürel Etkinlikler Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONUNCU BÖLÜM: Kültür ve Turizm Bakanlığı"
@@ -5279,6 +5644,7 @@
    "article_kind": "Madde",
    "number": "287",
    "title": "Tanıtma Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONUNCU BÖLÜM: Kültür ve Turizm Bakanlığı"
@@ -5292,6 +5658,7 @@
    "article_kind": "Madde",
    "number": "287/A",
    "title": "Hukuk Hizmetleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONUNCU BÖLÜM: Kültür ve Turizm Bakanlığı"
@@ -5305,6 +5672,7 @@
    "article_kind": "Madde",
    "number": "287/B",
    "title": "Personel Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONUNCU BÖLÜM: Kültür ve Turizm Bakanlığı"
@@ -5318,6 +5686,7 @@
    "article_kind": "Madde",
    "number": "287/C",
    "title": "Bilgi Teknolojileri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONUNCU BÖLÜM: Kültür ve Turizm Bakanlığı"
@@ -5331,6 +5700,7 @@
    "article_kind": "Madde",
    "number": "288",
    "title": "Teftiş Kurulu Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONUNCU BÖLÜM: Kültür ve Turizm Bakanlığı"
@@ -5346,6 +5716,7 @@
    "article_kind": "Madde",
    "number": "289",
    "title": "Avrupa Birliği ve Dış İlişkiler Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONUNCU BÖLÜM: Kültür ve Turizm Bakanlığı"
@@ -5359,6 +5730,7 @@
    "article_kind": "Madde",
    "number": "290",
    "title": "Personel Dairesi Başkanlığı",
+   "status": "repealed",
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONUNCU BÖLÜM: Kültür ve Turizm Bakanlığı"
@@ -5372,6 +5744,7 @@
    "article_kind": "Madde",
    "number": "291",
    "title": "Destek Hizmetleri Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONUNCU BÖLÜM: Kültür ve Turizm Bakanlığı"
@@ -5385,6 +5758,7 @@
    "article_kind": "Madde",
    "number": "292",
    "title": "Strateji Geliştirme Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONUNCU BÖLÜM: Kültür ve Turizm Bakanlığı"
@@ -5398,6 +5772,7 @@
    "article_kind": "Madde",
    "number": "292/A",
    "title": "Alevi-Bektaşi Kültür ve Cemevi Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONUNCU BÖLÜM: Kültür ve Turizm Bakanlığı"
@@ -5411,6 +5786,7 @@
    "article_kind": "Madde",
    "number": "293",
    "title": "Acil Durumlar ve Savunma Planlaması Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONUNCU BÖLÜM: Kültür ve Turizm Bakanlığı"
@@ -5424,6 +5800,7 @@
    "article_kind": "Madde",
    "number": "294",
    "title": "Basın ve Halkla İlişkiler Müşavirliği",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONUNCU BÖLÜM: Kültür ve Turizm Bakanlığı"
@@ -5437,6 +5814,7 @@
    "article_kind": "Madde",
    "number": "295",
    "title": "Özel Kalem Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONUNCU BÖLÜM: Kültür ve Turizm Bakanlığı"
@@ -5450,6 +5828,7 @@
    "article_kind": "Madde",
    "number": "296",
    "title": "Taşra teşkilatı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONUNCU BÖLÜM: Kültür ve Turizm Bakanlığı"
@@ -5463,6 +5842,7 @@
    "article_kind": "Madde",
    "number": "297",
    "title": "Yurtdışı teşkilatı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONUNCU BÖLÜM: Kültür ve Turizm Bakanlığı"
@@ -5476,6 +5856,7 @@
    "article_kind": "Madde",
    "number": "298",
    "title": "Ödül",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONUNCU BÖLÜM: Kültür ve Turizm Bakanlığı"
@@ -5489,6 +5870,7 @@
    "article_kind": "Madde",
    "number": "299",
    "title": "Kadrolar",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONUNCU BÖLÜM: Kültür ve Turizm Bakanlığı"
@@ -5502,6 +5884,7 @@
    "article_kind": "Madde",
    "number": "300",
    "title": "Uzman istihdamı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONUNCU BÖLÜM: Kültür ve Turizm Bakanlığı"
@@ -5515,6 +5898,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONUNCU BÖLÜM: Kültür ve Turizm Bakanlığı"
@@ -5528,6 +5912,7 @@
    "article_kind": "Madde",
    "number": "301",
    "title": "Görevler",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -5541,6 +5926,7 @@
    "article_kind": "Madde",
    "number": "302",
    "title": "Teşkilat",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -5554,6 +5940,7 @@
    "article_kind": "Madde",
    "number": "303",
    "title": "Hizmet birimleri",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -5569,6 +5956,7 @@
    "article_kind": "Madde",
    "number": "304",
    "title": "Temel Eğitim Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -5582,6 +5970,7 @@
    "article_kind": "Madde",
    "number": "305",
    "title": "Ortaöğretim Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -5595,6 +5984,7 @@
    "article_kind": "Madde",
    "number": "306",
    "title": "Meslekî ve Teknik Eğitim Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -5608,6 +5998,7 @@
    "article_kind": "Madde",
    "number": "307",
    "title": "Din Öğretimi Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -5621,6 +6012,7 @@
    "article_kind": "Madde",
    "number": "308",
    "title": "Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -5634,6 +6026,7 @@
    "article_kind": "Madde",
    "number": "309",
    "title": "Hayat Boyu Öğrenme Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -5647,6 +6040,7 @@
    "article_kind": "Madde",
    "number": "310",
    "title": "Özel Öğretim Kurumları Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -5660,6 +6054,7 @@
    "article_kind": "Madde",
    "number": "311",
    "title": "Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -5675,6 +6070,7 @@
    "article_kind": "Madde",
    "number": "312",
    "title": "Öğretmen Yetiştirme ve Geliştirme Genel Müdürlüğü",
+   "status": "repealed",
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -5688,6 +6084,7 @@
    "article_kind": "Madde",
    "number": "313",
    "title": "Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -5701,6 +6098,7 @@
    "article_kind": "Madde",
    "number": "314",
    "title": "Yükseköğretim ve Yurt Dışı Eğitim Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -5716,6 +6114,7 @@
    "article_kind": "Madde",
    "number": "315",
    "title": "Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -5729,6 +6128,7 @@
    "article_kind": "Madde",
    "number": "316",
    "title": "Personel Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -5742,6 +6142,7 @@
    "article_kind": "Madde",
    "number": "317",
    "title": "Hukuk Hizmetleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -5755,6 +6156,7 @@
    "article_kind": "Madde",
    "number": "318",
    "title": "Destek Hizmetleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -5770,6 +6172,7 @@
    "article_kind": "Madde",
    "number": "318/A",
    "title": "Bilgi İşlem Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -5783,6 +6186,7 @@
    "article_kind": "Madde",
    "number": "318/B",
    "title": "İnşaat ve Emlak Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -5796,6 +6200,7 @@
    "article_kind": "Madde",
    "number": "319",
    "title": "Talim ve Terbiye Kurulu Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -5809,6 +6214,7 @@
    "article_kind": "Madde",
    "number": "320",
    "title": "Teftiş Kurulu Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -5828,6 +6234,7 @@
    "article_kind": "Madde",
    "number": "321",
    "title": "Strateji Geliştirme Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -5841,6 +6248,7 @@
    "article_kind": "Madde",
    "number": "322",
    "title": "Bilgi İşlem Dairesi Başkanlığı",
+   "status": "repealed",
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -5856,6 +6264,7 @@
    "article_kind": "Madde",
    "number": "323",
    "title": "Acil Durumlar ve Savunma Planlaması Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -5869,6 +6278,7 @@
    "article_kind": "Madde",
    "number": "324",
    "title": "Basın ve Halkla İlişkiler Müşavirliği",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -5882,6 +6292,7 @@
    "article_kind": "Madde",
    "number": "325",
    "title": "Özel Kalem Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -5895,6 +6306,7 @@
    "article_kind": "Madde",
    "number": "326",
    "title": "Ortak görevler",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -5908,6 +6320,7 @@
    "article_kind": "Madde",
    "number": "327",
    "title": "Taşra teşkilatı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -5921,6 +6334,7 @@
    "article_kind": "Madde",
    "number": "328",
    "title": "Yurtdışı teşkilatı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -5934,6 +6348,7 @@
    "article_kind": "Madde",
    "number": "329",
    "title": "Çalışma grupları",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -5947,6 +6362,7 @@
    "article_kind": "Madde",
    "number": "330",
    "title": "Kadrolar",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -5962,6 +6378,7 @@
    "article_kind": "Madde",
    "number": "331",
    "title": "Öğretmenlerin emekliliği",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -5975,6 +6392,7 @@
    "article_kind": "Madde",
    "number": "332",
    "title": "Uzman istihdamı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -5988,6 +6406,7 @@
    "article_kind": "Madde",
    "number": "333",
    "title": "Telif ve sınav ücretleri ile yurtdışı okul giderleri",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -6001,6 +6420,7 @@
    "article_kind": "Madde",
    "number": "334",
    "title": "Öğretmenlerin aylık karşılığı okutacağı dersler",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -6014,6 +6434,7 @@
    "article_kind": "Madde",
    "number": "335",
    "title": "Geçici görevlendirme",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -6027,6 +6448,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "Personele dair geçiş hükümleri",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -6040,6 +6462,7 @@
    "article_kind": "Geçici Madde",
    "number": "2",
    "title": "",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBİRİNCİ BÖLÜM: Milli Eğitim Bakanlığı"
@@ -6053,6 +6476,7 @@
    "article_kind": "Madde",
    "number": "336",
    "title": "Görev",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONİKİNCİ BÖLÜM: Milli Savunma Bakanlığı"
@@ -6068,6 +6492,7 @@
    "article_kind": "Madde",
    "number": "337",
    "title": "Teşkilat",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONİKİNCİ BÖLÜM: Milli Savunma Bakanlığı"
@@ -6081,6 +6506,7 @@
    "article_kind": "Madde",
    "number": "338",
    "title": "Genelkurmay Başkanlığı ve Kuvvet Komutanlıkları",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONİKİNCİ BÖLÜM: Milli Savunma Bakanlığı"
@@ -6096,6 +6522,7 @@
    "article_kind": "Madde",
    "number": "339",
    "title": "Hizmet birimleri",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONİKİNCİ BÖLÜM: Milli Savunma Bakanlığı"
@@ -6111,6 +6538,7 @@
    "article_kind": "Madde",
    "number": "339/A",
    "title": "Askeralma Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONİKİNCİ BÖLÜM: Milli Savunma Bakanlığı"
@@ -6124,6 +6552,7 @@
    "article_kind": "Madde",
    "number": "339/B",
    "title": "Askeri Fabrikalar Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONİKİNCİ BÖLÜM: Milli Savunma Bakanlığı"
@@ -6137,6 +6566,7 @@
    "article_kind": "Madde",
    "number": "339/C",
    "title": "Askeri Sağlık Hizmetleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONİKİNCİ BÖLÜM: Milli Savunma Bakanlığı"
@@ -6152,6 +6582,7 @@
    "article_kind": "Madde",
    "number": "339/Ç",
    "title": "Bütçe ve Mali Hizmetler Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONİKİNCİ BÖLÜM: Milli Savunma Bakanlığı"
@@ -6165,6 +6596,7 @@
    "article_kind": "Madde",
    "number": "339/D",
    "title": "Hukuk Hizmetleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONİKİNCİ BÖLÜM: Milli Savunma Bakanlığı"
@@ -6178,6 +6610,7 @@
    "article_kind": "Madde",
    "number": "339/E",
    "title": "Lojistik Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONİKİNCİ BÖLÜM: Milli Savunma Bakanlığı"
@@ -6191,6 +6624,7 @@
    "article_kind": "Madde",
    "number": "339/F",
    "title": "Personel Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONİKİNCİ BÖLÜM: Milli Savunma Bakanlığı"
@@ -6204,6 +6638,7 @@
    "article_kind": "Madde",
    "number": "339/G",
    "title": "Savunma ve Güvenlik Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONİKİNCİ BÖLÜM: Milli Savunma Bakanlığı"
@@ -6217,6 +6652,7 @@
    "article_kind": "Madde",
    "number": "339/Ğ",
    "title": "Tedarik Hizmetleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONİKİNCİ BÖLÜM: Milli Savunma Bakanlığı"
@@ -6230,6 +6666,7 @@
    "article_kind": "Madde",
    "number": "339/H",
    "title": "Tersaneler Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONİKİNCİ BÖLÜM: Milli Savunma Bakanlığı"
@@ -6243,6 +6680,7 @@
    "article_kind": "Madde",
    "number": "339/I",
    "title": "Yönetim Hizmetleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONİKİNCİ BÖLÜM: Milli Savunma Bakanlığı"
@@ -6256,6 +6694,7 @@
    "article_kind": "Madde",
    "number": "339/İ",
    "title": "Teknik Hizmetler Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONİKİNCİ BÖLÜM: Milli Savunma Bakanlığı"
@@ -6269,6 +6708,7 @@
    "article_kind": "Madde",
    "number": "340",
    "title": "Teftiş Kurulu Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONİKİNCİ BÖLÜM: Milli Savunma Bakanlığı"
@@ -6286,6 +6726,7 @@
    "article_kind": "Madde",
    "number": "341",
    "title": "Destek Hizmetleri Dairesi Başkanlığı",
+   "status": "repealed",
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONİKİNCİ BÖLÜM: Milli Savunma Bakanlığı"
@@ -6299,6 +6740,7 @@
    "article_kind": "Madde",
    "number": "342",
    "title": "Milli Mayın Faaliyet Merkezi Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONİKİNCİ BÖLÜM: Milli Savunma Bakanlığı"
@@ -6315,6 +6757,7 @@
    "article_kind": "Madde",
    "number": "343",
    "title": "Muhabere ve Bilgi Sistem Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONİKİNCİ BÖLÜM: Milli Savunma Bakanlığı"
@@ -6328,6 +6771,7 @@
    "article_kind": "Madde",
    "number": "343/A",
    "title": "Teknik Hizmetler Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONİKİNCİ BÖLÜM: Milli Savunma Bakanlığı"
@@ -6341,6 +6785,7 @@
    "article_kind": "Madde",
    "number": "344",
    "title": "Basın ve Halkla İlişkiler Müşavirliği",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONİKİNCİ BÖLÜM: Milli Savunma Bakanlığı"
@@ -6354,6 +6799,7 @@
    "article_kind": "Madde",
    "number": "345",
    "title": "Özel Kalem Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONİKİNCİ BÖLÜM: Milli Savunma Bakanlığı"
@@ -6367,6 +6813,7 @@
    "article_kind": "Madde",
    "number": "346",
    "title": "Görevlerin yürütülmesi",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONİKİNCİ BÖLÜM: Milli Savunma Bakanlığı"
@@ -6382,6 +6829,7 @@
    "article_kind": "Madde",
    "number": "347",
    "title": "İşbirliği",
+   "status": "repealed",
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONİKİNCİ BÖLÜM: Milli Savunma Bakanlığı"
@@ -6395,6 +6843,7 @@
    "article_kind": "Madde",
    "number": "348",
    "title": "Taşra teşkilatı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONİKİNCİ BÖLÜM: Milli Savunma Bakanlığı"
@@ -6408,6 +6857,7 @@
    "article_kind": "Madde",
    "number": "348/A",
    "title": "Yurtdışı teşkilatı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONİKİNCİ BÖLÜM: Milli Savunma Bakanlığı"
@@ -6421,6 +6871,7 @@
    "article_kind": "Madde",
    "number": "349",
    "title": "Kadrolar",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONİKİNCİ BÖLÜM: Milli Savunma Bakanlığı"
@@ -6434,6 +6885,7 @@
    "article_kind": "Madde",
    "number": "350",
    "title": "Uzman İstihdamı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONİKİNCİ BÖLÜM: Milli Savunma Bakanlığı"
@@ -6447,6 +6899,7 @@
    "article_kind": "Madde",
    "number": "351",
    "title": "Geçici görevlendirme",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONİKİNCİ BÖLÜM: Milli Savunma Bakanlığı"
@@ -6460,6 +6913,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONİKİNCİ BÖLÜM: Milli Savunma Bakanlığı"
@@ -6473,6 +6927,7 @@
    "article_kind": "Geçici Madde",
    "number": "2",
    "title": "",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONİKİNCİ BÖLÜM: Milli Savunma Bakanlığı"
@@ -6486,6 +6941,7 @@
    "article_kind": "Madde",
    "number": "352",
    "title": "Görevler",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONÜÇÜNCÜ BÖLÜM: Sağlık Bakanlığı"
@@ -6499,6 +6955,7 @@
    "article_kind": "Madde",
    "number": "353",
    "title": "Teşkilat",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONÜÇÜNCÜ BÖLÜM: Sağlık Bakanlığı"
@@ -6512,6 +6969,7 @@
    "article_kind": "Madde",
    "number": "354",
    "title": "Hizmet birimleri",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONÜÇÜNCÜ BÖLÜM: Sağlık Bakanlığı"
@@ -6527,6 +6985,7 @@
    "article_kind": "Madde",
    "number": "355",
    "title": "Sağlık Hizmetleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONÜÇÜNCÜ BÖLÜM: Sağlık Bakanlığı"
@@ -6540,6 +6999,7 @@
    "article_kind": "Madde",
    "number": "356",
    "title": "Acil Sağlık Hizmetleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONÜÇÜNCÜ BÖLÜM: Sağlık Bakanlığı"
@@ -6553,6 +7013,7 @@
    "article_kind": "Madde",
    "number": "357",
    "title": "Sağlığın Geliştirilmesi Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONÜÇÜNCÜ BÖLÜM: Sağlık Bakanlığı"
@@ -6566,6 +7027,7 @@
    "article_kind": "Madde",
    "number": "358",
    "title": "Sağlık Bilgi Sistemleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONÜÇÜNCÜ BÖLÜM: Sağlık Bakanlığı"
@@ -6579,6 +7041,7 @@
    "article_kind": "Madde",
    "number": "359",
    "title": "Sağlık Yatırımları Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONÜÇÜNCÜ BÖLÜM: Sağlık Bakanlığı"
@@ -6592,6 +7055,7 @@
    "article_kind": "Madde",
    "number": "360",
    "title": "Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONÜÇÜNCÜ BÖLÜM: Sağlık Bakanlığı"
@@ -6605,6 +7069,7 @@
    "article_kind": "Madde",
    "number": "361",
    "title": "Halk Sağlığı Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONÜÇÜNCÜ BÖLÜM: Sağlık Bakanlığı"
@@ -6618,6 +7083,7 @@
    "article_kind": "Madde",
    "number": "362",
    "title": "Kamu Hastaneleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONÜÇÜNCÜ BÖLÜM: Sağlık Bakanlığı"
@@ -6631,6 +7097,7 @@
    "article_kind": "Madde",
    "number": "363",
    "title": "Hukuk Hizmetleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONÜÇÜNCÜ BÖLÜM: Sağlık Bakanlığı"
@@ -6644,6 +7111,7 @@
    "article_kind": "Madde",
    "number": "364",
    "title": "Teftiş Kurulu Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONÜÇÜNCÜ BÖLÜM: Sağlık Bakanlığı"
@@ -6659,6 +7127,7 @@
    "article_kind": "Madde",
    "number": "365",
    "title": "Strateji Geliştirme Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONÜÇÜNCÜ BÖLÜM: Sağlık Bakanlığı"
@@ -6672,6 +7141,7 @@
    "article_kind": "Madde",
    "number": "366",
    "title": "Yönetim Hizmetleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONÜÇÜNCÜ BÖLÜM: Sağlık Bakanlığı"
@@ -6685,6 +7155,7 @@
    "article_kind": "Madde",
    "number": "366/A",
    "title": "Acil Durumlar ve Savunma Planlaması Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONÜÇÜNCÜ BÖLÜM: Sağlık Bakanlığı"
@@ -6698,6 +7169,7 @@
    "article_kind": "Madde",
    "number": "367",
    "title": "Özel Kalem Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONÜÇÜNCÜ BÖLÜM: Sağlık Bakanlığı"
@@ -6711,6 +7183,7 @@
    "article_kind": "Madde",
    "number": "368",
    "title": "Basın ve Halkla İlişkiler Müşavirliği",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONÜÇÜNCÜ BÖLÜM: Sağlık Bakanlığı"
@@ -6724,6 +7197,7 @@
    "article_kind": "Madde",
    "number": "369",
    "title": "Tıpta Uzmanlık Kurulu",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONÜÇÜNCÜ BÖLÜM: Sağlık Bakanlığı"
@@ -6737,6 +7211,7 @@
    "article_kind": "Madde",
    "number": "370",
    "title": "Sağlık Meslekleri Kurulunun teşkili",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONÜÇÜNCÜ BÖLÜM: Sağlık Bakanlığı"
@@ -6750,6 +7225,7 @@
    "article_kind": "Madde",
    "number": "371",
    "title": "Taşra teşkilatı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONÜÇÜNCÜ BÖLÜM: Sağlık Bakanlığı"
@@ -6763,6 +7239,7 @@
    "article_kind": "Madde",
    "number": "371/A",
    "title": "Yurtdışı teşkilatı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONÜÇÜNCÜ BÖLÜM: Sağlık Bakanlığı"
@@ -6776,6 +7253,7 @@
    "article_kind": "Madde",
    "number": "372",
    "title": "Hastanelerin yönetimi ve denetimi",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONÜÇÜNCÜ BÖLÜM: Sağlık Bakanlığı"
@@ -6791,6 +7269,7 @@
    "article_kind": "Madde",
    "number": "373",
    "title": "Kadrolar",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONÜÇÜNCÜ BÖLÜM: Sağlık Bakanlığı"
@@ -6804,6 +7283,7 @@
    "article_kind": "Madde",
    "number": "374",
    "title": "Performans değerlendirmesi",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONÜÇÜNCÜ BÖLÜM: Sağlık Bakanlığı"
@@ -6817,6 +7297,7 @@
    "article_kind": "Madde",
    "number": "375",
    "title": "Uzman İstihdam",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONÜÇÜNCÜ BÖLÜM: Sağlık Bakanlığı"
@@ -6830,6 +7311,7 @@
    "article_kind": "Madde",
    "number": "376",
    "title": "Müfettiş istihdamı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONÜÇÜNCÜ BÖLÜM: Sağlık Bakanlığı"
@@ -6843,6 +7325,7 @@
    "article_kind": "Madde",
    "number": "377",
    "title": "Komisyonlar",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONÜÇÜNCÜ BÖLÜM: Sağlık Bakanlığı"
@@ -6856,6 +7339,7 @@
    "article_kind": "Madde",
    "number": "378",
    "title": "Bilgi toplama, işleme ve paylaşma yetkisi",
+   "status": "annulled",
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONÜÇÜNCÜ BÖLÜM: Sağlık Bakanlığı"
@@ -6869,6 +7353,7 @@
    "article_kind": "Madde",
    "number": "379",
    "title": "Hizmet binası ve sağlık tesisi yaptırma",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONÜÇÜNCÜ BÖLÜM: Sağlık Bakanlığı"
@@ -6882,6 +7367,7 @@
    "article_kind": "Madde",
    "number": "380",
    "title": "Sağlık Serbest Bölgeleri",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONÜÇÜNCÜ BÖLÜM: Sağlık Bakanlığı"
@@ -6895,6 +7381,7 @@
    "article_kind": "Madde",
    "number": "381",
    "title": "Tıbbî ürün ve hizmetlerin üretiminin teşvik edilmesi",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONÜÇÜNCÜ BÖLÜM: Sağlık Bakanlığı"
@@ -6908,6 +7395,7 @@
    "article_kind": "Madde",
    "number": "382",
    "title": "Gönüllü sağlık hizmeti ve sağlık gözlemciliği",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONÜÇÜNCÜ BÖLÜM: Sağlık Bakanlığı"
@@ -6921,6 +7409,7 @@
    "article_kind": "Madde",
    "number": "383",
    "title": "Sağlık personelinin ihtiyaç hâlinde çağrıya uyması",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONÜÇÜNCÜ BÖLÜM: Sağlık Bakanlığı"
@@ -6934,6 +7423,7 @@
    "article_kind": "Madde",
    "number": "384",
    "title": "Ruhsatlandırma ve lisans bedeli",
+   "status": "annulled",
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONÜÇÜNCÜ BÖLÜM: Sağlık Bakanlığı"
@@ -6947,6 +7437,7 @@
    "article_kind": "Madde",
    "number": "385",
    "title": "Görev",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONDÖRDÜNCÜ BÖLÜM: Sanayi ve Teknoloji Bakanlığı"
@@ -6963,6 +7454,7 @@
    "article_kind": "Madde",
    "number": "386",
    "title": "Teşkilat",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONDÖRDÜNCÜ BÖLÜM: Sanayi ve Teknoloji Bakanlığı"
@@ -6976,6 +7468,7 @@
    "article_kind": "Madde",
    "number": "387",
    "title": "Hizmet birimleri",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONDÖRDÜNCÜ BÖLÜM: Sanayi ve Teknoloji Bakanlığı"
@@ -6992,6 +7485,7 @@
    "article_kind": "Madde",
    "number": "388",
    "title": "Sanayi Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONDÖRDÜNCÜ BÖLÜM: Sanayi ve Teknoloji Bakanlığı"
@@ -7007,6 +7501,7 @@
    "article_kind": "Madde",
    "number": "388/A",
    "title": "Millî Teknoloji ve Yapay Zekâ Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONDÖRDÜNCÜ BÖLÜM: Sanayi ve Teknoloji Bakanlığı"
@@ -7023,6 +7518,7 @@
    "article_kind": "Madde",
    "number": "388/B",
    "title": "Stratejik Araştırmalar ve Verimlilik Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONDÖRDÜNCÜ BÖLÜM: Sanayi ve Teknoloji Bakanlığı"
@@ -7038,6 +7534,7 @@
    "article_kind": "Madde",
    "number": "389",
    "title": "Ar-Ge Teşvikleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONDÖRDÜNCÜ BÖLÜM: Sanayi ve Teknoloji Bakanlığı"
@@ -7055,6 +7552,7 @@
    "article_kind": "Madde",
    "number": "390",
    "title": "Sanayi Bölgeleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONDÖRDÜNCÜ BÖLÜM: Sanayi ve Teknoloji Bakanlığı"
@@ -7068,6 +7566,7 @@
    "article_kind": "Madde",
    "number": "391",
    "title": "Metroloji ve Standardizasyon Genel Müdürlüğü",
+   "status": "repealed",
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONDÖRDÜNCÜ BÖLÜM: Sanayi ve Teknoloji Bakanlığı"
@@ -7081,6 +7580,7 @@
    "article_kind": "Madde",
    "number": "392",
    "title": "Metroloji ve Sanayi Ürünleri Güvenliği Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONDÖRDÜNCÜ BÖLÜM: Sanayi ve Teknoloji Bakanlığı"
@@ -7094,6 +7594,7 @@
    "article_kind": "Madde",
    "number": "393",
    "title": "Teşvik Uygulama ve Yabancı Sermaye Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONDÖRDÜNCÜ BÖLÜM: Sanayi ve Teknoloji Bakanlığı"
@@ -7109,6 +7610,7 @@
    "article_kind": "Madde",
    "number": "394",
    "title": "Kalkınma Ajansları Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONDÖRDÜNCÜ BÖLÜM: Sanayi ve Teknoloji Bakanlığı"
@@ -7122,6 +7624,7 @@
    "article_kind": "Madde",
    "number": "395",
    "title": "Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONDÖRDÜNCÜ BÖLÜM: Sanayi ve Teknoloji Bakanlığı"
@@ -7135,6 +7638,7 @@
    "article_kind": "Madde",
    "number": "395/A",
    "title": "Hukuk Hizmetleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONDÖRDÜNCÜ BÖLÜM: Sanayi ve Teknoloji Bakanlığı"
@@ -7148,6 +7652,7 @@
    "article_kind": "Madde",
    "number": "395/B",
    "title": "Yönetim Hizmetleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONDÖRDÜNCÜ BÖLÜM: Sanayi ve Teknoloji Bakanlığı"
@@ -7161,6 +7666,7 @@
    "article_kind": "Madde",
    "number": "395/C",
    "title": "Bilgi Teknolojileri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONDÖRDÜNCÜ BÖLÜM: Sanayi ve Teknoloji Bakanlığı"
@@ -7174,6 +7680,7 @@
    "article_kind": "Madde",
    "number": "396",
    "title": "Rehberlik ve Teftiş Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONDÖRDÜNCÜ BÖLÜM: Sanayi ve Teknoloji Bakanlığı"
@@ -7189,6 +7696,7 @@
    "article_kind": "Madde",
    "number": "397",
    "title": "Strateji Geliştirme Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONDÖRDÜNCÜ BÖLÜM: Sanayi ve Teknoloji Bakanlığı"
@@ -7202,6 +7710,7 @@
    "article_kind": "Madde",
    "number": "398",
    "title": "Personel Dairesi Başkanlığı",
+   "status": "repealed",
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONDÖRDÜNCÜ BÖLÜM: Sanayi ve Teknoloji Bakanlığı"
@@ -7215,6 +7724,7 @@
    "article_kind": "Madde",
    "number": "399",
    "title": "Destek Hizmetleri Dairesi Başkanlığı",
+   "status": "repealed",
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONDÖRDÜNCÜ BÖLÜM: Sanayi ve Teknoloji Bakanlığı"
@@ -7228,6 +7738,7 @@
    "article_kind": "Madde",
    "number": "400",
    "title": "Bilgi İşlem Dairesi Başkanlığı",
+   "status": "repealed",
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONDÖRDÜNCÜ BÖLÜM: Sanayi ve Teknoloji Bakanlığı"
@@ -7241,6 +7752,7 @@
    "article_kind": "Madde",
    "number": "401",
    "title": "Acil Durumlar ve Savunma Planlaması Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONDÖRDÜNCÜ BÖLÜM: Sanayi ve Teknoloji Bakanlığı"
@@ -7254,6 +7766,7 @@
    "article_kind": "Madde",
    "number": "402",
    "title": "Basın ve Halkla İlişkiler Müşavirliği",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONDÖRDÜNCÜ BÖLÜM: Sanayi ve Teknoloji Bakanlığı"
@@ -7269,6 +7782,7 @@
    "article_kind": "Madde",
    "number": "403",
    "title": "Özel Kalem Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONDÖRDÜNCÜ BÖLÜM: Sanayi ve Teknoloji Bakanlığı"
@@ -7282,6 +7796,7 @@
    "article_kind": "Madde",
    "number": "404",
    "title": "Taşra teşkilatı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONDÖRDÜNCÜ BÖLÜM: Sanayi ve Teknoloji Bakanlığı"
@@ -7295,6 +7810,7 @@
    "article_kind": "Madde",
    "number": "405",
    "title": "Yurtdışı teşkilâtları",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONDÖRDÜNCÜ BÖLÜM: Sanayi ve Teknoloji Bakanlığı"
@@ -7308,6 +7824,7 @@
    "article_kind": "Madde",
    "number": "406",
    "title": "Çalışma grupları",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONDÖRDÜNCÜ BÖLÜM: Sanayi ve Teknoloji Bakanlığı"
@@ -7321,6 +7838,7 @@
    "article_kind": "Madde",
    "number": "407",
    "title": "Küçük ve orta büyüklükteki işletmeler",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONDÖRDÜNCÜ BÖLÜM: Sanayi ve Teknoloji Bakanlığı"
@@ -7334,6 +7852,7 @@
    "article_kind": "Madde",
    "number": "408",
    "title": "Kadrolar",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONDÖRDÜNCÜ BÖLÜM: Sanayi ve Teknoloji Bakanlığı"
@@ -7347,6 +7866,7 @@
    "article_kind": "Madde",
    "number": "409",
    "title": "Uzman İstihdamı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONDÖRDÜNCÜ BÖLÜM: Sanayi ve Teknoloji Bakanlığı"
@@ -7360,6 +7880,7 @@
    "article_kind": "Madde",
    "number": "409/A",
    "title": "Döner sermaye",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONDÖRDÜNCÜ BÖLÜM: Sanayi ve Teknoloji Bakanlığı"
@@ -7373,6 +7894,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONDÖRDÜNCÜ BÖLÜM: Sanayi ve Teknoloji Bakanlığı"
@@ -7386,6 +7908,7 @@
    "article_kind": "Madde",
    "number": "410",
    "title": "Görev",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBEŞİNCİ BÖLÜM: Tarım ve Orman Bakanlığı"
@@ -7401,6 +7924,7 @@
    "article_kind": "Madde",
    "number": "411",
    "title": "Teşkilat",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBEŞİNCİ BÖLÜM: Tarım ve Orman Bakanlığı"
@@ -7414,6 +7938,7 @@
    "article_kind": "Madde",
    "number": "412",
    "title": "Hizmet birimleri",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBEŞİNCİ BÖLÜM: Tarım ve Orman Bakanlığı"
@@ -7430,6 +7955,7 @@
    "article_kind": "Madde",
    "number": "413",
    "title": "Gıda ve Kontrol Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBEŞİNCİ BÖLÜM: Tarım ve Orman Bakanlığı"
@@ -7449,6 +7975,7 @@
    "article_kind": "Madde",
    "number": "414",
    "title": "Bitkisel Üretim Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBEŞİNCİ BÖLÜM: Tarım ve Orman Bakanlığı"
@@ -7462,6 +7989,7 @@
    "article_kind": "Madde",
    "number": "415",
    "title": "Hayvancılık Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBEŞİNCİ BÖLÜM: Tarım ve Orman Bakanlığı"
@@ -7478,6 +8006,7 @@
    "article_kind": "Madde",
    "number": "416",
    "title": "Balıkçılık ve Su Ürünleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBEŞİNCİ BÖLÜM: Tarım ve Orman Bakanlığı"
@@ -7491,6 +8020,7 @@
    "article_kind": "Madde",
    "number": "417",
    "title": "Tarım Reformu Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBEŞİNCİ BÖLÜM: Tarım ve Orman Bakanlığı"
@@ -7507,6 +8037,7 @@
    "article_kind": "Madde",
    "number": "418",
    "title": "Tarımsal Araştırmalar ve Politikalar Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBEŞİNCİ BÖLÜM: Tarım ve Orman Bakanlığı"
@@ -7520,6 +8051,7 @@
    "article_kind": "Madde",
    "number": "419",
    "title": "Çölleşme ve Erozyonla Mücadele Genel Müdürlüğü",
+   "status": "repealed",
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBEŞİNCİ BÖLÜM: Tarım ve Orman Bakanlığı"
@@ -7533,6 +8065,7 @@
    "article_kind": "Madde",
    "number": "420",
    "title": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü",
+   "status": "repealed",
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBEŞİNCİ BÖLÜM: Tarım ve Orman Bakanlığı"
@@ -7546,6 +8079,7 @@
    "article_kind": "Madde",
    "number": "421",
    "title": "Su Yönetimi Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBEŞİNCİ BÖLÜM: Tarım ve Orman Bakanlığı"
@@ -7561,6 +8095,7 @@
    "article_kind": "Madde",
    "number": "422",
    "title": "Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBEŞİNCİ BÖLÜM: Tarım ve Orman Bakanlığı"
@@ -7574,6 +8109,7 @@
    "article_kind": "Madde",
    "number": "423",
    "title": "Personel Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBEŞİNCİ BÖLÜM: Tarım ve Orman Bakanlığı"
@@ -7587,6 +8123,7 @@
    "article_kind": "Madde",
    "number": "423/A",
    "title": "Hukuk Hizmetleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBEŞİNCİ BÖLÜM: Tarım ve Orman Bakanlığı"
@@ -7600,6 +8137,7 @@
    "article_kind": "Madde",
    "number": "423/B",
    "title": "Bilgi Teknolojileri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBEŞİNCİ BÖLÜM: Tarım ve Orman Bakanlığı"
@@ -7613,6 +8151,7 @@
    "article_kind": "Madde",
    "number": "424",
    "title": "Rehberlik ve Teftiş Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBEŞİNCİ BÖLÜM: Tarım ve Orman Bakanlığı"
@@ -7626,6 +8165,7 @@
    "article_kind": "Madde",
    "number": "425",
    "title": "Strateji Geliştirme Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBEŞİNCİ BÖLÜM: Tarım ve Orman Bakanlığı"
@@ -7639,6 +8179,7 @@
    "article_kind": "Madde",
    "number": "426",
    "title": "Tütün ve Alkol Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBEŞİNCİ BÖLÜM: Tarım ve Orman Bakanlığı"
@@ -7652,6 +8193,7 @@
    "article_kind": "Madde",
    "number": "427",
    "title": "Şeker Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBEŞİNCİ BÖLÜM: Tarım ve Orman Bakanlığı"
@@ -7665,6 +8207,7 @@
    "article_kind": "Madde",
    "number": "428",
    "title": "Destek Hizmetleri Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBEŞİNCİ BÖLÜM: Tarım ve Orman Bakanlığı"
@@ -7678,6 +8221,7 @@
    "article_kind": "Madde",
    "number": "429",
    "title": "Eğitim ve Yayın Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBEŞİNCİ BÖLÜM: Tarım ve Orman Bakanlığı"
@@ -7691,6 +8235,7 @@
    "article_kind": "Madde",
    "number": "430",
    "title": "Bilgi İşlem Dairesi Başkanlığı",
+   "status": "repealed",
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBEŞİNCİ BÖLÜM: Tarım ve Orman Bakanlığı"
@@ -7704,6 +8249,7 @@
    "article_kind": "Madde",
    "number": "431",
    "title": "Acil Durumlar ve Savunma Planlaması Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBEŞİNCİ BÖLÜM: Tarım ve Orman Bakanlığı"
@@ -7717,6 +8263,7 @@
    "article_kind": "Madde",
    "number": "432",
    "title": "Basın ve Halkla İlişkiler Müşavirliği",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBEŞİNCİ BÖLÜM: Tarım ve Orman Bakanlığı"
@@ -7730,6 +8277,7 @@
    "article_kind": "Madde",
    "number": "433",
    "title": "Özel Kalem Müdürlüğü",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBEŞİNCİ BÖLÜM: Tarım ve Orman Bakanlığı"
@@ -7743,6 +8291,7 @@
    "article_kind": "Madde",
    "number": "434",
    "title": "Taşra teşkilatı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBEŞİNCİ BÖLÜM: Tarım ve Orman Bakanlığı"
@@ -7756,6 +8305,7 @@
    "article_kind": "Madde",
    "number": "435",
    "title": "Yurtdışı teşkilatı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBEŞİNCİ BÖLÜM: Tarım ve Orman Bakanlığı"
@@ -7769,6 +8319,7 @@
    "article_kind": "Madde",
    "number": "435/A",
    "title": "Ulusal Su Kurulu ile havza ve il su kurulları",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBEŞİNCİ BÖLÜM: Tarım ve Orman Bakanlığı"
@@ -7782,6 +8333,7 @@
    "article_kind": "Madde",
    "number": "436",
    "title": "Yüksek Komiserler Kurulu",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBEŞİNCİ BÖLÜM: Tarım ve Orman Bakanlığı"
@@ -7795,6 +8347,7 @@
    "article_kind": "Madde",
    "number": "437",
    "title": "Çalışma grupları",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBEŞİNCİ BÖLÜM: Tarım ve Orman Bakanlığı"
@@ -7808,6 +8361,7 @@
    "article_kind": "Madde",
    "number": "438",
    "title": "Kadrolar",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBEŞİNCİ BÖLÜM: Tarım ve Orman Bakanlığı"
@@ -7821,6 +8375,7 @@
    "article_kind": "Madde",
    "number": "439",
    "title": "Döner sermaye",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBEŞİNCİ BÖLÜM: Tarım ve Orman Bakanlığı"
@@ -7834,6 +8389,7 @@
    "article_kind": "Madde",
    "number": "440",
    "title": "Uzman İstihdamı",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBEŞİNCİ BÖLÜM: Tarım ve Orman Bakanlığı"
@@ -7847,6 +8403,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "Atıflar",
+   "status": null,
    "path": [
     "(4) SAYILI LİSTE: KONSOLOSLUK VE İHTİSAS MEMURLARI",
     "ONBEŞİNCİ BÖLÜM: Tarım ve Orman Bakanlığı"
@@ -7860,6 +8417,7 @@
    "article_kind": "",
    "number": "",
    "title": "(I) Sayılı Liste (Değişik: RG-15/7/2018-30479 - CK-4/799 md.)",
+   "status": null,
    "path": [
     "(I) Sayılı Liste: (Değişik: RG-15/7/2018-30479 - CK-4/799 md.)"
    ],
@@ -7872,6 +8430,7 @@
    "article_kind": "",
    "number": "",
    "title": "(II) SAYILI LİSTE",
+   "status": null,
    "path": [
     "(II) SAYILI LİSTE"
    ],
@@ -7884,6 +8443,7 @@
    "article_kind": "",
    "number": "",
    "title": "(III) SAYILI LİSTE",
+   "status": null,
    "path": [
     "(III) SAYILI LİSTE"
    ],
@@ -7896,6 +8456,7 @@
    "article_kind": "",
    "number": "",
    "title": "(IV) SAYILI LİSTE",
+   "status": null,
    "path": [
     "(IV) SAYILI LİSTE"
    ],
@@ -7908,6 +8469,7 @@
    "article_kind": "Madde",
    "number": "441",
    "title": "Görev",
+   "status": null,
    "path": [
     "(IV) SAYILI LİSTE",
     "ONALTINCI BÖLÜM: Ticaret Bakanlığı"
@@ -7923,6 +8485,7 @@
    "article_kind": "Madde",
    "number": "442",
    "title": "Teşkilat",
+   "status": null,
    "path": [
     "(IV) SAYILI LİSTE",
     "ONALTINCI BÖLÜM: Ticaret Bakanlığı"
@@ -7936,6 +8499,7 @@
    "article_kind": "Madde",
    "number": "443",
    "title": "Hizmet birimleri",
+   "status": null,
    "path": [
     "(IV) SAYILI LİSTE",
     "ONALTINCI BÖLÜM: Ticaret Bakanlığı"
@@ -7952,6 +8516,7 @@
    "article_kind": "Madde",
    "number": "444",
    "title": "İhracat Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(IV) SAYILI LİSTE",
     "ONALTINCI BÖLÜM: Ticaret Bakanlığı"
@@ -7968,6 +8533,7 @@
    "article_kind": "Madde",
    "number": "445",
    "title": "İthalat Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(IV) SAYILI LİSTE",
     "ONALTINCI BÖLÜM: Ticaret Bakanlığı"
@@ -7983,6 +8549,7 @@
    "article_kind": "Madde",
    "number": "446",
    "title": "İç Ticaret Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(IV) SAYILI LİSTE",
     "ONALTINCI BÖLÜM: Ticaret Bakanlığı"
@@ -7998,6 +8565,7 @@
    "article_kind": "Madde",
    "number": "447",
    "title": "Gümrükler Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(IV) SAYILI LİSTE",
     "ONALTINCI BÖLÜM: Ticaret Bakanlığı"
@@ -8013,6 +8581,7 @@
    "article_kind": "Madde",
    "number": "448",
    "title": "Uluslararası Anlaşmalar ve Avrupa Birliği Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(IV) SAYILI LİSTE",
     "ONALTINCI BÖLÜM: Ticaret Bakanlığı"
@@ -8026,6 +8595,7 @@
    "article_kind": "Madde",
    "number": "449",
    "title": "Uluslararası Hizmet Ticareti Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(IV) SAYILI LİSTE",
     "ONALTINCI BÖLÜM: Ticaret Bakanlığı"
@@ -8039,6 +8609,7 @@
    "article_kind": "Madde",
    "number": "450",
    "title": "Serbest Bölgeler Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(IV) SAYILI LİSTE",
     "ONALTINCI BÖLÜM: Ticaret Bakanlığı"
@@ -8052,6 +8623,7 @@
    "article_kind": "Madde",
    "number": "451",
    "title": "Gümrükler Muhafaza Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(IV) SAYILI LİSTE",
     "ONALTINCI BÖLÜM: Ticaret Bakanlığı"
@@ -8067,6 +8639,7 @@
    "article_kind": "Madde",
    "number": "452",
    "title": "Tüketicinin Korunması ve Piyasa Gözetimi Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(IV) SAYILI LİSTE",
     "ONALTINCI BÖLÜM: Ticaret Bakanlığı"
@@ -8080,6 +8653,7 @@
    "article_kind": "Madde",
    "number": "453",
    "title": "Esnaf, Sanatkârlar ve Kooperatifçilik Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(IV) SAYILI LİSTE",
     "ONALTINCI BÖLÜM: Ticaret Bakanlığı"
@@ -8093,6 +8667,7 @@
    "article_kind": "Madde",
    "number": "454",
    "title": "Ticaret Araştırmaları ve Risk Değerlendirme Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(IV) SAYILI LİSTE",
     "ONALTINCI BÖLÜM: Ticaret Bakanlığı"
@@ -8106,6 +8681,7 @@
    "article_kind": "Madde",
    "number": "455",
    "title": "Ürün Güvenliği ve Denetimi Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(IV) SAYILI LİSTE",
     "ONALTINCI BÖLÜM: Ticaret Bakanlığı"
@@ -8119,6 +8695,7 @@
    "article_kind": "Madde",
    "number": "456",
    "title": "Risk Yönetimi, Tasfiye ve Döner Sermaye Genel Müdürlüğü",
+   "status": "repealed",
    "path": [
     "(IV) SAYILI LİSTE",
     "ONALTINCI BÖLÜM: Ticaret Bakanlığı"
@@ -8132,6 +8709,7 @@
    "article_kind": "Madde",
    "number": "457",
    "title": "Personel Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(IV) SAYILI LİSTE",
     "ONALTINCI BÖLÜM: Ticaret Bakanlığı"
@@ -8145,6 +8723,7 @@
    "article_kind": "Madde",
    "number": "458",
    "title": "Hukuk Hizmetleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(IV) SAYILI LİSTE",
     "ONALTINCI BÖLÜM: Ticaret Bakanlığı"
@@ -8158,6 +8737,7 @@
    "article_kind": "Madde",
    "number": "458/A",
    "title": "Bilgi Teknolojileri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(IV) SAYILI LİSTE",
     "ONALTINCI BÖLÜM: Ticaret Bakanlığı"
@@ -8171,6 +8751,7 @@
    "article_kind": "Madde",
    "number": "458/B",
    "title": "Destek Hizmetleri, Tasfiye İşleri ve Döner Sermaye Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(IV) SAYILI LİSTE",
     "ONALTINCI BÖLÜM: Ticaret Bakanlığı"
@@ -8184,6 +8765,7 @@
    "article_kind": "Madde",
    "number": "459",
    "title": "Rehberlik ve Teftiş Başkanlığı",
+   "status": null,
    "path": [
     "(IV) SAYILI LİSTE",
     "ONALTINCI BÖLÜM: Ticaret Bakanlığı"
@@ -8197,6 +8779,7 @@
    "article_kind": "Madde",
    "number": "460",
    "title": "Strateji Geliştirme Başkanlığı",
+   "status": null,
    "path": [
     "(IV) SAYILI LİSTE",
     "ONALTINCI BÖLÜM: Ticaret Bakanlığı"
@@ -8210,6 +8793,7 @@
    "article_kind": "Madde",
    "number": "461",
    "title": "Bilgi İşlem Dairesi Başkanlığı",
+   "status": "repealed",
    "path": [
     "(IV) SAYILI LİSTE",
     "ONALTINCI BÖLÜM: Ticaret Bakanlığı"
@@ -8223,6 +8807,7 @@
    "article_kind": "Madde",
    "number": "462",
    "title": "Acil Durumlar ve Savunma Planlaması Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "(IV) SAYILI LİSTE",
     "ONALTINCI BÖLÜM: Ticaret Bakanlığı"
@@ -8236,6 +8821,7 @@
    "article_kind": "Madde",
    "number": "463",
    "title": "Basın ve Halkla İlişkiler Müşavirliği",
+   "status": null,
    "path": [
     "(IV) SAYILI LİSTE",
     "ONALTINCI BÖLÜM: Ticaret Bakanlığı"
@@ -8249,6 +8835,7 @@
    "article_kind": "Madde",
    "number": "464",
    "title": "Özel Kalem Müdürlüğü",
+   "status": null,
    "path": [
     "(IV) SAYILI LİSTE",
     "ONALTINCI BÖLÜM: Ticaret Bakanlığı"
@@ -8262,6 +8849,7 @@
    "article_kind": "Madde",
    "number": "465",
    "title": "Taşra teşkilatı",
+   "status": null,
    "path": [
     "(IV) SAYILI LİSTE",
     "ONALTINCI BÖLÜM: Ticaret Bakanlığı"
@@ -8275,6 +8863,7 @@
    "article_kind": "Madde",
    "number": "466",
    "title": "Yurtdışı teşkilatı",
+   "status": null,
    "path": [
     "(IV) SAYILI LİSTE",
     "ONALTINCI BÖLÜM: Ticaret Bakanlığı"
@@ -8288,6 +8877,7 @@
    "article_kind": "Madde",
    "number": "467",
    "title": "Döner sermaye işletmesi",
+   "status": null,
    "path": [
     "(IV) SAYILI LİSTE",
     "ONALTINCI BÖLÜM: Ticaret Bakanlığı"
@@ -8301,6 +8891,7 @@
    "article_kind": "Madde",
    "number": "468",
    "title": "Kadrolar",
+   "status": null,
    "path": [
     "(IV) SAYILI LİSTE",
     "ONALTINCI BÖLÜM: Ticaret Bakanlığı"
@@ -8314,6 +8905,7 @@
    "article_kind": "Madde",
    "number": "469",
    "title": "Uzman istihdamı",
+   "status": null,
    "path": [
     "(IV) SAYILI LİSTE",
     "ONALTINCI BÖLÜM: Ticaret Bakanlığı"
@@ -8327,6 +8919,7 @@
    "article_kind": "Madde",
    "number": "470",
    "title": "Denetmen istihdamı",
+   "status": null,
    "path": [
     "(IV) SAYILI LİSTE",
     "ONALTINCI BÖLÜM: Ticaret Bakanlığı"
@@ -8340,6 +8933,7 @@
    "article_kind": "Madde",
    "number": "471",
    "title": "Uzman istihdamı",
+   "status": "repealed",
    "path": [
     "(IV) SAYILI LİSTE",
     "ONALTINCI BÖLÜM: Ticaret Bakanlığı"
@@ -8353,6 +8947,7 @@
    "article_kind": "Madde",
    "number": "472",
    "title": "Denetmen istihdamı",
+   "status": "repealed",
    "path": [
     "(IV) SAYILI LİSTE",
     "ONALTINCI BÖLÜM: Ticaret Bakanlığı"
@@ -8366,6 +8961,7 @@
    "article_kind": "Madde",
    "number": "473",
    "title": "Çalışma Grupları",
+   "status": null,
    "path": [
     "(IV) SAYILI LİSTE",
     "ONALTINCI BÖLÜM: Ticaret Bakanlığı"
@@ -8379,6 +8975,7 @@
    "article_kind": "",
    "number": "",
    "title": "(I) SAYILI CETVEL (Ek:RG-23/12/2021-31698-C.K-89/2 md.)",
+   "status": null,
    "path": [
     "(I) SAYILI CETVEL: (Ek:RG-23/12/2021-31698-C.K-89/2 md.)"
    ],
@@ -8391,6 +8988,7 @@
    "article_kind": "Madde",
    "number": "474",
    "title": "Görev",
+   "status": null,
    "path": [
     "(I) SAYILI CETVEL: (Ek:RG-23/12/2021-31698-C.K-89/2 md.)",
     "ONYEDİNCİ BÖLÜM: ULAŞTIRMA VE ALTYAPI BAKANLIĞI"
@@ -8408,6 +9006,7 @@
    "article_kind": "Madde",
    "number": "475",
    "title": "Teşkilat",
+   "status": null,
    "path": [
     "(I) SAYILI CETVEL: (Ek:RG-23/12/2021-31698-C.K-89/2 md.)",
     "ONYEDİNCİ BÖLÜM: ULAŞTIRMA VE ALTYAPI BAKANLIĞI"
@@ -8421,6 +9020,7 @@
    "article_kind": "Madde",
    "number": "476",
    "title": "Hizmet birimleri",
+   "status": null,
    "path": [
     "(I) SAYILI CETVEL: (Ek:RG-23/12/2021-31698-C.K-89/2 md.)",
     "ONYEDİNCİ BÖLÜM: ULAŞTIRMA VE ALTYAPI BAKANLIĞI"
@@ -8436,6 +9036,7 @@
    "article_kind": "Madde",
    "number": "477",
    "title": "Ulaştırma Hizmetleri Düzenleme Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(I) SAYILI CETVEL: (Ek:RG-23/12/2021-31698-C.K-89/2 md.)",
     "ONYEDİNCİ BÖLÜM: ULAŞTIRMA VE ALTYAPI BAKANLIĞI"
@@ -8454,6 +9055,7 @@
    "article_kind": "Madde",
    "number": "478",
    "title": "Denizcilik Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(I) SAYILI CETVEL: (Ek:RG-23/12/2021-31698-C.K-89/2 md.)",
     "ONYEDİNCİ BÖLÜM: ULAŞTIRMA VE ALTYAPI BAKANLIĞI"
@@ -8470,6 +9072,7 @@
    "article_kind": "Madde",
    "number": "479",
    "title": "Deniz ve İçsular Düzenleme Genel Müdürlüğü",
+   "status": "repealed",
    "path": [
     "(I) SAYILI CETVEL: (Ek:RG-23/12/2021-31698-C.K-89/2 md.)",
     "ONYEDİNCİ BÖLÜM: ULAŞTIRMA VE ALTYAPI BAKANLIĞI"
@@ -8483,6 +9086,7 @@
    "article_kind": "Madde",
    "number": "480",
    "title": "Tehlikeli Mal ve Kombine Taşımacılık Düzenleme Genel Müdürlüğü",
+   "status": "repealed",
    "path": [
     "(I) SAYILI CETVEL: (Ek:RG-23/12/2021-31698-C.K-89/2 md.)",
     "ONYEDİNCİ BÖLÜM: ULAŞTIRMA VE ALTYAPI BAKANLIĞI"
@@ -8496,6 +9100,7 @@
    "article_kind": "Madde",
    "number": "481",
    "title": "Deniz Ticareti Genel Müdürlüğü",
+   "status": "repealed",
    "path": [
     "(I) SAYILI CETVEL: (Ek:RG-23/12/2021-31698-C.K-89/2 md.)",
     "ONYEDİNCİ BÖLÜM: ULAŞTIRMA VE ALTYAPI BAKANLIĞI"
@@ -8509,6 +9114,7 @@
    "article_kind": "Madde",
    "number": "482",
    "title": "Tersaneler ve Kıyı Yapıları Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(I) SAYILI CETVEL: (Ek:RG-23/12/2021-31698-C.K-89/2 md.)",
     "ONYEDİNCİ BÖLÜM: ULAŞTIRMA VE ALTYAPI BAKANLIĞI"
@@ -8524,6 +9130,7 @@
    "article_kind": "Madde",
    "number": "483",
    "title": "Haberleşme Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(I) SAYILI CETVEL: (Ek:RG-23/12/2021-31698-C.K-89/2 md.)",
     "ONYEDİNCİ BÖLÜM: ULAŞTIRMA VE ALTYAPI BAKANLIĞI"
@@ -8540,6 +9147,7 @@
    "article_kind": "Madde",
    "number": "484",
    "title": "Havacılık ve Uzay Teknolojileri Genel Müdürlüğü",
+   "status": "repealed",
    "path": [
     "(I) SAYILI CETVEL: (Ek:RG-23/12/2021-31698-C.K-89/2 md.)",
     "ONYEDİNCİ BÖLÜM: ULAŞTIRMA VE ALTYAPI BAKANLIĞI"
@@ -8553,6 +9161,7 @@
    "article_kind": "Madde",
    "number": "485",
    "title": "Altyapı Yatırımları Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(I) SAYILI CETVEL: (Ek:RG-23/12/2021-31698-C.K-89/2 md.)",
     "ONYEDİNCİ BÖLÜM: ULAŞTIRMA VE ALTYAPI BAKANLIĞI"
@@ -8568,6 +9177,7 @@
    "article_kind": "Madde",
    "number": "486",
    "title": "Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(I) SAYILI CETVEL: (Ek:RG-23/12/2021-31698-C.K-89/2 md.)",
     "ONYEDİNCİ BÖLÜM: ULAŞTIRMA VE ALTYAPI BAKANLIĞI"
@@ -8583,6 +9193,7 @@
    "article_kind": "Madde",
    "number": "486/A",
    "title": "Hukuk Hizmetleri Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(I) SAYILI CETVEL: (Ek:RG-23/12/2021-31698-C.K-89/2 md.)",
     "ONYEDİNCİ BÖLÜM: ULAŞTIRMA VE ALTYAPI BAKANLIĞI"
@@ -8596,6 +9207,7 @@
    "article_kind": "Madde",
    "number": "486/B",
    "title": "Personel Genel Müdürlüğü",
+   "status": null,
    "path": [
     "(I) SAYILI CETVEL: (Ek:RG-23/12/2021-31698-C.K-89/2 md.)",
     "ONYEDİNCİ BÖLÜM: ULAŞTIRMA VE ALTYAPI BAKANLIĞI"
@@ -8609,6 +9221,7 @@
    "article_kind": "Madde",
    "number": "487",
    "title": "Rehberlik ve Teftiş Başkanlığı",
+   "status": null,
    "path": [
     "(I) SAYILI CETVEL: (Ek:RG-23/12/2021-31698-C.K-89/2 md.)",
     "ONYEDİNCİ BÖLÜM: ULAŞTIRMA VE ALTYAPI BAKANLIĞI"
@@ -8624,6 +9237,7 @@
    "article_kind": "Madde",
    "number": "488",
    "title": "Strateji Geliştirme Başkanlığı",
+   "status": null,
    "path": [
     "(I) SAYILI CETVEL: (Ek:RG-23/12/2021-31698-C.K-89/2 md.)",
     "ONYEDİNCİ BÖLÜM: ULAŞTIRMA VE ALTYAPI BAKANLIĞI"
@@ -8637,6 +9251,7 @@
    "article_kind": "Madde",
    "number": "489",
    "title": "Ulaştırma, Denizcilik ve Haberleşme Araştırmaları Merkezi Başkanlığı",
+   "status": null,
    "path": [
     "(I) SAYILI CETVEL: (Ek:RG-23/12/2021-31698-C.K-89/2 md.)",
     "ONYEDİNCİ BÖLÜM: ULAŞTIRMA VE ALTYAPI BAKANLIĞI"
@@ -8650,6 +9265,7 @@
    "article_kind": "Madde",
    "number": "489/A",
    "title": "Ulaşım Emniyeti İnceleme Merkezi Başkanlığı",
+   "status": null,
    "path": [
     "(I) SAYILI CETVEL: (Ek:RG-23/12/2021-31698-C.K-89/2 md.)",
     "ONYEDİNCİ BÖLÜM: ULAŞTIRMA VE ALTYAPI BAKANLIĞI"
@@ -8663,6 +9279,7 @@
    "article_kind": "Madde",
    "number": "490",
    "title": "Döner Sermaye İşletme Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "(I) SAYILI CETVEL: (Ek:RG-23/12/2021-31698-C.K-89/2 md.)",
     "ONYEDİNCİ BÖLÜM: ULAŞTIRMA VE ALTYAPI BAKANLIĞI"
@@ -8681,6 +9298,7 @@
    "article_kind": "Madde",
    "number": "491",
    "title": "Personel ve Eğitim Dairesi Başkanlığı",
+   "status": "repealed",
    "path": [
     "(I) SAYILI CETVEL: (Ek:RG-23/12/2021-31698-C.K-89/2 md.)",
     "ONYEDİNCİ BÖLÜM: ULAŞTIRMA VE ALTYAPI BAKANLIĞI"
@@ -8694,6 +9312,7 @@
    "article_kind": "Madde",
    "number": "492",
    "title": "Bilgi İşlem Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "(I) SAYILI CETVEL: (Ek:RG-23/12/2021-31698-C.K-89/2 md.)",
     "ONYEDİNCİ BÖLÜM: ULAŞTIRMA VE ALTYAPI BAKANLIĞI"
@@ -8707,6 +9326,7 @@
    "article_kind": "Madde",
    "number": "493",
    "title": "Destek Hizmetleri Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "(I) SAYILI CETVEL: (Ek:RG-23/12/2021-31698-C.K-89/2 md.)",
     "ONYEDİNCİ BÖLÜM: ULAŞTIRMA VE ALTYAPI BAKANLIĞI"
@@ -8720,6 +9340,7 @@
    "article_kind": "Madde",
    "number": "494",
    "title": "Acil Durumlar ve Savunma Planlaması Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "(I) SAYILI CETVEL: (Ek:RG-23/12/2021-31698-C.K-89/2 md.)",
     "ONYEDİNCİ BÖLÜM: ULAŞTIRMA VE ALTYAPI BAKANLIĞI"
@@ -8733,6 +9354,7 @@
    "article_kind": "Madde",
    "number": "495",
    "title": "Basın ve Halkla İlişkiler Müşavirliği",
+   "status": null,
    "path": [
     "(I) SAYILI CETVEL: (Ek:RG-23/12/2021-31698-C.K-89/2 md.)",
     "ONYEDİNCİ BÖLÜM: ULAŞTIRMA VE ALTYAPI BAKANLIĞI"
@@ -8746,6 +9368,7 @@
    "article_kind": "Madde",
    "number": "496",
    "title": "Özel Kalem Müdürlüğü",
+   "status": null,
    "path": [
     "(I) SAYILI CETVEL: (Ek:RG-23/12/2021-31698-C.K-89/2 md.)",
     "ONYEDİNCİ BÖLÜM: ULAŞTIRMA VE ALTYAPI BAKANLIĞI"
@@ -8759,6 +9382,7 @@
    "article_kind": "Madde",
    "number": "497",
    "title": "Ortak görevler ve hükümler",
+   "status": null,
    "path": [
     "(I) SAYILI CETVEL: (Ek:RG-23/12/2021-31698-C.K-89/2 md.)",
     "ONYEDİNCİ BÖLÜM: ULAŞTIRMA VE ALTYAPI BAKANLIĞI"
@@ -8772,6 +9396,7 @@
    "article_kind": "Madde",
    "number": "498",
    "title": "Taşra teşkilatı",
+   "status": null,
    "path": [
     "(I) SAYILI CETVEL: (Ek:RG-23/12/2021-31698-C.K-89/2 md.)",
     "ONYEDİNCİ BÖLÜM: ULAŞTIRMA VE ALTYAPI BAKANLIĞI"
@@ -8785,6 +9410,7 @@
    "article_kind": "Madde",
    "number": "499",
    "title": "Yurtdışı teşkilatı",
+   "status": null,
    "path": [
     "(I) SAYILI CETVEL: (Ek:RG-23/12/2021-31698-C.K-89/2 md.)",
     "ONYEDİNCİ BÖLÜM: ULAŞTIRMA VE ALTYAPI BAKANLIĞI"
@@ -8798,6 +9424,7 @@
    "article_kind": "Madde",
    "number": "500",
    "title": "Çalışma grupları",
+   "status": null,
    "path": [
     "(I) SAYILI CETVEL: (Ek:RG-23/12/2021-31698-C.K-89/2 md.)",
     "ONYEDİNCİ BÖLÜM: ULAŞTIRMA VE ALTYAPI BAKANLIĞI"
@@ -8811,6 +9438,7 @@
    "article_kind": "Madde",
    "number": "501",
    "title": "Kadrolar",
+   "status": null,
    "path": [
     "(I) SAYILI CETVEL: (Ek:RG-23/12/2021-31698-C.K-89/2 md.)",
     "ONYEDİNCİ BÖLÜM: ULAŞTIRMA VE ALTYAPI BAKANLIĞI"
@@ -8824,6 +9452,7 @@
    "article_kind": "Madde",
    "number": "502",
    "title": "Uzman istihdamı",
+   "status": null,
    "path": [
     "(I) SAYILI CETVEL: (Ek:RG-23/12/2021-31698-C.K-89/2 md.)",
     "ONYEDİNCİ BÖLÜM: ULAŞTIRMA VE ALTYAPI BAKANLIĞI"
@@ -8839,6 +9468,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "Geçiş hükümleri",
+   "status": null,
    "path": [
     "(I) SAYILI CETVEL: (Ek:RG-23/12/2021-31698-C.K-89/2 md.)",
     "ONYEDİNCİ BÖLÜM: ULAŞTIRMA VE ALTYAPI BAKANLIĞI"
@@ -8852,6 +9482,7 @@
    "article_kind": "",
    "number": "",
    "title": "(1) SAYILI CETVEL BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ"
    ],
@@ -8864,6 +9495,7 @@
    "article_kind": "Madde",
    "number": "503",
    "title": "Bakanlar",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "ONSEKİZİNCİ BÖLÜM: Ortak Hükümler"
@@ -8877,6 +9509,7 @@
    "article_kind": "Madde",
    "number": "504",
    "title": "Bakan Yardımcıları",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "ONSEKİZİNCİ BÖLÜM: Ortak Hükümler"
@@ -8890,6 +9523,7 @@
    "article_kind": "Madde",
    "number": "505",
    "title": "Bakan Müşavirliği",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "ONSEKİZİNCİ BÖLÜM: Ortak Hükümler"
@@ -8903,6 +9537,7 @@
    "article_kind": "Madde",
    "number": "506",
    "title": "Yetki devri",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "ONSEKİZİNCİ BÖLÜM: Ortak Hükümler"
@@ -8916,6 +9551,7 @@
    "article_kind": "Madde",
    "number": "507",
    "title": "Koordinasyon ve işbirliği",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "ONSEKİZİNCİ BÖLÜM: Ortak Hükümler"
@@ -8929,6 +9565,7 @@
    "article_kind": "Madde",
    "number": "508",
    "title": "Düzenleme görev ve yetkisi",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "ONSEKİZİNCİ BÖLÜM: Ortak Hükümler"
@@ -8942,6 +9579,7 @@
    "article_kind": "Madde",
    "number": "509",
    "title": "Bakanlıkların temel kuruluşları ve hiyerarşik kademeler",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "ONSEKİZİNCİ BÖLÜM: Ortak Hükümler"
@@ -8955,6 +9593,7 @@
    "article_kind": "Madde",
    "number": "510",
    "title": "Yurtdışı teşkilatı",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "ONSEKİZİNCİ BÖLÜM: Ortak Hükümler"
@@ -8968,6 +9607,7 @@
    "article_kind": "Madde",
    "number": "510/A",
    "title": "Geçici yurtdışı teşkilatı",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "ONSEKİZİNCİ BÖLÜM: Ortak Hükümler"
@@ -8981,6 +9621,7 @@
    "article_kind": "Madde",
    "number": "510/B",
    "title": "Yurtdışı teşkilatı kurulma usulü",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "ONSEKİZİNCİ BÖLÜM: Ortak Hükümler"
@@ -8994,6 +9635,7 @@
    "article_kind": "Madde",
    "number": "511",
    "title": "Dış Temsilciliklerin görevleri",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "ONSEKİZİNCİ BÖLÜM: Ortak Hükümler"
@@ -9007,6 +9649,7 @@
    "article_kind": "Madde",
    "number": "512",
    "title": "Dış Temsilciliklerdeki memur ve diğer görevliler",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "ONSEKİZİNCİ BÖLÜM: Ortak Hükümler"
@@ -9020,6 +9663,7 @@
    "article_kind": "Madde",
    "number": "513",
    "title": "Dış Temsilcilik niteliği taşımayan yurtdışı teşkilatındaki memur ve diğer görevliler",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "ONSEKİZİNCİ BÖLÜM: Ortak Hükümler"
@@ -9033,6 +9677,7 @@
    "article_kind": "Madde",
    "number": "514",
    "title": "Yurtdışı görevlere atanacaklarda aranacak nitelikler",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "ONSEKİZİNCİ BÖLÜM: Ortak Hükümler"
@@ -9046,6 +9691,7 @@
    "article_kind": "Madde",
    "number": "515",
    "title": "Yurtdışı teşkilatı arasındaki ilişkiler",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "ONSEKİZİNCİ BÖLÜM: Ortak Hükümler"
@@ -9059,6 +9705,7 @@
    "article_kind": "Madde",
    "number": "516",
    "title": "İhtisas birimleri ve dış temsilcilik niteliği taşımayan yurtdışı teşkilatının yöneticileri",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "ONSEKİZİNCİ BÖLÜM: Ortak Hükümler"
@@ -9072,6 +9719,7 @@
    "article_kind": "Madde",
    "number": "517",
    "title": "Misyon ve konsolosluk şefliklerine vekalet",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "ONSEKİZİNCİ BÖLÜM: Ortak Hükümler"
@@ -9085,6 +9733,7 @@
    "article_kind": "Madde",
    "number": "518",
    "title": "Yurtdışı teşkilatında protokolle ilgili esaslar",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "ONSEKİZİNCİ BÖLÜM: Ortak Hükümler"
@@ -9098,6 +9747,7 @@
    "article_kind": "Madde",
    "number": "519",
    "title": "Yurtdışı teşkilatı ile merkez arasındaki yazışmalar",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "ONSEKİZİNCİ BÖLÜM: Ortak Hükümler"
@@ -9111,6 +9761,7 @@
    "article_kind": "Madde",
    "number": "520",
    "title": "Bütçe türü",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "ONSEKİZİNCİ BÖLÜM: Ortak Hükümler"
@@ -9124,6 +9775,7 @@
    "article_kind": "Madde",
    "number": "521",
    "title": "Amaç ve kapsam",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "ONDOKUZUNCU BÖLÜM: İdari Kurul, Konsey ve Komisyonlar"
@@ -9142,6 +9794,7 @@
    "article_kind": "Madde",
    "number": "522",
    "title": "Kurulların oluşumu",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "ONDOKUZUNCU BÖLÜM: İdari Kurul, Konsey ve Komisyonlar"
@@ -9165,6 +9818,7 @@
    "article_kind": "Madde",
    "number": "523",
    "title": "Kurulların görevleri",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "ONDOKUZUNCU BÖLÜM: İdari Kurul, Konsey ve Komisyonlar"
@@ -9178,6 +9832,7 @@
    "article_kind": "Madde",
    "number": "524",
    "title": "",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "YİRMİNCİ BÖLÜM: Bakanlıklara Bağlı, İlgili ve İlişkili Kuruluşlar"
@@ -9191,6 +9846,7 @@
    "article_kind": "Madde",
    "number": "525",
    "title": "Kuruluş",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "YEDİNCİ KISIM: YATIRIM VE FİNANS OFİSİ[248]",
@@ -9207,6 +9863,7 @@
    "article_kind": "Madde",
    "number": "526",
    "title": "Tanımlar",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "YEDİNCİ KISIM: YATIRIM VE FİNANS OFİSİ[248]",
@@ -9223,6 +9880,7 @@
    "article_kind": "Madde",
    "number": "527",
    "title": "Dijital Dönüşüm Ofisinin görevleri",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "YEDİNCİ KISIM: YATIRIM VE FİNANS OFİSİ[248]",
@@ -9237,6 +9895,7 @@
    "article_kind": "Madde",
    "number": "527/A",
    "title": "Kamu Dijital Dönüşüm Lideri",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "YEDİNCİ KISIM: YATIRIM VE FİNANS OFİSİ[248]",
@@ -9251,6 +9910,7 @@
    "article_kind": "Madde",
    "number": "527/B",
    "title": "Dijital Dönüşüm Ofisinin hizmet birimleri ve görevleri",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "YEDİNCİ KISIM: YATIRIM VE FİNANS OFİSİ[248]",
@@ -9265,6 +9925,7 @@
    "article_kind": "Madde",
    "number": "527/C",
    "title": "Finans Ofisinin görevleri",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "YEDİNCİ KISIM: YATIRIM VE FİNANS OFİSİ[248]",
@@ -9279,6 +9940,7 @@
    "article_kind": "Madde",
    "number": "527/Ç",
    "title": "Finans Ofisinin hizmet birimleri ve görevleri",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "YEDİNCİ KISIM: YATIRIM VE FİNANS OFİSİ[248]",
@@ -9293,6 +9955,7 @@
    "article_kind": "Madde",
    "number": "527/D",
    "title": "İnsan Kaynakları Ofisinin görevleri",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "YEDİNCİ KISIM: YATIRIM VE FİNANS OFİSİ[248]",
@@ -9307,6 +9970,7 @@
    "article_kind": "Madde",
    "number": "527/E",
    "title": "İnsan Kaynakları Ofisinin hizmet birimleri ve görevleri",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "YEDİNCİ KISIM: YATIRIM VE FİNANS OFİSİ[248]",
@@ -9321,6 +9985,7 @@
    "article_kind": "Madde",
    "number": "527/F",
    "title": "Yatırım ve Finans Ofisinin görevleri",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "YEDİNCİ KISIM: YATIRIM VE FİNANS OFİSİ[248]",
@@ -9337,6 +10002,7 @@
    "article_kind": "Madde",
    "number": "527/G",
    "title": "Yatırım ve Finans Ofisinin hizmet birimleri ve görevleri",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "YEDİNCİ KISIM: YATIRIM VE FİNANS OFİSİ[248]",
@@ -9353,6 +10019,7 @@
    "article_kind": "Madde",
    "number": "528",
    "title": "Sorumluluk ve koordinasyon",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "YEDİNCİ KISIM: YATIRIM VE FİNANS OFİSİ[248]",
@@ -9370,6 +10037,7 @@
    "article_kind": "Madde",
    "number": "529",
    "title": "Personel istihdamı, çalıştırılması ve görevlendirme",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "YEDİNCİ KISIM: YATIRIM VE FİNANS OFİSİ[248]",
@@ -9387,6 +10055,7 @@
    "article_kind": "Madde",
    "number": "529/A",
    "title": "Eğitim ve mecburi hizmet",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "YEDİNCİ KISIM: YATIRIM VE FİNANS OFİSİ[248]",
@@ -9401,6 +10070,7 @@
    "article_kind": "Madde",
    "number": "530",
    "title": "Bütçe ve denetim",
+   "status": "repealed",
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "YEDİNCİ KISIM: YATIRIM VE FİNANS OFİSİ[248]",
@@ -9415,6 +10085,7 @@
    "article_kind": "Madde",
    "number": "531",
    "title": "Bilgi isteme ve gizliliğe uyma",
+   "status": "repealed",
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "YEDİNCİ KISIM: YATIRIM VE FİNANS OFİSİ[248]",
@@ -9429,6 +10100,7 @@
    "article_kind": "Madde",
    "number": "532",
    "title": "Kadrolar",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "YEDİNCİ KISIM: YATIRIM VE FİNANS OFİSİ[248]",
@@ -9443,6 +10115,7 @@
    "article_kind": "Madde",
    "number": "533",
    "title": "Yöneticilerin sorumluluğu",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "YEDİNCİ KISIM: YATIRIM VE FİNANS OFİSİ[248]",
@@ -9457,6 +10130,7 @@
    "article_kind": "Madde",
    "number": "533/A",
    "title": "Yetki devri",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "YEDİNCİ KISIM: YATIRIM VE FİNANS OFİSİ[248]",
@@ -9471,6 +10145,7 @@
    "article_kind": "Madde",
    "number": "534",
    "title": "Düzenleme görev ve yetkisi",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "YEDİNCİ KISIM: YATIRIM VE FİNANS OFİSİ[248]",
@@ -9485,6 +10160,7 @@
    "article_kind": "Madde",
    "number": "535",
    "title": "Yurtdışı teşkilatı",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "YEDİNCİ KISIM: YATIRIM VE FİNANS OFİSİ[248]",
@@ -9499,6 +10175,7 @@
    "article_kind": "Madde",
    "number": "536",
    "title": "Atıflar",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "YEDİNCİ KISIM: YATIRIM VE FİNANS OFİSİ[248]",
@@ -9515,6 +10192,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "Kapatılan ofislere ilişkin işlemler",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "YEDİNCİ KISIM: YATIRIM VE FİNANS OFİSİ[248]",
@@ -9529,6 +10207,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "SEKİZİNCİ KISIM: [266] ÇEŞİTLİ VE SON HÜKÜMLER"
@@ -9542,6 +10221,7 @@
    "article_kind": "Madde",
    "number": "537",
    "title": "Yönetmelikler",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "SEKİZİNCİ KISIM: [266] ÇEŞİTLİ VE SON HÜKÜMLER"
@@ -9555,6 +10235,7 @@
    "article_kind": "Madde",
    "number": "538",
    "title": "Yürürlük",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "SEKİZİNCİ KISIM: [266] ÇEŞİTLİ VE SON HÜKÜMLER"
@@ -9568,6 +10249,7 @@
    "article_kind": "Madde",
    "number": "539",
    "title": "Yürütme",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL: BAKANLIK TAŞRA TEŞKİLATI BÖLGE MÜDÜRLÜKLERİ",
     "SEKİZİNCİ KISIM: [266] ÇEŞİTLİ VE SON HÜKÜMLER"
@@ -9581,6 +10263,7 @@
    "article_kind": "",
    "number": "",
    "title": "1 SAYILI CUMHURBAŞKANLIĞI KARARNAMESİNDE DEĞİŞİKLİK YAPAN CUMHURBAŞKANLIĞI KARARNAMELERİ İLE ANAYASA MAHKEMESİ TARAFINDAN İPTAL EDİLEN HÜKÜMLERİN YÜRÜRLÜĞE GİRİŞ TARİHİNİ GÖSTERİR TABLO",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "11314 09336e592326 1 SAYILI CUMHURBAŞKANLIĞI KARARNAMESİNDE DEĞİŞİKLİK YAPAN CUMHURBAŞKANLIĞI KARAR"

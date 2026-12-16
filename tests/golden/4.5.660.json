@@ -42,6 +42,7 @@
    "article_kind": "Madde",
    "number": "1",
    "title": "Amaç ve kapsam",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Amaç, Kapsam ve Tanımlar"
    ],
@@ -54,6 +55,7 @@
    "article_kind": "Madde",
    "number": "2",
    "title": "Tanımlar",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Amaç, Kapsam ve Tanımlar"
    ],
@@ -66,6 +68,7 @@
    "article_kind": "Madde",
    "number": "3",
    "title": "Kurumun teşkilatı",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Kurum ve Kurul"
    ],
@@ -80,6 +83,7 @@
    "article_kind": "Madde",
    "number": "4",
    "title": "Kurulun oluşumu",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Kurum ve Kurul"
    ],
@@ -94,6 +98,7 @@
    "article_kind": "Madde",
    "number": "5",
    "title": "Görev süreleri",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Kurum ve Kurul"
    ],
@@ -109,6 +114,7 @@
    "article_kind": "Madde",
    "number": "6",
    "title": "Yasaklar",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Kurum ve Kurul"
    ],
@@ -121,6 +127,7 @@
    "article_kind": "Madde",
    "number": "7",
    "title": "Yemin",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Kurum ve Kurul"
    ],
@@ -133,6 +140,7 @@
    "article_kind": "Madde",
    "number": "8",
    "title": "Kurulun çalışma esasları",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Kurum ve Kurul"
    ],
@@ -149,6 +157,7 @@
    "article_kind": "Madde",
    "number": "9",
    "title": "Kurulun görev ve yetkileri",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Kurum ve Kurul"
    ],
@@ -163,6 +172,7 @@
    "article_kind": "Madde",
    "number": "10",
    "title": "Başkanlık",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Başkanlık"
    ],
@@ -175,6 +185,7 @@
    "article_kind": "Madde",
    "number": "11",
    "title": "Başkan",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Başkanlık"
    ],
@@ -187,6 +198,7 @@
    "article_kind": "Madde",
    "number": "12",
    "title": "Başkanın görev ve yetkileri",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Başkanlık"
    ],
@@ -201,6 +213,7 @@
    "article_kind": "Madde",
    "number": "13",
    "title": "Başkan Yardımcıları",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Başkanlık"
    ],
@@ -215,6 +228,7 @@
    "article_kind": "Madde",
    "number": "14",
    "title": "Hizmet birimleri",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Başkanlık"
    ],
@@ -229,6 +243,7 @@
    "article_kind": "Madde",
    "number": "15",
    "title": "Kurum personelinin statüsü",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Başkanlık"
    ],
@@ -241,6 +256,7 @@
    "article_kind": "Madde",
    "number": "16",
    "title": "Meslek personeli",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Başkanlık"
    ],
@@ -255,6 +271,7 @@
    "article_kind": "Madde",
    "number": "17",
    "title": "Ücretler, mali ve diğer sosyal haklar",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Başkanlık"
    ],
@@ -269,6 +286,7 @@
    "article_kind": "Madde",
    "number": "18",
    "title": "Emeklilik ve hizmet sürelerinin değerlendirilmesi",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Başkanlık"
    ],
@@ -283,6 +301,7 @@
    "article_kind": "Madde",
    "number": "19",
    "title": "Kurumun bütçesi",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Başkanlık"
    ],
@@ -295,6 +314,7 @@
    "article_kind": "Madde",
    "number": "20",
    "title": "Kurumun iç ve dış denetimi",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Başkanlık"
    ],
@@ -307,6 +327,7 @@
    "article_kind": "Madde",
    "number": "21",
    "title": "Hizmet satın alınması ve geçici komisyon oluşturulması",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Başkanlık"
    ],
@@ -319,6 +340,7 @@
    "article_kind": "Madde",
    "number": "22",
    "title": "Kadrolar",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Başkanlık"
    ],
@@ -334,6 +356,7 @@
    "article_kind": "Madde",
    "number": "23",
    "title": "Kamu yararını ilgilendiren kuruluşların bağımsız denetimi",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Denetim ve İnceleme"
    ],
@@ -346,6 +369,7 @@
    "article_kind": "Madde",
    "number": "24",
    "title": "Denetimden doğan sorumluluk",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Denetim ve İnceleme"
    ],
@@ -358,6 +382,7 @@
    "article_kind": "Madde",
    "number": "25",
    "title": "Kurumca yapılacak incelemeler",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Denetim ve İnceleme"
    ],
@@ -372,6 +397,7 @@
    "article_kind": "Madde",
    "number": "26",
    "title": "Diğer hükümler",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Çeşitli Hükümler"
    ],
@@ -386,6 +412,7 @@
    "article_kind": "Madde",
    "number": "27",
    "title": "Düzenleyici işlemler",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Çeşitli Hükümler"
    ],
@@ -400,6 +427,7 @@
    "article_kind": "Madde",
    "number": "28",
    "title": "Tebligat",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Çeşitli Hükümler"
    ],
@@ -412,6 +440,7 @@
    "article_kind": "Madde",
    "number": "29",
    "title": "Görüşlerin bildirilmesi",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Çeşitli Hükümler"
    ],
@@ -424,6 +453,7 @@
    "article_kind": "Madde",
    "number": "30",
    "title": "Kurul kararlarına karşı yargı yolu",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Çeşitli Hükümler"
    ],
@@ -436,6 +466,7 @@
    "article_kind": "Madde",
    "number": "31",
    "title": "Türk Ticaret Kanununun uygulanması",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Çeşitli Hükümler"
    ],
@@ -448,6 +479,7 @@
    "article_kind": "Madde",
    "number": "32",
    "title": "Değiştirilen ve yürürlükten kaldırılan hükümler",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Çeşitli Hükümler"
    ],
@@ -460,6 +492,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "Mevcut standartların ve diğer düzenlemelerin geçerliliği",
+   "status": null,
    "path": [
     "ALTINCI BÖLÜM: Geçici ve Son Hükümler"
    ],
@@ -472,6 +505,7 @@
    "article_kind": "Geçici Madde",
    "number": "2",
    "title": "İlk Kurul üyelerinin atanması",
+   "status": null,
    "path": [
     "ALTINCI BÖLÜM: Geçici ve Son Hükümler"
    ],
@@ -484,6 +518,7 @@
    "article_kind": "Geçici Madde",
    "number": "3",
    "title": "İlk atanan üyelerin yenilenmesi",
+   "status": null,
    "path": [
     "ALTINCI BÖLÜM: Geçici ve Son Hükümler"
    ],
@@ -496,6 +531,7 @@
    "article_kind": "Geçici Madde",
    "number": "4",
    "title": "Uzman personel istihdamı",
+   "status": null,
    "path": [
     "ALTINCI BÖLÜM: Geçici ve Son Hükümler"
    ],
@@ -508,6 +544,7 @@
    "article_kind": "Geçici Madde",
    "number": "5",
    "title": "Hak ve alacakların devri",
+   "status": null,
    "path": [
     "ALTINCI BÖLÜM: Geçici ve Son Hükümler"
    ],
@@ -520,6 +557,7 @@
    "article_kind": "Madde",
    "number": "33",
    "title": "Yürürlük",
+   "status": null,
    "path": [
     "ALTINCI BÖLÜM: Geçici ve Son Hükümler"
    ],
@@ -532,6 +570,7 @@
    "article_kind": "Madde",
    "number": "34",
    "title": "Yürütme",
+   "status": null,
    "path": [
     "ALTINCI BÖLÜM: Geçici ve Son Hükümler"
    ],
@@ -544,6 +583,7 @@
    "article_kind": "Madde",
    "number": "46",
    "title": "",
+   "status": null,
    "path": [
     "İŞLENEMEYEN HÜKÜMLER",
     "1- 3/11/2022 tarihli ve 7420 sayılı Kanunun 46 ncı maddesi;[20]"
@@ -557,6 +597,7 @@
    "article_kind": "",
    "number": "",
    "title": "",
+   "status": null,
    "path": [
     "İŞLENEMEYEN HÜKÜMLER",
     "2- 9/12/2025 tarihli ve 33102 sayılı Resmî Gazete’de yayımlanan 2025/471 sayılı Cumhurbaşkanı Kararı:[21]"
@@ -570,6 +611,7 @@
    "article_kind": "",
    "number": "",
    "title": "660 SAYILI KHK’YE EK VE DEĞİŞİKLİK GETİREN MEVZUATIN",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "966 1682c167d07e 660 SAYILI KHK’YE EK VE DEĞİŞİKLİK GETİREN MEVZUATIN\nYÜRÜRLÜĞE GİRİŞ TARİHİNİ GÖ"

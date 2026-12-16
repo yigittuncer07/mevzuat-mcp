@@ -27,6 +27,7 @@
    "article_kind": "Madde",
    "number": "1",
    "title": "Amaç ve Kapsam",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Amaç, Kapsam ve Tanımlar"
    ],
@@ -39,6 +40,7 @@
    "article_kind": "Madde",
    "number": "2",
    "title": "Dayanak",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Amaç, Kapsam ve Tanımlar"
    ],
@@ -51,6 +53,7 @@
    "article_kind": "Madde",
    "number": "3",
    "title": "Tanımlar",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Amaç, Kapsam ve Tanımlar"
    ],
@@ -63,6 +66,7 @@
    "article_kind": "Madde",
    "number": "4",
    "title": "Ruhsat Tezkeresi Alma Yükümlülüğü, Usulü ve Şekli",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Ruhsat Tezkeresi"
    ],
@@ -75,6 +79,7 @@
    "article_kind": "Madde",
    "number": "5",
    "title": "Ruhsat Tezkeresi Alma Şartları",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Ruhsat Tezkeresi"
    ],
@@ -87,6 +92,7 @@
    "article_kind": "Madde",
    "number": "6",
    "title": "Sportif Avcılığın Esasları",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Sportif Avcılık"
    ],
@@ -99,6 +105,7 @@
    "article_kind": "Madde",
    "number": "7",
    "title": "İstihsal Yerlerinin Değiştirilmesi",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: İstihsal Yerlerindeki Değişiklikler"
    ],
@@ -111,6 +118,7 @@
    "article_kind": "Madde",
    "number": "8",
    "title": "Baraj, Sun’i Göller ve Akarsularda Alınacak Tedbirler",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: İstihsal Yerlerindeki Değişiklikler"
    ],
@@ -123,6 +131,7 @@
    "article_kind": "Madde",
    "number": "9",
    "title": "Patlayıcı ve Zararlı Maddeler",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Patlayıcı, Zararlı Maddeler Kullanımı ve Sualtı Çalışmaları"
    ],
@@ -135,6 +144,7 @@
    "article_kind": "Madde",
    "number": "10",
    "title": "Su Altında Yapılacak Çalışmalar",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Patlayıcı, Zararlı Maddeler Kullanımı ve Sualtı Çalışmaları"
    ],
@@ -147,6 +157,7 @@
    "article_kind": "Madde",
    "number": "11",
    "title": "İstihsal Yerlerine Dökülmesi Yasak Maddeler",
+   "status": null,
    "path": [
     "ALTINCI BÖLÜM: Sulara Zararlı Maddelerin Dökülmesi"
    ],
@@ -159,6 +170,7 @@
    "article_kind": "Madde",
    "number": "12",
    "title": "Zararsız Hale Getirilen Atıklar",
+   "status": null,
    "path": [
     "ALTINCI BÖLÜM: Sulara Zararlı Maddelerin Dökülmesi"
    ],
@@ -171,6 +183,7 @@
    "article_kind": "Madde",
    "number": "13",
    "title": "Gemiler",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: İstihsal Vasıtaları, Genel Yasaklar, Sınırlamalar ve Yükümlülükler"
    ],
@@ -183,6 +196,7 @@
    "article_kind": "Madde",
    "number": "14",
    "title": "Ağlar",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: İstihsal Vasıtaları, Genel Yasaklar, Sınırlamalar ve Yükümlülükler"
    ],
@@ -195,6 +209,7 @@
    "article_kind": "Madde",
    "number": "15",
    "title": "Diğer istihsal Vasıtaları ve İzne Tabii Avcılık Faaliyetleri (Değişik madde başlığı:RG-15/2/2004-25374) (2)",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: İstihsal Vasıtaları, Genel Yasaklar, Sınırlamalar ve Yükümlülükler"
    ],
@@ -207,6 +222,7 @@
    "article_kind": "Madde",
    "number": "16",
    "title": "Genel Yasak, Sınırlama ve Yükümlülükler",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: İstihsal Vasıtaları, Genel Yasaklar, Sınırlamalar ve Yükümlülükler"
    ],
@@ -219,6 +235,7 @@
    "article_kind": "Madde",
    "number": "17",
    "title": "Özel Yasak, Sınırlama ve Yükümlülükler",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: İstihsal Vasıtaları, Genel Yasaklar, Sınırlamalar ve Yükümlülükler"
    ],
@@ -231,6 +248,7 @@
    "article_kind": "Madde",
    "number": "18",
    "title": "Uluslararası Sularda Avcılık",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: İstihsal Vasıtaları, Genel Yasaklar, Sınırlamalar ve Yükümlülükler"
    ],
@@ -243,6 +261,7 @@
    "article_kind": "Madde",
    "number": "19",
    "title": "Zapt Edilen Su Ürünleri ve İstihsal Vasıtaları ile Arızi Olarak İstihsal Edilen Su Ürünleri",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: İstihsal Vasıtaları, Genel Yasaklar, Sınırlamalar ve Yükümlülükler"
    ],
@@ -255,6 +274,7 @@
    "article_kind": "Madde",
    "number": "20",
    "title": "",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: İstihsal Vasıtaları, Genel Yasaklar, Sınırlamalar ve Yükümlülükler"
    ],
@@ -267,6 +287,7 @@
    "article_kind": "Madde",
    "number": "21",
    "title": "Karantina",
+   "status": null,
    "path": [
     "SEKİZİNCİ BÖLÜM: Su Ürünleri Sağlığı"
    ],
@@ -279,6 +300,7 @@
    "article_kind": "Madde",
    "number": "22",
    "title": "Su Ürünlerinin İthal ve İhracı",
+   "status": null,
    "path": [
     "SEKİZİNCİ BÖLÜM: Su Ürünleri Sağlığı"
    ],
@@ -291,6 +313,7 @@
    "article_kind": "Madde",
    "number": "23",
    "title": "Damızlık Belgesi",
+   "status": null,
    "path": [
     "SEKİZİNCİ BÖLÜM: Su Ürünleri Sağlığı"
    ],
@@ -303,6 +326,7 @@
    "article_kind": "Madde",
    "number": "24",
    "title": "Koruyucu ve Tedavi Edici Maddeler",
+   "status": null,
    "path": [
     "SEKİZİNCİ BÖLÜM: Su Ürünleri Sağlığı"
    ],
@@ -315,6 +339,7 @@
    "article_kind": "Madde",
    "number": "25",
    "title": "Tesis Çalışma İzni",
+   "status": null,
    "path": [
     "DOKUZUNCU BÖLÜM: Su Ürünleri İşleme Tesislerinin Teknik ve Sağlık Şartları, Tüketilecek ve İşlenecek Su Ürünlerinin Özellikleri"
    ],
@@ -327,6 +352,7 @@
    "article_kind": "Madde",
    "number": "26",
    "title": "Tesislerin Genel Sağlık Şartları",
+   "status": null,
    "path": [
     "DOKUZUNCU BÖLÜM: Su Ürünleri İşleme Tesislerinin Teknik ve Sağlık Şartları, Tüketilecek ve İşlenecek Su Ürünlerinin Özellikleri"
    ],
@@ -339,6 +365,7 @@
    "article_kind": "Madde",
    "number": "27",
    "title": "Taze Ürünlerin İşlenmesiyle İlgili Teknik Şartlar",
+   "status": null,
    "path": [
     "DOKUZUNCU BÖLÜM: Su Ürünleri İşleme Tesislerinin Teknik ve Sağlık Şartları, Tüketilecek ve İşlenecek Su Ürünlerinin Özellikleri"
    ],
@@ -351,6 +378,7 @@
    "article_kind": "Madde",
    "number": "28",
    "title": "Dondurulmuş ürünlerle İlgili Teknik Şartlar",
+   "status": null,
    "path": [
     "DOKUZUNCU BÖLÜM: Su Ürünleri İşleme Tesislerinin Teknik ve Sağlık Şartları, Tüketilecek ve İşlenecek Su Ürünlerinin Özellikleri"
    ],
@@ -363,6 +391,7 @@
    "article_kind": "Madde",
    "number": "29",
    "title": "İşlenmiş Ürünlerle İlgili Teknik Şartlar",
+   "status": null,
    "path": [
     "DOKUZUNCU BÖLÜM: Su Ürünleri İşleme Tesislerinin Teknik ve Sağlık Şartları, Tüketilecek ve İşlenecek Su Ürünlerinin Özellikleri"
    ],
@@ -375,6 +404,7 @@
    "article_kind": "Madde",
    "number": "30",
    "title": "İşlenecek ve Tüketilecek Su Ürünlerinin Özellikleri",
+   "status": null,
    "path": [
     "DOKUZUNCU BÖLÜM: Su Ürünleri İşleme Tesislerinin Teknik ve Sağlık Şartları, Tüketilecek ve İşlenecek Su Ürünlerinin Özellikleri"
    ],
@@ -387,6 +417,7 @@
    "article_kind": "Madde",
    "number": "31",
    "title": "İnsan Gıdaları ve Sanayi Maddelerinin Özellikleri",
+   "status": null,
    "path": [
     "DOKUZUNCU BÖLÜM: Su Ürünleri İşleme Tesislerinin Teknik ve Sağlık Şartları, Tüketilecek ve İşlenecek Su Ürünlerinin Özellikleri"
    ],
@@ -399,6 +430,7 @@
    "article_kind": "Madde",
    "number": "32",
    "title": "Ambalajlama, Etiketleme ve Nakliye",
+   "status": null,
    "path": [
     "DOKUZUNCU BÖLÜM: Su Ürünleri İşleme Tesislerinin Teknik ve Sağlık Şartları, Tüketilecek ve İşlenecek Su Ürünlerinin Özellikleri"
    ],
@@ -411,6 +443,7 @@
    "article_kind": "Madde",
    "number": "33",
    "title": "",
+   "status": null,
    "path": [
     "ONUNCU BÖLÜM: Kontrol"
    ],
@@ -423,6 +456,7 @@
    "article_kind": "Madde",
    "number": "34",
    "title": "Mülki Amirler",
+   "status": null,
    "path": [
     "ONBİRİNCİ BÖLÜM: İdari Para Cezalarının Uygulanması ve Yaptırımlar"
    ],
@@ -435,6 +469,7 @@
    "article_kind": "Madde",
    "number": "35",
    "title": "Sahil Güvenlik Komutanlığı Bot Komutanları",
+   "status": null,
    "path": [
     "ONBİRİNCİ BÖLÜM: İdari Para Cezalarının Uygulanması ve Yaptırımlar"
    ],
@@ -447,6 +482,7 @@
    "article_kind": "Madde",
    "number": "36",
    "title": "Kontrol Ekipleri Kurulması",
+   "status": null,
    "path": [
     "ONBİRİNCİ BÖLÜM: İdari Para Cezalarının Uygulanması ve Yaptırımlar"
    ],
@@ -459,6 +495,7 @@
    "article_kind": "Madde",
    "number": "37",
    "title": "Suçun Tespiti",
+   "status": null,
    "path": [
     "ONBİRİNCİ BÖLÜM: İdari Para Cezalarının Uygulanması ve Yaptırımlar"
    ],
@@ -471,6 +508,7 @@
    "article_kind": "Madde",
    "number": "38",
    "title": "İdari Yaptırımların Uygulanması",
+   "status": null,
    "path": [
     "ONBİRİNCİ BÖLÜM: İdari Para Cezalarının Uygulanması ve Yaptırımlar"
    ],
@@ -483,6 +521,7 @@
    "article_kind": "Madde",
    "number": "39",
    "title": "İdari Para Cezası Kesmeye İlişkin Belgeler",
+   "status": null,
    "path": [
     "ONBİRİNCİ BÖLÜM: İdari Para Cezalarının Uygulanması ve Yaptırımlar"
    ],
@@ -495,6 +534,7 @@
    "article_kind": "Madde",
    "number": "40",
    "title": "Cezanın Kesilmesi ve Yapılacak Diğer İşlemler",
+   "status": null,
    "path": [
     "ONBİRİNCİ BÖLÜM: İdari Para Cezalarının Uygulanması ve Yaptırımlar"
    ],
@@ -507,6 +547,7 @@
    "article_kind": "Madde",
    "number": "41",
    "title": "Ruhsat Tezkerelerinin Geri Alınması ve İptali",
+   "status": null,
    "path": [
     "ONBİRİNCİ BÖLÜM: İdari Para Cezalarının Uygulanması ve Yaptırımlar"
    ],
@@ -519,6 +560,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [
     "ONİKİNCİ BÖLÜM: (1) Son Hükümler"
    ],
@@ -531,6 +573,7 @@
    "article_kind": "Geçici Madde",
    "number": "2",
    "title": "",
+   "status": null,
    "path": [
     "ONİKİNCİ BÖLÜM: (1) Son Hükümler"
    ],
@@ -543,6 +586,7 @@
    "article_kind": "Madde",
    "number": "42",
    "title": "Yürürlükten Kaldırılan Mevzuat",
+   "status": null,
    "path": [
     "ONİKİNCİ BÖLÜM: (1) Son Hükümler"
    ],
@@ -555,6 +599,7 @@
    "article_kind": "Madde",
    "number": "43",
    "title": "Yürürlük",
+   "status": null,
    "path": [
     "ONİKİNCİ BÖLÜM: (1) Son Hükümler"
    ],
@@ -567,6 +612,7 @@
    "article_kind": "Madde",
    "number": "44",
    "title": "Yürütme",
+   "status": null,
    "path": [
     "ONİKİNCİ BÖLÜM: (1) Son Hükümler"
    ],
@@ -579,6 +625,7 @@
    "article_kind": "",
    "number": "",
    "title": "",
+   "status": null,
    "path": [
     "İŞLENEMEYEN HÜKÜMLER",
     "# 18/3/2003 tarihli ve 28321 sayılı Resmi Gazete’de yayımlanan Su Ürünleri Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin geçici birinci maddesi aşağıdaki gibidir:"
@@ -592,6 +639,7 @@
    "article_kind": "",
    "number": "",
    "title": "",
+   "status": null,
    "path": [
     "İŞLENEMEYEN HÜKÜMLER",
     "(1) 15/2/2004 tarihli ve 25374 sayılı Resmi Gazete’de yayımlanan Su Ürünleri Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin sekizinci maddesi ile bu Yönetmeliğe “ONBİRİNCİ BÖLÜM” eklenmiş, takip eden bölüm ve maddeler buna göre teselsül ettirilmiştir."
@@ -605,6 +653,7 @@
    "article_kind": "Madde",
    "number": "11",
    "title": "",
+   "status": null,
    "path": [
     "İŞLENEMEYEN HÜKÜMLER",
     "(1) 15/2/2004 tarihli ve 25374 sayılı Resmi Gazete’de yayımlanan Su Ürünleri Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin sekizinci maddesi ile bu Yönetmeliğe “ONBİRİNCİ BÖLÜM” eklenmiş, takip eden bölüm ve maddeler buna göre teselsül ettirilmiştir."
@@ -618,6 +667,7 @@
    "article_kind": "Madde",
    "number": "11",
    "title": "",
+   "status": null,
    "path": [
     "İŞLENEMEYEN HÜKÜMLER",
     "(1) 15/2/2004 tarihli ve 25374 sayılı Resmi Gazete’de yayımlanan Su Ürünleri Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin sekizinci maddesi ile bu Yönetmeliğe “ONBİRİNCİ BÖLÜM” eklenmiş, takip eden bölüm ve maddeler buna göre teselsül ettirilmiştir."
@@ -631,6 +681,7 @@
    "article_kind": "Madde",
    "number": "11",
    "title": "",
+   "status": null,
    "path": [
     "İŞLENEMEYEN HÜKÜMLER",
     "(1) 15/2/2004 tarihli ve 25374 sayılı Resmi Gazete’de yayımlanan Su Ürünleri Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin sekizinci maddesi ile bu Yönetmeliğe “ONBİRİNCİ BÖLÜM” eklenmiş, takip eden bölüm ve maddeler buna göre teselsül ettirilmiştir."
@@ -644,6 +695,7 @@
    "article_kind": "Madde",
    "number": "12",
    "title": "",
+   "status": null,
    "path": [
     "İŞLENEMEYEN HÜKÜMLER",
     "(1) 15/2/2004 tarihli ve 25374 sayılı Resmi Gazete’de yayımlanan Su Ürünleri Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin sekizinci maddesi ile bu Yönetmeliğe “ONBİRİNCİ BÖLÜM” eklenmiş, takip eden bölüm ve maddeler buna göre teselsül ettirilmiştir."
@@ -657,6 +709,7 @@
    "article_kind": "Madde",
    "number": "12",
    "title": "",
+   "status": null,
    "path": [
     "İŞLENEMEYEN HÜKÜMLER",
     "(1) 15/2/2004 tarihli ve 25374 sayılı Resmi Gazete’de yayımlanan Su Ürünleri Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin sekizinci maddesi ile bu Yönetmeliğe “ONBİRİNCİ BÖLÜM” eklenmiş, takip eden bölüm ve maddeler buna göre teselsül ettirilmiştir."
@@ -670,6 +723,7 @@
    "article_kind": "",
    "number": "",
    "title": "EK-6 MÜLGA TABLO: “SULARA BOŞALTILABİLECEK ATIKLAR",
+   "status": null,
    "path": [
     "EK-6 MÜLGA TABLO:: “SULARA BOŞALTILABİLECEK ATIKLAR"
    ],

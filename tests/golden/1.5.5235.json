@@ -51,6 +51,7 @@
    "article_kind": "Madde",
    "number": "1",
    "title": "Amaç ve kapsam",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: Genel Hükümler"
    ],
@@ -63,6 +64,7 @@
    "article_kind": "Madde",
    "number": "2",
    "title": "İlk derece mahkemeleri",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: Genel Hükümler"
    ],
@@ -75,6 +77,7 @@
    "article_kind": "Madde",
    "number": "3",
    "title": "Bölge adliye mahkemeleri",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: Genel Hükümler"
    ],
@@ -87,6 +90,7 @@
    "article_kind": "Madde",
    "number": "4",
    "title": "Hukuk mahkemeleri",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
     "BİRİNCİ BÖLÜM: Hukuk Mahkemeleri"
@@ -100,6 +104,7 @@
    "article_kind": "Madde",
    "number": "5",
    "title": "Hukuk mahkemelerinin kuruluşu",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
     "BİRİNCİ BÖLÜM: Hukuk Mahkemeleri"
@@ -118,6 +123,7 @@
    "article_kind": "Madde",
    "number": "6",
    "title": "Hukuk mahkemelerinin görevleri",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
     "BİRİNCİ BÖLÜM: Hukuk Mahkemeleri"
@@ -131,6 +137,7 @@
    "article_kind": "Madde",
    "number": "7",
    "title": "Hukuk mahkemelerinin yargı çevresi",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
     "BİRİNCİ BÖLÜM: Hukuk Mahkemeleri"
@@ -144,6 +151,7 @@
    "article_kind": "Madde",
    "number": "8",
    "title": "Ceza mahkemeleri",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
     "İKİNCİ BÖLÜM: Ceza Mahkemeleri"
@@ -159,6 +167,7 @@
    "article_kind": "Madde",
    "number": "9",
    "title": "Ceza mahkemelerinin kuruluşu",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
     "İKİNCİ BÖLÜM: Ceza Mahkemeleri"
@@ -174,6 +183,7 @@
    "article_kind": "Madde",
    "number": "10",
    "title": "Sulh ceza hâkimliği",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
     "İKİNCİ BÖLÜM: Ceza Mahkemeleri"
@@ -189,6 +199,7 @@
    "article_kind": "Madde",
    "number": "11",
    "title": "Asliye ceza mahkemesinin görevi",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
     "İKİNCİ BÖLÜM: Ceza Mahkemeleri"
@@ -204,6 +215,7 @@
    "article_kind": "Madde",
    "number": "12",
    "title": "Ağır ceza mahkemesinin görevi",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
     "İKİNCİ BÖLÜM: Ceza Mahkemeleri"
@@ -219,6 +231,7 @@
    "article_kind": "Madde",
    "number": "13",
    "title": "Diğer ceza mahkemelerinin görevleri",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
     "İKİNCİ BÖLÜM: Ceza Mahkemeleri"
@@ -232,6 +245,7 @@
    "article_kind": "Madde",
    "number": "14",
    "title": "Mahkemenin görevinin belirlenmesi",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
     "İKİNCİ BÖLÜM: Ceza Mahkemeleri"
@@ -245,6 +259,7 @@
    "article_kind": "Madde",
    "number": "15",
    "title": "Ceza mahkemelerinin yargı çevresi",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
     "İKİNCİ BÖLÜM: Ceza Mahkemeleri"
@@ -258,6 +273,7 @@
    "article_kind": "Madde",
    "number": "16",
    "title": "Cumhuriyet başsavcılığının kuruluşu",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
     "ÜÇÜNCÜ BÖLÜM: Cumhuriyet Başsavcılığı"
@@ -271,6 +287,7 @@
    "article_kind": "Madde",
    "number": "17",
    "title": "Cumhuriyet başsavcılığının görevleri",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
     "ÜÇÜNCÜ BÖLÜM: Cumhuriyet Başsavcılığı"
@@ -284,6 +301,7 @@
    "article_kind": "Madde",
    "number": "18",
    "title": "Cumhuriyet başsavcısının görevleri",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
     "ÜÇÜNCÜ BÖLÜM: Cumhuriyet Başsavcılığı"
@@ -297,6 +315,7 @@
    "article_kind": "Madde",
    "number": "19",
    "title": "Cumhuriyet başsavcıvekilinin görevleri",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
     "ÜÇÜNCÜ BÖLÜM: Cumhuriyet Başsavcılığı"
@@ -310,6 +329,7 @@
    "article_kind": "Madde",
    "number": "20",
    "title": "Cumhuriyet savcısının görevleri",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
     "ÜÇÜNCÜ BÖLÜM: Cumhuriyet Başsavcılığı"
@@ -323,6 +343,7 @@
    "article_kind": "Madde",
    "number": "21",
    "title": "Cumhuriyet savcılarının yetkisi",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
     "ÜÇÜNCÜ BÖLÜM: Cumhuriyet Başsavcılığı"
@@ -336,6 +357,7 @@
    "article_kind": "Madde",
    "number": "22",
    "title": "Duruşmalarda Cumhuriyet başsavcılığını temsil",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
     "ÜÇÜNCÜ BÖLÜM: Cumhuriyet Başsavcılığı"
@@ -349,6 +371,7 @@
    "article_kind": "Madde",
    "number": "23",
    "title": "Adlî yargı ilk derece mahkemesi adalet komisyonu",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
     "DÖRDÜNCÜ BÖLÜM: Ortak Hükümler"
@@ -362,6 +385,7 @@
    "article_kind": "Madde",
    "number": "24",
    "title": "Müdürlükler",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Adlî Yargı İlk Derece Mahkemeleri",
     "DÖRDÜNCÜ BÖLÜM: Ortak Hükümler"
@@ -375,6 +399,7 @@
    "article_kind": "Madde",
    "number": "25",
    "title": "Kuruluş",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
     "BİRİNCİ BÖLÜM: Kuruluş"
@@ -388,6 +413,7 @@
    "article_kind": "Madde",
    "number": "26",
    "title": "Bölge adliye mahkemelerinin oluşumu",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
     "BİRİNCİ BÖLÜM: Kuruluş"
@@ -403,6 +429,7 @@
    "article_kind": "Madde",
    "number": "27",
    "title": "Bölge adliye mahkemesi başkanlığı",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
     "BİRİNCİ BÖLÜM: Kuruluş"
@@ -416,6 +443,7 @@
    "article_kind": "Madde",
    "number": "28",
    "title": "Bölge adliye mahkemesi ceza daireleri başkanlar kurulu ve hukuk daireleri başkanlar kurulu",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
     "BİRİNCİ BÖLÜM: Kuruluş"
@@ -431,6 +459,7 @@
    "article_kind": "Madde",
    "number": "29",
    "title": "Bölge adliye mahkemesi daireleri",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
     "BİRİNCİ BÖLÜM: Kuruluş"
@@ -444,6 +473,7 @@
    "article_kind": "Madde",
    "number": "30",
    "title": "Bölge adliye mahkemesi Cumhuriyet başsavcılığı",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
     "BİRİNCİ BÖLÜM: Kuruluş"
@@ -459,6 +489,7 @@
    "article_kind": "Madde",
    "number": "31",
    "title": "Bölge adliye mahkemesi adalet komisyonu",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
     "BİRİNCİ BÖLÜM: Kuruluş"
@@ -472,6 +503,7 @@
    "article_kind": "Madde",
    "number": "32",
    "title": "Müdürlükler",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
     "BİRİNCİ BÖLÜM: Kuruluş"
@@ -485,6 +517,7 @@
    "article_kind": "Madde",
    "number": "33",
    "title": "Bölge adliye mahkemelerinin görevleri",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
     "İKİNCİ BÖLÜM: Görevler"
@@ -498,6 +531,7 @@
    "article_kind": "Madde",
    "number": "34",
    "title": "Başkanın görevleri",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
     "İKİNCİ BÖLÜM: Görevler"
@@ -514,6 +548,7 @@
    "article_kind": "Madde",
    "number": "35",
    "title": "Başkanlar kurulunun görevleri",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
     "İKİNCİ BÖLÜM: Görevler"
@@ -530,6 +565,7 @@
    "article_kind": "Madde",
    "number": "35/A",
    "title": "Hukuk daireleri iş bölümü incelemesi",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
     "İKİNCİ BÖLÜM: Görevler"
@@ -543,6 +579,7 @@
    "article_kind": "Madde",
    "number": "36",
    "title": "Hukuk dairelerinin görevleri",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
     "İKİNCİ BÖLÜM: Görevler"
@@ -556,6 +593,7 @@
    "article_kind": "Madde",
    "number": "37",
    "title": "Ceza dairelerinin görevleri",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
     "İKİNCİ BÖLÜM: Görevler"
@@ -569,6 +607,7 @@
    "article_kind": "Madde",
    "number": "38",
    "title": "Daire başkanlarının görevleri",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
     "İKİNCİ BÖLÜM: Görevler"
@@ -582,6 +621,7 @@
    "article_kind": "Madde",
    "number": "39",
    "title": "Üyelerin görevleri",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
     "İKİNCİ BÖLÜM: Görevler"
@@ -595,6 +635,7 @@
    "article_kind": "Madde",
    "number": "40",
    "title": "Cumhuriyet başsavcısının görevleri",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
     "İKİNCİ BÖLÜM: Görevler"
@@ -611,6 +652,7 @@
    "article_kind": "Madde",
    "number": "41",
    "title": "Cumhuriyet savcılarının görevleri",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
     "İKİNCİ BÖLÜM: Görevler"
@@ -626,6 +668,7 @@
    "article_kind": "Madde",
    "number": "42",
    "title": "Bölge adliye mahkemesi adalet komisyonunun görevleri",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
     "İKİNCİ BÖLÜM: Görevler"
@@ -639,6 +682,7 @@
    "article_kind": "Madde",
    "number": "43",
    "title": "Bölge adliye mahkemesi başkanı, daire başkanları ve üyelerin nitelikleri ve atanmaları",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
     "ÜÇÜNCÜ BÖLÜM: Nitelik ve Atama"
@@ -652,6 +696,7 @@
    "article_kind": "Madde",
    "number": "44",
    "title": "Cumhuriyet başsavcısı, başsavcıvekili ve savcılarının nitelikleri ve atanmaları",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
     "ÜÇÜNCÜ BÖLÜM: Nitelik ve Atama"
@@ -667,6 +712,7 @@
    "article_kind": "Madde",
    "number": "45",
    "title": "İstek üzerine atama",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
     "ÜÇÜNCÜ BÖLÜM: Nitelik ve Atama"
@@ -680,6 +726,7 @@
    "article_kind": "Madde",
    "number": "46",
    "title": "Toplantı ve karar",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
     "DÖRDÜNCÜ BÖLÜM: Ortak Hükümler"
@@ -695,6 +742,7 @@
    "article_kind": "Madde",
    "number": "47",
    "title": "Soruşturma ve kovuşturma usulü",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
     "DÖRDÜNCÜ BÖLÜM: Ortak Hükümler"
@@ -710,6 +758,7 @@
    "article_kind": "Madde",
    "number": "48",
    "title": "Denetleme",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: Bölge Adliye Mahkemeleri",
     "DÖRDÜNCÜ BÖLÜM: Ortak Hükümler"
@@ -725,6 +774,7 @@
    "article_kind": "Madde",
    "number": "49-50",
    "title": "Değiştirilen hükümler",
+   "status": "merged",
    "path": [
     "DÖRDÜNCÜ KISIM: Son Hükümler"
    ],
@@ -737,6 +787,7 @@
    "article_kind": "Madde",
    "number": "51",
    "title": "",
+   "status": "merged",
    "path": [
     "DÖRDÜNCÜ KISIM: Son Hükümler"
    ],
@@ -749,6 +800,7 @@
    "article_kind": "Madde",
    "number": "52",
    "title": "",
+   "status": "merged",
    "path": [
     "DÖRDÜNCÜ KISIM: Son Hükümler"
    ],
@@ -761,6 +813,7 @@
    "article_kind": "Madde",
    "number": "53",
    "title": "",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Son Hükümler"
    ],
@@ -775,6 +828,7 @@
    "article_kind": "Madde",
    "number": "54",
    "title": "Kaldırılan hükümler",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Son Hükümler"
    ],
@@ -787,6 +841,7 @@
    "article_kind": "Ek Madde",
    "number": "1",
    "title": "Yargı çevresinin değişmesi",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Son Hükümler"
    ],
@@ -799,6 +854,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Son Hükümler"
    ],
@@ -811,6 +867,7 @@
    "article_kind": "Geçici Madde",
    "number": "2",
    "title": "",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Son Hükümler"
    ],
@@ -823,6 +880,7 @@
    "article_kind": "Geçici Madde",
    "number": "3",
    "title": "",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Son Hükümler"
    ],
@@ -835,6 +893,7 @@
    "article_kind": "Geçici Madde",
    "number": "4",
    "title": "",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Son Hükümler"
    ],
@@ -847,6 +906,7 @@
    "article_kind": "Geçici Madde",
    "number": "5",
    "title": "",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Son Hükümler"
    ],
@@ -859,6 +919,7 @@
    "article_kind": "Geçici Madde",
    "number": "6",
    "title": "",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Son Hükümler"
    ],
@@ -871,6 +932,7 @@
    "article_kind": "Geçici Madde",
    "number": "7",
    "title": "",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Son Hükümler"
    ],
@@ -883,6 +945,7 @@
    "article_kind": "Madde",
    "number": "55",
    "title": "Yürürlük",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Son Hükümler"
    ],
@@ -897,6 +960,7 @@
    "article_kind": "Madde",
    "number": "56",
    "title": "Yürütme",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Son Hükümler"
    ],
@@ -909,6 +973,7 @@
    "article_kind": "Geçici Madde",
    "number": "3",
    "title": "",
+   "status": null,
    "path": [
     "26/9/2004 TARİHLİ VE 5235 SAYILI KANUNA İŞLENEMEYEN HÜKÜMLER",
     "1-9/2/2011 tarihli ve 6110 sayılı Kanunun Geçici Maddesi:"
@@ -922,6 +987,7 @@
    "article_kind": "",
    "number": "",
    "title": "5235 SAYILI KANUNA EK VE DEĞİŞİKLİK GETİREN MEVZUATIN VEYA",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "1063 7e4905681844 5235 SAYILI KANUNA EK VE DEĞİŞİKLİK GETİREN MEVZUATIN VEYA\nANAYASA MAHKEMESİ KAR"

@@ -185,6 +185,7 @@
    "article_kind": "",
    "number": "",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [
     "5",
@@ -198,6 +199,7 @@
    "article_kind": "Madde",
    "number": "1",
    "title": "I. Devletin şekli",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: GENEL ESASLAR"
    ],
@@ -210,6 +212,7 @@
    "article_kind": "Madde",
    "number": "2",
    "title": "II. Cumhuriyetin nitelikleri",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: GENEL ESASLAR"
    ],
@@ -222,6 +225,7 @@
    "article_kind": "Madde",
    "number": "3",
    "title": "III. Devletin bütünlüğü, Resmî dili, bayrağı, milli marşı ve başkenti",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: GENEL ESASLAR"
    ],
@@ -234,6 +238,7 @@
    "article_kind": "Madde",
    "number": "4",
    "title": "IV. Değiştirilemeyecek hükümler",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: GENEL ESASLAR"
    ],
@@ -246,6 +251,7 @@
    "article_kind": "Madde",
    "number": "5",
    "title": "V. Devletin temel amaç ve görevleri",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: GENEL ESASLAR"
    ],
@@ -258,6 +264,7 @@
    "article_kind": "Madde",
    "number": "6",
    "title": "VI. Egemenlik",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: GENEL ESASLAR"
    ],
@@ -270,6 +277,7 @@
    "article_kind": "Madde",
    "number": "7",
    "title": "VII. Yasama yetkisi",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: GENEL ESASLAR"
    ],
@@ -282,6 +290,7 @@
    "article_kind": "Madde",
    "number": "8",
    "title": "VIII. Yürütme yetkisi ve görevi",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: GENEL ESASLAR"
    ],
@@ -296,6 +305,7 @@
    "article_kind": "Madde",
    "number": "9",
    "title": "IX. Yargı yetkisi",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: GENEL ESASLAR"
    ],
@@ -310,6 +320,7 @@
    "article_kind": "Madde",
    "number": "10",
    "title": "X. Kanun önünde eşitlik",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: GENEL ESASLAR"
    ],
@@ -324,6 +335,7 @@
    "article_kind": "Madde",
    "number": "11",
    "title": "XI. Anayasanın bağlayıcılığı ve üstünlüğü",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM: GENEL ESASLAR"
    ],
@@ -336,6 +348,7 @@
    "article_kind": "Madde",
    "number": "12",
    "title": "I. Temel hak ve hürriyetlerin niteliği",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "BİRİNCİ BÖLÜM: Genel Hükümler"
@@ -349,6 +362,7 @@
    "article_kind": "Madde",
    "number": "13",
    "title": "II. Temel hak ve hürriyetlerin sınırlanması",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "BİRİNCİ BÖLÜM: Genel Hükümler"
@@ -362,6 +376,7 @@
    "article_kind": "Madde",
    "number": "14",
    "title": "III. Temel hak ve hürriyetlerin kötüye kullanılamaması",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "BİRİNCİ BÖLÜM: Genel Hükümler"
@@ -375,6 +390,7 @@
    "article_kind": "Madde",
    "number": "15",
    "title": "IV. Temel hak ve hürriyetlerin kullanılmasının durdurulması",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "BİRİNCİ BÖLÜM: Genel Hükümler"
@@ -391,6 +407,7 @@
    "article_kind": "Madde",
    "number": "16",
    "title": "V. Yabancıların durumu",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "BİRİNCİ BÖLÜM: Genel Hükümler"
@@ -404,6 +421,7 @@
    "article_kind": "Madde",
    "number": "17",
    "title": "I. Kişinin dokunulmazlığı, maddi ve manevi varlığı",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri"
@@ -420,6 +438,7 @@
    "article_kind": "Madde",
    "number": "18",
    "title": "II. Zorla çalıştırma yasağı",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri"
@@ -433,6 +452,7 @@
    "article_kind": "Madde",
    "number": "19",
    "title": "III. Kişi hürriyeti ve güvenliği",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri"
@@ -448,6 +468,7 @@
    "article_kind": "Madde",
    "number": "20",
    "title": "A. Özel hayatın gizliliği",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri",
@@ -462,6 +483,7 @@
    "article_kind": "Madde",
    "number": "21",
    "title": "B. Konut dokunulmazlığı",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri",
@@ -476,6 +498,7 @@
    "article_kind": "Madde",
    "number": "22",
    "title": "C. Haberleşme hürriyeti",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri",
@@ -490,6 +513,7 @@
    "article_kind": "Madde",
    "number": "23",
    "title": "V. Yerleşme ve seyahat hürriyeti",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri"
@@ -503,6 +527,7 @@
    "article_kind": "Madde",
    "number": "24",
    "title": "VI. Din ve vicdan hürriyeti",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri"
@@ -516,6 +541,7 @@
    "article_kind": "Madde",
    "number": "25",
    "title": "VII. Düşünce ve kanaat hürriyeti",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri"
@@ -529,6 +555,7 @@
    "article_kind": "Madde",
    "number": "26",
    "title": "VIII. Düşünceyi açıklama ve yayma hürriyeti",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri"
@@ -544,6 +571,7 @@
    "article_kind": "Madde",
    "number": "27",
    "title": "IX. Bilim ve sanat hürriyeti",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri"
@@ -557,6 +585,7 @@
    "article_kind": "Madde",
    "number": "28",
    "title": "A. Basın hürriyeti",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri",
@@ -571,6 +600,7 @@
    "article_kind": "Madde",
    "number": "29",
    "title": "B. Süreli ve süresiz yayın hakkı",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri",
@@ -585,6 +615,7 @@
    "article_kind": "Madde",
    "number": "30",
    "title": "C. Basın araçlarının korunması",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri",
@@ -599,6 +630,7 @@
    "article_kind": "Madde",
    "number": "31",
    "title": "D. Kamu tüzel kişilerinin elindeki basın dışı kitle haberleşme araçlarından yararlanma hakkı",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri",
@@ -613,6 +645,7 @@
    "article_kind": "Madde",
    "number": "32",
    "title": "E. Düzeltme ve cevap hakkı",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri",
@@ -627,6 +660,7 @@
    "article_kind": "Madde",
    "number": "33",
    "title": "A. Dernek kurma hürriyeti",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri",
@@ -641,6 +675,7 @@
    "article_kind": "Madde",
    "number": "34",
    "title": "B. Toplantı ve gösteri yürüyüşü düzenleme hakkı",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri",
@@ -655,6 +690,7 @@
    "article_kind": "Madde",
    "number": "35",
    "title": "XII. Mülkiyet hakkı",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri"
@@ -668,6 +704,7 @@
    "article_kind": "Madde",
    "number": "36",
    "title": "A. Hak arama hürriyeti",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri",
@@ -684,6 +721,7 @@
    "article_kind": "Madde",
    "number": "37",
    "title": "B. Kanuni hakim güvencesi",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri",
@@ -698,6 +736,7 @@
    "article_kind": "Madde",
    "number": "38",
    "title": "C. Suç ve cezalara ilişkin esaslar",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri",
@@ -712,6 +751,7 @@
    "article_kind": "Madde",
    "number": "39",
    "title": "XIV. İspat hakkı",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri"
@@ -725,6 +765,7 @@
    "article_kind": "Madde",
    "number": "40",
    "title": "XV. Temel hak ve hürriyetlerin korunması",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "İKİNCİ BÖLÜM: Kişinin Hakları ve Ödevleri"
@@ -738,6 +779,7 @@
    "article_kind": "Madde",
    "number": "41",
    "title": "I. Ailenin korunması ve çocuk hakları",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler"
@@ -754,6 +796,7 @@
    "article_kind": "Madde",
    "number": "42",
    "title": "II. Eğitim ve öğrenim hakkı ve ödevi",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler"
@@ -767,6 +810,7 @@
    "article_kind": "Madde",
    "number": "43",
    "title": "A. Kıyılardan yararlanma",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler",
@@ -781,6 +825,7 @@
    "article_kind": "Madde",
    "number": "44",
    "title": "B. Toprak mülkiyeti",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler",
@@ -795,6 +840,7 @@
    "article_kind": "Madde",
    "number": "45",
    "title": "C. Tarım, hayvancılık ve bu üretim dallarında çalışanların korunması",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler",
@@ -809,6 +855,7 @@
    "article_kind": "Madde",
    "number": "46",
    "title": "D. Kamulaştırma",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler",
@@ -823,6 +870,7 @@
    "article_kind": "Madde",
    "number": "47",
    "title": "E. Devletleştirme ve Özelleştirme",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler",
@@ -839,6 +887,7 @@
    "article_kind": "Madde",
    "number": "48",
    "title": "IV. Çalışma ve sözleşme hürriyeti",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler"
@@ -852,6 +901,7 @@
    "article_kind": "Madde",
    "number": "49",
    "title": "A. Çalışma hakkı ve ödevi",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler",
@@ -866,6 +916,7 @@
    "article_kind": "Madde",
    "number": "50",
    "title": "B. Çalışma şartları ve dinlenme hakkı",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler",
@@ -880,6 +931,7 @@
    "article_kind": "Madde",
    "number": "51",
    "title": "C. Sendika kurma hakkı",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler",
@@ -894,6 +946,7 @@
    "article_kind": "Madde",
    "number": "52",
    "title": "D. Sendikal faaliyet",
+   "status": "repealed",
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler",
@@ -908,6 +961,7 @@
    "article_kind": "Madde",
    "number": "53",
    "title": "A. Toplu iş sözleşmesi ve toplu sözleşme hakkı",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler",
@@ -924,6 +978,7 @@
    "article_kind": "Madde",
    "number": "54",
    "title": "B. Grev hakkı ve lokavt",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler",
@@ -938,6 +993,7 @@
    "article_kind": "Madde",
    "number": "55",
    "title": "VII. Ücrette adalet sağlanması",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler"
@@ -951,6 +1007,7 @@
    "article_kind": "Madde",
    "number": "56",
    "title": "A. Sağlık hizmetleri ve çevrenin korunması",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler",
@@ -965,6 +1022,7 @@
    "article_kind": "Madde",
    "number": "57",
    "title": "B. Konut hakkı",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler",
@@ -979,6 +1037,7 @@
    "article_kind": "Madde",
    "number": "58",
    "title": "A. Gençliğin korunması",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler",
@@ -993,6 +1052,7 @@
    "article_kind": "Madde",
    "number": "59",
    "title": "B. Sporun geliştirilmesi ve tahkim",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler",
@@ -1009,6 +1069,7 @@
    "article_kind": "Madde",
    "number": "60",
    "title": "A. Sosyal güvenlik hakkı",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler",
@@ -1023,6 +1084,7 @@
    "article_kind": "Madde",
    "number": "61",
    "title": "B. Sosyal güvenlik bakımından özel olarak korunması gerekenler:",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler",
@@ -1037,6 +1099,7 @@
    "article_kind": "Madde",
    "number": "62",
    "title": "C. Yabancı ülkelerde çalışan Türk vatandaşları",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler",
@@ -1051,6 +1114,7 @@
    "article_kind": "Madde",
    "number": "63",
    "title": "XI. Tarih, kültür ve tabiat varlıklarının korunması",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler"
@@ -1064,6 +1128,7 @@
    "article_kind": "Madde",
    "number": "64",
    "title": "XII. Sanatın ve sanatçının korunması",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler"
@@ -1077,6 +1142,7 @@
    "article_kind": "Madde",
    "number": "65",
    "title": "XIII. Devletin iktisadi ve sosyal ödevlerinin sınırları",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "ÜÇÜNCÜ BÖLÜM: Sosyal ve Ekonomik Haklar ve Ödevler"
@@ -1092,6 +1158,7 @@
    "article_kind": "Madde",
    "number": "66",
    "title": "I. Türk vatandaşlığı",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "DÖRDÜNCÜ BÖLÜM: Siyasi Haklar ve Ödevler"
@@ -1105,6 +1172,7 @@
    "article_kind": "Madde",
    "number": "67",
    "title": "II. Seçme, seçilme ve siyasi faaliyette bulunma hakları",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "DÖRDÜNCÜ BÖLÜM: Siyasi Haklar ve Ödevler"
@@ -1120,6 +1188,7 @@
    "article_kind": "Madde",
    "number": "68",
    "title": "A. Parti kurma, partilere girme ve partilerden ayrılma",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "DÖRDÜNCÜ BÖLÜM: Siyasi Haklar ve Ödevler",
@@ -1136,6 +1205,7 @@
    "article_kind": "Madde",
    "number": "69",
    "title": "B. Siyasi partilerin uyacakları esaslar",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "DÖRDÜNCÜ BÖLÜM: Siyasi Haklar ve Ödevler",
@@ -1150,6 +1220,7 @@
    "article_kind": "Madde",
    "number": "70",
    "title": "A. Hizmete girme",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "DÖRDÜNCÜ BÖLÜM: Siyasi Haklar ve Ödevler",
@@ -1164,6 +1235,7 @@
    "article_kind": "Madde",
    "number": "71",
    "title": "B. Mal bildirimi",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "DÖRDÜNCÜ BÖLÜM: Siyasi Haklar ve Ödevler",
@@ -1178,6 +1250,7 @@
    "article_kind": "Madde",
    "number": "72",
    "title": "V. Vatan hizmeti",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "DÖRDÜNCÜ BÖLÜM: Siyasi Haklar ve Ödevler"
@@ -1191,6 +1264,7 @@
    "article_kind": "Madde",
    "number": "73",
    "title": "VI. Vergi ödevi",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "DÖRDÜNCÜ BÖLÜM: Siyasi Haklar ve Ödevler"
@@ -1206,6 +1280,7 @@
    "article_kind": "Madde",
    "number": "74",
    "title": "VII. Dilekçe, bilgi edinme ve kamu denetçisine başvurma hakkı",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: TEMEL HAKLAR VE ÖDEVLER",
     "DÖRDÜNCÜ BÖLÜM: Siyasi Haklar ve Ödevler"
@@ -1223,6 +1298,7 @@
    "article_kind": "Madde",
    "number": "75",
    "title": "A. Kuruluşu:",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "BİRİNCİ BÖLÜM: Yasama",
@@ -1239,6 +1315,7 @@
    "article_kind": "Madde",
    "number": "76",
    "title": "B. Milletvekili seçilme yeterliliği",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "BİRİNCİ BÖLÜM: Yasama",
@@ -1257,6 +1334,7 @@
    "article_kind": "Madde",
    "number": "77",
    "title": "C. Türkiye Büyük Millet Meclisi ve Cumhurbaşkanının seçim dönemi",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "BİRİNCİ BÖLÜM: Yasama",
@@ -1273,6 +1351,7 @@
    "article_kind": "Madde",
    "number": "78",
    "title": "D. Seçimlerin geriye bırakılması ve ara seçimler",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "BİRİNCİ BÖLÜM: Yasama",
@@ -1289,6 +1368,7 @@
    "article_kind": "Madde",
    "number": "79",
    "title": "E. Seçimlerin genel yönetim ve denetimi",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "BİRİNCİ BÖLÜM: Yasama",
@@ -1306,6 +1386,7 @@
    "article_kind": "Madde",
    "number": "80",
    "title": "1. Milletin temsili",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "BİRİNCİ BÖLÜM: Yasama",
@@ -1321,6 +1402,7 @@
    "article_kind": "Madde",
    "number": "81",
    "title": "2. Andiçme",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "BİRİNCİ BÖLÜM: Yasama",
@@ -1336,6 +1418,7 @@
    "article_kind": "Madde",
    "number": "82",
    "title": "3. Üyelikle bağdaşmayan işler",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "BİRİNCİ BÖLÜM: Yasama",
@@ -1351,6 +1434,7 @@
    "article_kind": "Madde",
    "number": "83",
    "title": "4. Yasama dokunulmazlığı",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "BİRİNCİ BÖLÜM: Yasama",
@@ -1366,6 +1450,7 @@
    "article_kind": "Madde",
    "number": "84",
    "title": "5. Milletvekilliğinin düşmesi",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "BİRİNCİ BÖLÜM: Yasama",
@@ -1383,6 +1468,7 @@
    "article_kind": "Madde",
    "number": "85",
    "title": "6. İptal istemi",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "BİRİNCİ BÖLÜM: Yasama",
@@ -1398,6 +1484,7 @@
    "article_kind": "Madde",
    "number": "86",
    "title": "7. Ödenek ve yolluklar",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "BİRİNCİ BÖLÜM: Yasama",
@@ -1416,6 +1503,7 @@
    "article_kind": "Madde",
    "number": "87",
    "title": "A. Genel olarak",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "BİRİNCİ BÖLÜM: Yasama",
@@ -1430,6 +1518,7 @@
    "article_kind": "Madde",
    "number": "88",
    "title": "B. Kanunların teklif edilmesi ve görüşülmesi",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "BİRİNCİ BÖLÜM: Yasama",
@@ -1447,6 +1536,7 @@
    "article_kind": "Madde",
    "number": "89",
    "title": "C. Kanunların Cumhurbaşkanınca yayımlanması",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "BİRİNCİ BÖLÜM: Yasama",
@@ -1464,6 +1554,7 @@
    "article_kind": "Madde",
    "number": "90",
    "title": "D. Milletlerarası andlaşmaları uygun bulma",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "BİRİNCİ BÖLÜM: Yasama",
@@ -1478,6 +1569,7 @@
    "article_kind": "Madde",
    "number": "91",
    "title": "E. Kanun hükmünde kararname çıkarma yetkisi verme",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "BİRİNCİ BÖLÜM: Yasama",
@@ -1492,6 +1584,7 @@
    "article_kind": "Madde",
    "number": "92",
    "title": "F. Savaş hali ilanı ve silahlı kuvvet kullanılmasına izin verme",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "BİRİNCİ BÖLÜM: Yasama",
@@ -1506,6 +1599,7 @@
    "article_kind": "Madde",
    "number": "93",
    "title": "A. Toplanma ve tatil",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "BİRİNCİ BÖLÜM: Yasama",
@@ -1522,6 +1616,7 @@
    "article_kind": "Madde",
    "number": "94",
    "title": "B. Başkanlık Divanı",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "BİRİNCİ BÖLÜM: Yasama",
@@ -1538,6 +1633,7 @@
    "article_kind": "Madde",
    "number": "95",
    "title": "C. İçtüzük siyasi parti grupları ve kolluk işleri",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "BİRİNCİ BÖLÜM: Yasama",
@@ -1552,6 +1648,7 @@
    "article_kind": "Madde",
    "number": "96",
    "title": "D. Toplantı ve karar yeter sayısı",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "BİRİNCİ BÖLÜM: Yasama",
@@ -1566,6 +1663,7 @@
    "article_kind": "Madde",
    "number": "97",
    "title": "E. Görüşmelerin açıklığı ve yayımlanması",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "BİRİNCİ BÖLÜM: Yasama",
@@ -1580,6 +1678,7 @@
    "article_kind": "Madde",
    "number": "98",
    "title": "(…)",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "BİRİNCİ BÖLÜM: Yasama",
@@ -1596,6 +1695,7 @@
    "article_kind": "Madde",
    "number": "99",
    "title": "B. Gensoru",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "BİRİNCİ BÖLÜM: Yasama",
@@ -1610,6 +1710,7 @@
    "article_kind": "Madde",
    "number": "100",
    "title": "C. Meclis soruşturması",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "BİRİNCİ BÖLÜM: Yasama",
@@ -1624,6 +1725,7 @@
    "article_kind": "Madde",
    "number": "101",
    "title": "A. Adaylık ve seçimi",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme"
@@ -1639,6 +1741,7 @@
    "article_kind": "Madde",
    "number": "102",
    "title": "B. Seçimi",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme"
@@ -1652,6 +1755,7 @@
    "article_kind": "Madde",
    "number": "103",
    "title": "C. Andiçmesi",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme"
@@ -1665,6 +1769,7 @@
    "article_kind": "Madde",
    "number": "104",
    "title": "D. Görev ve yetkileri",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme"
@@ -1678,6 +1783,7 @@
    "article_kind": "Madde",
    "number": "105",
    "title": "E. Cumhurbaşkanının cezai sorumluluğu",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme"
@@ -1693,6 +1799,7 @@
    "article_kind": "Madde",
    "number": "106",
    "title": "F. Cumhurbaşkanı yardımcıları, Cumhurbaşkanına vekâlet ve bakanlar",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme"
@@ -1708,6 +1815,7 @@
    "article_kind": "Madde",
    "number": "107",
    "title": "G. Cumhurbaşkanı Genel Sekreterliği",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme"
@@ -1721,6 +1829,7 @@
    "article_kind": "Madde",
    "number": "108",
    "title": "H. Devlet Denetleme Kurulu",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme"
@@ -1739,6 +1848,7 @@
    "article_kind": "Madde",
    "number": "109",
    "title": "A. Kuruluş",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme",
@@ -1753,6 +1863,7 @@
    "article_kind": "Madde",
    "number": "110",
    "title": "B. Göreve başlama ve güvenoyu",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme",
@@ -1767,6 +1878,7 @@
    "article_kind": "Madde",
    "number": "111",
    "title": "C. Görev sırasında güvenoyu",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme",
@@ -1781,6 +1893,7 @@
    "article_kind": "Madde",
    "number": "112",
    "title": "D. Görev ve siyasi sorumluluk",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme",
@@ -1795,6 +1908,7 @@
    "article_kind": "Madde",
    "number": "113",
    "title": "E. Bakanlıkların kurulması ve bakanlar",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme",
@@ -1809,6 +1923,7 @@
    "article_kind": "Madde",
    "number": "114",
    "title": "F. Seçimlerde geçici Bakanlar Kurulu",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme",
@@ -1823,6 +1938,7 @@
    "article_kind": "Madde",
    "number": "115",
    "title": "G. Tüzükler",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme",
@@ -1837,6 +1953,7 @@
    "article_kind": "Madde",
    "number": "116",
    "title": "H. Türkiye Büyük Millet Meclisi ve Cumhurbaşkanı seçimlerinin yenilenmesi",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme",
@@ -1853,6 +1970,7 @@
    "article_kind": "Madde",
    "number": "117",
    "title": "1. Başkomutanlık ve Genelkurmay Başkanlığı",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme",
@@ -1870,6 +1988,7 @@
    "article_kind": "Madde",
    "number": "118",
    "title": "2. Milli Güvenlik Kurulu",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme",
@@ -1893,6 +2012,7 @@
    "article_kind": "Madde",
    "number": "119",
    "title": "(…)",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme",
@@ -1909,6 +2029,7 @@
    "article_kind": "Madde",
    "number": "120",
    "title": "2. Şiddet olaylarının yaygınlaşması ve kamu düzeninin ciddi şekilde bozulması sebepleriyle olağanüstü hal ilanı",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme",
@@ -1923,6 +2044,7 @@
    "article_kind": "Madde",
    "number": "121",
    "title": "3. Olağanüstü hallerle ilgili düzenleme",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme",
@@ -1937,6 +2059,7 @@
    "article_kind": "Madde",
    "number": "122",
    "title": "B. Sıkıyönetim, seferberlik ve savaş hali",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme",
@@ -1951,6 +2074,7 @@
    "article_kind": "Madde",
    "number": "123",
    "title": "1. İdarenin bütünlüğü ve kamu tüzelkişiliği",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme",
@@ -1968,6 +2092,7 @@
    "article_kind": "Madde",
    "number": "124",
    "title": "2. Yönetmelikler",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme",
@@ -1985,6 +2110,7 @@
    "article_kind": "Madde",
    "number": "125",
    "title": "B. Yargı yolu",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme",
@@ -2002,6 +2128,7 @@
    "article_kind": "Madde",
    "number": "126",
    "title": "1. Merkezi idare",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme",
@@ -2017,6 +2144,7 @@
    "article_kind": "Madde",
    "number": "127",
    "title": "2. Mahalli idareler",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme",
@@ -2034,6 +2162,7 @@
    "article_kind": "Madde",
    "number": "128",
    "title": "1. Genel ilkeler",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme",
@@ -2049,6 +2178,7 @@
    "article_kind": "Madde",
    "number": "129",
    "title": "2. Görev ve sorumlulukları, disiplin kovuşturulmasında güvence",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme",
@@ -2064,6 +2194,7 @@
    "article_kind": "Madde",
    "number": "130",
    "title": "1. Yükseköğretim kurumları",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme",
@@ -2081,6 +2212,7 @@
    "article_kind": "Madde",
    "number": "131",
    "title": "2. Yükseköğretim üst kuruluşları",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme",
@@ -2098,6 +2230,7 @@
    "article_kind": "Madde",
    "number": "132",
    "title": "3. Yükseköğretim kurumlarından özel hükümlere tabi olanlar",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme",
@@ -2113,6 +2246,7 @@
    "article_kind": "Madde",
    "number": "133",
    "title": "F. Radyo ve Televizyon Üst Kurulu, radyo ve televizyon kuruluşları ve kamuyla ilişkili haber ajansları",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme",
@@ -2129,6 +2263,7 @@
    "article_kind": "Madde",
    "number": "134",
    "title": "G. Atatürk Kültür, Dil ve Tarih Yüksek Kurumu",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme",
@@ -2145,6 +2280,7 @@
    "article_kind": "Madde",
    "number": "135",
    "title": "H. Kamu kurumu niteliğindeki meslek kuruluşları",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme",
@@ -2159,6 +2295,7 @@
    "article_kind": "Madde",
    "number": "136",
    "title": "İ. Diyanet İşleri Başkanlığı",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme",
@@ -2173,6 +2310,7 @@
    "article_kind": "Madde",
    "number": "137",
    "title": "J. Kanunsuz emir",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "İKİNCİ BÖLÜM: Yürütme",
@@ -2189,6 +2327,7 @@
    "article_kind": "Madde",
    "number": "138",
    "title": "A. Mahkemelerin bağımsızlığı",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "ÜÇÜNCÜ BÖLÜM: Yargı",
@@ -2203,6 +2342,7 @@
    "article_kind": "Madde",
    "number": "139",
    "title": "B. Hakimlik ve savcılık teminatı",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "ÜÇÜNCÜ BÖLÜM: Yargı",
@@ -2217,6 +2357,7 @@
    "article_kind": "Madde",
    "number": "140",
    "title": "C. Hakimlik ve savcılık mesleği",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "ÜÇÜNCÜ BÖLÜM: Yargı",
@@ -2231,6 +2372,7 @@
    "article_kind": "Madde",
    "number": "141",
    "title": "D. Duruşmaların açık ve kararların gerekçeli olması",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "ÜÇÜNCÜ BÖLÜM: Yargı",
@@ -2245,6 +2387,7 @@
    "article_kind": "Madde",
    "number": "142",
    "title": "E. Mahkemelerin kuruluşu",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "ÜÇÜNCÜ BÖLÜM: Yargı",
@@ -2259,6 +2402,7 @@
    "article_kind": "Madde",
    "number": "143",
    "title": "F. Devlet Güvenlik Mahkemeleri",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "ÜÇÜNCÜ BÖLÜM: Yargı",
@@ -2273,6 +2417,7 @@
    "article_kind": "Madde",
    "number": "144",
    "title": "G. Adalet hizmetlerinin denetimi",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "ÜÇÜNCÜ BÖLÜM: Yargı",
@@ -2289,6 +2434,7 @@
    "article_kind": "Madde",
    "number": "145",
    "title": "H. Askeri yargı",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "ÜÇÜNCÜ BÖLÜM: Yargı",
@@ -2303,6 +2449,7 @@
    "article_kind": "Madde",
    "number": "146",
    "title": "1. Kuruluşu",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "ÜÇÜNCÜ BÖLÜM: Yargı",
@@ -2324,6 +2471,7 @@
    "article_kind": "Madde",
    "number": "147",
    "title": "2. Üyelerin görev süresi ve üyeliğin sona ermesi",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "ÜÇÜNCÜ BÖLÜM: Yargı",
@@ -2341,6 +2489,7 @@
    "article_kind": "Madde",
    "number": "148",
    "title": "3. Görev ve yetkileri",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "ÜÇÜNCÜ BÖLÜM: Yargı",
@@ -2364,6 +2513,7 @@
    "article_kind": "Madde",
    "number": "149",
    "title": "4. Çalışma ve yargılama usulü",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "ÜÇÜNCÜ BÖLÜM: Yargı",
@@ -2381,6 +2531,7 @@
    "article_kind": "Madde",
    "number": "150",
    "title": "5. İptal davası",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "ÜÇÜNCÜ BÖLÜM: Yargı",
@@ -2398,6 +2549,7 @@
    "article_kind": "Madde",
    "number": "151",
    "title": "6. Dava açma süresi",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "ÜÇÜNCÜ BÖLÜM: Yargı",
@@ -2415,6 +2567,7 @@
    "article_kind": "Madde",
    "number": "152",
    "title": "7. Anayasaya aykırılığın diğer mahkemelerde ileri sürülmesi",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "ÜÇÜNCÜ BÖLÜM: Yargı",
@@ -2432,6 +2585,7 @@
    "article_kind": "Madde",
    "number": "153",
    "title": "8. Anayasa Mahkemesinin kararları",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "ÜÇÜNCÜ BÖLÜM: Yargı",
@@ -2451,6 +2605,7 @@
    "article_kind": "Madde",
    "number": "154",
    "title": "B. Yargıtay",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "ÜÇÜNCÜ BÖLÜM: Yargı",
@@ -2467,6 +2622,7 @@
    "article_kind": "Madde",
    "number": "155",
    "title": "C. Danıştay",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "ÜÇÜNCÜ BÖLÜM: Yargı",
@@ -2485,6 +2641,7 @@
    "article_kind": "Madde",
    "number": "156",
    "title": "D. Askeri Yargıtay",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "ÜÇÜNCÜ BÖLÜM: Yargı",
@@ -2499,6 +2656,7 @@
    "article_kind": "Madde",
    "number": "157",
    "title": "E. Askeri Yüksek İdare Mahkemesi",
+   "status": "repealed",
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "ÜÇÜNCÜ BÖLÜM: Yargı",
@@ -2513,6 +2671,7 @@
    "article_kind": "Madde",
    "number": "158",
    "title": "F. Uyuşmazlık Mahkemesi",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "ÜÇÜNCÜ BÖLÜM: Yargı",
@@ -2529,6 +2688,7 @@
    "article_kind": "Madde",
    "number": "159",
    "title": "III. Hakimler ve Savcılar (…) Kurulu",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "ÜÇÜNCÜ BÖLÜM: Yargı"
@@ -2548,6 +2708,7 @@
    "article_kind": "Madde",
    "number": "160",
    "title": "IV. Sayıştay",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM: CUMHURİYETİN TEMEL ORGANLARI",
     "ÜÇÜNCÜ BÖLÜM: Yargı"
@@ -2563,6 +2724,7 @@
    "article_kind": "Madde",
    "number": "161",
    "title": "A. Bütçe ve kesinhesap",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: MALİ VE EKONOMİK HÜKÜMLER",
     "BİRİNCİ BÖLÜM: Mali Hükümler",
@@ -2579,6 +2741,7 @@
    "article_kind": "Madde",
    "number": "162",
    "title": "B. Bütçenin görüşülmesi",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: MALİ VE EKONOMİK HÜKÜMLER",
     "BİRİNCİ BÖLÜM: Mali Hükümler",
@@ -2593,6 +2756,7 @@
    "article_kind": "Madde",
    "number": "163",
    "title": "C. Bütçelerde değişiklik yapılabilme esasları",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: MALİ VE EKONOMİK HÜKÜMLER",
     "BİRİNCİ BÖLÜM: Mali Hükümler",
@@ -2607,6 +2771,7 @@
    "article_kind": "Madde",
    "number": "164",
    "title": "D. Kesinhesap",
+   "status": "repealed",
    "path": [
     "DÖRDÜNCÜ KISIM: MALİ VE EKONOMİK HÜKÜMLER",
     "BİRİNCİ BÖLÜM: Mali Hükümler",
@@ -2621,6 +2786,7 @@
    "article_kind": "Madde",
    "number": "165",
    "title": "E. Kamu iktisadi teşebbüslerinin denetimi",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: MALİ VE EKONOMİK HÜKÜMLER",
     "BİRİNCİ BÖLÜM: Mali Hükümler",
@@ -2635,6 +2801,7 @@
    "article_kind": "Madde",
    "number": "166",
    "title": "I. Planlama; Ekonomik ve Sosyal Konsey",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: MALİ VE EKONOMİK HÜKÜMLER",
     "İKİNCİ BÖLÜM: Ekonomik Hükümler"
@@ -2651,6 +2818,7 @@
    "article_kind": "Madde",
    "number": "167",
    "title": "II. Piyasaların denetimi ve dış ticaretin düzenlenmesi",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: MALİ VE EKONOMİK HÜKÜMLER",
     "İKİNCİ BÖLÜM: Ekonomik Hükümler"
@@ -2666,6 +2834,7 @@
    "article_kind": "Madde",
    "number": "168",
    "title": "III. Tabii servetlerin ve kaynakların aranması ve işletilmesi",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: MALİ VE EKONOMİK HÜKÜMLER",
     "İKİNCİ BÖLÜM: Ekonomik Hükümler"
@@ -2679,6 +2848,7 @@
    "article_kind": "Madde",
    "number": "169",
    "title": "A. Ormanların korunması ve geliştirilmesi",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: MALİ VE EKONOMİK HÜKÜMLER",
     "İKİNCİ BÖLÜM: Ekonomik Hükümler",
@@ -2693,6 +2863,7 @@
    "article_kind": "Madde",
    "number": "170",
    "title": "B. Orman köylüsünün korunması",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: MALİ VE EKONOMİK HÜKÜMLER",
     "İKİNCİ BÖLÜM: Ekonomik Hükümler",
@@ -2707,6 +2878,7 @@
    "article_kind": "Madde",
    "number": "171",
    "title": "V. Kooperatifçiliğin geliştirilmesi",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: MALİ VE EKONOMİK HÜKÜMLER",
     "İKİNCİ BÖLÜM: Ekonomik Hükümler"
@@ -2720,6 +2892,7 @@
    "article_kind": "Madde",
    "number": "172",
    "title": "A. Tüketicilerin korunması",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: MALİ VE EKONOMİK HÜKÜMLER",
     "İKİNCİ BÖLÜM: Ekonomik Hükümler",
@@ -2734,6 +2907,7 @@
    "article_kind": "Madde",
    "number": "173",
    "title": "B. Esnaf ve sanatkarların korunması",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: MALİ VE EKONOMİK HÜKÜMLER",
     "İKİNCİ BÖLÜM: Ekonomik Hükümler",
@@ -2748,6 +2922,7 @@
    "article_kind": "Madde",
    "number": "174",
    "title": "I. İnkılap kanunlarının korunması",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: ÇEŞİTLİ HÜKÜMLER"
    ],
@@ -2760,6 +2935,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [
     "ALTINCI KISIM: GEÇİCİ HÜKÜMLER"
    ],
@@ -2772,6 +2948,7 @@
    "article_kind": "Geçici Madde",
    "number": "2",
    "title": "",
+   "status": null,
    "path": [
     "ALTINCI KISIM: GEÇİCİ HÜKÜMLER"
    ],
@@ -2784,6 +2961,7 @@
    "article_kind": "Geçici Madde",
    "number": "3",
    "title": "",
+   "status": null,
    "path": [
     "ALTINCI KISIM: GEÇİCİ HÜKÜMLER"
    ],
@@ -2796,6 +2974,7 @@
    "article_kind": "Geçici Madde",
    "number": "4",
    "title": "",
+   "status": "repealed",
    "path": [
     "ALTINCI KISIM: GEÇİCİ HÜKÜMLER"
    ],
@@ -2810,6 +2989,7 @@
    "article_kind": "Geçici Madde",
    "number": "5",
    "title": "",
+   "status": null,
    "path": [
     "ALTINCI KISIM: GEÇİCİ HÜKÜMLER"
    ],
@@ -2822,6 +3002,7 @@
    "article_kind": "Geçici Madde",
    "number": "6",
    "title": "",
+   "status": null,
    "path": [
     "ALTINCI KISIM: GEÇİCİ HÜKÜMLER"
    ],
@@ -2834,6 +3015,7 @@
    "article_kind": "Geçici Madde",
    "number": "7",
    "title": "",
+   "status": null,
    "path": [
     "ALTINCI KISIM: GEÇİCİ HÜKÜMLER"
    ],
@@ -2846,6 +3028,7 @@
    "article_kind": "Geçici Madde",
    "number": "8",
    "title": "",
+   "status": null,
    "path": [
     "ALTINCI KISIM: GEÇİCİ HÜKÜMLER"
    ],
@@ -2858,6 +3041,7 @@
    "article_kind": "Geçici Madde",
    "number": "9",
    "title": "",
+   "status": null,
    "path": [
     "ALTINCI KISIM: GEÇİCİ HÜKÜMLER"
    ],
@@ -2870,6 +3054,7 @@
    "article_kind": "Geçici Madde",
    "number": "10",
    "title": "",
+   "status": null,
    "path": [
     "ALTINCI KISIM: GEÇİCİ HÜKÜMLER"
    ],
@@ -2882,6 +3067,7 @@
    "article_kind": "Geçici Madde",
    "number": "11",
    "title": "",
+   "status": null,
    "path": [
     "ALTINCI KISIM: GEÇİCİ HÜKÜMLER"
    ],
@@ -2894,6 +3080,7 @@
    "article_kind": "Geçici Madde",
    "number": "12",
    "title": "",
+   "status": null,
    "path": [
     "ALTINCI KISIM: GEÇİCİ HÜKÜMLER"
    ],
@@ -2906,6 +3093,7 @@
    "article_kind": "Geçici Madde",
    "number": "13",
    "title": "",
+   "status": null,
    "path": [
     "ALTINCI KISIM: GEÇİCİ HÜKÜMLER"
    ],
@@ -2918,6 +3106,7 @@
    "article_kind": "Geçici Madde",
    "number": "14",
    "title": "",
+   "status": null,
    "path": [
     "ALTINCI KISIM: GEÇİCİ HÜKÜMLER"
    ],
@@ -2930,6 +3119,7 @@
    "article_kind": "Geçici Madde",
    "number": "15",
    "title": "",
+   "status": "repealed",
    "path": [
     "ALTINCI KISIM: GEÇİCİ HÜKÜMLER"
    ],
@@ -2942,6 +3132,7 @@
    "article_kind": "Geçici Madde",
    "number": "16",
    "title": "",
+   "status": null,
    "path": [
     "ALTINCI KISIM: GEÇİCİ HÜKÜMLER"
    ],
@@ -2954,6 +3145,7 @@
    "article_kind": "Geçici Madde",
    "number": "17",
    "title": "",
+   "status": null,
    "path": [
     "ALTINCI KISIM: GEÇİCİ HÜKÜMLER"
    ],
@@ -2966,6 +3158,7 @@
    "article_kind": "Geçici Madde",
    "number": "18",
    "title": "",
+   "status": null,
    "path": [
     "ALTINCI KISIM: GEÇİCİ HÜKÜMLER"
    ],
@@ -2981,6 +3174,7 @@
    "article_kind": "Geçici Madde",
    "number": "19",
    "title": "",
+   "status": null,
    "path": [
     "ALTINCI KISIM: GEÇİCİ HÜKÜMLER"
    ],
@@ -2999,6 +3193,7 @@
    "article_kind": "Geçici Madde",
    "number": "20",
    "title": "",
+   "status": null,
    "path": [
     "ALTINCI KISIM: GEÇİCİ HÜKÜMLER"
    ],
@@ -3011,6 +3206,7 @@
    "article_kind": "Geçici Madde",
    "number": "21",
    "title": "",
+   "status": null,
    "path": [
     "ALTINCI KISIM: GEÇİCİ HÜKÜMLER"
    ],
@@ -3023,6 +3219,7 @@
    "article_kind": "Madde",
    "number": "175",
    "title": "I. Anayasanın değiştirilmesi, seçimlere ve halkoylamasına katılma:",
+   "status": null,
    "path": [
     "YEDİNCİ KISIM: SON HÜKÜMLER"
    ],
@@ -3037,6 +3234,7 @@
    "article_kind": "Madde",
    "number": "176",
    "title": "II. Başlangıç ve kenar başlıklar",
+   "status": null,
    "path": [
     "YEDİNCİ KISIM: SON HÜKÜMLER"
    ],
@@ -3049,6 +3247,7 @@
    "article_kind": "Madde",
    "number": "177",
    "title": "III. Anayasanın yürürlüğe girmesi",
+   "status": null,
    "path": [
     "YEDİNCİ KISIM: SON HÜKÜMLER"
    ],
@@ -3061,6 +3260,7 @@
    "article_kind": "Madde",
    "number": "16",
    "title": "",
+   "status": null,
    "path": [
     "18/10/1982 TARİHLİ VE 2709 SAYILI KANUNA İŞLENEMEYEN HÜKÜMLER [121]",
     "1- 23/7/1995 tarihli ve 4121 sayılı Kanunun hükmüdür."
@@ -3074,6 +3274,7 @@
    "article_kind": "Madde",
    "number": "4",
    "title": "",
+   "status": null,
    "path": [
     "18/10/1982 TARİHLİ VE 2709 SAYILI KANUNA İŞLENEMEYEN HÜKÜMLER [121]",
     "2– 13/8/1999 tarihli ve 4446 sayılı Kanunun hükmüdür."
@@ -3087,6 +3288,7 @@
    "article_kind": "Geçici Madde",
    "number": "",
    "title": "",
+   "status": null,
    "path": [
     "18/10/1982 TARİHLİ VE 2709 SAYILI KANUNA İŞLENEMEYEN HÜKÜMLER [121]",
     "3– 3/10/2001 tarihli ve 4709 sayılı Kanunun hükümleridir."
@@ -3100,6 +3302,7 @@
    "article_kind": "Madde",
    "number": "35",
    "title": "",
+   "status": null,
    "path": [
     "18/10/1982 TARİHLİ VE 2709 SAYILI KANUNA İŞLENEMEYEN HÜKÜMLER [121]",
     "3– 3/10/2001 tarihli ve 4709 sayılı Kanunun hükümleridir."
@@ -3113,6 +3316,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [
     "18/10/1982 TARİHLİ VE 2709 SAYILI KANUNA İŞLENEMEYEN HÜKÜMLER [121]",
     "4– 27/12/2002 tarihli ve 4777 sayılı Kanunun hükmüdür."
@@ -3126,6 +3330,7 @@
    "article_kind": "Madde",
    "number": "3",
    "title": "",
+   "status": null,
    "path": [
     "18/10/1982 TARİHLİ VE 2709 SAYILI KANUNA İŞLENEMEYEN HÜKÜMLER [121]",
     "4– 27/12/2002 tarihli ve 4777 sayılı Kanunun hükmüdür."
@@ -3139,6 +3344,7 @@
    "article_kind": "Madde",
    "number": "18",
    "title": "",
+   "status": null,
    "path": [
     "18/10/1982 TARİHLİ VE 2709 SAYILI KANUNA İŞLENEMEYEN HÜKÜMLER [121]",
     "5– 21/1/2017 tarihli ve 6771 sayılı Kanunun hükmüdür."
@@ -3152,6 +3358,7 @@
    "article_kind": "",
    "number": "",
    "title": "2709 SAYILI KANUNA EK VE DEĞİŞİKLİK GETİREN MEVZUATIN VEYA",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "4028 9ab7aa75a599 2709 SAYILI KANUNA EK VE DEĞİŞİKLİK GETİREN MEVZUATIN VEYA\nANAYASA MAHKEMESİ KAR"

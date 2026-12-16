@@ -30,6 +30,7 @@
    "article_kind": "Madde",
    "number": "1",
    "title": "Amaç",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "299 e0c0be116097 Amaç\nMADDE 1 – (1) Bu Yönetmeliğin amacı karayolu yolboyu mühendislik yapılarını"
@@ -40,6 +41,7 @@
    "article_kind": "Madde",
    "number": "2",
    "title": "Kapsam",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "374 324a938f8806 Kapsam\nMADDE 2 – (1) Bu Yönetmelik karayolunda bulunan köprü, tünel, dayanma yap"
@@ -50,6 +52,7 @@
    "article_kind": "Madde",
    "number": "3",
    "title": "Dayanak",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "276 a698278ce4e9 Dayanak\nMADDE 3 – (1) Bu Yönetmelik 7269 sayılı Umumi Hayata Müessir Afetler Dol"
@@ -60,6 +63,7 @@
    "article_kind": "Madde",
    "number": "4",
    "title": "Uygulanacak esaslar",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "110 ce16f84fed92 Uygulanacak esaslar\nMADDE 4 – (1) Karayolu yolboyu mühendislik yapıları için Ek’"
@@ -70,6 +74,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "Daha önce başlanmış işler",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "125 d96bcea25f6e Daha önce başlanmış işler\nGEÇİCİ MADDE 1 – (1) Bu Yönetmelik yürürlüğe girdiği t"
@@ -80,6 +85,7 @@
    "article_kind": "Madde",
    "number": "5",
    "title": "Yürürlük",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "70 b86cdf4fb4de Yürürlük\nMADDE 5 – (1) Bu Yönetmelik yayımı tarihinde yürürlüğe girer."
@@ -90,6 +96,7 @@
    "article_kind": "Madde",
    "number": "6",
    "title": "Yürütme",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "84 275c836bfae9 Yürütme\nMADDE 6 – (1) Bu Yönetmelik hükümlerini Bayındırlık ve İskan Bakanı yürü"
@@ -100,6 +107,7 @@
    "article_kind": "Madde",
    "number": "1",
    "title": "Tanımlar",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "BİRİNCİ KISIM: Tanımlar"
@@ -113,6 +121,7 @@
    "article_kind": "Madde",
    "number": "2",
    "title": "Köprünün taşkından korunması esasları",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "İKİNCİ KISIM: Köprüler",
@@ -127,6 +136,7 @@
    "article_kind": "Madde",
    "number": "3",
    "title": "Sel ve taşkından korunmak için uyulması gereken hususlar",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "İKİNCİ KISIM: Köprüler",
@@ -141,6 +151,7 @@
    "article_kind": "Madde",
    "number": "4",
    "title": "Temel ilkeler",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "İKİNCİ KISIM: Köprüler",
@@ -155,6 +166,7 @@
    "article_kind": "Madde",
    "number": "5",
    "title": "Deprem tasarımında genel düzenleme kuralları",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "İKİNCİ KISIM: Köprüler",
@@ -169,6 +181,7 @@
    "article_kind": "Madde",
    "number": "6",
    "title": "Köprü yeri zemin araştırmaları",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "İKİNCİ KISIM: Köprüler",
@@ -183,6 +196,7 @@
    "article_kind": "Madde",
    "number": "7",
    "title": "Tasarım depremi",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "İKİNCİ KISIM: Köprüler",
@@ -197,6 +211,7 @@
    "article_kind": "Madde",
    "number": "8",
    "title": "Köprü önem sınıflaması",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "İKİNCİ KISIM: Köprüler",
@@ -211,6 +226,7 @@
    "article_kind": "Madde",
    "number": "9",
    "title": "Deprem davranış kategorisi",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "İKİNCİ KISIM: Köprüler",
@@ -225,6 +241,7 @@
    "article_kind": "Madde",
    "number": "10",
    "title": "Zemin etki katsayısı",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "İKİNCİ KISIM: Köprüler",
@@ -239,6 +256,7 @@
    "article_kind": "Madde",
    "number": "11",
    "title": "Hareketli yük katılımı",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "İKİNCİ KISIM: Köprüler",
@@ -253,6 +271,7 @@
    "article_kind": "Madde",
    "number": "12",
    "title": "Hidrodinamik etki",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "İKİNCİ KISIM: Köprüler",
@@ -267,6 +286,7 @@
    "article_kind": "Madde",
    "number": "13",
    "title": "Deprem analiz yöntemi ve seçimi",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "İKİNCİ KISIM: Köprüler",
@@ -281,6 +301,7 @@
    "article_kind": "Madde",
    "number": "14",
    "title": "Deprem elastik tepki katsayısı",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "İKİNCİ KISIM: Köprüler",
@@ -295,6 +316,7 @@
    "article_kind": "Madde",
    "number": "15",
    "title": "Taşıyıcı sistem düzeltme katsayıları",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "İKİNCİ KISIM: Köprüler",
@@ -309,6 +331,7 @@
    "article_kind": "Madde",
    "number": "16",
    "title": "Elastik tesirler ve yer değiştirmeler",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "İKİNCİ KISIM: Köprüler",
@@ -323,6 +346,7 @@
    "article_kind": "Madde",
    "number": "17",
    "title": "Enine ve boyuna deprem tesirlerinin birleştirilmesi",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "İKİNCİ KISIM: Köprüler",
@@ -337,6 +361,7 @@
    "article_kind": "Madde",
    "number": "18",
    "title": "Minimum oturma boyları",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "İKİNCİ KISIM: Köprüler",
@@ -351,6 +376,7 @@
    "article_kind": "Madde",
    "number": "19",
    "title": "Köprülerin deprem tasarımıyla ilgili hüküm bulunmayan haller",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "İKİNCİ KISIM: Köprüler",
@@ -365,6 +391,7 @@
    "article_kind": "Madde",
    "number": "20",
    "title": "Onarım ve deprem takviye projelendirme esasları",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "İKİNCİ KISIM: Köprüler",
@@ -379,6 +406,7 @@
    "article_kind": "Madde",
    "number": "21",
    "title": "Ön değerlendirme ve öncelik sıralaması",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "İKİNCİ KISIM: Köprüler",
@@ -393,6 +421,7 @@
    "article_kind": "Madde",
    "number": "22",
    "title": "Detaylı inceleme",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "İKİNCİ KISIM: Köprüler",
@@ -407,6 +436,7 @@
    "article_kind": "Madde",
    "number": "23",
    "title": "Güçlendirme yönteminin tespit edilmesi",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "İKİNCİ KISIM: Köprüler",
@@ -421,6 +451,7 @@
    "article_kind": "Madde",
    "number": "24",
    "title": "Zemin raporu alma zorunluluğu",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "İKİNCİ KISIM: Köprüler",
@@ -435,6 +466,7 @@
    "article_kind": "Madde",
    "number": "25",
    "title": "Teknik muayene veya hasar/arıza tespit raporlarının olmaması",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "İKİNCİ KISIM: Köprüler",
@@ -449,6 +481,7 @@
    "article_kind": "Madde",
    "number": "26",
    "title": "Ön inceleme sonucu yapılacak iş ve işlemler",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "İKİNCİ KISIM: Köprüler",
@@ -463,6 +496,7 @@
    "article_kind": "Madde",
    "number": "27",
    "title": "Güçlendirme detay projeleri",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "İKİNCİ KISIM: Köprüler",
@@ -477,6 +511,7 @@
    "article_kind": "Madde",
    "number": "28",
    "title": "Güçlendirme projelerinde farklı ölçüt ve kaynaklar kullanılması",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "İKİNCİ KISIM: Köprüler",
@@ -491,6 +526,7 @@
    "article_kind": "Madde",
    "number": "29",
    "title": "Tünellerin özellikleri",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "ÜÇÜNCÜ KISIM: Tüneller",
@@ -505,6 +541,7 @@
    "article_kind": "Madde",
    "number": "30",
    "title": "Tünellerin depreme karşı asgari dayanıklılık ölçütleri",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "ÜÇÜNCÜ KISIM: Tüneller",
@@ -519,6 +556,7 @@
    "article_kind": "Madde",
    "number": "31",
    "title": "Zemin/kaya tanımlamasına yönelik araştırma çalışmalarının yapılması",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "ÜÇÜNCÜ KISIM: Tüneller",
@@ -533,6 +571,7 @@
    "article_kind": "Madde",
    "number": "32",
    "title": "Kesin proje çalışmalarına başlanması",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "ÜÇÜNCÜ KISIM: Tüneller",
@@ -547,6 +586,7 @@
    "article_kind": "Madde",
    "number": "33",
    "title": "Deprem tanımlamasına yönelik zemin/kaya parametreleri",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "ÜÇÜNCÜ KISIM: Tüneller",
@@ -561,6 +601,7 @@
    "article_kind": "Madde",
    "number": "34",
    "title": "Deprem tanımlamaya yönelik çalışmalarının yapılması",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "ÜÇÜNCÜ KISIM: Tüneller",
@@ -575,6 +616,7 @@
    "article_kind": "Madde",
    "number": "35",
    "title": "Deprem risk tipinin belirlenmesi ve proje çalışmalarının yapılması",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "ÜÇÜNCÜ KISIM: Tüneller",
@@ -589,6 +631,7 @@
    "article_kind": "Madde",
    "number": "36",
    "title": "Deprem için hesaplamaların yapılması",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "ÜÇÜNCÜ KISIM: Tüneller",
@@ -603,6 +646,7 @@
    "article_kind": "Madde",
    "number": "37",
    "title": "Fay kırılması için hesaplamaların yapılması",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "ÜÇÜNCÜ KISIM: Tüneller",
@@ -617,6 +661,7 @@
    "article_kind": "Madde",
    "number": "38",
    "title": "Heyelan ve sıvılaşma için hesaplamaların yapılması",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "ÜÇÜNCÜ KISIM: Tüneller",
@@ -631,6 +676,7 @@
    "article_kind": "Madde",
    "number": "39",
    "title": "Gözlem",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "ÜÇÜNCÜ KISIM: Tüneller",
@@ -645,6 +691,7 @@
    "article_kind": "Madde",
    "number": "40",
    "title": "Değerlendirme",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "ÜÇÜNCÜ KISIM: Tüneller",
@@ -659,6 +706,7 @@
    "article_kind": "Madde",
    "number": "41",
    "title": "Güçlendirme projesinin hazırlanması",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "ÜÇÜNCÜ KISIM: Tüneller",
@@ -673,6 +721,7 @@
    "article_kind": "Madde",
    "number": "42",
    "title": "Yangına karşı alınacak tedbirler",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "ÜÇÜNCÜ KISIM: Tüneller",
@@ -687,6 +736,7 @@
    "article_kind": "Madde",
    "number": "43",
    "title": "Sele karşı alınacak tedbirler",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "ÜÇÜNCÜ KISIM: Tüneller",
@@ -701,6 +751,7 @@
    "article_kind": "Madde",
    "number": "44",
    "title": "Temel ilkeler",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "DÖRDÜNCÜ KISIM: Dayanma (İstinat) Yapıları ve Destek Sistemleri İçin Depreme Dayanıklı Tasarım Kuralları",
@@ -715,6 +766,7 @@
    "article_kind": "Madde",
    "number": "45",
    "title": "Hesap kuralları",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "DÖRDÜNCÜ KISIM: Dayanma (İstinat) Yapıları ve Destek Sistemleri İçin Depreme Dayanıklı Tasarım Kuralları",
@@ -729,6 +781,7 @@
    "article_kind": "Madde",
    "number": "46",
    "title": "Temel ilkeler",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "BEŞİNCİ KISIM: Dolgu ve Yarmalar"
@@ -742,6 +795,7 @@
    "article_kind": "Madde",
    "number": "47",
    "title": "Dolgu şevlerinin tasarımı",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "BEŞİNCİ KISIM: Dolgu ve Yarmalar"
@@ -755,6 +809,7 @@
    "article_kind": "Madde",
    "number": "48",
    "title": "Yarma şevlerinin tasarımı",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "BEŞİNCİ KISIM: Dolgu ve Yarmalar"
@@ -768,6 +823,7 @@
    "article_kind": "Madde",
    "number": "49",
    "title": "Kıyı koruma yapılarının tasarım ve uygulamasında gözetilecek hususlar",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "ALTINCI KISIM: Kıyı Koruma Yapıları"
@@ -781,6 +837,7 @@
    "article_kind": "Madde",
    "number": "50",
    "title": "Temel ilkeler",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "YEDİNCİ KISIM: Heyelanlar"
@@ -794,6 +851,7 @@
    "article_kind": "Madde",
    "number": "51",
    "title": "Ön değerlendirme",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "YEDİNCİ KISIM: Heyelanlar"
@@ -807,6 +865,7 @@
    "article_kind": "Madde",
    "number": "52",
    "title": "Heyelan etütlerinde gerekli laboratuar deneyleri",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "YEDİNCİ KISIM: Heyelanlar"
@@ -820,6 +879,7 @@
    "article_kind": "Madde",
    "number": "53",
    "title": "Sayısal çözümleme",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "YEDİNCİ KISIM: Heyelanlar"
@@ -833,6 +893,7 @@
    "article_kind": "Madde",
    "number": "54",
    "title": "Karayolunda heyelanların oluşturacağı zarar ve tehlikelerden korunmak için alınması gereken önlemler",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "YEDİNCİ KISIM: Heyelanlar"
@@ -846,6 +907,7 @@
    "article_kind": "Madde",
    "number": "55",
    "title": "Zeminlerin sıvılaşmasının tanımı",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "SEKİZİNCİ KISIM: Zeminlerin Sıvılaşması"
@@ -859,6 +921,7 @@
    "article_kind": "Madde",
    "number": "56",
    "title": "Sıvılaştırma ölçütleri",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "SEKİZİNCİ KISIM: Zeminlerin Sıvılaşması"
@@ -872,6 +935,7 @@
    "article_kind": "Madde",
    "number": "57",
    "title": "Sıvılaşma riskini azaltıcı önlemler",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "SEKİZİNCİ KISIM: Zeminlerin Sıvılaşması"
@@ -885,6 +949,7 @@
    "article_kind": "Madde",
    "number": "58",
    "title": "Alınması gerekli tedbirler ve dikkat edilecek kriterler",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "DOKUZUNCU KISIM: Çığ ve Kaya Düşmesinden Korunma"
@@ -898,6 +963,7 @@
    "article_kind": "Madde",
    "number": "59",
    "title": "Çığ riski olan yerlerde uyulması gereken kurallar",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "DOKUZUNCU KISIM: Çığ ve Kaya Düşmesinden Korunma"
@@ -911,6 +977,7 @@
    "article_kind": "Madde",
    "number": "60",
    "title": "Çığ riski olan bölgelerde yapılacak yollarda dikkat edilmesi gereken ölçütler",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "DOKUZUNCU KISIM: Çığ ve Kaya Düşmesinden Korunma"
@@ -924,6 +991,7 @@
    "article_kind": "Madde",
    "number": "61",
    "title": "Karayolunda kaya düşmesi, şev kayması ve erozyona karşı alınması gereken önlemler",
+   "status": null,
    "path": [
     "EK: KARAYOLU YOLBOYU MÜHENDİSLİK YAPILARININ AFETE KARŞI KORUNMASINA İLİŞKİN ESASLAR",
     "DOKUZUNCU KISIM: Çığ ve Kaya Düşmesinden Korunma"

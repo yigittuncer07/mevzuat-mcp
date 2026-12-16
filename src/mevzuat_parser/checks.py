@@ -155,7 +155,7 @@ def snapshot(record):
         "headings": [f"{h['before_chunk']} [{h['level']}] {h['kind']}: {h['text']}" for h in record["headings"]],
         "footnotes": [f"{n['id']} {digest(n['text'])}" for n in record["footnotes"]],
         "chunks": [{"id": c["id"], "kind": c["kind"], "article_kind": c["article_kind"], "number": c["number"],
-                    "title": c["title"], "path": c["path"], "footnotes": [n["id"] for n in c["footnotes"]],
+                    "title": c["title"], "status": c["status"], "path": c["path"], "footnotes": [n["id"] for n in c["footnotes"]],
                     "text": f"{len(c['text'])} {digest(c['text'])} {c['text'][:80]}"}
                    for c in record["chunks"]],
     }

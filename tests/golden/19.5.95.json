@@ -23,6 +23,7 @@
    "article_kind": "Madde",
    "number": "1",
    "title": "Amaç",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Başlangıç Hükümleri"
    ],
@@ -35,6 +36,7 @@
    "article_kind": "Madde",
    "number": "2",
    "title": "Tanımlar",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Başlangıç Hükümleri"
    ],
@@ -47,6 +49,7 @@
    "article_kind": "Madde",
    "number": "3",
    "title": "Kuruluş",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Kuruluş, Görev ve Yetkiler"
    ],
@@ -59,6 +62,7 @@
    "article_kind": "Madde",
    "number": "4",
    "title": "Kurumun düzenleyeceği faaliyet, konu ve alanlar",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Kuruluş, Görev ve Yetkiler"
    ],
@@ -71,6 +75,7 @@
    "article_kind": "Madde",
    "number": "5",
    "title": "Kurumun görev ve yetkileri",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Kuruluş, Görev ve Yetkiler"
    ],
@@ -83,6 +88,7 @@
    "article_kind": "Madde",
    "number": "6",
    "title": "Koordinasyona ilişkin görev ve sorumluluklar",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Koordinasyona İlişkin Görev ve Sorumluluklar"
    ],
@@ -95,6 +101,7 @@
    "article_kind": "Madde",
    "number": "7",
    "title": "Nükleer Düzenleme Kurulu",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Nükleer Düzenleme Kurulu"
    ],
@@ -107,6 +114,7 @@
    "article_kind": "Madde",
    "number": "8",
    "title": "Yasaklar",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Nükleer Düzenleme Kurulu"
    ],
@@ -119,6 +127,7 @@
    "article_kind": "Madde",
    "number": "9",
    "title": "Kurulun görev ve yetkileri",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Nükleer Düzenleme Kurulu"
    ],
@@ -131,6 +140,7 @@
    "article_kind": "Madde",
    "number": "10",
    "title": "Kurulun çalışma esasları",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Nükleer Düzenleme Kurulu"
    ],
@@ -143,6 +153,7 @@
    "article_kind": "Madde",
    "number": "11",
    "title": "Başkanlık",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Başkanlık Teşkilatı"
    ],
@@ -157,6 +168,7 @@
    "article_kind": "Madde",
    "number": "12",
    "title": "Başkan",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Başkanlık Teşkilatı"
    ],
@@ -169,6 +181,7 @@
    "article_kind": "Madde",
    "number": "13",
    "title": "Başkan yardımcıları",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Başkanlık Teşkilatı"
    ],
@@ -183,6 +196,7 @@
    "article_kind": "Madde",
    "number": "14",
    "title": "Hizmet birimleri",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Başkanlık Teşkilatı"
    ],
@@ -195,6 +209,7 @@
    "article_kind": "Madde",
    "number": "15",
    "title": "Nükleer Tesisler Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Başkanlık Teşkilatı"
    ],
@@ -207,6 +222,7 @@
    "article_kind": "Madde",
    "number": "16",
    "title": "Radyasyon Uygulamaları Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Başkanlık Teşkilatı"
    ],
@@ -219,6 +235,7 @@
    "article_kind": "Madde",
    "number": "17",
    "title": "Emniyet ve Güvence Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Başkanlık Teşkilatı"
    ],
@@ -231,6 +248,7 @@
    "article_kind": "Madde",
    "number": "18",
    "title": "Radyasyondan Korunma Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Başkanlık Teşkilatı"
    ],
@@ -243,6 +261,7 @@
    "article_kind": "Madde",
    "number": "19",
    "title": "Denetim Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Başkanlık Teşkilatı"
    ],
@@ -255,6 +274,7 @@
    "article_kind": "Madde",
    "number": "20",
    "title": "Dış İlişkiler Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Başkanlık Teşkilatı"
    ],
@@ -267,6 +287,7 @@
    "article_kind": "Madde",
    "number": "21",
    "title": "Hukuk Hizmetleri Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Başkanlık Teşkilatı"
    ],
@@ -279,6 +300,7 @@
    "article_kind": "Madde",
    "number": "22",
    "title": "Strateji Geliştirme Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Başkanlık Teşkilatı"
    ],
@@ -291,6 +313,7 @@
    "article_kind": "Madde",
    "number": "23",
    "title": "Destek Hizmetleri Dairesi Başkanlığı",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Başkanlık Teşkilatı"
    ],
@@ -303,6 +326,7 @@
    "article_kind": "Madde",
    "number": "24",
    "title": "Basın ve Halkla İlişkiler Müşavirliği",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Başkanlık Teşkilatı"
    ],
@@ -315,6 +339,7 @@
    "article_kind": "Madde",
    "number": "25",
    "title": "Kurul Hizmetleri Müdürlüğü",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Başkanlık Teşkilatı"
    ],
@@ -327,6 +352,7 @@
    "article_kind": "Madde",
    "number": "26",
    "title": "Personel",
+   "status": null,
    "path": [
     "ALTINCI BÖLÜM: Personel"
    ],
@@ -339,6 +365,7 @@
    "article_kind": "Madde",
    "number": "27",
    "title": "Kadrolar",
+   "status": null,
    "path": [
     "ALTINCI BÖLÜM: Personel"
    ],
@@ -351,6 +378,7 @@
    "article_kind": "Madde",
    "number": "28",
    "title": "Kurumun gelirleri",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: Çeşitli, Geçici ve Son Hükümler"
    ],
@@ -363,6 +391,7 @@
    "article_kind": "Madde",
    "number": "29",
    "title": "Yetki devri",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: Çeşitli, Geçici ve Son Hükümler"
    ],
@@ -375,6 +404,7 @@
    "article_kind": "Madde",
    "number": "30",
    "title": "Yürürlükten kaldırılan hükümler",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: Çeşitli, Geçici ve Son Hükümler"
    ],
@@ -387,6 +417,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "Geçiş hükümleri",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: Çeşitli, Geçici ve Son Hükümler"
    ],
@@ -399,6 +430,7 @@
    "article_kind": "Madde",
    "number": "31",
    "title": "Yürürlük",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: Çeşitli, Geçici ve Son Hükümler"
    ],
@@ -411,6 +443,7 @@
    "article_kind": "Madde",
    "number": "32",
    "title": "Yürütme",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: Çeşitli, Geçici ve Son Hükümler"
    ],
@@ -423,6 +456,7 @@
    "article_kind": "",
    "number": "",
    "title": "(1) SAYILI CETVEL[3]",
+   "status": null,
    "path": [
     "(1) SAYILI CETVEL[3]"
    ],
@@ -435,6 +469,7 @@
    "article_kind": "",
    "number": "",
    "title": "95 SAYILI CUMHURBAŞKANLIĞI KARARNAMESİNDE DEĞİŞİKLİK YAPAN CUMHURBAŞKANLIĞI KARARNAMELERİ İLE ANAYASA MAHKEMESİ TARAFINDAN İPTAL EDİLEN HÜKÜMLERİN YÜRÜRLÜĞE GİRİŞ TARİHİNİ GÖSTERİR TABLO",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "447 04a62d5e1233 95 SAYILI CUMHURBAŞKANLIĞI KARARNAMESİNDE DEĞİŞİKLİK YAPAN CUMHURBAŞKANLIĞI KARA"

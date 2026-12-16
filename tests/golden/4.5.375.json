@@ -141,6 +141,7 @@
    "article_kind": "Madde",
    "number": "1",
    "title": "Tertip : V",
+   "status": null,
    "path": [],
    "footnotes": [
     "1",
@@ -159,6 +160,7 @@
    "article_kind": "Madde",
    "number": "2",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [
     "8",
@@ -172,6 +174,7 @@
    "article_kind": "Madde",
    "number": "3",
    "title": "",
+   "status": "repealed",
    "path": [],
    "footnotes": [
     "10"
@@ -184,6 +187,7 @@
    "article_kind": "Madde",
    "number": "4-12",
    "title": "",
+   "status": "merged",
    "path": [],
    "footnotes": [],
    "text": "217 e27c2439f6c2 Madde 4 - 12 – (14/7/1965 tarih ve 657 sayılı Kanunun 36/A - 11, 43/B-k, 68/B-c,"
@@ -194,6 +198,7 @@
    "article_kind": "Madde",
    "number": "13",
    "title": "",
+   "status": "merged",
    "path": [],
    "footnotes": [],
    "text": "121 c745ea052c26 Madde 13 – (13/3/1981 tarih ve 2424 sayılı Kanunun 1 inci maddesinin değiştirilm"
@@ -204,6 +209,7 @@
    "article_kind": "Madde",
    "number": "14",
    "title": "",
+   "status": "merged",
    "path": [],
    "footnotes": [],
    "text": "121 fd8c11b8d5ea Madde 14 – (23/1/1981 tarih ve 2377 sayılı Kanunun 1 inci maddesinin değiştirilm"
@@ -214,6 +220,7 @@
    "article_kind": "Madde",
    "number": "15",
    "title": "",
+   "status": "merged",
    "path": [],
    "footnotes": [],
    "text": "123 b68d2bb00d42 Madde 15 – (10/10/1984 tarih ve 3056 sayılı Kanunun 31 inci maddesinin değiştiri"
@@ -224,6 +231,7 @@
    "article_kind": "Madde",
    "number": "16",
    "title": "",
+   "status": "merged",
    "path": [],
    "footnotes": [],
    "text": "122 90728ee2acf4 Madde 16 – (4/11/1981 tarih ve 2547 sayılı Kanunun 58 inci maddesinin değiştiril"
@@ -234,6 +242,7 @@
    "article_kind": "Madde",
    "number": "17-18",
    "title": "",
+   "status": "merged",
    "path": [],
    "footnotes": [],
    "text": "130 3f192a4493c4 Madde 17-18 – (11/10/1983 tarih ve 2914 sayılı Kanunun 11 ve 12. maddelerinin de"
@@ -244,6 +253,7 @@
    "article_kind": "Madde",
    "number": "19",
    "title": "",
+   "status": "merged",
    "path": [],
    "footnotes": [],
    "text": "126 3b69f6d302e1 Madde 19 – (24/2/1983 tarih ve 2802 sayılı Kanunun 106 ncı maddesinde değiklik y"
@@ -254,6 +264,7 @@
    "article_kind": "Madde",
    "number": "20",
    "title": "",
+   "status": "repealed",
    "path": [],
    "footnotes": [],
    "text": "44 634f47676451 Madde 20 – (Mülga: 10/9/1993-KHK-524/13 md.)"
@@ -264,6 +275,7 @@
    "article_kind": "Madde",
    "number": "21",
    "title": "",
+   "status": "merged",
    "path": [],
    "footnotes": [],
    "text": "110 fd17523a9ffd Madde 21 – (24/2/1983 tarih ve 2802 Sayılı Kanuna bir Ek Madde eklenmesi ile ilg"
@@ -274,6 +286,7 @@
    "article_kind": "Madde",
    "number": "22",
    "title": "",
+   "status": "merged",
    "path": [],
    "footnotes": [],
    "text": "104 b6b7d15fdd9f Madde 22 – (13/1/1943 tarih ve 4358 sayılı Kanunun 14 üncü maddesi ile ilgili ol"
@@ -284,6 +297,7 @@
    "article_kind": "Madde",
    "number": "23-25",
    "title": "",
+   "status": "merged",
    "path": [],
    "footnotes": [],
    "text": "201 51fc92d5a5a7 Madde 23 - 25 – (27/7/1967 tarih ve 926 sayılı Kanunun 49/f, 137/fıkra 4-c, Ek 1"
@@ -294,6 +308,7 @@
    "article_kind": "Madde",
    "number": "26",
    "title": "",
+   "status": "merged",
    "path": [],
    "footnotes": [],
    "text": "121 06d8d8545eed Madde 26 – (8/6/1949 tarih ve 5434 sayılı Kanunun 14 üncü maddesinin değiştirilm"
@@ -304,6 +319,7 @@
    "article_kind": "Madde",
    "number": "27",
    "title": "",
+   "status": "merged",
    "path": [],
    "footnotes": [],
    "text": "119 57dfd2ab8c18 Madde 27 – (4/1/1961 tarih ve 209 sayılı Kanunun 5 inci maddesinin değiştirilmes"
@@ -314,6 +330,7 @@
    "article_kind": "Madde",
    "number": "28",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [
     "11",
@@ -333,6 +350,7 @@
    "article_kind": "Madde",
    "number": "29",
    "title": "",
+   "status": "merged",
    "path": [],
    "footnotes": [],
    "text": "131 a91320492694 Madde 29 – (14/7/1965 tarihli ve 657 sayılı Kanunun Ek Geçici 7 nci maddesinin d"
@@ -343,6 +361,7 @@
    "article_kind": "Madde",
    "number": "30",
    "title": "",
+   "status": "merged",
    "path": [],
    "footnotes": [],
    "text": "124 07507c2c8fc3 Madde 30 – (10/11/1983 tarihli ve 2949 sayılı Kanunun 16 ncı maddesinin değiştir"
@@ -353,6 +372,7 @@
    "article_kind": "Madde",
    "number": "31",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [
     "19"
@@ -365,6 +385,7 @@
    "article_kind": "Ek Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [
     "20"
@@ -377,6 +398,7 @@
    "article_kind": "Ek Madde",
    "number": "2",
    "title": "",
+   "status": "repealed",
    "path": [],
    "footnotes": [
     "21"
@@ -389,6 +411,7 @@
    "article_kind": "Ek Madde",
    "number": "3",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "73 f266fa4a0a1e Ek Madde 3- (Ek: 21/3/2006-5473/1 md.; Mülga: 11/10/2011-KHK-666/1 md.)21"
@@ -399,6 +422,7 @@
    "article_kind": "Ek Madde",
    "number": "4",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "851 87ca99e2c317 Ek Madde 4- (Ek: 21/3/2006-5473/1 md.) (Değişik:22/12/2022-7429/11 md.)\n(Değişik"
@@ -409,6 +433,7 @@
    "article_kind": "Ek Madde",
    "number": "5",
    "title": "(İptal dördüncü fıkra: Anayasa Mahkemesinin 18/1/2024 Tarihli ve E: 2023/12, K: 2024/12 Sayılı Kararı ile.)",
+   "status": null,
    "path": [],
    "footnotes": [
     "22"
@@ -421,6 +446,7 @@
    "article_kind": "Ek Madde",
    "number": "6",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [
     "23",
@@ -435,6 +461,7 @@
    "article_kind": "Ek Madde",
    "number": "7",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [
     "26",
@@ -448,6 +475,7 @@
    "article_kind": "Ek Madde",
    "number": "8",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [
     "28"
@@ -460,6 +488,7 @@
    "article_kind": "Ek Madde",
    "number": "9",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [
     "29",
@@ -476,6 +505,7 @@
    "article_kind": "Ek Madde",
    "number": "10",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [
     "34",
@@ -499,6 +529,7 @@
    "article_kind": "Ek Madde",
    "number": "11",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [
     "46",
@@ -516,6 +547,7 @@
    "article_kind": "Ek Madde",
    "number": "12",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [
     "52"
@@ -528,6 +560,7 @@
    "article_kind": "Ek Madde",
    "number": "13",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [
     "53"
@@ -540,6 +573,7 @@
    "article_kind": "Ek Madde",
    "number": "14",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "614 fa3441d72917 Ek Madde 14- (Ek: 11/10/2011-KHK-666/1 md.)\nCumhurbaşkanı, Türkiye Büyük Millet "
@@ -550,6 +584,7 @@
    "article_kind": "Ek Madde",
    "number": "15",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "599 85266a39f9b6 Ek Madde 15- (Ek: 4/4/2012-6289/33 md.)\nBelediyeler ve bağlı kuruluşları ile il "
@@ -560,6 +595,7 @@
    "article_kind": "Ek Madde",
    "number": "16",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [
     "54",
@@ -573,6 +609,7 @@
    "article_kind": "Ek Madde",
    "number": "17",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "1171 c3054d68e57f Ek Madde 17- (Ek: 10/9/2014-6552/71 md.)\n6/1/1982 tarihli ve 2576 sayılı Kanunla"
@@ -583,6 +620,7 @@
    "article_kind": "Ek Madde",
    "number": "18",
    "title": "",
+   "status": "repealed",
    "path": [],
    "footnotes": [],
    "text": "75 1743374cb660 Ek Madde 18- (Ek: 27/3/2015-6639/23 md.; Mülga: 2/7/2018 – KHK-703/177 md.)"
@@ -593,6 +631,7 @@
    "article_kind": "Ek Madde",
    "number": "19",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "4362 51ce1ccb6524 Ek Madde 19- (Ek: 20/11/2017-KHK-696/126 md.; Aynen kabul: 1/2/2018-7079/117 md."
@@ -603,6 +642,7 @@
    "article_kind": "Ek Madde",
    "number": "20",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [
     "56",
@@ -616,6 +656,7 @@
    "article_kind": "Ek Madde",
    "number": "21",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "177 ba7e17d519a9 Ek Madde 21- (Ek: 20/11/2017-KHK-696/126 md.; Aynen kabul: 1/2/2018-7079/117 md."
@@ -626,6 +667,7 @@
    "article_kind": "Ek Madde",
    "number": "22",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "581 f250a85efee1 Ek Madde 22- (Ek: 29/3/2018-7104/17 md.)\nGenel Kurmay Başkanı, Kara Kuvvetleri K"
@@ -636,6 +678,7 @@
    "article_kind": "Ek Madde",
    "number": "23",
    "title": "İş mevzuatına tabi veya sözleşmeyle uzman istihdamı",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "1497 b81dc1d0bc15 İş mevzuatına tabi veya sözleşmeyle uzman istihdamı\nEk Madde 23- (Ek: 2/7/2018 –"
@@ -646,6 +689,7 @@
    "article_kind": "Ek Madde",
    "number": "24",
    "title": "Müfettiş, denetmen, denetçi, kontrolör, aktüer istihdamı",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "2587 891a43521457 Müfettiş, denetmen, denetçi, kontrolör, aktüer istihdamı\nEk Madde 24- (Ek: 2/7/2"
@@ -656,6 +700,7 @@
    "article_kind": "Ek Madde",
    "number": "25",
    "title": "Kurumlar arası geçici görevlendirme",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "2166 8b4247650d4b Kurumlar arası geçici görevlendirme\nEk Madde 25- (Ek: 2/7/2018 – KHK-703/178 md."
@@ -666,6 +711,7 @@
    "article_kind": "Ek Madde",
    "number": "26",
    "title": "Yerli veya yabancı sözleşmeli personel istihdamı",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "1838 962c9e24f6b1 Yerli veya yabancı sözleşmeli personel istihdamı\nEk Madde 26- (Ek: 2/7/2018 – KH"
@@ -676,6 +722,7 @@
    "article_kind": "Ek Madde",
    "number": "27",
    "title": "Sözleşmeli personel istihdamı",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "1442 360047dbb95c Sözleşmeli personel istihdamı\nEk Madde 27- (Ek: 2/7/2018 – KHK-703/178 md.) (Baş"
@@ -686,6 +733,7 @@
    "article_kind": "Ek Madde",
    "number": "28",
    "title": "İş mevzuatına tabi personel istihdamı",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "1166 66bab2529cea İş mevzuatına tabi personel istihdamı\nEk Madde 28- (Ek: 2/7/2018 – KHK-703/178 m"
@@ -696,6 +744,7 @@
    "article_kind": "Ek Madde",
    "number": "29",
    "title": "Huzur hakkı",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "620 bcb8e2b52147 Huzur hakkı\nEk Madde 29- (Ek: 2/7/2018 – KHK-703/178 md.) (Değişik:27/12/2023-74"
@@ -706,6 +755,7 @@
    "article_kind": "Ek Madde",
    "number": "30",
    "title": "Bazı kadrolara karşılık belirlenmesi",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "735 3b222857adc3 Bazı kadrolara karşılık belirlenmesi\nEk Madde 30- (Ek: 2/7/2018 – KHK-703/178 md"
@@ -716,6 +766,7 @@
    "article_kind": "Ek Madde",
    "number": "31",
    "title": "Vekalet ve istisna sözleşmesi ile istihdam",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "183 42cbb1b69374 Vekalet ve istisna sözleşmesi ile istihdam\nEk Madde 31- (Ek: 2/7/2018 – KHK-703/"
@@ -726,6 +777,7 @@
    "article_kind": "Ek Madde",
    "number": "32",
    "title": "Vergi Müfettişi İstihdamı",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "2429 c124907adb6f Vergi Müfettişi İstihdamı\nEk Madde 32- (Ek: 2/7/2018 – KHK-703/178 md.) (Değişik"
@@ -736,6 +788,7 @@
    "article_kind": "Ek Madde",
    "number": "33",
    "title": "Personel devri",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "7650 859b281ca127 Personel devri\nEk Madde 33 – (Ek: 2/7/2018 – KHK-703/178 md.) (Başlığı ile Birli"
@@ -746,6 +799,7 @@
    "article_kind": "Ek Madde",
    "number": "34",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [
     "58",
@@ -759,6 +813,7 @@
    "article_kind": "Ek Madde",
    "number": "35",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [
     "60",
@@ -774,6 +829,7 @@
    "article_kind": "Ek Madde",
    "number": "36",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "1774 26004d2a739b Ek Madde 36- (Ek: 2/7/2018 – KHK-703/178 md.) (Değişik:8/5/2025-7547/29 md.)\nKam"
@@ -784,6 +840,7 @@
    "article_kind": "Ek Madde",
    "number": "37",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [
     "64",
@@ -799,6 +856,7 @@
    "article_kind": "Ek Madde",
    "number": "38",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [
     "68"
@@ -811,6 +869,7 @@
    "article_kind": "Ek Madde",
    "number": "39",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "3998 330ecaa96ecf Ek Madde 39- (Ek: 5/4/2023-7447/17 md.)\nBu Kanun Hükmünde Kararnamenin ek 9 uncu"
@@ -821,6 +880,7 @@
    "article_kind": "Ek Madde",
    "number": "40",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "3230 99d912ad4014 Ek Madde 40-(Ek: 14/7/2023-7456/28 md.)\nAylıklarını ek 10 uncu madde ile 657 say"
@@ -831,6 +891,7 @@
    "article_kind": "Ek Madde",
    "number": "41",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "2938 93028bc3189a Ek Madde 41- (Ek:25/12/2024-7537/18 md.)\nYurtdışı teşkilatlarındaki daimi görevl"
@@ -841,6 +902,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "",
+   "status": "annulled",
    "path": [],
    "footnotes": [],
    "text": "140 ebbe4c74522d Geçici Madde 1 – (Değişik: 5/7/1991-KHK-433/13 md.; İptal: Anayasa Mahkemesinin "
@@ -851,6 +913,7 @@
    "article_kind": "Geçici Madde",
    "number": "2",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "400 b4be6a6aa258 Geçici Madde 2 – 2914 sayılı Yükseköğretim Personel Kanununun bu Kanun Hükmünde "
@@ -861,6 +924,7 @@
    "article_kind": "Geçici Madde",
    "number": "3",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "324 d76b463be3cb Geçici Madde 3 – Bu Kanun Hükmünde Kararname uyarınca ek göstergelerin yeniden t"
@@ -871,6 +935,7 @@
    "article_kind": "Geçici Madde",
    "number": "4",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "308 1fae6920fb2f Geçici Madde 4 – 657 sayılı Devlet Memurları Kanununun 213 üncü maddesinden sonr"
@@ -881,6 +946,7 @@
    "article_kind": "Geçici Madde",
    "number": "5",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "421 8f8e0b743404 Geçici Madde 5 – Bulgaristan’dan Türkiye’ye mecburi göçe zorlanan ve Türkiye’de "
@@ -891,6 +957,7 @@
    "article_kind": "Geçici Madde",
    "number": "6",
    "title": "",
+   "status": "repealed",
    "path": [],
    "footnotes": [],
    "text": "46 92864ed237bd Geçici Madde 6 – (Mülga: 2/12/1993-3920/2 md.)"
@@ -901,6 +968,7 @@
    "article_kind": "Geçici Madde",
    "number": "7",
    "title": "",
+   "status": "annulled",
    "path": [],
    "footnotes": [],
    "text": "137 0c014da0510a Geçici Madde 7 – (Ek: 5/7/1991-KHK-433/14 md.; İptal: Anayasa Mahkemesinin 5/5/1"
@@ -911,6 +979,7 @@
    "article_kind": "Geçici Madde",
    "number": "8",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "485 c5791ccaf36a Geçici Madde 8 – (Ek: 21/4/2005-5335/25 md.)\nEk 1 inci maddenin birinci fıkrasın"
@@ -921,6 +990,7 @@
    "article_kind": "Geçici Madde",
    "number": "9",
    "title": "",
+   "status": "repealed",
    "path": [],
    "footnotes": [],
    "text": "73 8b2ebb8014cc Geçici Madde 9 – (Ek: 21/3/2006-5473/2 md.; Mülga: 17/2/2011-6114/11 md.)"
@@ -931,6 +1001,7 @@
    "article_kind": "Geçici Madde",
    "number": "10",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [
     "69"
@@ -943,6 +1014,7 @@
    "article_kind": "Geçici Madde",
    "number": "11",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [
     "70"
@@ -955,6 +1027,7 @@
    "article_kind": "Geçici Madde",
    "number": "12",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "1542 98ada2fe22e0 Geçici Madde 12 – (Ek: 11/10/2011-KHK-666/2 md.)\nEkli (II) ve (III) sayılı Cetve"
@@ -965,6 +1038,7 @@
    "article_kind": "Geçici Madde",
    "number": "13",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "324 c7381f370aa4 Geçici Madde 13 – (Ek: 11/10/2011-KHK-666/2 md.)\nEk 12 nci maddeyle yürürlükten "
@@ -975,6 +1049,7 @@
    "article_kind": "Geçici Madde",
    "number": "14",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [
     "71",
@@ -989,6 +1064,7 @@
    "article_kind": "Geçici Madde",
    "number": "15",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "1546 11a2f505814a Geçici Madde 15 – (Ek: 11/10/2011-KHK-666/2 md.)\na) Ek 12 nci maddenin ikinci fı"
@@ -999,6 +1075,7 @@
    "article_kind": "Geçici Madde",
    "number": "16",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [
     "74"
@@ -1011,6 +1088,7 @@
    "article_kind": "Geçici Madde",
    "number": "17",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "311 0eb3e52ed12c Geçici Madde 17 – (Ek: 11/10/2011-KHK-666/2 md.)\n1/3/2006 tarihinden sonra kurul"
@@ -1021,6 +1099,7 @@
    "article_kind": "Geçici Madde",
    "number": "18",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "521 3bffeae99779 Geçici Madde 18 – (Ek: 11/10/2011-KHK-666/2 md.)\nYeni bir düzenleme yapılıncaya "
@@ -1031,6 +1110,7 @@
    "article_kind": "Geçici Madde",
    "number": "19",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "307 debc5e3fe88c Geçici Madde 19 – (Ek: 11/10/2011-KHK-666/2 md.)\nKüçük ve Orta Ölçekli Mükellefl"
@@ -1041,6 +1121,7 @@
    "article_kind": "Geçici Madde",
    "number": "20",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "290 5426a3390653 Geçici Madde 20 – (Ek: 11/10/2011-KHK-666/2 md.)\n15/1/2012 tarihine kadar, ek 9 "
@@ -1051,6 +1132,7 @@
    "article_kind": "Geçici Madde",
    "number": "21",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "226 41ddcafcabd0 Geçici Madde 21 – (Ek: 11/10/2011-KHK-666/2 md.)\nBu Kanun Hükmünde Kararnamenin "
@@ -1061,6 +1143,7 @@
    "article_kind": "Geçici Madde",
    "number": "22",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [],
    "text": "374 3d874d737bdc Geçici Madde 22 – (Ek: 15/8/2017-KHK-694/182 md.; Aynen kabul: 1/2/2018-7078/175"
@@ -1071,6 +1154,7 @@
    "article_kind": "Geçici Madde",
    "number": "23",
    "title": "",
+   "status": null,
    "path": [],
    "footnotes": [
     "75",
@@ -1084,6 +1168,7 @@
    "article_kind": "",
    "number": "",
    "title": "(I) SAYILI LİSTE",
+   "status": null,
    "path": [
     "(I) SAYILI LİSTE"
    ],
@@ -1096,6 +1181,7 @@
    "article_kind": "Geçici Madde",
    "number": "24",
    "title": "",
+   "status": null,
    "path": [
     "(I) SAYILI LİSTE"
    ],
@@ -1108,6 +1194,7 @@
    "article_kind": "Geçici Madde",
    "number": "25",
    "title": "",
+   "status": null,
    "path": [
     "(I) SAYILI LİSTE"
    ],
@@ -1120,6 +1207,7 @@
    "article_kind": "Geçici Madde",
    "number": "26",
    "title": "",
+   "status": null,
    "path": [
     "(I) SAYILI LİSTE"
    ],
@@ -1132,6 +1220,7 @@
    "article_kind": "Geçici Madde",
    "number": "27",
    "title": "",
+   "status": null,
    "path": [
     "(I) SAYILI LİSTE"
    ],
@@ -1146,6 +1235,7 @@
    "article_kind": "Geçici Madde",
    "number": "28",
    "title": "",
+   "status": null,
    "path": [
     "(I) SAYILI LİSTE"
    ],
@@ -1158,6 +1248,7 @@
    "article_kind": "Geçici Madde",
    "number": "29",
    "title": "",
+   "status": null,
    "path": [
     "(I) SAYILI LİSTE"
    ],
@@ -1170,6 +1261,7 @@
    "article_kind": "Geçici Madde",
    "number": "30",
    "title": "",
+   "status": null,
    "path": [
     "(I) SAYILI LİSTE"
    ],
@@ -1182,6 +1274,7 @@
    "article_kind": "Geçici Madde",
    "number": "31",
    "title": "",
+   "status": null,
    "path": [
     "(I) SAYILI LİSTE"
    ],
@@ -1194,6 +1287,7 @@
    "article_kind": "Geçici Madde",
    "number": "32",
    "title": "",
+   "status": null,
    "path": [
     "(I) SAYILI LİSTE"
    ],
@@ -1206,6 +1300,7 @@
    "article_kind": "Geçici Madde",
    "number": "33",
    "title": "(İptal dördüncü fıkra: Anayasa Mahkemesinin 7/12/2023 Tarihli ve E: 2018/117, K: 2023/212 Sayılı Kararı ile.)",
+   "status": null,
    "path": [
     "(I) SAYILI LİSTE"
    ],
@@ -1218,6 +1313,7 @@
    "article_kind": "Geçici Madde",
    "number": "34",
    "title": "",
+   "status": null,
    "path": [
     "(I) SAYILI LİSTE"
    ],
@@ -1230,6 +1326,7 @@
    "article_kind": "Geçici Madde",
    "number": "35",
    "title": "",
+   "status": null,
    "path": [
     "(I) SAYILI LİSTE"
    ],
@@ -1246,6 +1343,7 @@
    "article_kind": "Geçici Madde",
    "number": "36",
    "title": "",
+   "status": null,
    "path": [
     "(I) SAYILI LİSTE"
    ],
@@ -1258,6 +1356,7 @@
    "article_kind": "Geçici Madde",
    "number": "37",
    "title": "",
+   "status": null,
    "path": [
     "(I) SAYILI LİSTE"
    ],
@@ -1270,6 +1369,7 @@
    "article_kind": "Geçici Madde",
    "number": "38",
    "title": "",
+   "status": null,
    "path": [
     "(I) SAYILI LİSTE"
    ],
@@ -1282,6 +1382,7 @@
    "article_kind": "Geçici Madde",
    "number": "39",
    "title": "",
+   "status": null,
    "path": [
     "(I) SAYILI LİSTE"
    ],
@@ -1294,6 +1395,7 @@
    "article_kind": "Geçici Madde",
    "number": "40",
    "title": "",
+   "status": null,
    "path": [
     "(I) SAYILI LİSTE"
    ],
@@ -1306,6 +1408,7 @@
    "article_kind": "Geçici Madde",
    "number": "41",
    "title": "",
+   "status": null,
    "path": [
     "(I) SAYILI LİSTE"
    ],
@@ -1318,6 +1421,7 @@
    "article_kind": "Geçici Madde",
    "number": "42",
    "title": "",
+   "status": null,
    "path": [
     "(I) SAYILI LİSTE"
    ],
@@ -1330,6 +1434,7 @@
    "article_kind": "Geçici Madde",
    "number": "43",
    "title": "(İptal madde: Anayasa Mahkemesinin 18/1/2024 Tarihli ve E: 2023/12, K: 2024/12 Sayılı Kararı ile.)",
+   "status": null,
    "path": [
     "(I) SAYILI LİSTE"
    ],
@@ -1342,6 +1447,7 @@
    "article_kind": "Geçici Madde",
    "number": "44",
    "title": "",
+   "status": null,
    "path": [
     "(I) SAYILI LİSTE"
    ],
@@ -1354,6 +1460,7 @@
    "article_kind": "Geçici Madde",
    "number": "45",
    "title": "",
+   "status": null,
    "path": [
     "(I) SAYILI LİSTE"
    ],
@@ -1366,6 +1473,7 @@
    "article_kind": "Geçici Madde",
    "number": "46",
    "title": "",
+   "status": null,
    "path": [
     "(I) SAYILI LİSTE"
    ],
@@ -1378,6 +1486,7 @@
    "article_kind": "Geçici Madde",
    "number": "47",
    "title": "",
+   "status": null,
    "path": [
     "(I) SAYILI LİSTE"
    ],
@@ -1390,6 +1499,7 @@
    "article_kind": "Geçici Madde",
    "number": "48",
    "title": "",
+   "status": null,
    "path": [
     "(I) SAYILI LİSTE"
    ],
@@ -1402,6 +1512,7 @@
    "article_kind": "Geçici Madde",
    "number": "49",
    "title": "",
+   "status": null,
    "path": [
     "(I) SAYILI LİSTE"
    ],
@@ -1414,6 +1525,7 @@
    "article_kind": "Madde",
    "number": "32",
    "title": "",
+   "status": null,
    "path": [
     "(I) SAYILI LİSTE"
    ],
@@ -1426,6 +1538,7 @@
    "article_kind": "Madde",
    "number": "33",
    "title": "",
+   "status": null,
    "path": [
     "(I) SAYILI LİSTE"
    ],
@@ -1438,6 +1551,7 @@
    "article_kind": "Madde",
    "number": "34",
    "title": "",
+   "status": null,
    "path": [
     "(I) SAYILI LİSTE"
    ],
@@ -1450,6 +1564,7 @@
    "article_kind": "Geçici Madde",
    "number": "2",
    "title": "",
+   "status": null,
    "path": [
     "27/6/1989 TARİHLİ VE 375 SAYILI KHK’YE İŞLENEMEYEN HÜKÜMLER",
     "1) 2/12/1993 tarihli ve 3920 sayılı Kanunun geçici maddeleri:"
@@ -1463,6 +1578,7 @@
    "article_kind": "Geçici Madde",
    "number": "3",
    "title": "",
+   "status": null,
    "path": [
     "27/6/1989 TARİHLİ VE 375 SAYILI KHK’YE İŞLENEMEYEN HÜKÜMLER",
     "1) 2/12/1993 tarihli ve 3920 sayılı Kanunun geçici maddeleri:"
@@ -1476,6 +1592,7 @@
    "article_kind": "",
    "number": "",
    "title": "(I) SAYILI CETVEL[81][82][83][84][85][86][87][88][89][90][91] EK ÖDEME ORANLARI",
+   "status": null,
    "path": [
     "(I) SAYILI CETVEL[81][82][83][84][85][86][87][88][89][90][91]: EK ÖDEME ORANLARI"
    ],
@@ -1490,6 +1607,7 @@
    "article_kind": "",
    "number": "",
    "title": "(Ek 10 uncu Maddenin Birinci Fıkrasının (a) ve (b) Bentleri Kapsamında Yer Alan Personelin Ücret ve Tazminat Gösterge Cetveli)",
+   "status": null,
    "path": [
     "(Ek 10 uncu Maddenin Birinci Fıkrasının (a) ve (b) Bentleri Kapsamında Yer Alan Personelin Ücret ve Tazminat Gösterge Cetveli)"
    ],
@@ -1509,6 +1627,7 @@
    "article_kind": "",
    "number": "",
    "title": "(Ek 10 uncu Maddenin Birinci Fıkrasının © Bendi Kapsamında Yer Alan Personelin Ücret ve Tazminat Gösterge Cetveli)",
+   "status": null,
    "path": [
     "(Ek 10 uncu Maddenin Birinci Fıkrasının © Bendi Kapsamında Yer Alan Personelin Ücret ve Tazminat Gösterge Cetveli)"
    ],
@@ -1521,6 +1640,7 @@
    "article_kind": "",
    "number": "",
    "title": "(IV) SAYILI CETVEL CUMHURBAŞKANLIĞI GENEL SEKRETERLİĞİ VE",
+   "status": null,
    "path": [
     "(IV) SAYILI CETVEL: CUMHURBAŞKANLIĞI GENEL SEKRETERLİĞİ VE"
    ],
@@ -1535,6 +1655,7 @@
    "article_kind": "",
    "number": "",
    "title": "(V) SAYILI CETVEL[112][113] CUMHURBAŞKANLIĞI GENEL SEKRETERLİĞİ VE TÜRKİYE BÜYÜK MİLLET MECLİSİ BAŞKANLIĞI İDARİ TEŞKİLATI PERSONELİ",
+   "status": null,
    "path": [
     "(V) SAYILI CETVEL[112][113]: CUMHURBAŞKANLIĞI GENEL SEKRETERLİĞİ VE TÜRKİYE BÜYÜK MİLLET MECLİSİ BAŞKANLIĞI İDARİ TEŞKİLATI PERSONELİ"
    ],
@@ -1551,6 +1672,7 @@
    "article_kind": "",
    "number": "",
    "title": "(VI) SAYILI CETVEL (Ek: 27/12/2023-7491/76 md.)",
+   "status": null,
    "path": [
     "(VI) SAYILI CETVEL: (Ek: 27/12/2023-7491/76 md.)"
    ],
@@ -1563,6 +1685,7 @@
    "article_kind": "",
    "number": "",
    "title": "375 SAYILI KHK’YE EK VE DEĞİŞİKLİK GETİREN MEVZUATIN VEYA",
+   "status": null,
    "path": [],
    "footnotes": [
     "117"

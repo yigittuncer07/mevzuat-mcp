@@ -19,6 +19,7 @@
    "article_kind": "Madde",
    "number": "1",
    "title": "Amaç :",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM"
    ],
@@ -31,6 +32,7 @@
    "article_kind": "Madde",
    "number": "2",
    "title": "Kapsam :",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM"
    ],
@@ -43,6 +45,7 @@
    "article_kind": "Madde",
    "number": "3",
    "title": "Dayanak :",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM"
    ],
@@ -55,6 +58,7 @@
    "article_kind": "Madde",
    "number": "4",
    "title": "Tanımlar :",
+   "status": null,
    "path": [
     "BİRİNCİ KISIM"
    ],
@@ -67,6 +71,7 @@
    "article_kind": "",
    "number": "",
    "title": "",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Amaçlar ve Genel Esaslar"
    ],
@@ -79,6 +84,7 @@
    "article_kind": "Madde",
    "number": "6",
    "title": "Genel Esaslar :",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Amaçlar ve Genel Esaslar"
    ],
@@ -91,6 +97,7 @@
    "article_kind": "Madde",
    "number": "7",
    "title": "Ders Yılı Süresi :",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Amaçlar ve Genel Esaslar"
    ],
@@ -103,6 +110,7 @@
    "article_kind": "Madde",
    "number": "9",
    "title": "Öğrenci Andı :",
+   "status": null,
    "path": [
     "İKİNCİ KISIM: Amaçlar ve Genel Esaslar"
    ],
@@ -115,6 +123,7 @@
    "article_kind": "Madde",
    "number": "10",
    "title": "Öğrenci Kabul Şartları :",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM",
     "Kayıt Zamanı, Kontenjanlar, Kabul Sınavları ve Kayıt :"
@@ -128,6 +137,7 @@
    "article_kind": "Madde",
    "number": "11",
    "title": "Aday Kaydı :",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM",
     "Kayıt Zamanı, Kontenjanlar, Kabul Sınavları ve Kayıt :"
@@ -141,6 +151,7 @@
    "article_kind": "Madde",
    "number": "12",
    "title": "Kabul Sınavları :",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM",
     "Kayıt Zamanı, Kontenjanlar, Kabul Sınavları ve Kayıt :"
@@ -154,6 +165,7 @@
    "article_kind": "Madde",
    "number": "13",
    "title": "Kabul Sınavının Özellikleri :",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM",
     "Kayıt Zamanı, Kontenjanlar, Kabul Sınavları ve Kayıt :"
@@ -167,6 +179,7 @@
    "article_kind": "Madde",
    "number": "14",
    "title": "Kayıt Zamanı ve Kayıt Yenilme",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM",
     "Kayıt Zamanı, Kontenjanlar, Kabul Sınavları ve Kayıt :"
@@ -180,6 +193,7 @@
    "article_kind": "Madde",
    "number": "15",
    "title": "Yatay Geçiş Şartları",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM",
     "Kayıt Zamanı, Kontenjanlar, Kabul Sınavları ve Kayıt :"
@@ -193,6 +207,7 @@
    "article_kind": "Madde",
    "number": "16",
    "title": "Devam ve Devamsızlık:",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ KISIM",
     "Kayıt Zamanı, Kontenjanlar, Kabul Sınavları ve Kayıt :"
@@ -206,6 +221,7 @@
    "article_kind": "Madde",
    "number": "17",
    "title": "Öğrenci Başarısının Değerlendirilmesi:",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Öğrenci Başarısının Değerlendirilmesi"
    ],
@@ -218,6 +234,7 @@
    "article_kind": "Madde",
    "number": "18",
    "title": "Sınavlar ve Başarının Tespiti:",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Öğrenci Başarısının Değerlendirilmesi"
    ],
@@ -230,6 +247,7 @@
    "article_kind": "Madde",
    "number": "19",
    "title": "Esas Meslek Derslerinin Sınav Komisyonları:",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Öğrenci Başarısının Değerlendirilmesi"
    ],
@@ -242,6 +260,7 @@
    "article_kind": "Madde",
    "number": "20",
    "title": "Not Verme:",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Öğrenci Başarısının Değerlendirilmesi"
    ],
@@ -254,6 +273,7 @@
    "article_kind": "Madde",
    "number": "21",
    "title": "",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ KISIM: Öğrenci Başarısının Değerlendirilmesi"
    ],
@@ -266,6 +286,7 @@
    "article_kind": "Madde",
    "number": "22",
    "title": "Öğrenim Belgeleri:",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Öğrenim Belgelerinin Düzenlenmesi"
    ],
@@ -278,6 +299,7 @@
    "article_kind": "Madde",
    "number": "16",
    "title": "Diploma:",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Öğrenim Belgelerinin Düzenlenmesi"
    ],
@@ -290,6 +312,7 @@
    "article_kind": "Madde",
    "number": "17",
    "title": "Diploma Düzenlenmesi:",
+   "status": null,
    "path": [
     "BEŞİNCİ KISIM: Öğrenim Belgelerinin Düzenlenmesi"
    ],
@@ -302,6 +325,7 @@
    "article_kind": "Madde",
    "number": "25",
    "title": "Yöneticiler:",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Personelin Görev Yetki ve sorumlulukları"
    ],
@@ -314,6 +338,7 @@
    "article_kind": "Madde",
    "number": "26",
    "title": "",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Personelin Görev Yetki ve sorumlulukları"
    ],
@@ -326,6 +351,7 @@
    "article_kind": "Madde",
    "number": "27",
    "title": "Öğretmenler:",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Personelin Görev Yetki ve sorumlulukları"
    ],
@@ -338,6 +364,7 @@
    "article_kind": "Madde",
    "number": "28",
    "title": "Belgeler:",
+   "status": null,
    "path": [
     "ALTINCI KISIM: Personelin Görev Yetki ve sorumlulukları"
    ],
@@ -350,6 +377,7 @@
    "article_kind": "Madde",
    "number": "29",
    "title": "",
+   "status": null,
    "path": [
     "YEDİNCİ KISIM: Çeşitli Hükümler"
    ],
@@ -362,6 +390,7 @@
    "article_kind": "Madde",
    "number": "30",
    "title": "",
+   "status": null,
    "path": [
     "YEDİNCİ KISIM: Çeşitli Hükümler"
    ],
@@ -374,6 +403,7 @@
    "article_kind": "Geçici Madde",
    "number": "",
    "title": "",
+   "status": null,
    "path": [
     "YEDİNCİ KISIM: Çeşitli Hükümler"
    ],
@@ -386,6 +416,7 @@
    "article_kind": "Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [
     "YEDİNCİ KISIM: Çeşitli Hükümler"
    ],
@@ -398,6 +429,7 @@
    "article_kind": "Madde",
    "number": "31",
    "title": "Yürürlük:",
+   "status": null,
    "path": [
     "YEDİNCİ KISIM: Çeşitli Hükümler"
    ],
@@ -410,6 +442,7 @@
    "article_kind": "Madde",
    "number": "32",
    "title": "Yürütme:",
+   "status": null,
    "path": [
     "YEDİNCİ KISIM: Çeşitli Hükümler"
    ],

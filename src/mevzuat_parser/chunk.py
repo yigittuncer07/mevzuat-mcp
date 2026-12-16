@@ -18,6 +18,7 @@ Each chunk carries its own context, so it can be read on its own:
       "article_kind": "Madde" | "Ek Madde" | "Geçici Madde" | "Ek Geçici Madde" | ...,
       "number":       "21",
       "title":        "B. Konut dokunulmazlığı",
+      "status":       None | "repealed" | "annulled" | "merged"   (see article_status),
       "path":         ["İKİNCİ KISIM: Temel Haklar ve Ödevler", ...],
       "text":         the verbatim lines of the chunk, joined with newlines,
       "footnotes":    copies of the footnotes the text refers to,
@@ -30,9 +31,18 @@ chunks[].text, footnotes[].text (chunks[].footnotes are copies, for context).
 
 import re
 
-from .structure import Heading, Segment
+from .structure import ARTICLE_START, Heading, Segment, article_start
+from .text import fold, without_footnote_refs
 
 FOOTNOTE_REF = re.compile(r"\[(\d+)\]")
+
+# An article body that is nothing but one note in parentheses: "(Mülga: 2/7/2018-KHK-703/31 md.)"
+ONLY_A_NOTE = re.compile(r"\s*[-–]?\s*\((?:[^()]|\([^()]*\))*\)\s*\.?\s*$")
+STATUS_WORDS = {
+    "repealed": re.compile(r"\bMULGA\b|YURURLUKTEN\s*KALDIRIL"),
+    "annulled": re.compile(r"\bIPTAL"),                                 # by the Constitutional Court
+    "merged": re.compile(r"ISLENMIS|ILGILI\s*OLUP|EKLENMISTIR"),        # "... ile ilgili olup yerine işlenmiştir"
+}
 
 
 def heading_text(heading):
@@ -77,6 +87,7 @@ def build_record(doc_id, document, info):
             "article_kind": part.article_kind,
             "number": part.number,
             "title": part.title,
+            "status": article_status(part) if part.kind == "article" else None,
             "path": [heading_text(h) for h in part.path],
             "text": text,
             "footnotes": [footnotes[r] for r in refs if r in footnotes],
@@ -90,6 +101,30 @@ def build_record(doc_id, document, info):
         "footnotes": list(footnotes.values()),
         "chunks": chunks,
     }
+
+
+def article_status(segment):
+    """What the text says became of an article whose text is gone.
+
+    "repealed" (mülga), "annulled" (iptal, by the Constitutional Court), or "merged"
+    (an article of an amending act, written into the law it amended). Only when the
+    article's body is nothing but that note; the last action in the note counts
+    ("(Değişik: ...; Mülga: ...)" is repealed). None means the text is here: it is
+    not a judgement that the article is in force (it may have expired, or not yet
+    taken effect).
+    """
+    start = next((i for i, b in enumerate(segment.blocks) if article_start(b)), len(segment.blocks) - 1)
+    first = segment.blocks[start].text
+    label = ARTICLE_START.match(fold(first))
+    body = " ".join([first[label.end():] if label else first] + [b.text for b in segment.blocks[start + 1:]])
+    body = without_footnote_refs(body)
+    if not ONLY_A_NOTE.match(body):
+        return None
+    folded = fold(body)
+    last = {status: max((m.start() for m in word.finditer(folded)), default=-1)
+            for status, word in STATUS_WORDS.items()}
+    status = max(last, key=last.get)
+    return status if last[status] >= 0 else None
 
 
 def _footnotes(blocks):

@@ -48,6 +48,7 @@
    "article_kind": "Madde",
    "number": "1",
    "title": "Amaç ve Kapsam",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Genel Hükümler"
    ],
@@ -60,6 +61,7 @@
    "article_kind": "Madde",
    "number": "2",
    "title": "Temel İlkeler",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Genel Hükümler"
    ],
@@ -72,6 +74,7 @@
    "article_kind": "Madde",
    "number": "3",
    "title": "İstihdam Şekilleri",
+   "status": null,
    "path": [
     "BİRİNCİ BÖLÜM: Genel Hükümler"
    ],
@@ -86,6 +89,7 @@
    "article_kind": "Madde",
    "number": "4",
    "title": "Personel İhtiyacı",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Personel İhtiyacı, Atama ve İşe Alma"
    ],
@@ -100,6 +104,7 @@
    "article_kind": "Madde",
    "number": "5",
    "title": "Atama",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Personel İhtiyacı, Atama ve İşe Alma"
    ],
@@ -115,6 +120,7 @@
    "article_kind": "Madde",
    "number": "6",
    "title": "İşe Alma",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Personel İhtiyacı, Atama ve İşe Alma"
    ],
@@ -127,6 +133,7 @@
    "article_kind": "Madde",
    "number": "7",
    "title": "İşe Alınacaklarda Aranılacak Şartlar",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Personel İhtiyacı, Atama ve İşe Alma"
    ],
@@ -142,6 +149,7 @@
    "article_kind": "Madde",
    "number": "8",
    "title": "Sınav",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Personel İhtiyacı, Atama ve İşe Alma"
    ],
@@ -154,6 +162,7 @@
    "article_kind": "Madde",
    "number": "9",
    "title": "Görev ve Yer Değişikliği",
+   "status": null,
    "path": [
     "İKİNCİ BÖLÜM: Personel İhtiyacı, Atama ve İşe Alma"
    ],
@@ -166,6 +175,7 @@
    "article_kind": "Madde",
    "number": "10",
    "title": "Tarafsızlık",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Personelin Ödev ve sorumlulukları"
    ],
@@ -178,6 +188,7 @@
    "article_kind": "Madde",
    "number": "11",
    "title": "Teşebbüs Personelinin Yükümlülük ve Sorumlulukları",
+   "status": null,
    "path": [
     "ÜÇÜNCÜ BÖLÜM: Personelin Ödev ve sorumlulukları"
    ],
@@ -190,6 +201,7 @@
    "article_kind": "Madde",
    "number": "12",
    "title": "Sosyal Güvenlik",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Genel Haklar"
    ],
@@ -202,6 +214,7 @@
    "article_kind": "Madde",
    "number": "13",
    "title": "Çekilme",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Genel Haklar"
    ],
@@ -214,6 +227,7 @@
    "article_kind": "Madde",
    "number": "13/A",
    "title": "Sendika Kurma",
+   "status": null,
    "path": [
     "DÖRDÜNCÜ BÖLÜM: Genel Haklar"
    ],
@@ -226,6 +240,7 @@
    "article_kind": "Madde",
    "number": "14",
    "title": "Grev Yasağı",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Yasaklar"
    ],
@@ -240,6 +255,7 @@
    "article_kind": "Madde",
    "number": "15",
    "title": "Başka İş ve Hizmet Yasağı",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Yasaklar"
    ],
@@ -254,6 +270,7 @@
    "article_kind": "Madde",
    "number": "16",
    "title": "Hediye Alma ve Menfaat Sağlama Yasağı",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Yasaklar"
    ],
@@ -266,6 +283,7 @@
    "article_kind": "Madde",
    "number": "17",
    "title": "Basına Bilgi veya Demeç Verme Yasağı",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Yasaklar"
    ],
@@ -278,6 +296,7 @@
    "article_kind": "Madde",
    "number": "18",
    "title": "Siyasi Faaliyet Yasağı",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Yasaklar"
    ],
@@ -290,6 +309,7 @@
    "article_kind": "Madde",
    "number": "19",
    "title": "Toplu Eylem ve Hareketlerde Bulunma Yasağı",
+   "status": null,
    "path": [
     "BEŞİNCİ BÖLÜM: Yasaklar"
    ],
@@ -302,6 +322,7 @@
    "article_kind": "Madde",
    "number": "20",
    "title": "Çalışma Saatleri",
+   "status": null,
    "path": [
     "ALTINCI BÖLÜM: Çalışma Saatleri ve İzinler"
    ],
@@ -314,6 +335,7 @@
    "article_kind": "Madde",
    "number": "21",
    "title": "Yıllık İzin",
+   "status": null,
    "path": [
     "ALTINCI BÖLÜM: Çalışma Saatleri ve İzinler"
    ],
@@ -326,6 +348,7 @@
    "article_kind": "Madde",
    "number": "22",
    "title": "Mazeret İzni",
+   "status": "repealed",
    "path": [
     "ALTINCI BÖLÜM: Çalışma Saatleri ve İzinler"
    ],
@@ -338,6 +361,7 @@
    "article_kind": "Madde",
    "number": "23",
    "title": "Diğer İzinler",
+   "status": null,
    "path": [
     "ALTINCI BÖLÜM: Çalışma Saatleri ve İzinler"
    ],
@@ -352,6 +376,7 @@
    "article_kind": "Madde",
    "number": "24",
    "title": "Muvazzaf Askerlik",
+   "status": null,
    "path": [
     "ALTINCI BÖLÜM: Çalışma Saatleri ve İzinler"
    ],
@@ -364,6 +389,7 @@
    "article_kind": "Madde",
    "number": "25",
    "title": "Aylık ve Ücretler",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: Mali ve Sosyal Haklar"
    ],
@@ -379,6 +405,7 @@
    "article_kind": "Madde",
    "number": "26",
    "title": "Temel Ücret",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: Mali ve Sosyal Haklar"
    ],
@@ -391,6 +418,7 @@
    "article_kind": "Madde",
    "number": "27",
    "title": "Başarı Ücreti",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: Mali ve Sosyal Haklar"
    ],
@@ -403,6 +431,7 @@
    "article_kind": "Madde",
    "number": "28",
    "title": "Kıdem Ücreti",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: Mali ve Sosyal Haklar"
    ],
@@ -415,6 +444,7 @@
    "article_kind": "Madde",
    "number": "29",
    "title": "Ücretin Ödeme Zamanı",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: Mali ve Sosyal Haklar"
    ],
@@ -427,6 +457,7 @@
    "article_kind": "Madde",
    "number": "30",
    "title": "Fazla Çalışma ve Diğer Ödemeler",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: Mali ve Sosyal Haklar"
    ],
@@ -439,6 +470,7 @@
    "article_kind": "Madde",
    "number": "31",
    "title": "Harcırah",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: Mali ve Sosyal Haklar"
    ],
@@ -451,6 +483,7 @@
    "article_kind": "Madde",
    "number": "32",
    "title": "Tedavi, Ölüm ve Cenaze Giderleri",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: Mali ve Sosyal Haklar"
    ],
@@ -465,6 +498,7 @@
    "article_kind": "Madde",
    "number": "33",
    "title": "Sosyal Yardımlar",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: Mali ve Sosyal Haklar"
    ],
@@ -477,6 +511,7 @@
    "article_kind": "Madde",
    "number": "34",
    "title": "Çeşitli Kurul Başkan ve Üyelerinin Ücretleri",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: Mali ve Sosyal Haklar"
    ],
@@ -491,6 +526,7 @@
    "article_kind": "Madde",
    "number": "35",
    "title": "Ödül",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: Mali ve Sosyal Haklar"
    ],
@@ -503,6 +539,7 @@
    "article_kind": "Madde",
    "number": "36",
    "title": "Diğer Sözleşme Ücretleri",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: Mali ve Sosyal Haklar"
    ],
@@ -515,6 +552,7 @@
    "article_kind": "Madde",
    "number": "37",
    "title": "Vekalet Ücreti",
+   "status": null,
    "path": [
     "YEDİNCİ BÖLÜM: Mali ve Sosyal Haklar"
    ],
@@ -527,6 +565,7 @@
    "article_kind": "Madde",
    "number": "38",
    "title": "Personel Kütüğü ve Özlük Dosyası",
+   "status": null,
    "path": [
     "SEKİZİNCİ BÖLÜM: Sicil ve Başarı Değerlemesi"
    ],
@@ -539,6 +578,7 @@
    "article_kind": "Madde",
    "number": "39",
    "title": "Sicil Dosyası",
+   "status": null,
    "path": [
     "SEKİZİNCİ BÖLÜM: Sicil ve Başarı Değerlemesi"
    ],
@@ -551,6 +591,7 @@
    "article_kind": "Madde",
    "number": "40",
    "title": "Özlük ve Sicil Dosyasının Önemi",
+   "status": null,
    "path": [
     "SEKİZİNCİ BÖLÜM: Sicil ve Başarı Değerlemesi"
    ],
@@ -563,6 +604,7 @@
    "article_kind": "Madde",
    "number": "41",
    "title": "Sicil Amirleri ve Sicil Yönetmeliği",
+   "status": null,
    "path": [
     "SEKİZİNCİ BÖLÜM: Sicil ve Başarı Değerlemesi"
    ],
@@ -577,6 +619,7 @@
    "article_kind": "Madde",
    "number": "42",
    "title": "Başarı Değerleme Düzeyleri",
+   "status": null,
    "path": [
     "SEKİZİNCİ BÖLÜM: Sicil ve Başarı Değerlemesi"
    ],
@@ -589,6 +632,7 @@
    "article_kind": "Madde",
    "number": "43",
    "title": "Sicil ve Başarı Değerlemesi Sonucunda Yapılacak İşlem",
+   "status": null,
    "path": [
     "SEKİZİNCİ BÖLÜM: Sicil ve Başarı Değerlemesi"
    ],
@@ -601,6 +645,7 @@
    "article_kind": "Madde",
    "number": "44",
    "title": "Disiplin Cezaları",
+   "status": null,
    "path": [
     "DOKUZUNCU BÖLÜM: Disiplin Hükümleri"
    ],
@@ -613,6 +658,7 @@
    "article_kind": "Madde",
    "number": "45",
    "title": "Sözleşmenin Feshi ve Sona Ermesi",
+   "status": null,
    "path": [
     "DOKUZUNCU BÖLÜM: Disiplin Hükümleri"
    ],
@@ -625,6 +671,7 @@
    "article_kind": "Madde",
    "number": "46",
    "title": "Savunma Hakkı",
+   "status": null,
    "path": [
     "DOKUZUNCU BÖLÜM: Disiplin Hükümleri"
    ],
@@ -637,6 +684,7 @@
    "article_kind": "Madde",
    "number": "47",
    "title": "Disiplin Cezalarına İtiraz",
+   "status": null,
    "path": [
     "DOKUZUNCU BÖLÜM: Disiplin Hükümleri"
    ],
@@ -649,6 +697,7 @@
    "article_kind": "Madde",
    "number": "48",
    "title": "Disiplin Cezalarının Kesinleşmesi",
+   "status": null,
    "path": [
     "DOKUZUNCU BÖLÜM: Disiplin Hükümleri"
    ],
@@ -661,6 +710,7 @@
    "article_kind": "Madde",
    "number": "49",
    "title": "Ceza Kovuşturması ile Disiplin Kovuşturmasının Bir Arada Yürütülmesi",
+   "status": null,
    "path": [
     "DOKUZUNCU BÖLÜM: Disiplin Hükümleri"
    ],
@@ -673,6 +723,7 @@
    "article_kind": "Madde",
    "number": "50",
    "title": "Zamanaşımı",
+   "status": null,
    "path": [
     "DOKUZUNCU BÖLÜM: Disiplin Hükümleri"
    ],
@@ -685,6 +736,7 @@
    "article_kind": "Madde",
    "number": "51",
    "title": "Görevden Uzaklaştırma",
+   "status": null,
    "path": [
     "ONUNCU BÖLÜM: Görevden Uzaklaştırma"
    ],
@@ -697,6 +749,7 @@
    "article_kind": "Madde",
    "number": "52",
    "title": "Yetkililer",
+   "status": null,
    "path": [
     "ONUNCU BÖLÜM: Görevden Uzaklaştırma"
    ],
@@ -709,6 +762,7 @@
    "article_kind": "Madde",
    "number": "53",
    "title": "Uygulanacağı Haller",
+   "status": null,
    "path": [
     "ONUNCU BÖLÜM: Görevden Uzaklaştırma"
    ],
@@ -721,6 +775,7 @@
    "article_kind": "Madde",
    "number": "54",
    "title": "Görevden Uzaklaştırmada Amirin Sorumluluğu",
+   "status": null,
    "path": [
     "ONUNCU BÖLÜM: Görevden Uzaklaştırma"
    ],
@@ -733,6 +788,7 @@
    "article_kind": "Madde",
    "number": "55",
    "title": "Görevden Uzaklaştırılan Sözleşmeli Personelin Hak ve Yükümlülüğü",
+   "status": null,
    "path": [
     "ONUNCU BÖLÜM: Görevden Uzaklaştırma"
    ],
@@ -745,6 +801,7 @@
    "article_kind": "Madde",
    "number": "56",
    "title": "Göreve Başlatma",
+   "status": null,
    "path": [
     "ONUNCU BÖLÜM: Görevden Uzaklaştırma"
    ],
@@ -759,6 +816,7 @@
    "article_kind": "Madde",
    "number": "57",
    "title": "Diğer Kurumlar",
+   "status": null,
    "path": [
     "ONBİRİNCi BÖLÜM: Çeşitli Hükümler"
    ],
@@ -771,6 +829,7 @@
    "article_kind": "Madde",
    "number": "58",
    "title": "Uygulamanın İzlenmesi",
+   "status": null,
    "path": [
     "ONBİRİNCi BÖLÜM: Çeşitli Hükümler"
    ],
@@ -783,6 +842,7 @@
    "article_kind": "Madde",
    "number": "59",
    "title": "Yürürlükten Kaldırılan Hükümler",
+   "status": null,
    "path": [
     "ONBİRİNCi BÖLÜM: Çeşitli Hükümler"
    ],
@@ -795,6 +855,7 @@
    "article_kind": "Ek Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [
     "ONBİRİNCi BÖLÜM: Çeşitli Hükümler"
    ],
@@ -807,6 +868,7 @@
    "article_kind": "Ek Madde",
    "number": "2",
    "title": "",
+   "status": null,
    "path": [
     "ONBİRİNCi BÖLÜM: Çeşitli Hükümler"
    ],
@@ -821,6 +883,7 @@
    "article_kind": "Ek Madde",
    "number": "3",
    "title": "",
+   "status": null,
    "path": [
     "ONBİRİNCi BÖLÜM: Çeşitli Hükümler"
    ],
@@ -833,6 +896,7 @@
    "article_kind": "Ek Madde",
    "number": "4",
    "title": "Kamu iktisadi teşebbüsleri ve bağlı ortaklıklarında iç kontrol sisteminin oluşturulması ve iç denetçi istihdamı",
+   "status": null,
    "path": [
     "ONBİRİNCi BÖLÜM: Çeşitli Hükümler"
    ],
@@ -845,6 +909,7 @@
    "article_kind": "Ek Madde",
    "number": "5",
    "title": "",
+   "status": null,
    "path": [
     "ONBİRİNCi BÖLÜM: Çeşitli Hükümler"
    ],
@@ -857,6 +922,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [
     "ONBİRİNCi BÖLÜM: Çeşitli Hükümler"
    ],
@@ -869,6 +935,7 @@
    "article_kind": "Geçici Madde",
    "number": "2",
    "title": "",
+   "status": "annulled",
    "path": [
     "ONBİRİNCi BÖLÜM: Çeşitli Hükümler"
    ],
@@ -881,6 +948,7 @@
    "article_kind": "Geçici Madde",
    "number": "3",
    "title": "",
+   "status": null,
    "path": [
     "ONBİRİNCi BÖLÜM: Çeşitli Hükümler"
    ],
@@ -893,6 +961,7 @@
    "article_kind": "Geçici Madde",
    "number": "4",
    "title": "",
+   "status": null,
    "path": [
     "ONBİRİNCi BÖLÜM: Çeşitli Hükümler"
    ],
@@ -905,6 +974,7 @@
    "article_kind": "Geçici Madde",
    "number": "5",
    "title": "",
+   "status": null,
    "path": [
     "ONBİRİNCi BÖLÜM: Çeşitli Hükümler"
    ],
@@ -917,6 +987,7 @@
    "article_kind": "Geçici Madde",
    "number": "6",
    "title": "",
+   "status": null,
    "path": [
     "ONBİRİNCi BÖLÜM: Çeşitli Hükümler"
    ],
@@ -929,6 +1000,7 @@
    "article_kind": "Geçici Madde",
    "number": "7",
    "title": "",
+   "status": null,
    "path": [
     "ONBİRİNCi BÖLÜM: Çeşitli Hükümler"
    ],
@@ -941,6 +1013,7 @@
    "article_kind": "Geçici Madde",
    "number": "8",
    "title": "",
+   "status": null,
    "path": [
     "ONBİRİNCi BÖLÜM: Çeşitli Hükümler"
    ],
@@ -953,6 +1026,7 @@
    "article_kind": "Geçici Madde",
    "number": "9",
    "title": "",
+   "status": null,
    "path": [
     "ONBİRİNCi BÖLÜM: Çeşitli Hükümler"
    ],
@@ -965,6 +1039,7 @@
    "article_kind": "Geçici Madde",
    "number": "10",
    "title": "",
+   "status": null,
    "path": [
     "ONBİRİNCi BÖLÜM: Çeşitli Hükümler"
    ],
@@ -977,6 +1052,7 @@
    "article_kind": "Geçici Madde",
    "number": "11",
    "title": "",
+   "status": null,
    "path": [
     "ONBİRİNCi BÖLÜM: Çeşitli Hükümler"
    ],
@@ -989,6 +1065,7 @@
    "article_kind": "Ek Geçici Madde",
    "number": "",
    "title": "",
+   "status": null,
    "path": [
     "ONBİRİNCi BÖLÜM: Çeşitli Hükümler"
    ],
@@ -1001,6 +1078,7 @@
    "article_kind": "Madde",
    "number": "60",
    "title": "Yürürlük",
+   "status": null,
    "path": [
     "ONBİRİNCi BÖLÜM: Çeşitli Hükümler"
    ],
@@ -1015,6 +1093,7 @@
    "article_kind": "Madde",
    "number": "61",
    "title": "Yürütme",
+   "status": null,
    "path": [
     "ONBİRİNCi BÖLÜM: Çeşitli Hükümler"
    ],
@@ -1027,6 +1106,7 @@
    "article_kind": "",
    "number": "",
    "title": "",
+   "status": null,
    "path": [
     "22/1/1990 TARİHLİ VE 399 SAYILI KANUN HÜKMÜNDE KARARNAMEYE İŞLENEMEYEN HÜKÜMLER",
     "1) 9/4/1990 tarih ve 418 sayılı KHK'nin hükmü."
@@ -1040,6 +1120,7 @@
    "article_kind": "Geçici Madde",
    "number": "1",
    "title": "",
+   "status": null,
    "path": [
     "22/1/1990 TARİHLİ VE 399 SAYILI KANUN HÜKMÜNDE KARARNAMEYE İŞLENEMEYEN HÜKÜMLER",
     "2) 5/2/1992 tarih ve 3771 sayılı Kanunun hükmü:"
@@ -1053,6 +1134,7 @@
    "article_kind": "",
    "number": "",
    "title": "Eki Cetvellerde Yapılan Değişiklikler ile Kadroları veya Pozisyonları",
+   "status": null,
    "path": [
     "Eki Cetvellerde Yapılan Değişiklikler ile Kadroları veya Pozisyonları"
    ],
@@ -1065,6 +1147,7 @@
    "article_kind": "",
    "number": "",
    "title": "Değişiklik Yapan Mevzuatın | Yayımlandığı Resmî Gazetenin | Kuruluşun Adı ve İşlemin Niteliği",
+   "status": null,
    "path": [],
    "footnotes": [
     "19",

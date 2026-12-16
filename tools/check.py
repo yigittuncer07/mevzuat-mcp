@@ -50,8 +50,9 @@ def process(doc_id):
         out_path.write_text(new_text, encoding="utf-8")
         change = describe_change(old_text, record)
     kinds = collections.Counter(c["kind"] for c in record["chunks"])
+    article_kinds = collections.Counter(c["article_kind"] for c in record["chunks"] if c["kind"] == "article")
     return {"id": doc_id, "lossless": lost, "issues": issues, "change": change,
-            "chunks": dict(kinds), "headings": len(record["headings"])}
+            "chunks": dict(kinds), "article_kinds": dict(article_kinds), "headings": len(record["headings"])}
 
 
 def outline(record):
@@ -107,27 +108,42 @@ def main():
 
 
 def print_table(ids, results, types):
-    found = collections.Counter(corpus.doc_type(i) for i in ids)
-    rows = collections.defaultdict(collections.Counter)
-    for r in results:
-        row = rows[corpus.doc_type(r["id"])]
+    """Per type: files found vs parsed, the checks, and chunk counts. The
+    Constitution (filed under Kanun) also gets a row of its own."""
+    def add(row, r):
         if r.get("crash"):
             row["crashed"] += 1
-            continue
+            return
         row["parsed"] += 1
         row["lossless ok"] += not r["lossless"]
         row["with issues"] += bool(r["issues"])
         row["articles"] += r["chunks"].get("article", 0)
         row["other chunks"] += sum(v for k, v in r["chunks"].items() if k != "article")
+        for kind, n in r["article_kinds"].items():
+            row[kind] += n
+
+    found = collections.Counter(corpus.doc_type(i) for i in ids)
+    rows = collections.defaultdict(collections.Counter)
+    for r in results:
+        add(rows[corpus.doc_type(r["id"])], r)
+        if r["id"] == corpus.CONSTITUTION_ID:
+            add(rows["anayasa"], r)
+    found["anayasa"] = int(corpus.CONSTITUTION_ID in ids)
+
     cols = ["found", "parsed", "crashed", "lossless ok", "with issues", "articles", "other chunks"]
-    print(f"{'type':34}" + "".join(f"{c:>13}" for c in cols))
+    kinds = ["Madde", "Geçici Madde", "Ek Madde", "Ek Geçici Madde", "Mükerrer Madde", "Muvakkat Madde"]
+    names = {t: f"{t} {corpus.TYPE_NAMES.get(t, '')}" for t in types}
+    names["anayasa"] = f"  incl. {corpus.CONSTITUTION_ID} Anayasa"
+    order = [t for t in types for t in ([t, "anayasa"] if t == 1 and found["anayasa"] else [t])]
     total = collections.Counter()
-    for t in types:
-        values = {"found": found[t], **rows[t]}
-        total.update(values)
-        name = f"{t} {corpus.TYPE_NAMES.get(t, '')}"
-        print(f"{name[:34]:34}" + "".join(f"{values.get(c, 0):>13}" for c in cols))
-    print(f"{'TOTAL':34}" + "".join(f"{total.get(c, 0):>13}" for c in cols))
+    for columns, w in ((cols, 13), (kinds, 17)):
+        print(f"{'type' if columns is cols else 'articles by kind':34}" + "".join(f"{c:>{w}}" for c in columns))
+        for t in order:
+            values = {"found": found[t], **rows[t]}
+            if columns is cols and t != "anayasa":
+                total.update(values)
+            print(f"{names[t][:34]:34}" + "".join(f"{values.get(c, 0):>{w}}" for c in columns))
+        print(f"{'TOTAL':34}" + "".join(f"{total.get(c, 0):>{w}}" for c in columns) + "\n")
 
 
 def print_issue_counts(results):

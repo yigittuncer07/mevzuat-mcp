@@ -4,4 +4,4 @@ __pycache__/
 .pytest_cache/
 /data/
 /mevzuat_data/
-/parsed/
+/out/

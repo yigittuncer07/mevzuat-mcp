@@ -48,13 +48,19 @@ def lossless(record, raw_bytes):
 
 # --- structure heuristics ----------------------------------------------------
 
-LOOSE_ARTICLE_START = re.compile(r"(?:(?:EK\s*)?GECICI\s*|EK\s*)?MADDE\s*[-:]?\s*\d+(?!\s*(?:INCI|NCI|UNCU|NCU|'))")
+LOOSE_ARTICLE_START = re.compile(r"(?:(?:EK\s*)?GECICI\s*|EK\s*)?MADDE\s*[-:]?\s*\d+(?![\dA-Z]|\s*(?:INCI|NCI|UNCU|NCU|['’]))")
+
+
+TURKISH_ALPHABET = "ABCÇDEFGĞHIİJKLMNOÖPRSŞTUÜVWXYZ"
 
 
 def _number_key(number):
-    """'5' -> (5, ''), '5/A' -> (5, 'A'), '17-18' -> (17, '')."""
-    match = re.match(r"(\d+)(?:/([A-Z]+))?", fold(number or ""))
-    return (int(match.group(1)), match.group(2) or "") if match else None
+    """'5' -> (5, -1), '5/A' -> (5, 0), '5/Ç' -> (5, 3), '17-18' -> (17, -1)."""
+    match = re.match(r"(\d+)\s*/?\s*([^\W\d_])?", number or "")
+    if not match:
+        return None
+    letter = (match.group(2) or "").replace("i", "İ").replace("ı", "I").upper()
+    return int(match.group(1)), TURKISH_ALPHABET.find(letter) if letter else -1
 
 
 def structure_issues(record):
@@ -66,21 +72,34 @@ def structure_issues(record):
     if not record["header"]:
         issues.append(("no_header", "", ""))
 
-    last = {}                                   # (article kind, unmerged section) -> number key
-    for chunk in articles:
-        # Provisions of other laws ("... İŞLENEMEYEN HÜKÜMLER") restart the numbering.
-        section = next((p for p in chunk["path"] if "ISLENEMEYEN" in fold(p)), "")
-        key = _number_key(chunk["number"])
+    # Numbers rise within each kind of article. They may restart at 1 after a heading
+    # (CBK 1 numbers the temporary articles of each ministry's chapter from 1), and
+    # restart for every law quoted in an "... İŞLENEMEYEN HÜKÜMLER" section.
+    last, last_heading = {}, {}                 # sequence -> last number key / headings seen then
+    seen_headings, section = 0, 0               # section: index of the open unmerged/source heading
+    headings = {}
+    for number, heading in enumerate(record["headings"], 1):
+        headings.setdefault(heading["before_chunk"], []).append((number, heading))
+    for index, chunk in enumerate(record["chunks"]):
+        for number, heading in headings.get(index, []):
+            seen_headings += 1
+            if heading["kind"] in ("unmerged", "source", "annex"):
+                section = number
+        if chunk["kind"] != "article":
+            continue
         seq = (chunk["article_kind"], section)
-        if key and seq in last and key <= last[seq]:
+        key = _number_key(chunk["number"])
+        restart = key and key[0] == 1 and last_heading.get(seq, seen_headings) < seen_headings
+        if key and seq in last and key <= last[seq] and not restart and not section:
             issues.append(("number_order", chunk["id"], f"{chunk['article_kind']} {chunk['number']} after {last[seq]}"))
         if key:
-            last[seq] = key
+            last[seq], last_heading[seq] = key, seen_headings
 
+    for chunk in articles:
         lines = chunk["text"].split("\n")
         start = next(i for i, line in enumerate(lines) if article_start(Block(line)))
         for line in lines[start + 1:]:
-            if LOOSE_ARTICLE_START.match(fold(line)):
+            if LOOSE_ARTICLE_START.match(fold(line)) and " | " not in line:
                 issues.append(("missed_start", chunk["id"], line[:100]))
         after_label = lines[start][ARTICLE_START.match(fold(lines[start])).end():]
         if not (after_label.strip() or lines[start + 1:]):

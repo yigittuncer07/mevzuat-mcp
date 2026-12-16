@@ -127,24 +127,27 @@ class _Walker:
             self.footnote = ""
 
     def add_table(self, table):
-        """A data table becomes one block per row, cells joined with " | ".
+        """A data row becomes one block, its cells joined with " | ".
 
         Many pages wrap the whole document (or parts of it) in a table used only
-        for layout: every row has at most one non-empty cell. Those cells are read
-        as ordinary paragraphs.
+        for layout. A row with at most one non-empty cell is such a row: its cell
+        is read as ordinary paragraphs.
         """
-        rows = [row for row in table.iter("tr") if _closest_table(row) is table]
-        cells_per_row = [[cell for cell in row if tag_of(cell) in ("td", "th")] for row in rows]
-        if all(sum(1 for cell in cells if clean_text(cell_text(cell))) <= 1 for cells in cells_per_row):
-            for cells in cells_per_row:
+        counted = False
+        for row in table.iter("tr"):
+            if _closest_table(row) is not table:
+                continue
+            cells = [cell for cell in row if tag_of(cell) in ("td", "th")]
+            texts = [clean_text(cell_text(cell)) for cell in cells]
+            if sum(1 for t in texts if t) <= 1:
                 for cell in cells:
                     self.walk(cell)
-            return
-        self.table_count += 1
-        for cells in cells_per_row:
-            text = TABLE_CELL_SEPARATOR.join(t for t in (clean_text(cell_text(c)) for c in cells) if t)
-            if text:
-                self.blocks.append(Block(text, "row", footnote=self.footnote, table=self.table_count))
+                continue
+            if not counted:
+                self.table_count += 1
+                counted = True
+            self.blocks.append(Block(TABLE_CELL_SEPARATOR.join(t for t in texts if t), "row",
+                                     footnote=self.footnote, table=self.table_count))
 
 
 def _closest_table(element):

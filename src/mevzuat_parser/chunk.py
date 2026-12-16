@@ -5,7 +5,7 @@ Output (one JSON object per document):
     {
       "id", "type", "type_name", "number", "title", "dates": {...}, "url",
       "header":    verbatim title and number/date lines,
-      "headings":  [{"text", "label", "name", "level", "before_chunk"}],
+      "headings":  [{"text", "kind", "label", "name", "level", "before_chunk"}],
       "footnotes": [{"id", "text"}],
       "chunks":    [chunk, ...]
     }
@@ -65,7 +65,7 @@ def build_record(doc_id, document, info):
     for part in document.parts:
         if isinstance(part, Heading):
             headings.append({
-                "text": part.text, "label": part.label, "name": part.name,
+                "text": part.text, "kind": part.kind, "label": part.label, "name": part.name,
                 "level": part.level, "before_chunk": len(chunks),
             })
             continue

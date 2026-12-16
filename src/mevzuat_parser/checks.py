@@ -83,6 +83,13 @@ def structure_issues(record):
         issues.append(("no_articles", "", f"{len(record['chunks'])} non-article chunks"))
     if not record["header"]:
         issues.append(("no_header", "", ""))
+    for chunk in record["chunks"]:
+        document = chunk["document"]
+        missing = [k for k in ("id", "type", "type_name", "number", "title") if not document.get(k)]
+        missing += [] if document["dates"].get("resmi_gazete") else ["resmi_gazete"]
+        missing += [] if chunk["kind"] != "article" or chunk["article_kind"] else ["article_kind"]
+        if missing:
+            issues.append(("missing_context", chunk["id"], ", ".join(missing)))
 
     # Numbers rise within each kind of article. They may restart at 1 after a heading
     # (CBK 1 numbers the temporary articles of each ministry's chapter from 1), and

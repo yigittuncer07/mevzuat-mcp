@@ -180,6 +180,7 @@ always a bug.
 |---|---|
 | `no_articles` | no article found (see exceptions below) |
 | `no_header` | no title found at the top |
+| `missing_context` | a chunk without the document's id, type, number, title, Resmî Gazete date, or an article without its kind |
 | `number_order` | an article number not after the previous one of its kind (many are numbering errors in the source) |
 | `missed_start` | a line inside an article looks like an article start (often a quotation) |
 | `empty_article` | an article with only its label |

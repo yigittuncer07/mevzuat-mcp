@@ -405,6 +405,8 @@ def _header_end(body, starts, labels, listing_title):
     The header is the document's title (matched loosely against the listing title,
     since the page and the listing differ in spelling and line breaks), the
     number/date lines under it, and stray marks such as "(1)" between them.
+    Where the page's title differs from the listing's, it is the capitalised
+    lines before the first heading or article.
     """
     wanted = letters_only(listing_title)
     consumed = 0
@@ -412,16 +414,23 @@ def _header_end(body, starts, labels, listing_title):
     while i < len(body) and not starts[i] and not labels[i]:
         text = letters_only(body[i].text)
         before_article = i + 1 < len(body) and starts[i + 1]
+        completes_title = consumed + len(text) >= 0.8 * len(wanted)   # so not an article title
         if len(text) <= 2:
             pass                              # only footnote marks or symbols
         elif HEADER_FIELD.match(fold(body[i].text)) and len(body[i].text) < 400:
             consumed = len(wanted)            # the title is over once the fields begin
-        elif consumed < len(wanted) and not before_article and _part_of(text, wanted):
+        elif consumed < len(wanted) and (completes_title or not before_article) and _part_of(text, wanted):
             consumed += len(text)
         else:
             break
         i += 1
-    return i if consumed else 0
+    if consumed:
+        return i
+    i = 0
+    while i < min(len(body), 4) and not starts[i] and not labels[i] and body[i].kind == "p" \
+            and body[i].text.isupper() and len(body[i].text) < 300:
+        i += 1
+    return i if sum(len(letters_only(b.text)) for b in body[:i]) >= 15 else 0
 
 
 def _part_of(text, title):
